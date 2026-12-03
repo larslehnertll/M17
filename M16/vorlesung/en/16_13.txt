@@ -1,0 +1,84 @@
+### 16.13 Engine Storage and Preservation
+Module sixteen, Piston Engine. Sub-module sixteen point thirteen, Engine Storage and Preservation.
+The EASA syllabus lists: preservation and depreservation of the engine and its accessories and systems.
+For the B one licence this is level two. You must know why engines must be preserved, which storage categories exist, how preservation and depreservation are done, and what happens if they are neglected.
+
+Why preservation is necessary
+An aircraft engine that does not run is in danger. It sounds strange, but an engine that flies regularly lives longer than one that stands for months. The enemy is corrosion.
+Inside the engine there are many steel parts: cylinder walls, the crankshaft, the camshaft, the lifters, the piston rings, the valve springs. When the engine runs, all of these are covered by oil. When the engine stops, the oil runs down into the sump. After a few days, the cylinder walls and the cam lobes have only a very thin film left. Moist air enters the engine through the exhaust, the intake and the breather. Each day, as the temperature changes, the air inside the engine breathes in and out. Moisture condenses on the cold steel surfaces. Combustion by products, acids from the burning of fuel and from blow by, are also left in the oil and on the surfaces. Together with water, they attack the steel. Rust forms on the cylinder walls and the camshaft lobes. When the engine is then started, the rust particles act like an abrasive, and the camshaft and lifters wear quickly. This is a well known cause of premature camshaft failure in engines that fly little.
+Exam answer: the two primary goals of any storage procedure are to maintain lubrication and to eliminate atmospheric condensation. In other words, keep a protective film on all surfaces and keep moisture out.
+Engines in humid climates and near the sea are especially at risk. Engines with steel cylinder barrels, which are not chrome plated or nickel carbide coated, rust most easily.
+
+The bad idea of short ground runs
+Many owners believe that it helps to start the engine and run it on the ground for a few minutes to circulate the oil. Exam answer: ground running an underused engine for the purpose of circulating oil is a bad idea, because it introduces condensation without adequate heat and time to evaporate it out. The combustion produces water vapour. A short ground run heats the engine only a little. The oil does not reach the temperature needed to boil off the water, which, as we learnt in sixteen point twelve, is about one hundred and eighty degrees Fahrenheit, eighty two degrees Celsius, and it must stay there for some time. So after the ground run, there is more water in the engine than before. The correct practice is either to fly the engine for at least thirty minutes to an hour with the oil at normal operating temperature, or not to run it at all and preserve it properly.
+
+The storage categories
+Engine manufacturers such as Lycoming and Continental define storage categories according to the expected period of inactivity. The names and periods vary slightly between manufacturers, but the principle is the same.
+Flyable storage: for engines that are inactive for up to thirty days. The engine remains ready to fly. Typically, the propeller is turned through by hand a few blades every few days, so that the camshaft and pistons stop in different positions and fresh oil films are spread on the surfaces. Better still, the aircraft is flown once a week for at least thirty minutes, with the oil reaching operating temperature. Exam answer: after thirty days of inactivity, flyable storage procedures should give way to temporary storage procedures.
+Temporary storage: for engines that are inactive for up to about ninety days. The engine is preserved with a preservative oil, and openings are sealed.
+Indefinite storage, also called long term storage: for longer periods, or for engines removed from the aircraft, sent to an overhaul shop or kept as spares. The engine is fully preserved, sealed, and often packed in a container or bag with desiccant.
+
+Preservation procedures
+Let us go through a typical temporary or indefinite storage procedure. Always follow the specific manufacturer's instructions.
+First, the oil. The engine oil is drained, preferably after a flight while the oil is warm and the contaminants are in suspension. The oil filter is changed. The engine is filled with a preservative oil, a corrosion preventive mixture. This is a special oil, often mineral oil with corrosion inhibitors, to a specification such as MIL C six five two nine type two. Some manufacturers allow a mixture of the normal oil with a corrosion inhibiting concentrate.
+Second, the engine is run on the ground or flown to circulate the preservative oil throughout the engine and to reach operating temperature. Then it is shut down.
+Third, the cylinders are sprayed. While the engine is still warm, the spark plugs are removed, and the preservative oil is sprayed into each cylinder through the spark plug holes with an airless spray gun, while the piston is at bottom dead centre, so that the whole cylinder wall is covered. Then the propeller is turned through a few times without the plugs, to spread the oil, and the cylinders are sprayed again, without moving the crankshaft afterwards.
+Fourth, the spark plug holes are closed with dehydrator plugs, also called desiccant plugs. These are plugs filled with silica gel and an indicator. Exam answer: if using a desiccant plug in place of spark plugs during long term storage, a colour change indicates whether the plug is still capable of absorbing moisture. Typically the colour changes from blue to pink with a cobalt chloride plug. Blue means dry and active. Pink means saturated with moisture, and the plug must be replaced or dried. Some modern indicators use other colours, so check the instructions.
+Fifth, all openings are sealed: the intake, the exhaust pipes, the breather, and any other openings, with plugs, tape or covers. Desiccant bags are placed in the intake and exhaust openings. The seals keep moist air out. The parts that are sealed must be marked with warning tags, so that no one tries to start the engine without removing them.
+Sixth, external surfaces. Unpainted steel parts, such as the propeller flange, are coated with preservative grease or oil.
+Seventh, accessories. Exam answer: for the long term storage of carburettors, the recommendation is to remove the float bowl drain plug, drain the fuel, and flush the interior with corrosion protection oil. Fuel left in the carburettor evaporates and leaves gum and varnish, which block the jets and make the float stick. Fuel injection systems are also flushed and filled with preservative oil according to the manufacturer. Magnetos are protected against moisture.
+Eighth, documentation. The preservation date, the method and the materials used are recorded in the engine log book, and a tag is attached to the engine stating that it is preserved and must not be turned or started. Some procedures require periodic inspection of the desiccant indicators, for example every thirty days or every fifteen days in humid conditions.
+For engines removed from the aircraft and stored indefinitely, the engine is placed in a shipping container, often a metal container or a sealed plastic bag with desiccant inside. A humidity indicator card is placed so that it can be seen through a window. The container is kept in a dry place, and the humidity indicator is checked regularly. If humidity rises above a limit, typically thirty or forty percent, the desiccant must be replaced.
+
+Inspection during storage
+During storage, the engine is inspected at regular intervals. The colour of the desiccant plugs and indicators is checked. If they show high humidity, the desiccant is replaced and the cylinders are inspected for corrosion with a borescope. Many manufacturers specify that the cylinders must be re sprayed after a certain time, for example every ninety days, if the engine stays in temporary storage.
+During long storage, the propeller should not be turned, because turning would wipe off the preservative film. That is why the preserved engine is tagged, do not turn propeller.
+
+Depreservation, returning to service
+When the engine is to be returned to service, the preservation steps are reversed.
+First, remove all seals, covers, plugs and desiccant bags from the intake, exhaust and breather openings. Count them, and check that nothing has been forgotten, especially in the intake and exhaust.
+Second, remove the dehydrator plugs. Inspect the cylinders with a borescope for corrosion. If there is corrosion, the manufacturer's instructions must be followed. Light surface rust may sometimes be acceptable after cleaning, deeper corrosion pitting requires cylinder repair.
+Third, drain the preservative oil. Many preservative oils are not suitable for flight, so they must be drained. Change the filter. Fill with the correct grade of engine oil.
+Fourth, with the spark plugs still removed, turn the engine with the starter or by hand to blow out excess preservative oil from the cylinders. Hydraulic lock must be avoided, especially on radial or inverted engines, so the lower cylinders must be drained.
+Fifth, pre oil the engine. Exam answer: it is advisable to pre oil an engine at the first start of a new engine, at the first start after overhaul, and after extended storage. Pre oiling means filling the oil galleries and bearings before the engine is started, to avoid running the engine dry during the first seconds. A pressure pre oiler pumps oil into the oil gallery through a port, or the engine is cranked with the starter, spark plugs removed, until oil pressure is shown on the gauge.
+Exam answer: if measurable oil pressure is not produced upon pre oiling, the likely reason is that the oil pump needs to be primed. The pump has drawn air and cannot lift oil. The pump is primed by filling its inlet with oil, following the manual.
+Sixth, clean and install the spark plugs, check the ignition leads, and connect all lines.
+Seventh, depreserve the fuel system. Flush the carburettor or fuel injection system with fuel until all preservative oil is removed. Check the fuel filters and drains.
+Eighth, inspect the engine thoroughly: the mount, the hoses for ageing, the controls, the wiring, and the magnetos.
+Ninth, run the engine. Carry out a full ground run and check all parameters. Expect some smoke at the start, as the remaining preservative oil burns off. Check for leaks. After the first flight, check the oil filter for contamination.
+Tenth, record the depreservation in the engine log book.
+
+Preservation of other components and systems
+Propellers: metal propellers are cleaned and coated with a preservative. Wooden propellers are stored horizontally, so that moisture does not collect in one blade and cause imbalance. Constant speed propellers may need their hub filled with oil.
+Fuel system: fuel tanks are drained or completely filled, depending on the manufacturer, because partly filled tanks allow condensation. Rubber fuel bladders must not be left dry for long periods, because they crack. Some manufacturers recommend coating the inside with oil.
+Batteries are removed and stored in a cool place, and charged regularly.
+Rubber parts, hoses, seals and anti vibration mounts age even when unused. After long storage, they must be inspected carefully and replaced if they are hard or cracked. Many manufacturers specify a calendar life for hoses, independent of the hours flown.
+
+Calendar time and the time between overhauls
+An important point: engines have a time between overhaul in hours and in calendar years. For example, Lycoming recommends overhaul after a certain number of hours or twelve years, whichever comes first. An engine that flies little reaches the calendar limit before the hour limit. Corrosion is the reason for this calendar limit. Under some operating rules, for private operations, the calendar limit is a recommendation, and the engine condition is assessed by on condition inspections instead. But the principle remains: little use does not mean little wear.
+
+Errors and weak points in the source book
+First, the book's answer for the switch to temporary storage after thirty days is the typical Lycoming value. Other manufacturers and other categories use different periods, so always check the specific manual.
+Second, the colour change of desiccant plugs from blue to pink applies to cobalt chloride indicators. Cobalt chloride is now restricted in many countries for health reasons, and newer indicators may change from orange to green or other colours. Check the indicator description.
+Third, the book does not clearly mention that the preservative oil must be drained before flight. Many preservative oils are not approved as engine oil for flight. Always follow the instructions.
+
+Exam traps
+Trap one: short ground runs are harmful, because they create condensation without enough heat to remove it.
+Trap two: after thirty days, change from flyable to temporary storage.
+Trap three: the two goals of storage are to maintain lubrication and eliminate condensation.
+Trap four: blue desiccant means dry, pink means saturated, with cobalt chloride.
+Trap five: carburettors are drained and flushed with corrosion protection oil.
+Trap six: pre oil at the first start of a new engine, after overhaul and after extended storage.
+Trap seven: no oil pressure when pre oiling means the pump needs priming.
+
+Summary
+Let us sum up sub-module sixteen point thirteen.
+One. Engines that stand still corrode, because the oil film runs off and moisture condenses on the steel parts.
+Two. The two goals of storage are to maintain lubrication and to eliminate condensation.
+Three. Short ground runs make things worse, a flight of at least thirty minutes with hot oil is good.
+Four. Flyable storage is for up to thirty days, temporary storage for up to about ninety days, and indefinite storage beyond.
+Five. Preservation uses preservative oil, sprayed cylinders, dehydrator plugs, sealed openings, and tags.
+Six. Desiccant plugs change colour from blue to pink when saturated.
+Seven. Depreservation removes all seals, inspects for corrosion, drains the preservative oil, and pre oils the engine before start.
+Eight. Rubber parts, fuel systems, batteries and propellers also need attention during storage, and calendar limits exist because of corrosion.
+Test yourself now. Explain why a short ground run harms an inactive engine. List the steps to preserve an engine for temporary storage. And tell me what you do if you get no oil pressure when pre oiling. If you can do that, you have mastered this sub-module.

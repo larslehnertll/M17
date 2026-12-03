@@ -1,0 +1,102 @@
+### 16.6 Ansaug, Abgas und Kühlsysteme
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt sechs, Ansaug, Abgas und Kühlsysteme.
+Der Lehrplan nennt: Aufbau und Arbeitsweise von Ansaugsystemen einschließlich der Ersatzluftsysteme. Abgasanlagen. Und Motorkühlung, mit Luft und mit Flüssigkeit.
+Für die Lizenz B eins gilt Stufe zwei. Diese Anlagen sind weniger kompliziert als Zündung oder Einspritzung, aber sie werden bei jeder Hundertstunden oder Jahresnachprüfung kontrolliert, und Fehler hier können Motorausfall, Brand oder eine Kohlenmonoxidvergiftung verursachen. Die praktischen Prüfpunkte sind also genauso wichtig wie die Theorie.
+
+Das Ansaugsystem: Aufgabe und Aufbau
+Das Ansaugsystem bringt saubere Luft zur Gemischaufbereitung und das Kraftstoff Luft Gemisch, bei Einspritzmotoren die Luft, zu den Zylindern. Es soll möglichst viel Luft mit geringen Verlusten liefern, Staub und Schmutz herausfiltern, vor Vereisung schützen und die Ladung gleichmäßig verteilen.
+Ein typisches Ansaugsystem eines Leichtflugzeugs mit Vergaser besteht in Strömungsrichtung aus folgenden Teilen. Der Lufteinlass in der Verkleidung, im Fahrtwind, oft im Propellerstrahl, sodass der Staudruck beim Füllen hilft. Der Luftfilter. Der Luftkasten oder Vorwärmkasten mit der Klappe, die zwischen kalter gefilterter und warmer ungefilterter Luft wählt. Der Vergaser. Das Ansaugrohr, beim Boxermotor oft durch oder entlang der Ölwanne geführt, und die einzelnen Ansaugrohre zu den Zylindern, verbunden mit Gummischläuchen und Schellen, damit Bewegung und Wärmedehnung möglich sind.
+Viele Ansaugsysteme haben an der tiefsten Stelle eine kleine Ablaufbohrung. Prüfungsantwort: Sie lässt überschüssigen Kraftstoff und Öl ablaufen, die aus dem Vergaser überlaufen oder sich im System sammeln, zum Beispiel nach zu starkem Einspritzen beim Anlassen. Sammelte sich Kraftstoff im Ansaugsystem, könnte er beim nächsten Anlassen einen Brand verursachen.
+
+Filterung der Ansaugluft
+Staub ist der Feind jedes Kolbenmotors. Feiner Sand, der durch das Ansaugsystem gelangt, wirkt wie Schleifpaste auf Zylinderwände und Ringe, und der Motor verschleißt in einem Bruchteil seiner normalen Lebensdauer. Jedes Ansaugsystem hat deshalb einen Luftfilter.
+Es gibt gefaltete Papierfilter, auch Trockenfilter genannt, Schaumstofffilter, die oft geölt sind, und Baumwollgewebefilter. Manche Einbauten haben vor dem Filter Fliehkraftabscheider oder Lamellen: Schwere Teilchen wie Sand und Wassertropfen können einer scharfen Umlenkung der Luft nicht folgen und werden abgeschieden. Filter müssen in den vorgeschriebenen Abständen und nach den Anweisungen für ihre Bauart geprüft, gereinigt oder ersetzt werden. Ein verstopfter Filter kostet Leistung. Ein beschädigter oder schlecht sitzender Filter lässt Schmutz durch.
+Im Flug kann der Filter bei gefrierendem Regen oder Schnee vereisen, oder er saugt sich im Regen voll und gefriert dann. Deshalb braucht man Ersatzluftsysteme.
+
+Ersatzluftsysteme
+Ist der Haupteinlass oder der Filter verstopft, durch Eis, Schnee oder Schmutz, muss der Motor trotzdem Luft bekommen. Das ist die Aufgabe des Ersatzluftsystems.
+Beim Vergasermotor ist die Vergaservorwärmung die Ersatzluftquelle. Zieht man die Vorwärmung, kommt die Luft aus dem Motorraum über den Wärmetauscher und umgeht den Filter.
+Beim Einspritzmotor, der keine Vergaservorwärmung braucht, gibt es eine Ersatzluftklappe. Viele arbeiten selbsttätig: Eine federbelastete Klappe, manchmal von einem Magneten geschlossen gehalten, öffnet von selbst, wenn der Druck hinter einem verstopften Filter unter einen bestimmten Wert fällt. Der Motor atmet dann warme, ungefilterte Luft aus dem Motorraum. Andere werden von Hand über einen Zug im Cockpit betätigt. Ersatzluft ist wärmer und kommt mit weniger Staudruck, deshalb gibt es einen kleinen Leistungsverlust, sichtbar als Abfall des Ladedrucks.
+Prüfung: Die Klappe muss frei beweglich sein, richtig schließen und abdichten, und Feder oder Magnet müssen wirken. Eine offen hängende Klappe lässt am Boden ungefilterte Luft herein, eine geschlossen klemmende Klappe nützt bei Vereisung nichts.
+
+Vorwärmung, Ansaugvereisung und Ansaugtemperaturen
+Vereisung und die Prüfung der Vorwärmung haben wir in Teilmodul sechzehn Punkt vier besprochen. Nur ein Punkt von der Ansaugseite: Die Ansauglufttemperatur ist ein Kompromiss. Zu kalt, und der Vergaser vereist. Zu warm, und der Motor verliert Leistung durch schlechteren volumetrischen Wirkungsgrad, und die Klopfgefahr steigt, besonders beim Start und bei hoher Leistung. Die Vorwärmung muss also bestmöglich vor Vereisung schützen und gleichzeitig Klopfen vermeiden. Teilweise Vorwärmung sollte man nur nutzen, wenn eine Anzeige der Vergaserlufttemperatur eingebaut ist.
+
+Ansaugsysteme mit Aufladung
+Bei Motoren mit Lader oder Turbolader sitzt der Verdichter im Ansaugsystem. Sitzt er vor dem Vergaser oder Drosselklappengehäuse und drückt Luft hinein, spricht man von einem Drucksystem. Sitzt er hinter dem Vergaser und saugt das Gemisch durch ihn hindurch, spricht man von einem Saugsystem. Beim Sternmotor sitzt der innere Lader, das Laderrad, hinter dem Vergaser und verteilt zugleich das Gemisch auf die Zylinder. Manche Turbomotoren haben zwischen Verdichter und Drosselklappengehäuse einen Ladeluftkühler, der die verdichtete Luft abkühlt. Das behandeln wir in Teilmodul sechzehn Punkt sieben.
+
+Abgasanlagen: Aufgabe und Aufbau
+Bei einem Motor ohne Aufladung ist die Hauptaufgabe der Abgasanlage, die heißen, giftigen Abgase sicher abzuführen, ohne Gefahr für die Besatzung und ohne Schaden an der Zelle. Bei vielen Flugzeugen ist sie außerdem die Wärmequelle für Kabinenheizung, Scheibenenteisung und Vergaservorwärmung, und bei Turbomotoren treibt sie die Turbine an.
+Aufbau. Die Abgasanlage beginnt am Auslasskanal jedes Zylinders. Ein Flansch, an das Abgasrohr geschweißt, wird mit Stehbolzen und besonderen hitzebeständigen Muttern an den Kanal geschraubt, mit einer Dichtung dazwischen. Von dort können kurze Rohre direkt ins Freie führen, oder die Rohre mehrerer Zylinder werden in einem Sammelrohr oder Querrohr zusammengeführt, dann in einen Schalldämpfer, und ein Endrohr führt die Gase unter der Verkleidung hinaus.
+Werkstoffe: korrosionsbeständiger Stahl, nichtrostender Stahl oder für sehr heiße Teile Nickellegierungen wie Inconel. Ältere Flugzeuge können Anlagen aus einfachem Stahl haben, die korrodieren.
+Die Wärmedehnung ist groß. Eine heiße Abgasanlage wird deutlich länger, deshalb werden die Teile mit Schiebeverbindungen, Kugelgelenken und beweglichen Kupplungen verbunden und mit Spannbändern oder anderen Schellen gehalten. Klemmt eine Schiebeverbindung, reißt die Anlage.
+Beim Sternmotor sammelt ein Abgassammelring um den Motor die Gase aller Zylinder.
+Manche Flugzeuge haben Strahlpumpenrohre. Das Abgas wird mit hoher Geschwindigkeit in ein größeres Rohr geblasen. Wie eine Strahlpumpe saugt es zusätzlich Kühlluft durch den Motorraum, was die Kühlung verbessert, und der zusätzliche Strom erzeugt etwas Schub.
+
+Wärmetauscher und Kohlenmonoxid
+Der Schalldämpfer der meisten Leichtflugzeuge ist von einem Heizmantel umgeben, einem Blechmantel. Frischluft strömt zwischen Schalldämpfer und Mantel und nimmt Wärme auf. Diese warme Luft geht zur Vorwärmklappe des Vergasers und zur Kabinenheizung und Scheibenbelüftung. Ein einfaches und geschicktes System, aber mit einem ernsten Risiko. Ist der Schalldämpfer im Mantel gerissen oder durchgebrannt, gelangt Abgas in die Heizluft. Das bringt Kohlenmonoxid in die Kabine und Abgas in den Vergaser. Kohlenmonoxid ist farblos, geruchlos und geschmacklos. Es blockiert die Fähigkeit des Blutes, Sauerstoff zu transportieren, und verursacht Kopfschmerz, Müdigkeit, Verwirrung, Bewusstlosigkeit und Tod. Viele Flugzeuge haben Kohlenmonoxidwarner.
+Risse im Schalldämpfer unter dem Heizmantel haben tödliche Unfälle verursacht. Deshalb verlangen viele Hersteller und Behörden regelmäßig den Ausbau des Mantels und eine genaue Prüfung des Schalldämpfers oder eine Druckprüfung.
+
+Prüfung der Abgasanlage
+Die Abgasanlage arbeitet unter extremen Bedingungen: hohe Temperaturen, schnelles Aufheizen und Abkühlen, Vibration und aggressive Gase. Die Prüfung ist entscheidend. Typische Prüfpunkte:
+Auf Risse achten, besonders an Schweißnähten, an den Flanschnähten und an Biegungen. Auf Ausbeulungen, dünne Stellen, Durchbrennungen und Abtragungen achten.
+Auf Undichtigkeiten achten. Abgaslecks hinterlassen typische Spuren: graue, weiße oder hellbraune pulverige Ablagerungen oder rußige Streifen, je nach Kraftstoff, an Verbindungen, an Rissen und an der benachbarten Verkleidung. Jede solche Spur muss untersucht werden.
+Die Dichtungen an den Auslasskanälen prüfen. Undichte Flanschdichtungen sind häufig und können den Zylinderkopf und den Bereich der Stehbolzen verbrennen.
+Schellen und Befestigungsteile prüfen. Muttern und Schrauben an Abgasschellen korrodieren und verspröden. Korrodierte Teile ersetzen.
+Die Heizmäntel und den Schalldämpfer darin prüfen. Prüfen, dass sich die inneren Leitbleche im Schalldämpfer nicht gelöst haben, denn lose Leitbleche können den Auslass versperren und Leistungsverlust verursachen.
+Abgasteile nie mit einem Bleistift oder Graphitstift markieren. Beim Erhitzen wandert der Kohlenstoff ins Metall, macht es spröde und verursacht Risse. Kreide oder einen besonderen Markierstift verwenden.
+Manche Anlagen kann man prüfen, indem man sie mit Luft unter Druck setzt, zum Beispiel mit einem Staubsauger auf Blasen, und Seifenlösung auf Verbindungen und Schalldämpfer sprüht.
+Abgaslecks wirken auch auf den Motor: Ein Leck am Auslasskanal kann Spülung und Leistung stören, ein Leck im Heizmantel der Vorwärmung ergibt einen zu starken Drehzahlabfall beim Ziehen der Vorwärmung, und ein Leck nahe an Kraftstoffleitungen, Kabeln oder dem Brandschott ist eine Brandgefahr.
+
+Motorkühlung: warum Kühlung nötig ist
+Erinnern Sie sich an die Wärmebilanz aus Teilmodul sechzehn Punkt eins. Nur etwa ein Viertel der Kraftstoffenergie wird zu Nutzarbeit. Grob die Hälfte der Wärme geht mit dem Abgas hinaus, den Rest nimmt der Motor auf. Einen Teil davon führen das Öl und der Ölkühler ab. Den Rest erledigt die Kühlung. Das Buch hat ein schönes Bild: Ein Liter Flugbenzin enthält genug Wärme, um etwa fünfundsiebzig Liter Wasser zum Kochen zu bringen.
+Zu viel Wärme ist aus drei Hauptgründen unerwünscht, Prüfungsantwort. Sie stört die Verbrennung: Heiße Zylinder erwärmen das Gemisch vor und verursachen Glühzündung und Klopfen. Sie schwächt die Bauteile und verkürzt ihre Lebensdauer: Zylinderköpfe und Kolben aus Aluminium verlieren bei hohen Temperaturen schnell an Festigkeit. Und sie beeinträchtigt die Schmierung: Das Öl wird dünn, zersetzt sich, und der Ölfilm reißt.
+Ein Motor kann aber auch zu kalt sein. Zu kalte Zylinder bedeuten schlechte Verdampfung, Kondenswasser im Kurbelgehäuse und Schlamm, und bei schnellem Abkühlen, dem Kälteschock, können Zylinder reißen. Das Ziel ist, die Temperaturen in einem schmalen, günstigen Bereich zu halten.
+
+Luftkühlung
+Die meisten Kolbenflugmotoren sind luftgekühlt. Zylinder und Köpfe haben Kühlrippen, die die Oberfläche im Kontakt mit der Luft vervielfachen. Ein Zylinder von der Größe eines Vierliterkanisters bietet der Kühlluft eine Oberfläche so groß wie ein Fass. Ist zu viel Rippenfläche abgebrochen, entsteht eine heiße Stelle. Die Hersteller geben deshalb Grenzwerte für abgebrochene oder fehlende Rippen an, und ein Zylinder muss gegebenenfalls ersetzt werden, wenn zu viel Rippenfläche fehlt.
+Rippen allein genügen nicht. Verkleidung und Luftleitbleche zwingen die Luft über und zwischen die Rippen.
+Die Verkleidung ist so geformt, dass Luft vorne hinter dem Propeller durch Einlässe eintritt und unten oder hinten durch einen Auslass austritt. Moderne Leichtflugzeuge haben eine Druckkühlung, auch Fallstromkühlung genannt. Die Luft strömt in den oberen Teil des Motorraums, die obere Druckkammer, und baut dort einen höheren Druck auf. Die Leitbleche und ihre Dichtlippen trennen diesen Hochdruckbereich über den Zylindern vom Niederdruckbereich darunter. Der einzige Weg nach unten führt für die Luft durch die engen Spalte zwischen den Zylinderrippen. Der Druckunterschied presst die Luft also durch die Rippen, und die Wärme wird unten hinausgetragen.
+Leitbleche sind Blechteile um und zwischen den Zylindern. Sie führen die Luft dicht an die Rippen und verhindern stehende heiße Luftpolster. Zwischenzylinderbleche sitzen zwischen den Zylindern und zwingen die Luft um die Rückseite jedes Zylinders.
+Die Dichtlippen der Leitbleche sind biegsame Streifen aus Gummi, Silikon oder gewebeverstärktem Werkstoff an den Kanten der Leitbleche. Sie dichten gegen die Verkleidung ab und schließen den Spalt, damit die Luft nicht an den Rippen vorbeiströmt. Prüfungsantwort: Verschlissene, eingerissene oder fehlende Dichtlippen sind oft die Ursache, wenn ein Motor allmählich überhitzt. Die Lippen müssen in gutem Zustand sein und in die richtige Richtung liegen, zur Hochdruckseite gebogen, damit der Druck sie gegen die Verkleidung presst.
+
+Kühlklappen
+Viele leistungsstärkere Flugzeuge haben Kühlklappen am Kühlluftauslass. Das sind verstellbare Klappen, von Hand oder elektrisch betätigt. Öffnen vergrößert den Auslass, senkt den Druck unter dem Motor und erhöht den Luftstrom durch die Rippen, auf Kosten von mehr Luftwiderstand. Prüfungsantwort: Kühlklappen sind am Boden und beim Start normalerweise offen, wenn die Fahrt gering und die Leistung hoch ist, und im Reiseflug geschlossen, wenn die Fahrt hoch ist. Im Steigflug sind sie oft offen oder teilweise offen. Im Sinkflug werden sie geschlossen, um einen Kälteschock zu vermeiden.
+Der Pilot regelt die Zylinderkopftemperatur mit den Kühlklappen, mit dem Gemisch, weil ein fetteres Gemisch kühlt, und mit der Steiggeschwindigkeit, weil eine höhere Fahrt mehr Kühlluft bringt.
+
+Prüfung der Kühlung
+Bei jeder Prüfung: Leitbleche auf Risse prüfen, besonders an den Befestigungspunkten, und auf richtigen Sitz. Dichtlippen auf Verschleiß, Risse, Verhärtung und richtige Lage prüfen. Zylinderrippen auf Risse, abgebrochene Stücke und Verstopfung durch Schmutz, Vogelnester oder Fremdkörper prüfen. Die Verkleidung auf Risse und lose Verschlüsse prüfen und die Kühlklappen auf richtige Funktion und vollen Ausschlag. Den Geber für die Zylinderkopftemperatur und seine Leitung prüfen, denn ein defekter Geber kann eine Überhitzung verbergen.
+
+Flüssigkeitskühlung
+Die Flüssigkeitskühlung überträgt die Wärme von den Zylindern auf ein Kühlmittel, eine Mischung aus Wasser und Glykol, die viel Wärme aufnimmt, und bringt sie zu einem Kühler, wo sie an die Luft abgegeben wird. Bauteile: Kühlmäntel um Zylinder und Köpfe, eine meist motorgetriebene Kühlmittelpumpe, ein Thermostat, der den Kühler umgeht, bis die Betriebstemperatur erreicht ist, ein Kühler im Luftstrom, manchmal mit Klappe, ein Ausgleichs oder Überlaufbehälter und Schläuche.
+Vorteile: sehr gleichmäßige und stabile Temperaturen, weniger Gefahr eines Kälteschocks, engere Toleranzen möglich und hohe Leistung pro Hubraum. Die flüssigkeitsgekühlten Motoren des Zweiten Weltkriegs brachten große Leistung bei kleiner Stirnfläche.
+Nachteile, Prüfungsantwort: mehr Gewicht und Aufwand, der Kühler erzeugt Luftwiderstand, und ein Kühlmittelverlust im Flug kann katastrophal sein, weil der Motor innerhalb von Minuten überhitzt und ausfällt.
+Mischsysteme sind bei modernen Leichtflugzeugmotoren üblich. Der Rotax neunhundertzwölf zum Beispiel hat flüssigkeitsgekühlte Zylinderköpfe und luftgekühlte Zylinder, dazu einen Ölkühler. Die Köpfe, die heißesten Teile, bekommen die genaue Flüssigkeitskühlung.
+Wartung: Kühlmittelstand und Mischungsverhältnis prüfen, Schläuche auf Risse und Aufquellen prüfen, Schellen prüfen, den Kühler auf Lecks und Verstopfung prüfen und das Kühlmittel im vorgeschriebenen Abstand wechseln. Eine heiße Kühlanlage unter Druck nie öffnen.
+
+Fehler und Schwachstellen im Buch
+Erstens schreibt das Buch, die Rippen verbessern die Wärmeabgabe durch Strahlung. Rippen verbessern die Wärmeabgabe vor allem durch Konvektion an die vorbeiströmende Luft. Strahlung spielt nur eine kleine Rolle. Sagen Sie in der Prüfung: Die Rippen vergrößern die Oberfläche für die Wärmeabgabe an die Kühlluft.
+Zweitens weicht die Wärmebilanz in diesem Kapitel, etwa ein Viertel Nutzarbeit und die Hälfte Verlust durch das Abgas, etwas von den Zahlen in Teilmodul sechzehn Punkt eins ab, die den Abgasverlust mit etwa vierzig bis fünfundvierzig Prozent angeben. Beides sind grobe Mittelwerte. Merken Sie sich: etwa ein Viertel bis ein Drittel wird Arbeit, der größte Verlust ist das Abgas.
+Drittens beschreibt das Buch vor allem Ansaugsysteme mit Vergaser. Vergessen Sie nicht die Ersatzluft für Einspritzmotoren, die ausdrücklich im Lehrplan steht.
+
+Prüfungsfallen
+Falle eins: Die kleine Ablaufbohrung im Ansaugsystem lässt übergelaufenen Kraftstoff und Öl ab.
+Falle zwei: Beim Einspritzmotor öffnet die Ersatzluftklappe selbsttätig, wenn der Filter verstopft ist, mit leichtem Ladedruckabfall.
+Falle drei: Die Vorwärmluft ist ungefiltert, deshalb wird sie am Boden nur kurz benutzt.
+Falle vier: Abgasteile nie mit Bleistift markieren.
+Falle fünf: Ein gerissener Schalldämpfer im Heizmantel kann Kohlenmonoxid in die Kabine bringen.
+Falle sechs: Verschlissene Dichtlippen führen zu allmählicher Überhitzung.
+Falle sieben: Kühlklappen am Boden und beim Start offen, im Reiseflug geschlossen.
+Falle acht: Flüssigkeitskühlung bedeutet Gewicht, Luftwiderstand und das Risiko eines katastrophalen Lecks.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt sechs zusammen.
+Eins. Das Ansaugsystem führt gefilterte Luft vom Einlass über Filter, Luftkasten und Vergaser oder Drosselklappengehäuse zu den Zylindern, mit einer Ablaufbohrung an der tiefsten Stelle.
+Zwei. Ersatzluft liefert beim Vergasermotor die Vorwärmung, beim Einspritzmotor eine selbsttätige oder handbetätigte Ersatzluftklappe.
+Drei. Abgasanlagen aus nichtrostendem Stahl oder Inconel haben Schiebeverbindungen für die Wärmedehnung und müssen auf Risse, Lecks und korrodierte Befestigungen geprüft werden.
+Vier. Heizmäntel um den Schalldämpfer liefern Kabinen und Vergaserwärme, und ein Riss im Schalldämpfer kann eine Kohlenmonoxidvergiftung verursachen.
+Fünf. Zu viel Wärme stört die Verbrennung, schwächt die Bauteile und beeinträchtigt die Schmierung.
+Sechs. Luftgekühlte Motoren haben Rippen, Leitbleche und Dichtlippen und arbeiten mit Druckkühlung von einem Hochdruckbereich oben zu einem Niederdruckbereich unten.
+Sieben. Kühlklappen regeln den Kühlluftstrom: offen am Boden und beim Start, geschlossen im Reiseflug.
+Acht. Flüssigkeitskühlung bringt gleichmäßige Temperaturen, aber Gewicht, Luftwiderstand und Leckrisiko.
+Fragen Sie sich jetzt selbst ab. Warum ist ein Bleistift an Abgasteilen verboten? Wie funktioniert die Druckkühlung, und welche Rolle spielen die Dichtlippen? Und wann sind die Kühlklappen offen? Wenn Sie das beantworten können, sind Sie bereit.

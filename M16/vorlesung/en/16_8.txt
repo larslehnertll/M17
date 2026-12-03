@@ -1,0 +1,108 @@
+### 16.8 Lubricants and Fuels
+Module sixteen, Piston Engine. Sub-module sixteen point eight, Lubricants and Fuels.
+The EASA syllabus lists: properties and specifications of lubricants and fuels. Fuel additives. And safety precautions.
+For the B one licence this is level one. That means you need a familiarity with the principal elements. But the exam asks many detail questions on oil grades, fuel colours and fuel properties, so we will cover them properly.
+
+Part one, lubricants
+The functions of engine oil
+Engine oil does far more than reduce friction. The book lists the classic functions, and you should be able to name them.
+One. Lubrication. Oil forms a film between moving parts so that metal does not touch metal. This reduces friction and wear.
+Two. Cooling. Oil carries heat away from the pistons, bearings and cylinder walls. In an air cooled engine, oil removes a large part of the heat from the inside of the engine, and the oil cooler gets rid of it.
+Three. Sealing. The oil film between the piston rings and the cylinder wall helps to seal the combustion chamber.
+Four. Cleaning. Oil carries away dirt, carbon and wear particles to the filter.
+Five. Corrosion protection. The oil film protects the steel parts against moisture and acids.
+Six. Cushioning, or shock absorption. The oil film between bearings and journals absorbs the shock loads from combustion.
+Seven. In many engines, oil is also a hydraulic fluid, for the propeller governor, the turbocharger wastegate actuator or the hydraulic valve lifters.
+
+Viscosity
+The most important property of an oil is viscosity, its resistance to flow. Thick oil has high viscosity, thin oil low viscosity. An oil must be thick enough to keep a film between highly loaded parts at operating temperature, but thin enough to flow quickly to all parts during a cold start and not to create too much drag.
+Viscosity falls as temperature rises. All oils become thinner when hot. The viscosity index describes how much the viscosity changes with temperature. A high viscosity index means that the viscosity changes little with temperature. That is desirable.
+Viscosity is measured with a viscometer. The traditional measure is the Saybolt Universal Seconds, the time in seconds it takes sixty cubic centimetres of oil to flow through a calibrated orifice at a set temperature. For aircraft oils, this is usually measured at two hundred and ten degrees Fahrenheit.
+
+Oil grades
+Aviation piston engine oils are graded with a number which is roughly the Saybolt viscosity. Common grades are eighty, one hundred and one hundred and twenty. The S A E numbers for automotive oils are about half of this. Exam answer: aviation grade one hundred corresponds roughly to S A E fifty, aviation grade eighty to S A E forty, aviation grade one hundred and twenty to S A E sixty. So remember: aviation grade divided by two gives approximately the S A E number.
+Higher grades are used in warm climates and for engines with larger clearances. Lower grades in cold climates. Multigrade oils, such as S A E fifteen W fifty or twenty W fifty, behave like a thin oil when cold and like a thick oil when hot. The W stands for winter. Multigrade oils reduce wear during cold starts.
+Other important properties of oil: the flash point, the temperature at which the vapour ignites briefly in the presence of a flame. The fire point, a little higher, at which it continues to burn. The pour point, the lowest temperature at which the oil still flows. A low pour point is needed for cold climates. Also the cloud point, the specific gravity, the colour, the carbon residue and the ash content.
+
+Types of oil
+Straight mineral oil is refined petroleum oil without additives, except perhaps some anti oxidants. It is used during the break in period of new or overhauled engines, typically the first fifty hours or until oil consumption stabilises. It allows the piston rings to wear in and seat against the cylinder walls. Mineral oil does not hold contaminants in suspension, so carbon and sludge collect in the engine.
+Ashless dispersant oil, abbreviated A D, is the standard oil for normal operation. It contains dispersant additives that hold contaminants, sludge and carbon in suspension so that they are carried to the filter rather than deposited in the engine. Ashless means that the additives leave no metallic ash when burned, unlike the detergent additives in car oils. Metallic ash in an aircraft engine would cause pre ignition and spark plug fouling. That is why you must never use automotive oil in an aircraft engine.
+Important: when an older engine that has used mineral oil for a long time is changed to ashless dispersant oil, the dispersants may loosen the deposits and clog the oil passages and filters. The manufacturer's instructions must be followed.
+Synthetic and semi synthetic oils are also used. They have better high temperature stability and better cold flow properties. Some aviation oils contain additives against wear, for example for engines with known camshaft wear problems.
+Mixing oils: oils of different types or brands should not be mixed unless the manufacturer approves it. Approved oils are listed in the engine manufacturer's documents and in specifications such as S A E J one eight nine nine for ashless dispersant oils and S A E J one nine six six for mineral oils.
+
+Part two, fuels
+Aviation gasoline
+Piston aircraft engines mostly use aviation gasoline, avgas. It is a mixture of hydrocarbons produced by refining crude oil, with additives. Avgas is specified in documents such as A S T M D nine one zero, or the British Defence Standard ninety one ninety.
+
+Grades and colours
+Avgas grades are identified by numbers and colours. Exam answer: one hundred L L, low lead, is blue. One hundred, the old high lead grade, is green. Eighty is red. The colour is an added dye to make identification easy. If grades are mixed, the colour can change or disappear, so colourless or odd coloured fuel must be suspected. Jet fuel is clear or straw coloured and has no dye. Unleaded avgas grades, such as U L ninety one, are often uncoloured or have their own colour codes.
+The grade numbers refer to the anti knock quality. For example one hundred over one hundred and thirty, an old marking, meant a lean mixture rating of one hundred and a rich mixture rating of one hundred and thirty. Today the grade is simply called one hundred L L.
+Fuel nozzles and filler openings are marked with the grade. Avgas nozzles are smaller in diameter than jet fuel nozzles, so that a jet fuel nozzle does not fit into an avgas filler neck. This helps prevent misfuelling.
+
+Octane number and performance number
+The anti knock quality is measured by comparing the fuel with reference fuels in a test engine. The reference fuels are iso octane, which has very good anti knock quality, rated one hundred, and normal heptane, which knocks easily, rated zero. A fuel with octane rating ninety behaves like a mixture of ninety percent iso octane and ten percent heptane.
+Fuels better than iso octane are rated with performance numbers above one hundred. A performance number of one hundred and thirty means the fuel allows about thirty percent more power before knocking than pure iso octane.
+The higher the octane or performance number, the more resistant the fuel is to detonation. Exam answer: using a fuel of lower grade than specified can cause detonation and engine damage. Using a higher grade than specified is generally permitted for a limited time, but can cause lead deposits and spark plug fouling with high lead fuels.
+
+Volatility and vapour pressure
+Volatility is the tendency of a liquid to vaporise. Avgas must be volatile enough to start easily and to vaporise well in the induction system, but not so volatile that it boils in the fuel lines and causes vapour lock.
+Volatility is measured by the Reid vapour pressure, the pressure exerted by the vapour above the liquid in a closed container at one hundred degrees Fahrenheit. The higher the vapour pressure, the more volatile the fuel. Avgas has a Reid vapour pressure of about five and a half to seven P S I. Car fuel has a higher vapour pressure, which is one reason why automobile fuel causes more vapour lock in aircraft.
+Volatility is also described by the distillation curve: the temperatures at which ten, forty, fifty and ninety percent of the fuel have evaporated.
+Too high volatility: vapour lock, fuel boiling at altitude, and increased carburettor icing because evaporation cools the air. Too low volatility: hard starting, poor distribution between the cylinders, and fuel washing the oil off the cylinder walls.
+
+Other fuel properties
+Calorific value or heat value: the energy per kilogram. For avgas, about forty three and a half megajoules per kilogram.
+Density: avgas is about zero point seven two kilograms per litre. Jet fuel about zero point eight.
+Freezing point: avgas must remain liquid to at least minus fifty eight degrees Celsius.
+Water content: water can be dissolved or free. Free water collects at the bottom of the tank and must be drained.
+Stability: fuel must not form gum or varnish during storage.
+
+Fuel additives
+Tetraethyl lead, abbreviated T E L, is the classic anti knock additive. It increases the octane rating. But lead forms deposits of lead oxide on spark plugs, valves and in the combustion chamber. To prevent this, a scavenging agent, ethylene dibromide, abbreviated E D B, is added. It converts the lead into volatile lead bromide, which leaves with the exhaust. Even so, lead deposits remain a problem, especially at low power and with lean mixtures, so lead fouled spark plugs are common.
+Other additives: dyes for identification, anti oxidants and gum inhibitors for storage stability, corrosion inhibitors, and anti icing additives in some fuels, especially fuel system icing inhibitors in jet fuel.
+Environmental pressure is leading to unleaded avgas. Unleaded fuels such as U L ninety one, U L ninety four and newer high octane unleaded fuels are being approved for more and more engines. Only fuels listed in the engine's type certificate or in an approved supplemental type certificate may be used.
+
+Alternative fuels
+Automobile gasoline, mogas, may be used in some engines and aircraft when approved, for example in many Rotax engines or under a supplemental type certificate. It must not contain alcohol unless specifically approved, because ethanol attacks rubber parts and some plastics, absorbs water and changes the fuel air ratio. Mogas has a higher vapour pressure, increasing the risk of vapour lock.
+Jet fuel and diesel: compression ignition engines for aircraft, such as the Continental and the Austro diesel engines, burn Jet A one or diesel. Exam answer about energy: jet fuel has a slightly lower energy content per kilogram than avgas, but because it is denser, it has more energy per litre. A jet fuel in a spark ignition engine would cause severe detonation, because jet fuel has a very poor anti knock quality. Misfuelling a spark ignition engine with jet fuel can destroy the engine within minutes, often just after take off when the avgas remaining in the lines is used up.
+
+Anti detonation injection
+Some high power radial engines of the past used anti detonation injection, abbreviated A D I. A mixture of water and methanol is injected into the induction system at take off power. The water absorbs heat, cools the charge, and suppresses detonation, so a higher manifold pressure can be used. The fuel mixture can then be leaned from the very rich setting normally needed for cooling. The methanol prevents freezing.
+
+Part three, safety precautions
+Fuel and oil are flammable and harmful to health.
+Fire prevention: no smoking, no naked flames, no sparks near fuel. Fuel vapours are heavier than air and collect in low places, such as pits and drains. Use only approved tools and lamps in areas with fuel vapour.
+Static electricity: flowing fuel generates static charges. Before refuelling, the aircraft, the fuel vehicle and the ground must be bonded together, and the nozzle must be bonded to the aircraft before the filler cap is opened. This equalises the potential so that no spark can jump. The order is: first aircraft to ground, then fuel vehicle to aircraft, then nozzle to aircraft, then open the cap.
+Fire extinguishers must be ready. Do not refuel during thunderstorms, and do not operate radios or radar during refuelling.
+Fuel quality checks: drain samples from all drain points before the first flight of the day and after refuelling. Check for water, sediment and the correct colour and smell.
+Health: avgas contains lead and benzene compounds. Avoid skin contact and breathing the vapours. Wear gloves and eye protection. Used engine oil contains harmful substances and may cause skin diseases. Wash hands thoroughly.
+Disposal: used oil and fuel must be disposed of as hazardous waste, never into drains or soil.
+Fuel spills: stop refuelling, remove ignition sources, notify the fire service if the spill is large, and do not start any engines nearby until the spill is cleaned.
+
+Errors and weak points in the source book
+First, the book's text on vapour pressure is confusingly worded and in one place appears to reverse the relationship. Remember the correct rule: high vapour pressure means high volatility, which means easier evaporation, better starting, but more risk of vapour lock and carburettor icing. Low vapour pressure means the opposite.
+Second, the book compares the energy of jet fuel and avgas without clearly separating per mass and per volume. The correct statement: per kilogram, jet fuel has slightly less energy than avgas. Per litre, because of its higher density, jet fuel has more energy.
+Third, the book still mentions grade one hundred over one hundred and thirty and eighty over eighty seven with old colour codes. These are mostly historical. Today, one hundred L L, blue, is the dominant grade, and unleaded grades are becoming standard.
+
+Exam traps
+Trap one: aviation grade one hundred is approximately S A E fifty. Divide by two.
+Trap two: one hundred L L is blue, one hundred is green, eighty is red, jet fuel is clear or straw.
+Trap three: ashless dispersant oil holds contaminants in suspension. Mineral oil is for break in.
+Trap four: a high viscosity index means little change of viscosity with temperature.
+Trap five: high vapour pressure means high volatility and more risk of vapour lock.
+Trap six: tetraethyl lead increases anti knock quality, ethylene dibromide removes the lead deposits.
+Trap seven: jet fuel in a spark ignition engine causes severe detonation.
+Trap eight: bond aircraft to ground first, then the vehicle, then the nozzle, then open the cap.
+
+Summary
+Let us sum up sub-module sixteen point eight.
+One. Engine oil lubricates, cools, seals, cleans, protects against corrosion, cushions shock and can act as a hydraulic fluid.
+Two. Viscosity falls with temperature, and a high viscosity index is desirable.
+Three. Aviation grades are about twice the S A E number, and multigrade oils improve cold starts.
+Four. Mineral oil is for break in, ashless dispersant oil for normal operation, and automotive detergent oil must never be used.
+Five. Avgas grades are identified by colour, and one hundred L L is blue.
+Six. Octane and performance numbers describe the resistance to detonation, and lower grades than specified must not be used.
+Seven. Vapour pressure describes volatility, too high gives vapour lock, too low gives poor starting.
+Eight. Bonding, fire precautions, fuel sampling and health protection are essential when handling fuels and oils.
+Test yourself now. Name the seven functions of oil. Tell me the colour of one hundred L L. And explain why jet fuel is so dangerous in a spark ignition engine. If you can do that, you have mastered this sub-module.

@@ -15,6 +15,8 @@ Dieses Repo enthält Lernmaterial zu EASA Part-66 Modulen. Modul 17 (Propeller) 
 - Je **ein MP3 pro Submodul und Sprache**.
 
 ## Dateien pro Modul
+Modul 17 liegt im Repo-Root (Referenz). Jedes weitere Modul bekommt einen eigenen Unterordner, z. B. `M16/` mit derselben Struktur.
+
 | Datei | Inhalt |
 |---|---|
 | `M<nr>_Lernskript_EASA.md` | Lernskript, deutsch mit englischen Begriffen fett. Syllabus- und Level-Tabelle, Inhalte je Submodul, Fehler im Quellskript, Prüfungsfallen, Diskussionsfragen |
@@ -41,7 +43,8 @@ Online-Dienste (Microsoft Edge TTS, Google) sind aus der Cloud-Umgebung blockier
 - Piper: `https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-de-kerstin-low.tar.gz`
   - Installation: `pip install piper-tts`
 
-Erzeugung mit `tools/tts.py <voices-dir> <skript.txt> <ausgabe-dir> <en|de>`:
+Erzeugung mit `tools/tts.py <voices-dir> <skript.txt> <ausgabe-dir> <en|de> ["Album-Titel"]`:
 - Das Skript wird an `### <nr> <Titel>` in Kapitel geteilt, jedes Kapitel ergibt ein MP3.
+- Dateiname `M<modul>_<EN|DE>_<nr>_<Titel>.mp3`, Umlaute werden umschrieben (ä → ae). Pro Submodul eine eigene `.txt` ist praktisch, mehrere Worker können dann parallel laufen.
 - Ausgabe: 24 kHz, Mono, 64 kbit/s, Lautheit normalisiert.
 - Kokoro braucht etwa 0,5 × Echtzeit auf 4 CPUs. Lange Läufe im Hintergrund starten.

@@ -1,0 +1,175 @@
+### 16.12 Triebwerksüberwachung und Bodenbetrieb
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt zwölf, Triebwerksüberwachung und Bodenbetrieb.
+Der Lehrplan nennt: Verfahren für Anlassen und Bodenprobelauf. Deutung der Triebwerksleistung und der Betriebswerte. Und Prüfung von Motor und Bauteilen nach Kriterien, Toleranzen und Daten des Motorherstellers.
+Für die Lizenz der Kategorie B eins gilt Stufe drei. Es ist das einzige Teilmodul dieses Moduls mit Stufe drei. Stufe drei bedeutet ein vertieftes Wissen über Theorie und praktische Anwendung sowie die Fähigkeit, das Wissen logisch zu verknüpfen und anzuwenden, Ergebnisse zu deuten und Abhilfe zu schaffen. In der Praxis heißt das: Sie müssen einen Motor laufen lassen, verstehen, was er Ihnen sagt, und entscheiden, was falsch ist und was zu tun ist. Deshalb ist diese Vorlesung länger und sehr praxisnah.
+
+Teil eins, vor dem Anlassen
+Sicherheit geht vor. Ein laufender Flugmotor am Boden ist eine der gefährlichsten Einrichtungen in Halle und Vorfeld. Ein drehender Propeller ist nahezu unsichtbar. Jedes Jahr werden Menschen durch Propeller getötet oder schwer verletzt.
+Regeln für den Propeller: Behandeln Sie einen Propeller immer so, als wären die Magnetzünder scharf. Stehen Sie nie im Drehkreis des Propellers. Wenn Sie einen Propeller von Hand bewegen, rechnen Sie damit, dass der Motor zünden kann. Eine gebrochene Masseleitung macht den Magnetzünder scharf, auch wenn der Schalter auf Aus steht. Drehen Sie den Propeller nur in Drehrichtung und halten Sie ihn so, dass Sie ausweichen können, falls er zurückschlägt.
+Prüfungsantwort, was vor dem Anlassen eines Motors zu prüfen ist: der Ölstand. Freigängigkeit und voller Weg der Bedienelemente. Lose Leitungen und Rohre. Sicherer Sitz des Propellers. Kraftstoff- oder Öllachen unter dem Flugzeug. Freie Lufteinlässe. Zustand und sicherer Sitz des Motorträgers. Auf Motor oder Flugzeug vergessene Werkzeuge oder Putzlappen. Und Gegenstände, Geräte und Personen in der Nähe am Boden. Sie sollten mindestens fünf davon nennen können.
+Außerdem: Kraftstoffmenge prüfen und Proben auf Wasser und Verunreinigung ablassen, prüfen, dass die Verkleidungen geschlossen und gesichert sind, dass Bremsklötze liegen, dass ein Feuerlöscher bereitsteht und eine Person als Brandwache dabei ist. Den Bereich hinter dem Flugzeug prüfen, denn der Propellerstrahl kann Gegenstände, Staub und Steine auf Menschen oder andere Flugzeuge blasen.
+Prüfungsantwort: Für einen Motorlauf zur Bodenprüfung wird das Flugzeug mit der Nase in den Wind gestellt. Gründe: Der Motor wird besser gekühlt, die Propellerbelastung ist gleichmäßiger, und die Anzeigen sind aussagekräftiger. Bei Rückenwind können heißes Abgas und warme Luft in die Verkleidung zurückgesaugt werden, und der Motor kann überhitzen.
+Personen, die Motoren laufen lassen, müssen von ihrem Betrieb geschult und berechtigt sein. Sie müssen die Verfahren des Flugzeugs kennen, die Notverfahren, besonders für einen Triebwerksbrand beim Anlassen, und wissen, wie sie sich mit dem Bodenpersonal und der Flugverkehrskontrolle verständigen.
+Vor dem Anlassen müssen die Bremsen angezogen und geprüft und der Bereich frei sein. Der klassische Ruf lautet Propeller frei, und man wartet auf eine Antwort oder ein Zeichen, bevor man den Anlasser betätigt.
+
+Teil zwei, Anlassverfahren
+Das genaue Verfahren steht immer im Flughandbuch. Was folgt, ist das typische Grundprinzip.
+
+Vergasermotoren
+Prüfungsantwort: Vor dem Anlassen eines Vergasermotors müssen drei Bedienelemente eingeschaltet sein: der Hauptschalter, der Zündschalter und der Kraftstoffhahn.
+Typischer Ablauf: Kraftstoffwahlschalter auf den vollsten Tank oder auf beide. Vergaservorwärmung kalt, denn die vorgewärmte Luft kommt durch einen ungefilterten Einlass, und Schmutz könnte in den Motor gelangen, außerdem kann die Vorwärmklappe durch eine Fehlzündung im Ansaugrohr beschädigt werden. Gemisch voll fett. Leistungshebel einen Spalt geöffnet, etwa ein Viertel bis einen halben Zoll. Propellerverstellung, falls vorhanden, ganz nach vorn auf kleine Steigung und hohe Drehzahl. Hauptschalter ein. Bei kaltem Motor einspritzen, mit der Anlasseinspritzpumpe oder durch Pumpen mit dem Leistungshebel bei Motoren mit Beschleunigerpumpe. Vorsicht beim Pumpen mit dem Leistungshebel, denn zusätzlicher Kraftstoff kann sich im Ansaugrohr sammeln und einen Ansaugbrand verursachen. Propeller freirufen. Zündschalter auf Start, das betätigt den Anlasser. Viele Motoren starten nur auf dem linken Magnetzünder, der die Schnappkupplung hat, und der rechte Magnetzünder wird beim Anlassen vom Schalter abgeschaltet.
+Wenn der Motor zündet, den Schalter auf beide zurückfallen lassen, den Leistungshebel auf etwa eintausend Umdrehungen einstellen und den Öldruck prüfen.
+Prüfungswissen: Der Öldruck muss innerhalb von dreißig Sekunden angezeigt werden, bei Kälte innerhalb von sechzig Sekunden. Andernfalls den Motor sofort abstellen, sonst werden die Lager zerstört.
+Prüfen, dass der Anlasser ausgespurt hat. Eine Anlasserwarnleuchte, falls vorhanden, muss erlöschen. Bleibt der Anlasser eingespurt, können Anlassermotor und Anlasserantrieb zerstört werden.
+Den Anlasser nicht lange am Stück betätigen. Anlasser haben Einschaltgrenzen, zum Beispiel zehn Sekunden ein und dann zwanzig Sekunden Pause, und nach mehreren Versuchen eine längere Abkühlzeit. Überhitzte Anlasser brennen durch.
+
+Einspritzmotoren
+Prüfungsantwort: Die zusätzliche Anlage, die beim Anlassen eines Einspritzmotors gegenüber einem Vergasermotor eingeschaltet werden muss, ist die elektrische Kraftstoffhilfspumpe. Bei kaltem Motor spritzt die Hilfspumpe bei fettem Gemisch einige Sekunden lang Kraftstoff durch die Düsen in die Einlasskanäle. Dann wird das Gemisch auf Leerlaufabschaltung gestellt und der Anlasser betätigt. Wenn der Motor zündet, wird das Gemisch auf fett geschoben.
+
+Warmstart
+Ein heißer Einspritzmotor ist berüchtigt schwer anzulassen. Nach dem Abstellen zieht die Wärme des Motors in die Kraftstoffleitungen und die Einspritzanlage, und der Kraftstoff verdampft. Beim Anlassen fördert die Pumpe Dampf statt Kraftstoff. Das Verfahren für den Warmstart sieht meist vor, die Hilfspumpe bei Leerlaufabschaltung eine Zeit lang laufen zu lassen, um den Dampf in den Tank zurückzuspülen und die Leitungen zu kühlen, und dann mit etwas weiter geöffnetem Leistungshebel anzulassen. Halten Sie sich immer an das Verfahren des Herstellers.
+
+Abgesoffener Motor
+Hat der Motor zu viel Kraftstoff bekommen, ist er abgesoffen. Das Gemisch in den Zylindern ist zu fett, um zu zünden. Anzeichen: Kraftstoff tropft aus dem Ansaugablauf oder dem Auspuff, starker Kraftstoffgeruch, der Motor zündet nicht. Typisches Verfahren: Gemisch auf Leerlaufabschaltung, Leistungshebel ganz offen, Zündung ein, Motor durchdrehen. Der offene Leistungshebel lässt Luft hinein, die Abschaltung stoppt den Kraftstoff, und der überschüssige Kraftstoff wird ausgeblasen. Wenn der Motor zündet, sofort den Leistungshebel zurücknehmen und das Gemisch auf fett schieben.
+Gefahr eines Ansaugbrandes: Wird ein Motor zu stark eingespritzt, sammelt sich Kraftstoff im Ansaugrohr. Eine Fehlzündung kann ihn entzünden. Bei einem Brand während des Anlassens lautet die übliche Empfehlung, weiter durchzudrehen, denn der Luftstrom saugt das Feuer in den Motor. Springt der Motor an, kurz Leistung geben, dann geht das Feuer meist aus. Wenn nicht, Kraftstoff absperren und den Feuerlöscher einsetzen.
+
+Anlassen mit Fremdstrom
+Viele Flugzeuge können mit einem Bodenstromaggregat angelassen werden. Richtige Spannung und richtige Polung sind entscheidend. Das Verfahren mit dem Hauptschalter unterscheidet sich je nach Flugzeug, also immer nach Handbuch vorgehen. Nach dem Anlassen wird der Bodenstrom vor dem Rollen abgetrennt.
+
+Anwerfen von Hand
+Das Anwerfen des Propellers von Hand ist sehr gefährlich und darf nur von geschulten Personen durchgeführt werden, mit einer geschulten Person an den Bedienelementen, angezogenen Bremsen und einem verkeilten oder festgebundenen Flugzeug. Eine klare Verständigung ist unerlässlich: Zündung aus, Kraftstoff auf, Leistungshebel zu, Bremsen fest. Dann Zündung ein. Wer den Propeller schwingt, steht sicher und tritt nach dem Schwung vom Propeller weg.
+
+Teil drei, Warmlaufen und Probelauf
+Nach dem Anlassen muss der Motor warmlaufen, bevor hohe Leistung gegeben wird. Das Öl muss seine Mindesttemperatur erreichen. Mit etwa eintausend bis eintausendzweihundert Umdrehungen laufen lassen. Eine zu niedrige Leerlaufdrehzahl kann die Zündkerzen verschmutzen und schlecht kühlen. Öldruck, Öltemperatur, Zylinderkopftemperatur und die übrigen Anzeigen beobachten.
+Prüfungsantwort: Wasser in der Anlage und im Kurbelgehäuse beginnt zu verdampfen, wenn die Öltemperatur etwa einhundertachtzig Grad Fahrenheit erreicht, das sind etwa zweiundachtzig Grad Celsius. Deshalb soll das Öl nach einem Flug oder Bodenlauf diese Temperatur erreichen, damit Kondenswasser und Säuren ausgekocht werden. Kurze Bodenläufe, die diese Temperatur nie erreichen, sind schädlich, weil sie Kondenswasser und Korrosion im Motor erzeugen.
+
+Der Probelauf
+Der Probelauf prüft den Motor bei höherer Leistung vor dem Flug oder nach Wartungsarbeiten. Typischer Ablauf nach Handbuch.
+Leistungshebel auf die Probelaufdrehzahl, typisch siebzehnhundert bis zweitausend Umdrehungen. Prüfen, dass alle Triebwerksanzeigen im grünen Bereich sind.
+Magnetzünderprüfung. Prüfungsantwort: Bei einer erfolgreichen Magnetzünderprüfung steigen beim Abschalten eines Magnetzünders die Abgastemperatur und der Ladedruck. Warum? Mit nur einer zündenden Kerze je Zylinder verbrennt das Gemisch langsamer. Die Flamme braucht länger, die Verbrennung reicht weiter in den Arbeitstakt hinein, und mehr Wärme geht ins Abgas. Die Leistung sinkt, die Drehzahl sinkt, und bei fester Stellung des Leistungshebels steigt der Ladedruck leicht, weil der Motor bei geringerer Drehzahl weniger Luft ansaugt.
+So wird geprüft: Von beide auf rechts schalten, Drehzahlabfall ablesen, zurück auf beide, warten, bis sich die Drehzahl stabilisiert, dann auf links, Abfall ablesen, dann zurück auf beide. Prüfungsantwort: Bei der Magnetzünderprüfung ist laut Buch ein Drehzahlabfall von höchstens einhundertfünfzig Umdrehungen je Magnetzünder zulässig, bevor das Flugzeug außer Betrieb genommen werden muss. Zusätzlich ist der Unterschied zwischen beiden Magnetzündern begrenzt, meist auf fünfzig Umdrehungen. Die tatsächlichen Werte stehen im Motor- oder Flughandbuch und schwanken, zum Beispiel einhundertfünfundzwanzig oder einhundertfünfundsiebzig Umdrehungen.
+Deutung der Magnetzünderprüfung: Ein normaler Abfall, ruhiger Lauf und ähnliche Werte für beide Magnetzünder sind gut. Ein größerer Abfall mit unruhigem Lauf auf einem Magnetzünder deutet auf einen Fehler im Kreis dieses Magnetzünders hin. Prüfungsantwort: Läuft ein Motor bei der Magnetzünderprüfung unruhig, ist das wahrscheinlichste fehlerhafte Bauteil eine verschmutzte Zündkerze. Weitere Ursachen: ein defektes Zündkabel, ein defekter Magnetzünder oder ein falscher Zündzeitpunkt. Gar kein Abfall auf einem Magnetzünder ist ebenfalls ein Fehler: Es kann bedeuten, dass sich der Magnetzünder nicht abschalten lässt, weil die Masseleitung gebrochen ist, der Magnetzünder also scharf ist. Oder der Zündzeitpunkt liegt zu früh. Ein sehr ruhiger, aber großer Abfall auf beiden Magnetzündern kann auf einen zu späten Zündzeitpunkt hinweisen.
+Verschmutzte Kerzen lassen sich oft freibrennen, indem man den Motor kurz mit höherer Leistung und abgemagertem Gemisch laufen lässt, um Blei- oder Rußablagerungen abzubrennen, und die Prüfung dann wiederholt. Bleibt der Fehler, muss die Kerze gereinigt oder ersetzt werden.
+
+Propellerprüfung
+Prüfungsantwort: Bei der Propellerprüfung steigt beim Verstellen von großer auf kleine Steigung die Drehzahl, und der Ladedruck sinkt. Umgekehrt gilt: Zieht man die Propellerverstellung auf große Steigung zurück, wird der Blattwinkel größer, die Drehzahl fällt und der Ladedruck steigt. Der Propeller wird zwei- oder dreimal durchgeschaltet, um warmes Öl durch die Propellernabe zu spülen. Dann wird die Funktion des Drehzahlreglers bei einer festgelegten Drehzahl geprüft.
+Prüfung der Vergaservorwärmung: Vergaservorwärmung ziehen. Die Drehzahl soll fallen, weil die warme Luft eine geringere Dichte hat. Ist Eis vorhanden, fällt die Drehzahl und steigt dann wieder, wenn das Eis schmilzt. Zurück auf kalt.
+Prüfung von Generator und Bordnetz: Strommesser oder Lastmesser müssen Laden anzeigen. Prüfungsantwort: Fällt der Generator oder ein anderes Bauteil der Ladeanlage aus, zeigt der Spannungsmesser die Batteriespannung, etwa zwölf oder vierundzwanzig Volt, statt der höheren Ladespannung von etwa vierzehn oder achtundzwanzig Volt.
+Leerlaufprüfung: Leistungshebel ganz zurück. Der Motor soll ruhig mit der vorgeschriebenen Drehzahl im Leerlauf laufen, ohne auszugehen. Dann zurück auf etwa eintausend Umdrehungen.
+Prüfung von Unterdruck oder Saugdruck, falls Kreiselgeräte von einer Motorpumpe angetrieben werden.
+
+Prüfung der Standdrehzahl
+Bei einem Festpropeller zeigt eine Prüfung der Standdrehzahl bei Vollgas, ob der Motor seine Leistung bringt. Das Flugzeug wird mit den Bremsen gehalten, Leistungshebel ganz offen, Gemisch fett, Vergaservorwärmung kalt. Die Drehzahl muss den Herstellerwert innerhalb einer Toleranz erreichen, oft plus oder minus fünfzig Umdrehungen. Eine niedrigere Drehzahl bedeutet weniger Leistung, etwa durch schlechte Verdichtung, falschen Zündzeitpunkt, eine verengte Ansaug- oder Abgasanlage oder ein falsches Gemisch. Eine höhere Drehzahl kann einen falschen oder zu kleinen Propeller bedeuten.
+Bei einem Verstellpropeller konstanter Drehzahl prüft man bei Vollgas Ladedruck, Drehzahl und Kraftstoffdurchfluss gegen die Herstellerwerte.
+
+Prüfung des Leerlaufgemisches
+Das Leerlaufgemisch wird im Leerlauf geprüft. Der Gemischhebel wird langsam in Richtung Leerlaufabschaltung gezogen, während man den Drehzahlmesser beobachtet. Wird das Gemisch magerer, steigt die Drehzahl erst leicht und fällt dann, wenn der Motor ausgeht. Prüfungsantwort: Steigt die Drehzahl eines Vergasermotors bei der Leerlaufabschaltung vor dem Stillstand um fünfzig Umdrehungen, liegt kein Fehler vor. Das ist normal. Der übliche zulässige Anstieg liegt bei etwa fünfundzwanzig bis fünfzig Umdrehungen, wie vom Hersteller angegeben.
+Prüfungsantwort: Ein deutlicher Drehzahlanstieg bei der Leerlaufabschaltung zeigt normalerweise ein zu fettes Leerlaufgemisch an. Steigt die Drehzahl gar nicht oder fällt sofort, ist das Leerlaufgemisch zu mager. Das Leerlaufgemisch wird am Vergaser oder an der Einspritzregeleinheit eingestellt, danach die Leerlaufdrehzahl.
+Mit einem Ladedruckmesser lässt sich das Gemisch ebenfalls beurteilen: Der Ladedruck fällt leicht, wenn die Drehzahl steigt.
+
+Abstellen
+Prüfungsantwort: Das richtige Verfahren zum Abstellen eines Kolbenmotors ist: elektrische Verbraucher wie Funkgeräte und Beleuchtung ausschalten. Dann den Gemischhebel auf voll mager, also Leerlaufabschaltung. Dann Zündschalter aus und Hauptschalter aus.
+Vor dem Abstellen empfehlen viele Hersteller, kurz mit etwa eintausend bis eintausendzweihundert Umdrehungen zu laufen, damit sich die Temperaturen ausgleichen, und bei Motoren mit Abgasturbolader eine längere Abkühlzeit. Viele Verfahren enthalten außerdem eine kurze Prüfung der Zündabschaltung im Leerlauf: Die Zündung kurz auf Aus schalten. Der Motor soll beginnen auszugehen. Dann sofort zurück auf beide. Läuft der Motor bei ausgeschalteter Zündung weiter, ist eine Masseleitung gebrochen und der Magnetzünder scharf. Das ist gefährlich für jeden, der den Propeller berührt. Manche Hersteller ziehen es vor, diese Prüfung beim Probelauf durchzuführen.
+Warum stellt man mit dem Gemisch ab und nicht mit dem Zündschalter? Beim Abstellen mit dem Gemisch werden Zylinder und Ansaugrohr kraftstofffrei. Stellt man den Motor mit der Zündung ab, bleibt Gemisch in den Zylindern. Wird dann der Propeller bewegt und ein Magnetzünder ist scharf, könnte der Motor zünden.
+Nach dem Abstellen: Kraftstoffhahn zu, falls vorgeschrieben, Ruder verriegeln, Bremsklötze legen, Propeller in sichere Stellung, Flugzeug festbinden.
+
+Teil vier, Deutung der Betriebswerte
+Stufe drei heißt, Sie müssen deuten können, was die Anzeigen sagen.
+
+Öldruck
+Prüfungsantwort: Drei Ursachen für zu niedrigen Öldruck sind zu wenig Öl, zu hohe Öltemperatur und zu niedrige Viskosität des Öls. Weitere: ein defektes Überdruckventil, eine verschlissene Pumpe, verschlissene Lager, ein verstopftes Saugsieb oder ein Leck.
+Prüfungsantwort: Eine schwankende mechanische Öldruckanzeige wird oft durch Luft in der Messleitung verursacht. Weitere Ursachen: zu wenig Öl, die Pumpe saugt Luft oder ein klemmendes Überdruckventil.
+Zu hoher Öldruck: kaltes Öl, falsche Sorte, ein geschlossen klemmendes oder zu hoch eingestelltes Überdruckventil.
+
+Öltemperatur
+Zu hoch: zu wenig Öl, defekter Kühler oder defektes Thermostatventil, zu mageres Gemisch, beschädigte Leitbleche, langer Steigflug.
+Zu niedrig: ein offen klemmendes Thermostatventil, kaltes Wetter oder eine defekte Anzeige.
+
+Zylinderkopf- und Abgastemperaturen
+Hohe Zylinderkopftemperatur an allen Zylindern: zu mager, schlechte Kühlung, beschädigte Leitbleche, Klopfen oder zu steiler Steigflug.
+Hohe Zylinderkopftemperatur an einem Zylinder: ein fehlendes Leitblech, ein Leck im Ansaugrohr mit magerem Gemisch oder eine verstopfte Einspritzdüse.
+Niedrige Abgastemperatur an einem Zylinder: eine verschmutzte Kerze, ein defektes Zündkabel oder eine verstopfte Einspritzdüse, sodass der Zylinder nicht richtig arbeitet.
+Hohe Abgastemperatur an einem Zylinder: ein mageres Gemisch in diesem Zylinder, ein Leck im Ansaugrohr.
+Ein plötzlicher Anstieg der Abgastemperatur mit unruhigem Lauf kann auf ein verbranntes oder hängendes Auslassventil hinweisen.
+
+Kraftstoffdurchfluss und Kraftstoffdruck
+Hohe Durchflussanzeige bei geringer Leistung an einer druckgestützten Anlage: verstopfte Düsen.
+Niedriger Kraftstoffdruck: eine nachlassende motorgetriebene Pumpe, ein verstopfter Filter, ein Luftleck auf der Saugseite oder Dampfblasenbildung.
+Prüfungsantwort zur Dampfblasenbildung im Flug: Dampfblasen können in großen Höhen auftreten, wenn der Umgebungsdruck geringer ist. Der Siedepunkt des Kraftstoffs sinkt mit dem Druck. Warmer Kraftstoff in den Leitungen siedet dann und bildet Dampfblasen, die die Pumpe blockieren. Dampfblasenbildung ist auch am Boden an heißen Tagen sehr häufig, nach dem Abstellen oder mit leicht flüchtigem Kraftstoff wie Kraftfahrzeugbenzin. Hilfspumpen im Tank drücken den Kraftstoff unter Druck und verhindern Dampfblasen.
+
+Ladedruck
+Zu hoher Ladedruck im Leerlauf: Ein Leck im Ansaugrohr lässt Luft an der Drosselklappe vorbei, oder die Leerlaufdrehzahl ist zu niedrig.
+Zu niedriger Ladedruck bei Vollgas: ein verstopfter Luftfilter, eine klemmende Ersatzluftklappe, Vergaservereisung oder bei Motoren mit Abgasturbolader ein Problem am Bypassventil.
+
+Unruhiger Lauf
+Der klassische Weg bei unruhigem Lauf: zuerst herausfinden, wann er auftritt. Bei allen Leistungen, nur im Leerlauf, nur bei hoher Leistung, nur auf einem Magnetzünder. Unruhig nur im Leerlauf: falsches Leerlaufgemisch, Undichtheiten im Ansaugrohr oder verschmutzte Kerzen. Unruhig bei hoher Leistung: Zündprobleme, weil der höhere Zylinderdruck die Funkenbildung erschwert, oder Probleme bei der Kraftstoffversorgung. Unruhig nur auf einem Magnetzünder: Zündung, wie besprochen. Unruhig mit Vergaservorwärmung: Eis oder zu fettes Gemisch.
+
+Teil fünf, Prüfung von Motor und Bauteilen
+Prüfungen werden nach den Kriterien, Toleranzen und Daten des Herstellers durchgeführt. Das heißt, Sie arbeiten mit dem Wartungshandbuch, den Herstellerrundschreiben, den Lufttüchtigkeitsanweisungen und den festgelegten Toleranzen. Sie entscheiden nicht nach Gefühl.
+
+Verdichtungsprüfung
+Die Verdichtungsprüfung zeigt, wie gut der Zylinder abdichtet: Ringe, Ventile und Zylinderkopf.
+Es gibt zwei Verfahren.
+Die direkte Verdichtungsprüfung: Ein Kompressionsdruckmesser wird in das Zündkerzenloch geschraubt, der Motor durchgedreht und der höchste erreichte Druck abgelesen. Beim Auto ist das üblich, beim Flugmotor seltener, weil es nur einen Vergleichswert liefert und einen funktionierenden Anlasser braucht.
+Die Druckverlustprüfung ist das Standardverfahren für Flugmotoren. Druckluft, typisch mit achtzig Pfund pro Quadratzoll, wird über eine geeichte Blende in den Zylinder geleitet. Zwei Manometer zeigen den Zuführdruck und den Druck im Zylinder. Je mehr der Zylinder undicht ist, desto niedriger ist der Zylinderdruck. Ein Wert von achtzig zu zweiundsiebzig bedeutet, dass bei achtzig zugeführt zweiundsiebzig im Zylinder bleiben.
+Prüfungsantwort: Der Kolben muss im oberen Totpunkt des Verdichtungstakts stehen, beide Ventile geschlossen. Steht der Kolben etwas daneben, drückt die Luft den Kolben nach unten und dreht den Motor, deshalb muss der Propeller fest gehalten werden. Das ist gefährlich. Wer den Propeller hält, muss darauf gefasst sein, dass er sich bewegt. Sicherstellen, dass die Magnetzünder aus und an Masse gelegt sind.
+Prüfungsantwort: Die Druckverlustprüfung wird bei Betriebstemperatur durchgeführt, aus zwei Gründen: Die inneren Spiele sind durch die Wärmeausdehnung ähnlich wie im Betrieb, und alle Bauteile sind richtig geschmiert. Also den Motor vorher laufen lassen oder direkt nach einem Flug prüfen.
+Der Grenzwert: Früher galt eine feste Faustregel, zum Beispiel war ein Verlust von mehr als fünfundzwanzig Prozent nicht zulässig. Heute verwenden Continental und andere eine Bezugsblende. Mit dieser Bezugsblende und demselben Prüfgerät ermittelt man den Mindestzylinderdruck für diesen Tag, dieses Gerät und diese Luftversorgung. Der Zylinderwert muss über diesem Wert liegen.
+Die Undichtheit finden: auf ausströmende Luft horchen. Prüfungsantwort: Ein Zischen aus der Abgasanlage bei der Druckverlustprüfung zeigt ein undichtes Auslassventil oder einen undichten Ventilsitz an. Luft aus dem Ansaugrohr oder dem Luftfilter bedeutet ein undichtes Einlassventil. Luft aus dem Öleinfüllstutzen, der Entlüftung oder dem Rohr des Ölmessstabs bedeutet Luft an den Kolbenringen vorbei. Luftblasen im Kühlmittel bei flüssigkeitsgekühlten Motoren oder Luft aus dem Kerzenloch des Nachbarzylinders bedeuten eine undichte Zylinderkopfdichtung oder einen Riss.
+Ein niedriger Wert ist nicht sofort ein Grund, den Zylinder auszubauen. Die Herstellerangaben erlauben weitere Schritte: Motor laufen lassen und erneut prüfen, denn ein Stück Ölkohle kann ein Ventil offen gehalten haben. Das Ventil bei unter Druck stehendem Zylinder vorsichtig mit einem weichen Hammer anklopfen, damit es sich setzt. Dann den Zylinder mit dem Endoskop untersuchen.
+Prüfungsantwort: Ein Zylinder mit schlechter Verdichtung kann sich durch eine große Menge Ölkohleflocken in den Falten eines Ölfilters bemerkbar machen. Ölkohle, die an den Ringen vorbeikommt, bedeutet Durchblasgase.
+
+Endoskopie
+Das Endoskop ist ein optisches oder elektronisches Gerät, das durch das Zündkerzenloch eingeführt wird. Es zeigt Zylinderwand, Kolbenboden, Ventile und Ventilsitze. Heute sind Videoendoskope mit abwinkelbarer Spitze üblich. Worauf man achtet:
+An Auslassventilen: ein ungleichmäßiges Farbmuster, ein heißer Fleck oder eine Sichelform, die zeigt, dass ein Ventil zu verbrennen beginnt. Ein verbranntes Ventil erkennt man oft an einer ausgebrochenen Kante oder einer dunklen Stelle.
+An Zylinderwänden: Riefen, Kratzer, Korrosion und der Zustand des Honbildes. Eine glänzende Wand ohne Kreuzschliff bedeutet Verschleiß.
+Am Kolben: Ablagerungen, Klopfschäden, Risse.
+Das Endoskop wird zusammen mit der Verdichtungsprüfung und als regelmäßiges Prüfmittel verwendet. Viele Hersteller empfehlen heute eine Endoskopie bei jeder Hundertstundenprüfung oder Jahresnachprüfung.
+
+Prüfung von Ölfilter und Sieben
+Das haben wir in sechzehn Punkt neun behandelt. Bei jedem Ölwechsel wird der Filter aufgeschnitten und geprüft. Menge und Art des Materials werden mit den Kriterien des Herstellers verglichen. Lycoming und Continental haben Herstellerschriften mit Tabellen, die festlegen, was bei welchen Metallmengen zu tun ist. Eisenhaltige und nicht eisenhaltige Teilchen trennt man mit einem Magneten.
+
+Prüfung der Zündkerzen
+Der Zustand der Kerzen verrät viel. Normal: hellbraune oder graue Ablagerungen. Schwarz und rußig: zu fettes Gemisch oder langes Leerlaufen. Ölig schwarz: Öl gelangt an Ringen oder Ventilführungen vorbei, oft an den unteren Kerzen hängender Motoren oder von Boxermotoren. Verbleit: graue oder gelbbraune, glasige Ablagerungen vom verbleiten Kraftstoff, besonders bei kühlem Betrieb. Abgenutzte Elektroden: Der Elektrodenabstand wird zu groß, die Kerze braucht mehr Spannung und setzt bei hoher Leistung aus. Die Kerzen werden bei jeder Reinigung getauscht, von oben nach unten und von einer Seite zur anderen, um den Verschleiß auszugleichen.
+
+Prüfung des Zündzeitpunkts
+Der Zündzeitpunkt zwischen Magnetzünder und Motor wird mit einer Prüflampe oder einem Prüfsummer geprüft, bei der vorgeschriebenen Gradzahl vor dem oberen Totpunkt. Die innere Zündeinstellung, der Abrissabstand, wird wie in sechzehn Punkt fünf beschrieben geprüft.
+
+Ventilspiel
+Motoren mit hydraulischen Stößeln brauchen keine regelmäßige Einstellung des Ventilspiels, aber nach dem Zusammenbau wird das Spiel bei entleertem Stößel geprüft. Motoren mit festen Stößeln, etwa manche Sternmotoren und manche Rotax- und andere Motoren, brauchen eine regelmäßige Prüfung des Ventilspiels.
+
+Weitere Prüfungen
+Ansauganlage auf Undichtheiten prüfen, Abgasanlage auf Risse und Undichtheiten, besonders an den Schiebeverbindungen und am Wärmetauscher der Kabinenheizung, denn ein Riss dort lässt Kohlenmonoxid in die Kabine. Motorträger, Leitbleche, Bedienelemente auf vollen Weg, Kraftstoffanlage auf Undichtheiten und Schläuche auf Zustand prüfen. Alle Befunde aufschreiben und die Toleranzen des Herstellers anwenden.
+
+Grundsätze der Fehlersuche am Motor
+Stufe drei heißt, Sie müssen logisch vorgehen können. Ein bewährtes Verfahren: Informationen sammeln, aus der Beanstandung des Piloten und den Anzeigen. Den Fehler am Boden nachstellen, wenn möglich. An die drei Dinge denken, die ein Motor braucht: Luft, Kraftstoff und Zündfunke, dazu Verdichtung. Eingrenzen: Ist es ein Zylinder oder sind es alle? Ist es die Zündung oder der Kraftstoff? Die Fehlersuchtabellen des Herstellers verwenden. Immer nur eine Änderung vornehmen und das Ergebnis prüfen. Alles dokumentieren.
+
+Fehler und Schwachstellen im Buch
+Erstens: Das Buch nennt als zulässigen Drehzahlabfall bei der Magnetzünderprüfung einhundertfünfzig Umdrehungen. Das ist nur ein typischer Wert. Der tatsächliche Wert und der höchstzulässige Unterschied zwischen beiden Magnetzündern stehen im Motor- oder Flughandbuch. Verwenden Sie immer das Handbuch.
+Zweitens: Das Buch rechnet einhundertachtzig Grad Fahrenheit in dreiundachtzig Grad Celsius um. Genau sind es etwa zweiundachtzig Grad Celsius. Eine Kleinigkeit, aber richtige Zahlen sind wichtig.
+Drittens: Die Antwort des Buches, Dampfblasenbildung trete in großen Höhen auf, ist unvollständig. Dampfblasen sind auch am Boden bei heißem Wetter und mit leicht flüchtigem Kraftstoff sehr häufig, bei Einspritzmotoren auch nach dem Abstellen.
+Viertens: Die Liste des Buches, Hauptschalter, Zündschalter und Kraftstoffhahn vor dem Anlassen eines Vergasermotors einzuschalten, ist als Prüfungsantwort richtig. In der Praxis wird die Zündung aber erst im Moment des Anlassens eingeschaltet, nachdem der Propeller frei ist, und bei vielen Zündschlössern sind Zündung und Anlasser vereint.
+
+Prüfungsfallen
+Falle eins: Für Bodenläufe wird das Flugzeug mit der Nase in den Wind gestellt.
+Falle zwei: Vergasermotoren brauchen Hauptschalter, Zündschalter und Kraftstoffhahn ein, Einspritzmotoren zusätzlich die Hilfspumpe.
+Falle drei: Bei einer erfolgreichen Magnetzünderprüfung steigen Abgastemperatur und Ladedruck.
+Falle vier: Der höchste Magnetzünderabfall laut Buch ist einhundertfünfzig Umdrehungen, unruhiger Lauf deutet auf eine verschmutzte Kerze.
+Falle fünf: Von großer auf kleine Steigung steigt die Drehzahl, der Ladedruck sinkt.
+Falle sechs: Ein Anstieg um fünfzig Umdrehungen bei der Leerlaufabschaltung ist normal, ein großer Anstieg bedeutet zu fett.
+Falle sieben: Abstellen mit Verbraucher aus, Gemisch auf Abschaltung, dann Zündung und Hauptschalter aus.
+Falle acht: Die Druckverlustprüfung erfolgt im oberen Totpunkt des Verdichtungstakts bei Betriebstemperatur.
+Falle neun: Zischen aus dem Auspuff bedeutet ein undichtes Auslassventil, Ölkohleflocken im Filter bedeuten schlechte Verdichtung.
+Falle zehn: Wasser verdampft aus dem Öl bei etwa einhundertachtzig Grad Fahrenheit.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt zwölf zusammen.
+Eins. Vor jedem Motorlauf werden Umgebung, Flugzeug und Propeller geprüft, und das Flugzeug wird mit der Nase in den Wind gestellt.
+Zwei. Die Anlassverfahren unterscheiden sich bei Vergaser- und Einspritzmotoren, und der Öldruck muss innerhalb von dreißig Sekunden anzeigen.
+Drei. Abgesoffene, heiße und kalte Motoren brauchen besondere Verfahren, und ein Ansaugbrand wird zuerst durch Weiterdrehen bekämpft.
+Vier. Die Magnetzünderprüfung zeigt einen kleinen Abfall mit steigender Abgastemperatur und steigendem Ladedruck, ein unruhiger Abfall deutet auf eine verschmutzte Kerze.
+Fünf. Die Prüfung des Leerlaufgemisches soll einen kleinen Anstieg von etwa fünfundzwanzig bis fünfzig Umdrehungen ergeben, ein großer Anstieg bedeutet zu fett.
+Sechs. Abgestellt wird mit dem Gemisch, nie mit der Zündung, und es wird geprüft, dass die Magnetzünder sauber abschalten.
+Sieben. Die Druckverlustprüfung erfolgt warm, im oberen Totpunkt des Verdichtungstakts, mit der Bezugsblende, und das Geräusch der ausströmenden Luft zeigt die undichte Stelle.
+Acht. Endoskopie, Filter-, Zündkerzen- und Zündzeitpunktprüfung nach Herstellerdaten vervollständigen das Bild.
+Prüfen Sie sich jetzt selbst. Beschreiben Sie einen vollständigen Probelauf mit Magnetzünder-, Propeller- und Leerlaufgemischprüfung und was jedes Ergebnis bedeutet. Sagen Sie mir, wie Sie bei einer Druckverlustprüfung die undichte Stelle finden. Und erklären Sie, warum man mit dem Gemisch abstellt. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

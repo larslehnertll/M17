@@ -1,0 +1,103 @@
+### 16.7 Supercharging and Turbocharging
+Module sixteen, Piston Engine. Sub-module sixteen point seven, Supercharging and Turbocharging.
+The EASA syllabus lists: principles and purpose of supercharging and its effects on engine parameters. Construction and operation of supercharging and turbocharging systems. System terminology. Control systems. And system protection.
+For the B one licence this is level two. You must be able to explain why we supercharge, how the systems are built, how the controllers keep the boost within limits, and what can go wrong. The terminology is a favourite exam area, so pay attention to the definitions.
+
+Why supercharge?
+We learnt in sixteen point two that a naturally aspirated engine loses power with altitude, because the air becomes less dense and each intake stroke takes in less mass of air. At ten thousand feet only about two thirds of sea level power remains.
+Supercharging means compressing the intake air before it enters the cylinders, so that the engine takes in more air mass per stroke than it would naturally. A supercharger is simply an air pump in the induction system. More air mass means more fuel can be burned, and more power is produced.
+There are two purposes. First, to maintain sea level power up to a higher altitude. This is altitude compensation. Second, to produce more than sea level power, by boosting the manifold pressure above ambient even at sea level. This is ground boosting. Engines that only restore sea level manifold pressure at altitude are called turbo normalised. Engines that boost above sea level pressure are called ground boosted or sea level boosted.
+Remember from sixteen point one: with supercharging, volumetric efficiency can exceed one hundred percent.
+
+Effects on engine parameters
+Supercharging increases the manifold pressure. With it, the pressure and temperature at the end of compression rise, because compression multiplies the effect of manifold pressure. Compressing the air also heats it, so the induction air temperature rises. Higher pressures and temperatures increase the risk of detonation. That is why supercharged engines normally have lower compression ratios than naturally aspirated engines, need high octane fuel, run richer mixtures at high power, and need a carefully controlled maximum manifold pressure. Cylinder head and exhaust gas temperatures rise, and the thermal and mechanical loads on pistons, rings, valves and bearings increase. A turbocharger also adds back pressure in the exhaust, which slightly increases pumping losses. So supercharging gives a lot of power, but it must be controlled precisely.
+
+Internally driven superchargers
+An internally driven supercharger is driven mechanically by the crankshaft through gears. Exam answer: a supercharger is driven directly from the crankshaft, a turbocharger by the exhaust gases.
+The heart is a centrifugal compressor, an impeller. On radial engines it sits in the blower section between the carburettor and the cylinders. The impeller turns at a high speed, typically six to twelve times crankshaft speed, through step up gears. The mixture enters at the centre, the eye, and the impeller flings it outwards at high velocity. Around the impeller is a diffuser, a ring of divergent vanes or passages. Exam answer: the diffuser decreases the velocity of the air leaving the compressor and increases its pressure. The kinetic energy becomes pressure. From the diffuser the compressed mixture goes into the intake pipes.
+A useful side effect: on radial engines the impeller also mixes the fuel and air thoroughly and distributes it evenly to all cylinders.
+Gear driven superchargers can be single speed, two speed or even variable speed. A two speed supercharger has a low ratio for take off and low altitude and a high ratio for high altitude, switched by clutches. The disadvantage of gear driven superchargers: they take power from the crankshaft, often a significant amount, and their boost is directly tied to engine speed.
+
+Turbochargers
+A turbocharger uses the energy in the exhaust gas, which would otherwise be wasted. It consists of a turbine and a compressor on a common shaft. The exhaust gas drives the turbine. The turbine drives the compressor. The compressor compresses the intake air.
+The turbine wheel sits in the turbine housing, which is connected to the exhaust system. Before the gas reaches the turbine wheel, it passes through a convergent nozzle, part of the turbine housing scroll. Exam answer: the exhaust gases are accelerated by passing through a convergent nozzle before entering the turbine. The fast gas strikes the turbine blades and turns the wheel at very high speed, often over one hundred thousand r p m on small turbochargers. Turbine wheels are made of heat resistant nickel alloys.
+The compressor wheel is a centrifugal impeller of aluminium alloy. It draws in filtered air, accelerates it outwards, and the diffuser and the scroll shaped compressor housing convert velocity into pressure.
+The shaft runs in bearings, usually floating sleeve bearings, lubricated and cooled by engine oil under pressure. Oil seals at each end keep oil out of the compressor and turbine. The oil drains back to the engine sump by gravity or a scavenge pump.
+The compressed air from the turbocharger is called upper deck air or deck pressure. It goes to the throttle body, then through the throttle valve into the intake manifold. The pressure after the throttle is the manifold pressure.
+
+The wastegate
+How do we control a turbocharger? We control how much exhaust gas goes through the turbine. The device is the wastegate, a butterfly or poppet valve in an exhaust bypass around the turbine. When the wastegate is open, most exhaust gas bypasses the turbine and goes overboard, so the turbine turns slowly and gives little boost. When the wastegate closes, more exhaust is forced through the turbine, the turbine speeds up, and the boost increases. At high altitude, the wastegate is almost fully closed to maintain boost.
+Wastegates can be fixed, manually controlled, or automatically controlled.
+A fixed wastegate, or fixed orifice bypass, has a fixed opening. It is simple but the pilot must carefully manage throttle and watch the manifold pressure.
+A manual wastegate is operated by the pilot through a control. The pilot must open it before reducing power and adjust it with altitude. This is demanding and prone to error.
+An automatic wastegate is positioned by a hydraulic actuator using engine oil pressure. The typical actuator works like this: oil pressure acts on a piston and closes the wastegate against a spring. The spring opens the wastegate. Exam answer: when the oil pressure in the wastegate actuator is increased, the wastegate closes and the speed of the turbocharger increases. The oil pressure in the actuator is regulated by a controller, which bleeds oil from the actuator back to the engine. More bleeding, less pressure, wastegate opens. Less bleeding, more pressure, wastegate closes.
+This design is fail safe in one direction: if oil pressure is lost, the spring opens the wastegate and the engine simply loses boost, but does not overboost. However, exam answer: if the wastegate sticks in the closed position, the turbine can overspeed and the engine can be overboosted.
+
+Control systems
+The controllers sense pressures and decide how much oil to bleed from the wastegate actuator. The book describes the Lycoming and the Cessna or Continental controllers. Exam answer to which parameters automatic wastegate controllers may monitor: manifold pressure, compressor outlet or upper deck pressure, the rate of change of upper deck pressure, and nacelle or ambient pressure.
+
+Lycoming system
+The density controller regulates the maximum boost at full throttle. It contains a bellows filled with dry nitrogen, which senses both pressure and temperature of the upper deck air. Exam answer: the density controller monitors the pressure and the temperature of the upper deck air. So it controls the density of the charge, not just its pressure. When the deck air is cold and dense, it allows less pressure, when it is warm, it allows more. It operates only at full throttle.
+The differential pressure controller works at part throttle. It senses the pressure difference across the throttle valve, that is between upper deck pressure and manifold pressure. Exam answer: it compares upper deck pressure and manifold pressure. It keeps this difference small, typically a few inches of mercury, by adjusting the wastegate. This prevents the turbocharger from producing much more pressure than needed at part throttle, which would heat the air and waste energy, and it reduces bootstrapping.
+An absolute pressure relief valve protects against overboost. If the pressure in the induction system exceeds a set value, it opens and dumps air.
+
+Cessna and Continental systems
+The absolute pressure controller limits the maximum deck pressure. It contains an aneroid bellows that senses absolute pressure. When deck pressure reaches the set value, the bellows expands, opens a poppet, bleeds oil from the actuator and lets the wastegate open.
+The variable absolute pressure controller is linked to the throttle. It sets a target deck pressure according to the throttle position, so the boost follows the throttle.
+The pressure ratio controller works at higher altitudes. It limits the ratio between deck pressure and ambient pressure, to prevent the turbocharger from overspeeding where the air is thin.
+The rate of change controller limits how fast deck pressure can rise when the throttle is opened quickly. It prevents overboost and overshoot. Without it, the pilot would have to advance the throttle very slowly while watching the gauge. It is often combined with the absolute pressure controller in one housing.
+The manifold pressure relief valve, a spring loaded poppet valve, opens if the pressure exceeds a preset limit. Despite its name, it is installed in the upper deck, upstream of the throttle, not in the intake manifold. Why? Because if it were in the manifold, a leak would occur each time it opened and the fuel air mixture would be disturbed. In the upper deck, upstream of the fuel metering, opening the valve only reduces the deck pressure without upsetting the mixture.
+
+Why the response is slow
+A turbocharger system reacts with a delay. The controllers must sense the change, move oil, the wastegate must move, the exhaust flow through the turbine must change, the turbine must speed up against its own inertia, and only then does the deck pressure change. That is why turbocharged engines need smooth, slow throttle movements and why rate of change controllers exist.
+
+Intercoolers
+Compression heats the air considerably. Hot air is less dense, reduces power, and increases the risk of detonation. An intercooler, an air to air heat exchanger between the compressor and the throttle body, cools the compressed air with ram air. This increases charge density and power and reduces detonation risk, so the engine can use a higher boost safely. Intercoolers are typical on high power turbocharged engines, for example on some pressurised aircraft.
+
+Turbochargers and cabin pressurisation
+On many pressurised piston twins, the cabin is pressurised with air bled from the turbocharger compressor, before the throttle. A sonic venturi or flow limiter controls the airflow to the cabin, and the air passes through a heat exchanger or is mixed. That is why the compressor must also be able to provide enough air at low power settings, and why the book connects intercoolers and pressurisation.
+
+System terminology
+Now the terms you must know.
+Critical altitude, exam answer: the highest altitude at which the engine can produce a specified power, usually its rated power, or maintain the specified manifold pressure at a given r p m. Above the critical altitude, the wastegate is fully closed and power falls with altitude just like a naturally aspirated engine.
+Deck pressure or upper deck pressure: the pressure between the compressor outlet and the throttle valve.
+Manifold pressure: the absolute pressure in the intake manifold, after the throttle.
+Overboost: manifold pressure above the permitted maximum. It can damage the engine by detonation and over stress.
+Overshoot: a temporary rise of manifold pressure above the selected value when the throttle is opened quickly, before the controller catches up. It is a smaller problem than overboost but stresses the engine.
+Bootstrapping: an unstable, self feeding drift of manifold pressure. A small increase in power gives more exhaust, which speeds up the turbine, which gives more boost, which gives more power, and so on. Or the reverse. The manifold pressure wanders up and down without the pilot moving the throttle. It mainly occurs at part throttle with the wastegate closed. The differential pressure controller reduces it.
+Turbo normalising: boosting only enough to restore sea level manifold pressure at altitude.
+Ground boosting: boosting above sea level pressure.
+Turbo lag: the delay in boost response after a throttle change.
+
+System protection
+Protection against overboost: the controllers, the pressure relief valves, and correct maintenance and adjustment. If an overboost has occurred, the engine manufacturer specifies inspections depending on how high and how long.
+Protection of the turbocharger itself: it runs at extreme speeds and temperatures. Lubrication must be perfect. After landing, the manufacturer often requires a cool down period at idle before shut down. If the engine is shut down hot, the oil in the hot turbocharger bearing housing stops flowing and is cooked into carbon, called coking. Coked oil blocks the oil passages and destroys the bearings and seals. A failing turbocharger seal shows as oil smoke in the exhaust or oil in the induction system.
+Protection against high temperatures: limits on turbine inlet temperature or exhaust gas temperature, monitored by the pilot, and rich mixtures at high power.
+Inspection of turbocharged systems: check the exhaust system and the turbocharger mounts for cracks and leaks, because exhaust leaks near the turbocharger are a fire hazard and reduce boost. Check the induction system for leaks, because leaks there reduce manifold pressure. Check the wastegate for free movement and correct seating, the actuator and oil lines for leaks, and the turbine and compressor wheels for damage, free rotation, and contact with the housing. Excessive shaft play or rubbing means bearing wear.
+
+Errors and weak points in the source book
+First, the answer to question seven six says an intercooler is desired when the turbocharger output is also used for cabin pressurisation. That is too narrow and misleading. The main purpose of an intercooler is to cool the charge air for the engine, to increase density and power and to reduce detonation risk. Cabin pressurisation air is controlled separately. In the exam, give the engine purpose first.
+Second, terminology in the book is spread across many pages. The terms critical altitude, deck pressure, overboost, overshoot and bootstrapping are all important. Make sure you can define each in one sentence.
+
+Exam traps
+Trap one: a supercharger is driven by the crankshaft, a turbocharger by the exhaust gas.
+Trap two: the diffuser decreases velocity and increases pressure.
+Trap three: exhaust gas is accelerated through a convergent nozzle before the turbine.
+Trap four: wastegate closed means more boost. Wastegate stuck closed can cause overboost.
+Trap five: oil pressure closes the wastegate, the spring opens it.
+Trap six: the Lycoming density controller senses pressure and temperature, the differential pressure controller compares deck pressure and manifold pressure.
+Trap seven: the manifold pressure relief valve is installed in the upper deck, not in the manifold.
+Trap eight: critical altitude is the highest altitude at which the specified power can still be maintained.
+Trap nine: bootstrapping is an unstable drift of manifold pressure.
+
+Summary
+Let us sum up sub-module sixteen point seven.
+One. Supercharging compresses the intake air to maintain or increase power at altitude, and volumetric efficiency can then exceed one hundred percent.
+Two. It increases manifold pressure, charge temperature and detonation risk, so compression ratios are lower and fuel quality and mixture are critical.
+Three. Gear driven superchargers use crankshaft power, turbochargers use exhaust energy through a turbine and compressor on one shaft.
+Four. A wastegate bypasses exhaust around the turbine, oil pressure closes it, a spring opens it.
+Five. Controllers sense deck pressure, manifold pressure, temperature and rate of change, and bleed oil from the actuator to set the boost.
+Six. Relief valves in the upper deck protect against overboost.
+Seven. Critical altitude, deck pressure, overboost, overshoot and bootstrapping are the key terms.
+Eight. Cool down periods, perfect lubrication and leak free exhaust and induction systems protect the turbocharger and the engine.
+Test yourself now. Explain why a wastegate stuck closed is dangerous. Define critical altitude and bootstrapping. And tell me why the manifold pressure relief valve sits in the upper deck. If you can do that, you have mastered this sub-module.

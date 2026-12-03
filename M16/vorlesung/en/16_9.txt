@@ -1,0 +1,104 @@
+### 16.9 Lubrication Systems
+Module sixteen, Piston Engine. Sub-module sixteen point nine, Lubrication Systems.
+The EASA syllabus lists: system operation and lay out, and components.
+For the B one licence this is level two. You must be able to describe how oil travels through the engine, explain the purpose of each component, and recognise faults from symptoms.
+
+The basic principle
+Reciprocating aircraft engines use pressure lubrication. Exam answer: the type of lubrication system required in reciprocating aircraft engines is a pressure lubrication system. A pump delivers oil under pressure to the main bearings, the connecting rod bearings, the camshaft bearings and the valve train. Other parts, such as the cylinder walls, pistons and piston pins, are lubricated by splash and by oil spray thrown from the rotating crankshaft. So in practice it is a combination of pressure and splash, but the system is called a pressure system.
+There are two basic lay outs: the wet sump and the dry sump.
+
+The wet sump system
+In a wet sump system, the oil is stored in the sump at the bottom of the crankcase. Most horizontally opposed engines, such as the Lycoming and Continental engines in light aircraft, use a wet sump. The oil pump draws oil from the sump through a suction screen, pushes it through the filter and the oil cooler and into the galleries of the engine. After lubricating the parts, the oil drains back to the sump by gravity.
+Advantages: simple, light, no external tank and few lines. Disadvantages: the oil quantity is limited by the size of the sump, the oil is close to the hot engine and gets hotter, and the system does not work well in inverted flight or steep attitudes, because the oil runs away from the pickup.
+A special feature: in some wet sump engines, the intake pipes pass through the oil sump. Exam answer: the purpose of intake manifolds passing through the oil sump of a wet sump system is to preheat the fuel air mixture before it enters the cylinders. At the same time, the oil is cooled a little. This helps fuel vaporisation.
+
+The dry sump system
+In a dry sump system, the oil is stored in a separate tank outside the engine. A pressure pump takes oil from the tank and delivers it to the engine. After lubrication, the oil collects in the sump, and one or more scavenge pumps return it to the tank. The sump stays nearly dry, hence the name.
+Exam answer: the dry sump system is most common on larger reciprocating engines, for example radial engines and large opposed engines. It is also used in engines designed for aerobatics, and in the Rotax nine twelve and nine fourteen, which have a separate oil tank.
+Advantages: a large oil quantity can be carried, the tank can be placed where it can be cooled, and the oil supply is more independent of the aircraft attitude.
+An important design rule: the scavenge pumps have a greater capacity than the pressure pump. The reason is that the returning oil contains air and foam and has a larger volume, and the sump must be kept empty. If the scavenge pump were too small, oil would collect in the crankcase, causing churning, overheating and leaks.
+
+The oil tank
+The oil tank in a dry sump system is usually made of aluminium alloy or steel. It has a filler neck with a cap, a dipstick or sight gauge, a vent line to the crankcase or overboard, a drain valve, and an outlet. Space must be left above the oil for expansion and foaming. The usual rule is an expansion space of at least ten percent of the tank capacity, or half a gallon, whichever is greater. Many tanks have a hopper or a temperature accelerating well, a compartment inside the tank. During warm up, the returning oil circulates only through this small compartment, so a small volume of oil warms up quickly. In cold climates this also allowed oil dilution with fuel to work.
+The outlet of the tank is usually a standpipe slightly above the bottom. The oil below the standpipe outlet is a reserve for the propeller feathering system. If the engine loses its normal oil supply because of a leak, there is still oil at the bottom for feathering.
+
+Oil pumps
+Most oil pumps are gear pumps: two meshing spur gears in a close fitting housing. Oil is carried around the outside of the gears from the inlet to the outlet. Gerotor pumps, with an inner rotor and an outer rotor, are also common. Both are positive displacement pumps. This means that each revolution delivers a fixed volume, so the delivery increases with engine speed. That is why a pressure relief valve is needed.
+Exam answer to how oil pumps are driven: by the crankshaft or by gears in the accessory case.
+The pump inlet usually has a suction screen to protect the pump from large particles.
+
+Oil filters and screens
+Oil filtration protects the engine from abrasive particles. There are screens, filters and filter types.
+Screens are wire mesh and catch larger particles. Older engines had only pressure screens. These are cleaned and inspected at every oil change.
+Full flow filters: all the oil passes through the filter. Exam answer: a full flow oil filter is positioned between the oil pump and the engine bearings. That way only clean oil reaches the bearings.
+Bypass filters, used on older engines, filter only part of the flow.
+Filter types: the spin on filter, a disposable steel can with the element sealed inside, screwed onto an adapter. And the canister filter, a housing with a replaceable element. Exam answer: the principal benefit of a canister filter over a full flow spin on filter is that canister filters have replaceable filtering elements. The housing is reused.
+Every full flow filter has a bypass valve. If the filter becomes clogged, or the oil is very cold and thick, the pressure difference across the filter rises and the bypass valve opens. Unfiltered oil then goes to the engine. This is better than no oil at all. Some systems have an indicator, a pop out button or a warning light, to show that the filter is being bypassed.
+The filter element can be made of resin impregnated paper, or of pleated metal mesh. When you cut a spin on filter open during an inspection, you lay out the pleated element and look for metal particles.
+
+The pressure relief valve
+Because the pump delivers more oil than needed at most speeds, a pressure relief valve limits the oil pressure. It is a spring loaded valve, a ball or a plunger. When the pressure exceeds the setting, the valve opens and returns oil to the pump inlet or to the sump. The pressure is adjusted with an adjusting screw or with washers under the spring. Exam answer: specific details and procedures for adjusting an engine's oil pressure are found in the engine's maintenance manual. A typical adjustment: tighten the screw, more spring tension, higher pressure. Some engines have a compensated relief valve, which allows a higher pressure when the oil is cold.
+Correct oil pressure is essential. Too low and the bearings run dry. Too high and seals, coolers and filters can be damaged.
+
+The oil cooler and the temperature control
+The oil cooler is an air to oil heat exchanger, a radiator through which ram air flows. It is often mounted on the engine baffles or in a separate duct.
+The oil cooler is not always used. When the oil is cold, it should not be cooled further. A temperature control valve, also called an oil temperature regulator, thermostatic valve or viscosity valve, decides. When the oil is cold, the valve opens a bypass around the cooler core, so the oil flows only through the outer jacket of the cooler or directly to the engine. When the oil is hot, the valve closes the bypass and forces the oil through the cooler core. The valve contains a thermostatic element, a wax capsule or a bimetallic element.
+Some systems also have a pressure relief in the cooler, the surge protection valve. Cold, thick oil can create very high pressures, especially during a cold start, which could burst the cooler. Exam answer: the surge protection valve on a dry sump system redirects overly pressurised oil to the oil storage tank, bypassing the cooler.
+Large aircraft may have oil cooler flaps, controlled manually or automatically, to vary the airflow through the cooler.
+
+Oil pressure and temperature indication
+The oil pressure is taken from the main gallery after the pump and relief valve. The oil temperature is measured at the inlet to the engine, after the cooler. We will cover the instruments in sixteen point ten. Remember that the oil pressure gauge must show pressure within thirty seconds of start, in cold weather within sixty seconds. Otherwise shut the engine down.
+
+The oil path in a typical opposed engine
+Let us follow the oil once. From the sump through the suction screen to the pump. From the pump through the full flow filter. Then via the pressure relief valve and the cooler with its thermostatic valve into the main gallery. From the main gallery to the crankshaft main bearings, through drillings in the crankshaft to the connecting rod bearings, to the camshaft bearings, to the hydraulic tappets, up through the hollow push rods to the rocker arms and valves. Oil thrown from the crankshaft lubricates the cylinder walls and piston pins. Some engines have oil jets that spray oil onto the underside of the pistons for cooling. The oil then drains back to the sump. Some engines also supply oil to the propeller governor and the propeller, the turbocharger, and the accessory drives.
+
+Breather system
+Combustion gases leak past the piston rings into the crankcase. This is called blow by. The crankcase must be vented, otherwise pressure builds up and forces oil out of the seals. The breather line vents the crankcase to atmosphere. It often has an oil separator, to return oil droplets to the engine. In winter, the breather outlet can freeze closed because of water vapour in the blow by gases. Then the crankcase pressure rises and can blow out the crankshaft seal or the dipstick. That is why breather outlets often have a small hole or slot higher up, a whistle slot, so that the crankcase can still breathe if the end freezes.
+
+Hydraulic lock
+On radial engines and inverted engines, the lower cylinders hang below the crankcase. When the engine stands still, oil seeps past the piston rings into the combustion chambers of the lower cylinders and collects there. Exam answer: hydraulic cylinder lock is caused by oil seeping past the rings of inverted cylinders and into the combustion chamber. Oil cannot be compressed. If the engine is started with oil in a cylinder, the piston will hit the oil like a solid wall, and the connecting rod will bend or the cylinder will be damaged.
+Prevention: before starting a radial engine, the propeller is turned through by hand for several revolutions. If it locks, you must not force it. Remove the front or rear spark plug of the affected cylinder and drain the oil. Never turn the engine backwards to clear the lock, because that pushes the oil into the intake pipe, where it can cause the lock again.
+
+Oil dilution
+In very cold climates, some older engines used oil dilution. Before shut down, fuel was injected into the oil to make it thinner, so that the engine could be started easily next time. When the engine warmed up again, the fuel evaporated out of the oil. This is now rarely used. Preheating the engine is the normal method today.
+
+Maintenance of the lubrication system
+Oil changes. Exam answer: in most cases, engines with full flow oil filters should have a full oil change and filter replacement every fifty hours or four months, whichever comes first. Engines with only pressure screens should have the oil changed more often, typically every twenty five hours. Always follow the manufacturer's instructions.
+Oil change procedure: run the engine to warm the oil so that the contaminants are in suspension and the oil drains well. Drain the oil, remove the filter and screens. Inspect the filter element and screens for metal. Fit a new filter with a new gasket, torque it to the specified value and lock wire it. Refill with the correct grade and quantity. Run the engine and check for leaks and oil pressure. Recheck the quantity.
+Filter inspection: cut the filter can open with the special cutter, unfold the element, and look for metal. Ferrous particles can be identified with a magnet. Small amounts of fine particles may be normal, but chips, flakes or large quantities indicate internal damage, and the engine manufacturer's instructions decide whether the engine must be removed.
+Oil analysis, also called spectrometric oil analysis: an oil sample is taken at each oil change and sent to a laboratory. The laboratory measures the content of metals in parts per million, iron, aluminium, chromium, copper, nickel, silver and others. Each metal points to certain parts. Iron points to cylinders, camshaft and gears. Aluminium to pistons and the crankcase. Chromium to piston rings and some cylinder walls. Copper to bushings and bearings. The trend is more important than a single value. Exam answer: during a series of several oil analyses, a steady parts per million count of aluminium indicates normal wear. A sudden increase indicates a problem.
+Chip detectors: magnetic plugs in the sump or the oil return line attract ferrous particles. Electrical chip detectors have two insulated probes. When chips bridge the gap between the probes, a circuit closes and a warning light comes on in the flight deck. Some systems have a fuzz burning function. A current is sent through the probes to burn off fine fuzz. If the light goes out, it was probably a false indication. If real chips bridge the probes, the light stays on. Chip detectors are removed and cleaned at oil changes, and the particles are examined.
+
+Faults
+Low oil pressure: low oil quantity, a wrong grade, oil too hot, a faulty relief valve stuck open, a clogged suction screen, a worn pump, worn bearings with excessive clearances, or a faulty gauge.
+High oil pressure: oil too cold, a wrong grade, a relief valve set too high or stuck closed, or a blocked passage after the gauge.
+High oil temperature: low oil quantity, a blocked cooler, a faulty thermostatic valve stuck open, damaged baffles, too lean a mixture, or prolonged climb at low airspeed.
+High oil consumption: worn piston rings or cylinder walls, worn valve guides, leaks, or overfilling, which causes oil to be blown out of the breather.
+Foaming: wrong oil, overfilling, or a scavenge problem.
+
+Errors and weak points in the source book
+First, answer nine three says the oil pump may be driven by the crankshaft or by gears in the accessory case. That is correct, but note that the gears in the accessory case are themselves driven by the crankshaft. So ultimately the crankshaft always drives the pump.
+Second, the book describes the wet sump with the intake through the oil sump as an advantage for preheating the mixture. That applies to certain engine designs only, not to wet sump engines in general.
+Third, the book uses the terms oil temperature regulator, thermostatic valve, viscosity valve and flow control valve partly with different meanings. In the exam, focus on the function: cold oil bypasses the cooler core, hot oil goes through it.
+
+Exam traps
+Trap one: reciprocating aircraft engines use pressure lubrication.
+Trap two: the dry sump is most common on larger engines, and the scavenge pump capacity is greater than the pressure pump capacity.
+Trap three: a full flow filter sits between the pump and the bearings, and it has a bypass valve.
+Trap four: canister filters have replaceable elements.
+Trap five: hydraulic lock is caused by oil seeping past the rings into the lower cylinders. Never turn the engine backwards to clear it.
+Trap six: the surge protection valve sends excess pressure oil to the tank, bypassing the cooler.
+Trap seven: change oil and filter every fifty hours or four months, whichever comes first.
+Trap eight: in oil analysis, a steady value means normal wear, the trend matters.
+
+Summary
+Let us sum up sub-module sixteen point nine.
+One. Piston aircraft engines use pressure lubrication, supported by splash.
+Two. Wet sump engines store oil in the crankcase, dry sump engines in a separate tank with scavenge pumps of greater capacity.
+Three. Gear and gerotor pumps are positive displacement pumps, so a pressure relief valve limits the pressure.
+Four. Full flow filters sit between pump and bearings and have a bypass valve for a clogged filter or cold oil.
+Five. The thermostatic valve sends cold oil around the cooler and hot oil through it, the surge valve protects the cooler from pressure surges.
+Six. The breather vents the crankcase and must be protected against freezing.
+Seven. Hydraulic lock is a danger on radial and inverted engines and is prevented by turning the propeller through by hand before start.
+Eight. Oil changes, filter inspection, oil analysis trends and chip detectors give early warning of internal damage.
+Test yourself now. Trace the oil path through an opposed engine. Explain why the scavenge pump is larger than the pressure pump. And tell me what you do if the propeller of a radial engine locks during the pre start turn through. If you can do that, you have mastered this sub-module.

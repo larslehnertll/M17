@@ -1,0 +1,107 @@
+### 16.14 Alternative Kolbenmotorbauarten
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt vierzehn, Alternative Kolbenmotorbauarten.
+Der Lehrplan nennt: hybride Antriebe aus Kolbenmotor und Elektromotor sowie elektrische Leistungsunterstützung.
+Für die Lizenz der Kategorie B eins gilt Stufe eins. Sie müssen mit den wesentlichen Grundzügen vertraut sein. Es ist ein neues Teilmodul, aufgenommen weil elektrische und hybride Flugzeuge in Betrieb gehen. Die Technik entwickelt sich schnell, verstehen Sie also die Grundsätze, statt Einzelheiten bestimmter Erzeugnisse auswendig zu lernen.
+
+Warum elektrischer Antrieb?
+Elektrischer Antrieb heißt, ein Elektromotor dreht den Propeller oder einen Mantelpropeller. Die elektrische Energie kommt aus Batterien, aus einem von einem Motor angetriebenen Generator, aus Brennstoffzellen oder aus einer Verbindung davon.
+Es gibt zwei Hauptkonzepte. Vollelektrisch: Batterien allein versorgen den Elektromotor. Hybridelektrisch: Ein Elektromotor arbeitet zusammen mit einem herkömmlichen Verbrennungsmotor, einem Kolbenmotor oder einer Turbine.
+Das Buch nennt die Vorteile von Elektromotoren gegenüber Verbrennungsmotoren.
+Energiewirkungsgrad: Elektromotoren wandeln deutlich über neunzig Prozent der zugeführten elektrischen Leistung in mechanische Leistung um. Ein Kolbenmotor wandelt nur etwa ein Viertel bis ein Drittel der Kraftstoffenergie in Nutzarbeit um, wie wir in sechzehn Punkt eins gelernt haben.
+Leistungsgewicht: Ein Elektromotor allein ist viel leichter als ein Kolbenmotor gleicher Leistung.
+Keine Abgase: Am Flugzeug entsteht kein Abgas. Das gilt aber nur am Ort der Nutzung. Der Strom muss irgendwo erzeugt werden, und die Emissionen hängen davon ab, wie er erzeugt wurde.
+Leiser: Elektromotoren sind sehr leise. Der Propeller wird dann zur Hauptlärmquelle.
+Außerdem: weniger bewegte Teile, weniger Wartung, kein Gemisch, keine Zündung, keine Vergaservereisung und kein Leistungsverlust mit der Höhe, weil der Motor keine Luft braucht.
+Der große Nachteil: Batterien haben eine viel geringere Energiedichte als Kraftstoff. Flugbenzin enthält etwa zwölf Kilowattstunden Energie je Kilogramm. Heutige Lithium-Ionen-Batterien speichern auf Zellebene nur etwa eine Viertel Kilowattstunde je Kilogramm. Selbst wenn man den besseren Wirkungsgrad des elektrischen Antriebs berücksichtigt, ist eine Batterie für dieselbe nutzbare Energie um ein Vielfaches schwerer als Kraftstoff. Und eine Batterie wird beim Entladen nicht leichter, anders als ein Kraftstofftank. Deshalb haben vollelektrische Flugzeuge heute eine kurze Flugdauer, oft etwa eine Stunde, und werden vor allem für Schulung und kurze Flüge eingesetzt.
+Beispiele aus dem Buch: kleine unbemannte Drohnen, die Pipistrel Alpha Electro und ihr Nachfolger Velis Electro, ein zweisitziges Schulflugzeug, das im Jahr zweitausendzwanzig als erstes vollelektrisches Flugzeugmuster von der Agentur der Europäischen Union für Flugsicherheit zugelassen wurde. Und die Eviation Alice, der Prototyp eines Zubringerflugzeugs für neun Fluggäste.
+
+Aufbau und Arbeitsweise des Elektromotors
+Sehen wir uns an, wie der Motor arbeitet. Das Prinzip ist magnetische Anziehung und Abstoßung. Ein Strom durch eine Spule, die Wicklung, macht sie zum Elektromagneten. Ihr Magnetfeld wirkt mit dem Feld von Dauermagneten zusammen, und die entstehende Kraft dreht den Läufer. Schaltet man den Strom in den Wicklungen in der richtigen Reihenfolge um, dreht sich das Magnetfeld, und der Läufer folgt ihm.
+Die Grundbauteile jedes Elektromotors sind Gehäuse, Steuerung, Ständer, Lager und Läufer.
+Der Läufer ist der drehende Teil.
+Der Ständer ist der feststehende Teil.
+Die Wicklungen sind Spulen aus Kupferdraht, normalerweise lackisoliert, um einen Eisenkern gewickelt, der aus dünnen geschichteten Blechen besteht, um Wirbelstromverluste zu verringern.
+Die Lager tragen die Welle und sind in die Lagerschilde eingepresst.
+Moderne Antriebsmotoren für Flugzeuge sind fast immer bürstenlose Dauermagnetmotoren. Die Dauermagnete sitzen am drehenden Teil, die Wicklungen am feststehenden Teil. Es gibt keine Bürsten, also keinen Verschleiß und keine Funken. Statt eines mechanischen Stromwenders schaltet eine Elektronik den Strom in den Wicklungen.
+
+Innenläufer und Außenläufer
+Es gibt zwei Bauformen.
+Beim Innenläufer dreht sich der Läufer mit seinen Magneten innen, und der Ständer mit den Wicklungen liegt außen und bildet das Gehäuse. Das ist die klassische Bauform der meisten Elektromotoren. Er läuft mit hoher Drehzahl und verhältnismäßig geringem Drehmoment und braucht für einen Propeller oft ein Untersetzungsgetriebe.
+Beim Außenläufer ist es umgekehrt. Der Ständer mit den Wicklungen sitzt in der Mitte und steht still, und das äußere Gehäuse ist der Läufer, der innen die Dauermagnete und die Welle trägt. Die Außenseite des Motors dreht sich. Weil die Magnete auf einem größeren Radius sitzen, erzeugt ein Außenläufer ein höheres Drehmoment bei geringerer Drehzahl. Er kann daher einen Propeller direkt antreiben, ohne Getriebe. Deshalb sind viele elektrische Antriebsmotoren Außenläufer. Gekühlt wird durch das drehende Gehäuse, das Luft durch Öffnungen in den Lagerschilden saugt, oder bei größeren Motoren durch Flüssigkeitskühlung.
+
+Radialfluss und Axialfluss
+Eine weitere Unterscheidung ist die Richtung des Magnetflusses.
+Beim Radialflussmotor, zu dem der normale Innen- und Außenläufer gehören, durchquert der Magnetfluss den Luftspalt radial, also senkrecht zur Drehachse. Der Motor ist lang und schlank.
+Beim Axialflussmotor verläuft der Fluss parallel zur Drehachse. Läufer und Ständer sind flache Scheiben, die einander gegenüberstehen. Der Motor ist kurz und hat einen großen Durchmesser, wie ein Pfannkuchen. Der Vorteil ist, dass ein größerer Teil des Magnetfelds im nutzbaren Arbeitsbereich auf großem Radius wirkt, sodass der Axialflussmotor bei gleichem Gewicht ein höheres Drehmoment erzeugt. Er hat ein hohes Verhältnis von Drehmoment zu Gewicht und ist heute für viele Flugzeugantriebe die bevorzugte Wahl. Das Buch zeigt den Evolito D fünfzehnhundert als Beispiel.
+
+Energiespeicher, Batterien
+Lithium-Ionen-Batterien sind die häufigste Bauart in elektrischen Flugzeugen. Im Grunde ist es derselbe Batterietyp wie in Elektroautos und vielen kleinen Geräten.
+Eine Zelle besteht aus einer Anode, einer Kathode, einem Separator, einem Elektrolyten und zwei Stromableitern, einem positiven und einem negativen. Beim Entladen wandern Lithiumionen von der Anode durch den Elektrolyten und den Separator zur Kathode. Gleichzeitig fließen Elektronen von der Anode durch den äußeren Stromkreis, durch den Verbraucher, also den Motor, zur Kathode. Der Separator lässt die Ionen durch, sperrt aber die Elektronen im Inneren der Zelle, sodass sie den äußeren Weg nehmen müssen. Beim Laden läuft der Vorgang umgekehrt: Die Lithiumionen wandern von der Kathode zurück zur Anode.
+Viele Zellen werden in Reihe geschaltet, um eine hohe Spannung zu erhalten, oft mehrere hundert Volt, und parallel, um die Kapazität zu erhöhen. Ein Batteriemanagementsystem überwacht Spannung und Temperatur jeder Zelle, gleicht die Zellen aus und schützt sie vor Überladung, Tiefentladung, Überstrom und Übertemperatur.
+Lithium-Ionen-Batterien genügen für kleine Flugzeuge, erfüllen aber nicht die Anforderungen großer Flugzeuge. Neue Techniken werden entwickelt, besonders Festkörperbatterien, die eine höhere Energiedichte und schnelleres Laden versprechen, sowie Hybridsysteme.
+
+Wärmemanagement
+Das Wärmemanagement ist entscheidend. Lithium-Ionen-Batterien können überhitzen und sich sogar entzünden, in einem Vorgang, den man thermisches Durchgehen nennt. Überhitzt eine Zelle, setzt sie Wärme und brennbare Gase frei, die die Nachbarzellen erwärmen, sodass sich das Feuer von Zelle zu Zelle ausbreiten kann. Ein solcher Brand ist sehr schwer zu löschen. Die Batterie in ihrem Temperaturbereich zu halten ist daher für die Sicherheit unerlässlich, aber auch für Leistung und Lebensdauer. Zu kalt, liefert die Batterie weniger Leistung und darf nicht schnell geladen werden. Zu heiß, altert sie schnell.
+Kühlverfahren:
+Luftkühlung: einfach und leicht, aber weniger wirksam bei großer Wärmeentwicklung. Bei den Pipistrel-Flugzeugen tritt im Flug Kühlluft durch Einlässe in den Batterieraum und verlässt ihn durch einen Kanal unter dem Rumpf. Beim Laden am Boden braucht man Lüfter in den Batteriegehäusen.
+Flüssigkeitskühlung: wirksamer, aber aufwendiger und schwerer.
+Latentwärmespeicher: Stoffe, die Wärme aufnehmen, indem sie vom festen in den flüssigen Zustand übergehen. Das ergibt eine passive Kühlung, die Temperaturspitzen abpuffert.
+Für die Instandhaltung brauchen Batteriesysteme eine besondere Schulung. Sie arbeiten mit Hochspannungen, die tödlich sein können. Besondere Verfahren zum Freischalten der Anlage, persönliche Schutzausrüstung und isolierte Werkzeuge sind vorgeschrieben. Beschädigte Batterien sind nach den Anweisungen des Herstellers zu behandeln, denn sie können sich noch Stunden später entzünden.
+
+Steuerung
+Die Motorsteuereinheit, auch Motorsteller oder Wechselrichter genannt, verwaltet die Verteilung der elektrischen Leistung. Sie wandelt den Gleichstrom der Batterie in den Wechselstrom, den die Motorwicklungen brauchen, und regelt Drehmoment und Drehzahl des Motors. Dabei berücksichtigt sie die Flugphase, den Ladezustand der Batterie und den benötigten Schub.
+Typische Aufgaben laut Buch:
+Schubregelung: Anpassen der Motorleistung, um den gewünschten Schub bei Start, Reiseflug und Landung zu halten.
+Lastmanagement: Optimieren des Leistungseinsatzes für einen wirtschaftlichen Betrieb.
+Lastausgleich: gleichmäßiges Verteilen der Leistung auf mehrere Elektromotoren.
+Überwachung und Fehlerdiagnose sowie selbsttätige Schutzmaßnahmen bei Bedarf, zum Beispiel Leistungsrücknahme bei zu hohen Temperaturen.
+Gewissermaßen ist die Motorsteuereinheit das Gehirn des Antriebssystems. Der Pilot hat meist nur einen Leistungshebel, den Rest erledigt die Steuerung. Im Grundgedanken ähnelt das der vollelektronischen Motorregelung, die wir in sechzehn Punkt vier kennengelernt haben.
+
+Hybride Antriebe aus Kolbenmotor und Elektromotor
+Ein Hybridantrieb verwendet sowohl einen Verbrennungsmotor als auch einen Elektromotor. Das Buch sagt, der hybridelektrische Antrieb verbinde einen Elektromotor mit einem herkömmlichen Motor, wobei der Elektromotor für Start und Landung und der Verbrennungsmotor für den Flug verwendet wird. Das beschreibt nur eine mögliche Betriebsweise. Allgemein gibt es zwei Hauptbauarten.
+Serieller Hybrid: Der Kolbenmotor treibt den Propeller nicht an. Er treibt einen Generator, der Strom erzeugt. Der Strom treibt den Elektromotor, der den Propeller dreht, und lädt die Batterie. Der Verbrennungsmotor kann ständig in seinem günstigsten Drehzahlbereich laufen. Die Batterie liefert zusätzliche Leistung für Start und Steigflug. Nachteile sind das Gewicht des Generators und die Umwandlungsverluste. Den seriellen Hybrid nennt man auch Reichweitenverlängerer.
+Paralleler Hybrid: Kolbenmotor und Elektromotor sind beide mechanisch mit der Propellerwelle verbunden, etwa über ein Getriebe oder auf derselben Welle. Beide können den Propeller gemeinsam antreiben oder jeder für sich. Der Elektromotor kann bei Start und Steigflug Leistung hinzufügen, und im Reiseflug kann der Verbrennungsmotor den Elektromotor als Generator antreiben, um die Batterie zu laden.
+Es gibt auch Verbindungen aus beiden, die man leistungsverzweigte oder gemischte Hybride nennt.
+Das Buch zeigt eine Hybridanordnung der Firma M G M Compro mit einem kleinen Kolbenmotor, der mit einem Elektromotor gekoppelt ist, unterstützt von Batterien und einer Gleichstromsteuerung.
+Vorteile von Hybriden: Man kann kleinere Verbrennungsmotoren verwenden, weil der Elektromotor die Leistungsspitzen abdeckt. Kraftstoffverbrauch und Emissionen sinken. Eine gewisse Redundanz: Fällt der Verbrennungsmotor aus, kann die Batterie für begrenzte Zeit Leistung liefern, um einen Landeplatz zu erreichen. Nachteile: Aufwand, Gewicht zweier Systeme und neue Fehlerarten.
+
+Elektrische Leistungsunterstützung
+Elektrische Leistungsunterstützung heißt, ein Elektromotor wird mit einem herkömmlichen Kolbenmotor verbunden, um dessen Leistung und Wirkungsgrad zu steigern und manchmal die Emissionen zu senken. Der Elektromotor wirkt als zusätzliche Leistungsquelle.
+Die wesentlichen Punkte aus dem Buch:
+Leistungssteigerung: Der Elektromotor liefert in anspruchsvollen Lagen zusätzliches Drehmoment, etwa bei Start, Steigflug und Durchstarten. Er steigert so die Leistung des Motors.
+Besserer Wirkungsgrad: Weil der Elektromotor den Kolbenmotor bei Lastspitzen unterstützt, kann man einen kleineren Kolbenmotor verwenden, der öfter in seinem günstigsten Lastbereich läuft. Der Verbrennungsmotor wird für den Reiseflug ausgelegt, nicht für den Start.
+Weniger Emissionen: Es wird weniger Kraftstoff verbrannt, und der Motor läuft mehr in seinem günstigen Bereich.
+Energierückgewinnung: Im Sinkflug kann ein vom Fahrtwind gedrehter Propeller den Elektromotor als Generator antreiben und die Batterie laden. Das nennt man Rekuperation. Der Gewinn ist begrenzt, aber vorhanden.
+Ein Sicherheitsaspekt: Fällt die elektrische Anlage aus, muss das Flugzeug mit dem Kolbenmotor allein weiterfliegen können, oder die Zulassung muss diesen Fall abdecken. Wird die elektrische Unterstützung für den Start gebraucht, wirkt ihr Ausfall wie ein teilweiser Leistungsverlust.
+
+Hinweise für die Instandhaltung
+Für den Techniker bringen elektrische und hybride Systeme neue Themen: Hochspannungssicherheit, Umgang mit und Lagerung von Batterien, Isolationswiderstandsmessung, Prüfung der orange gekennzeichneten Hochspannungskabel, Steckverbinder, Kühlanlagen und Software. Viele Fehler zeigt die Motorsteuereinheit als Fehlercodes an. Eine Schulung auf das jeweilige Flugzeugmuster ist Pflicht.
+
+Fehler und Schwachstellen im Buch
+Erstens: Das Buch sagt, die Wicklungen von Läufer und Ständer bestünden aus unisoliertem, blankem Kupferdraht. Das ist falsch. Motorwicklungen bestehen aus lackisoliertem Kupferdraht, dem Wickeldraht. Blanker Draht würde zwischen den Windungen kurzschließen.
+Zweitens: Das Buch beschreibt den Ständer eines Innenläufers als die Außenseite, die die Magnete trägt. Das ist die Anordnung eines klassischen Gleichstrommotors mit Bürsten. Bei den bürstenlosen Motoren für Flugzeugantriebe sitzen die Magnete am Läufer und die Wicklungen am Ständer, beim Innenläufer wie beim Außenläufer.
+Drittens: Das Buch sagt, Außenläufer hätten in der Regel eine bessere Leistungsabgabe als Innenläufer, und verwechselt an einer Stelle die Bezeichnung. Ihr eigentlicher Vorteil ist das höhere Drehmoment bei geringerer Drehzahl, das einen direkten Propellerantrieb ohne Getriebe erlaubt.
+Viertens: Das Buch beschreibt Hybride so, dass der Elektromotor für Start und Landung und der Verbrennungsmotor für den Flug verwendet wird. Das ist nur eine mögliche Betriebsweise. Kennen Sie die serielle und die parallele Bauart.
+Fünftens: Abgasfrei gilt nur am Flugzeug. Die Gesamtemissionen hängen davon ab, wie der Strom erzeugt wird. Außerdem schreibt das Buch den Herstellernamen Pipistrel falsch.
+
+Prüfungsfallen
+Falle eins: Vollelektrisch heißt nur Batterien, hybridelektrisch verbindet Elektromotor und Verbrennungsmotor.
+Falle zwei: Elektromotoren haben einen besseren Wirkungsgrad und ein besseres Leistungsgewicht, aber Batterien haben eine viel geringere Energiedichte als Kraftstoff.
+Falle drei: Beim Außenläufer dreht sich das äußere Gehäuse und trägt die Magnete, die Wicklungen stehen still in der Mitte.
+Falle vier: Bei Axialflussmotoren verläuft der Fluss parallel zur Achse, und das Verhältnis von Drehmoment zu Gewicht ist höher.
+Falle fünf: Lithium-Ionen-Zellen bestehen aus Anode, Kathode, Separator, Elektrolyt und zwei Stromableitern, und der Separator sperrt die Elektronen.
+Falle sechs: Das Wärmemanagement nutzt Luftkühlung, Flüssigkeitskühlung oder Latentwärmespeicher, und das thermische Durchgehen ist die Hauptgefahr.
+Falle sieben: Die Motorsteuereinheit regelt Drehmoment und Drehzahl, verwaltet die Lasten und schützt die Anlage.
+Falle acht: Die elektrische Leistungsunterstützung verstärkt den Kolbenmotor bei Start, Steigflug und Durchstarten.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt vierzehn zusammen.
+Eins. Elektrischer Antrieb kann vollelektrisch mit Batterien oder hybridelektrisch mit einem Verbrennungsmotor sein.
+Zwei. Elektromotoren sind wirkungsvoll, leicht, leise und am Flugzeug abgasfrei, aber Batterien speichern je Kilogramm weit weniger Energie als Kraftstoff.
+Drei. Antriebsmotoren sind bürstenlose Dauermagnetmotoren in der Bauform Innenläufer oder Außenläufer.
+Vier. Außenläufer liefern hohes Drehmoment bei geringer Drehzahl für den direkten Propellerantrieb, Axialflussmotoren das beste Verhältnis von Drehmoment zu Gewicht.
+Fünf. Lithium-Ionen-Batterien brauchen ein Batteriemanagementsystem und ein sorgfältiges Wärmemanagement wegen des thermischen Durchgehens.
+Sechs. Die Motorsteuereinheit ist das Gehirn der Anlage und regelt Drehmoment, Drehzahl, Lasten und Schutz.
+Sieben. Serielle Hybride nutzen den Verbrennungsmotor als Generatorantrieb, parallele Hybride koppeln Verbrennungsmotor und Elektromotor an die Propellerwelle.
+Acht. Elektrische Leistungsunterstützung verstärkt einen kleineren Kolbenmotor in Phasen hohen Leistungsbedarfs und verbessert den Wirkungsgrad.
+Prüfen Sie sich jetzt selbst. Erklären Sie den Unterschied zwischen Innenläufer und Außenläufer. Beschreiben Sie einen seriellen und einen parallelen Hybrid. Und sagen Sie mir, warum das Wärmemanagement von Lithium-Ionen-Batterien so wichtig ist. Wenn Sie das können, beherrschen Sie dieses Teilmodul und das ganze Modul sechzehn. Gut gemacht.

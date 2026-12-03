@@ -1,0 +1,104 @@
+### 16.9 Schmiersysteme
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt neun, Schmiersysteme.
+Der Lehrplan nennt: Arbeitsweise und Aufbau der Anlage sowie ihre Bauteile.
+Für die Lizenz der Kategorie B eins gilt Stufe zwei. Sie müssen beschreiben können, welchen Weg das Öl durch den Motor nimmt, den Zweck jedes Bauteils erklären und Fehler an ihren Anzeichen erkennen.
+
+Das Grundprinzip
+Kolbenflugmotoren arbeiten mit Druckumlaufschmierung. Prüfungsantwort: Kolbenflugmotoren benötigen eine Druckschmierung. Eine Pumpe fördert Öl unter Druck zu den Kurbelwellenhauptlagern, den Pleuellagern, den Nockenwellenlagern und zum Ventiltrieb. Andere Teile, etwa Zylinderwände, Kolben und Kolbenbolzen, werden durch Spritzöl geschmiert, das die drehende Kurbelwelle abschleudert. In der Praxis ist es also eine Verbindung aus Druck- und Spritzschmierung, man spricht aber von einer Druckschmierung.
+Es gibt zwei Grundbauarten: die Nasssumpfschmierung und die Trockensumpfschmierung.
+
+Die Nasssumpfschmierung
+Bei der Nasssumpfschmierung lagert das Öl im Ölsumpf unten im Kurbelgehäuse. Die meisten Boxermotoren, etwa die Lycoming- und Continental-Motoren in Leichtflugzeugen, haben einen Nasssumpf. Die Ölpumpe saugt das Öl über ein Saugsieb aus dem Sumpf, drückt es durch Filter und Ölkühler und in die Ölkanäle des Motors. Nach dem Schmieren läuft das Öl durch Schwerkraft in den Sumpf zurück.
+Vorteile: einfach, leicht, kein Außenbehälter und wenige Leitungen. Nachteile: Die Ölmenge ist durch die Größe des Sumpfes begrenzt, das Öl liegt nah am heißen Motor und wird wärmer, und die Anlage arbeitet im Rückenflug oder in steilen Fluglagen schlecht, weil das Öl vom Ansaugstutzen wegläuft.
+Eine Besonderheit: Bei manchen Nasssumpfmotoren führen die Ansaugrohre durch den Ölsumpf. Prüfungsantwort: Die Ansaugrohre führen durch den Ölsumpf, um das Kraftstoff-Luft-Gemisch vorzuwärmen, bevor es in die Zylinder gelangt. Gleichzeitig wird das Öl etwas gekühlt. Das fördert die Verdampfung des Kraftstoffs.
+
+Die Trockensumpfschmierung
+Bei der Trockensumpfschmierung lagert das Öl in einem eigenen Behälter außerhalb des Motors. Eine Druckpumpe entnimmt Öl aus dem Behälter und fördert es zum Motor. Nach dem Schmieren sammelt sich das Öl im Sumpf, und eine oder mehrere Rückförderpumpen bringen es zum Behälter zurück. Der Sumpf bleibt nahezu trocken, daher der Name.
+Prüfungsantwort: Die Trockensumpfschmierung ist bei größeren Kolbenmotoren am häufigsten, zum Beispiel bei Sternmotoren und großen Boxermotoren. Man findet sie auch bei Motoren für den Kunstflug und beim Rotax neunhundertzwölf und neunhundertvierzehn, die einen eigenen Ölbehälter haben.
+Vorteile: Man kann eine große Ölmenge mitführen, der Behälter lässt sich an einer gut gekühlten Stelle anordnen, und die Ölversorgung ist weniger von der Fluglage abhängig.
+Eine wichtige Konstruktionsregel: Die Rückförderpumpen haben eine größere Förderleistung als die Druckpumpe. Der Grund ist, dass das zurückfließende Öl Luft und Schaum enthält und ein größeres Volumen hat, und der Sumpf muss leer gehalten werden. Wäre die Rückförderpumpe zu klein, würde sich Öl im Kurbelgehäuse sammeln, mit Verschäumen, Überhitzung und Undichtheiten als Folge.
+
+Der Ölbehälter
+Der Ölbehälter einer Trockensumpfanlage besteht meist aus Aluminiumlegierung oder Stahl. Er hat einen Einfüllstutzen mit Deckel, einen Ölmessstab oder ein Schauglas, eine Entlüftungsleitung zum Kurbelgehäuse oder ins Freie, ein Ablassventil und einen Auslass. Über dem Öl muss Raum für Ausdehnung und Schaum bleiben. Die übliche Regel ist ein Ausdehnungsraum von mindestens zehn Prozent des Behälterinhalts oder einer halben Gallone, je nachdem, was größer ist. Viele Behälter haben einen Warmlauftopf, einen kleinen Einsatz im Behälter. Beim Warmlaufen kreist das zurückkommende Öl nur durch diesen kleinen Raum, sodass eine kleine Ölmenge schnell warm wird. In kaltem Klima ermöglichte das auch die Ölverdünnung mit Kraftstoff.
+Der Auslass des Behälters ist meist ein Steigrohr etwas über dem Boden. Das Öl unterhalb der Steigrohröffnung ist eine Reserve für die Segelstellung des Propellers. Verliert der Motor durch ein Leck seine normale Ölversorgung, ist unten noch Öl für das Fahren in Segelstellung vorhanden.
+
+Ölpumpen
+Die meisten Ölpumpen sind Zahnradpumpen: zwei ineinandergreifende Stirnräder in einem eng passenden Gehäuse. Das Öl wird außen um die Zahnräder herum vom Einlass zum Auslass befördert. Auch Innenzahnradpumpen mit Innenläufer und Außenläufer sind verbreitet. Beide sind Verdrängerpumpen. Das bedeutet, dass jede Umdrehung eine feste Menge fördert, die Fördermenge also mit der Motordrehzahl steigt. Deshalb braucht man ein Überdruckventil.
+Prüfungsantwort zum Antrieb der Ölpumpe: über die Kurbelwelle oder über Zahnräder im Zubehörgehäuse.
+Der Pumpeneinlass hat meist ein Saugsieb, das die Pumpe vor großen Teilchen schützt.
+
+Ölfilter und Siebe
+Die Ölfilterung schützt den Motor vor schmirgelnden Teilchen. Man unterscheidet Siebe, Filter und Filterbauarten.
+Siebe sind Drahtgewebe und halten größere Teilchen zurück. Ältere Motoren hatten nur Drucksiebe. Sie werden bei jedem Ölwechsel gereinigt und geprüft.
+Hauptstromfilter: Das gesamte Öl strömt durch den Filter. Prüfungsantwort: Ein Hauptstromfilter sitzt zwischen der Ölpumpe und den Motorlagern. So erreicht nur sauberes Öl die Lager.
+Nebenstromfilter, wie sie ältere Motoren hatten, filtern nur einen Teil des Ölstroms.
+Filterbauarten: der Wechselfilter zum Anschrauben, eine Stahldose zum Wegwerfen mit eingeschlossenem Einsatz, die auf einen Adapter geschraubt wird. Und der Gehäusefilter, ein Gehäuse mit austauschbarem Einsatz. Prüfungsantwort: Der Hauptvorteil eines Gehäusefilters gegenüber einem Wechselfilter ist, dass Gehäusefilter austauschbare Filtereinsätze haben. Das Gehäuse wird weiterverwendet.
+Jeder Hauptstromfilter hat ein Umgehungsventil. Ist der Filter verstopft oder das Öl sehr kalt und zäh, steigt der Druckunterschied am Filter, und das Umgehungsventil öffnet. Dann gelangt ungefiltertes Öl zum Motor. Das ist besser als gar kein Öl. Manche Anlagen haben eine Anzeige, einen herausspringenden Knopf oder eine Warnleuchte, die zeigt, dass der Filter umgangen wird.
+Der Filtereinsatz kann aus harzgetränktem Papier oder aus gefaltetem Metallgewebe bestehen. Wenn Sie einen Wechselfilter bei der Prüfung aufschneiden, breiten Sie den gefalteten Einsatz aus und suchen nach Metallteilchen.
+
+Das Überdruckventil
+Weil die Pumpe bei den meisten Drehzahlen mehr Öl fördert als nötig, begrenzt ein Überdruckventil den Öldruck. Es ist ein federbelastetes Ventil mit Kugel oder Kolben. Übersteigt der Druck den eingestellten Wert, öffnet das Ventil und führt Öl zum Pumpeneinlass oder in den Sumpf zurück. Eingestellt wird der Druck mit einer Stellschraube oder mit Unterlegscheiben unter der Feder. Prüfungsantwort: Genaue Angaben und Verfahren zum Einstellen des Öldrucks findet man im Wartungshandbuch des Motors. Eine typische Einstellung: Schraube hineindrehen, mehr Federspannung, höherer Druck. Manche Motoren haben ein ausgeglichenes Überdruckventil, das bei kaltem Öl einen höheren Druck zulässt.
+Der richtige Öldruck ist entscheidend. Zu niedrig, und die Lager laufen trocken. Zu hoch, und Dichtungen, Kühler und Filter können beschädigt werden.
+
+Ölkühler und Temperaturregelung
+Der Ölkühler ist ein Luft-Öl-Wärmetauscher, ein Kühler, durch den Staudruckluft strömt. Er sitzt oft an den Leitblechen des Motors oder in einem eigenen Luftkanal.
+Der Ölkühler wird nicht immer durchströmt. Kaltes Öl soll nicht weiter gekühlt werden. Darüber entscheidet ein Temperaturregelventil, auch Öltemperaturregler oder Thermostatventil genannt. Ist das Öl kalt, öffnet das Ventil eine Umgehung um den Kühlerkern, sodass das Öl nur durch den Außenmantel des Kühlers oder direkt zum Motor fließt. Ist das Öl heiß, schließt das Ventil die Umgehung und zwingt das Öl durch den Kühlerkern. Das Ventil enthält ein temperaturempfindliches Element, eine Wachskapsel oder ein Bimetall.
+Manche Anlagen haben zusätzlich ein Druckstoßschutzventil am Kühler. Kaltes, zähes Öl kann sehr hohe Drücke erzeugen, besonders beim Kaltstart, die den Kühler sprengen könnten. Prüfungsantwort: Das Druckstoßschutzventil einer Trockensumpfanlage leitet Öl mit zu hohem Druck am Kühler vorbei in den Ölbehälter.
+Große Flugzeuge können Ölkühlerklappen haben, die von Hand oder selbsttätig gesteuert werden, um den Luftstrom durch den Kühler zu verändern.
+
+Anzeige von Öldruck und Öltemperatur
+Der Öldruck wird im Hauptölkanal hinter Pumpe und Überdruckventil abgenommen. Die Öltemperatur wird am Motoreintritt hinter dem Kühler gemessen. Die Anzeigegeräte behandeln wir in sechzehn Punkt zehn. Merken Sie sich, dass die Öldruckanzeige innerhalb von dreißig Sekunden nach dem Anlassen Druck zeigen muss, bei Kälte innerhalb von sechzig Sekunden. Andernfalls den Motor abstellen.
+
+Der Ölweg in einem typischen Boxermotor
+Verfolgen wir das Öl einmal. Vom Sumpf durch das Saugsieb zur Pumpe. Von der Pumpe durch den Hauptstromfilter. Dann über das Überdruckventil und den Kühler mit seinem Thermostatventil in den Hauptölkanal. Vom Hauptölkanal zu den Kurbelwellenhauptlagern, durch Bohrungen in der Kurbelwelle zu den Pleuellagern, zu den Nockenwellenlagern, zu den hydraulischen Stößeln, durch die hohlen Stoßstangen hinauf zu den Kipphebeln und Ventilen. Von der Kurbelwelle abgeschleudertes Öl schmiert Zylinderwände und Kolbenbolzen. Manche Motoren haben Öldüsen, die Öl zur Kühlung an die Kolbenunterseite spritzen. Dann fließt das Öl in den Sumpf zurück. Manche Motoren versorgen außerdem Propellerdrehzahlregler und Propeller, Turbolader und Zubehörantriebe mit Öl.
+
+Die Kurbelgehäuseentlüftung
+Verbrennungsgase gelangen an den Kolbenringen vorbei ins Kurbelgehäuse. Das nennt man Durchblasgase. Das Kurbelgehäuse muss entlüftet werden, sonst baut sich Druck auf und drückt Öl aus den Dichtungen. Die Entlüftungsleitung verbindet das Kurbelgehäuse mit der Außenluft. Oft hat sie einen Ölabscheider, der Öltröpfchen zum Motor zurückführt. Im Winter kann der Austritt der Entlüftung zufrieren, weil die Durchblasgase Wasserdampf enthalten. Dann steigt der Druck im Kurbelgehäuse und kann den Kurbelwellendichtring oder den Ölmessstab herausdrücken. Deshalb hat die Entlüftungsleitung oft weiter oben ein kleines Loch oder einen Schlitz, damit das Kurbelgehäuse auch bei zugefrorenem Ende noch atmen kann.
+
+Der Flüssigkeitsschlag
+Bei Sternmotoren und hängenden Motoren liegen die unteren Zylinder unterhalb des Kurbelgehäuses. Steht der Motor still, sickert Öl an den Kolbenringen vorbei in die Brennräume der unteren Zylinder und sammelt sich dort. Prüfungsantwort: Ein Flüssigkeitsschlag entsteht durch Öl, das an den Ringen hängender Zylinder vorbei in den Brennraum sickert. Öl lässt sich nicht verdichten. Wird der Motor mit Öl im Zylinder angelassen, trifft der Kolben auf das Öl wie auf eine feste Wand, und das Pleuel verbiegt sich oder der Zylinder wird beschädigt.
+Vorbeugung: Vor dem Anlassen eines Sternmotors dreht man den Propeller mehrere Umdrehungen von Hand durch. Blockiert er, darf man keinesfalls Gewalt anwenden. Die vordere oder hintere Zündkerze des betroffenen Zylinders ausbauen und das Öl ablassen. Den Motor niemals rückwärts drehen, um die Blockade zu lösen, denn dann wird das Öl ins Ansaugrohr gedrückt, wo es erneut einen Flüssigkeitsschlag verursachen kann.
+
+Ölverdünnung
+In sehr kaltem Klima verwendeten manche älteren Motoren eine Ölverdünnung. Vor dem Abstellen wurde Kraftstoff ins Öl gespritzt, um es dünner zu machen, damit der Motor beim nächsten Mal leicht anspringt. Beim Warmlaufen verdampfte der Kraftstoff wieder aus dem Öl. Heute ist das selten. Das Vorwärmen des Motors ist heute das übliche Verfahren.
+
+Wartung der Schmieranlage
+Ölwechsel. Prüfungsantwort: In den meisten Fällen sollen Motoren mit Hauptstromfilter alle fünfzig Stunden oder alle vier Monate einen vollständigen Ölwechsel mit Filtertausch erhalten, je nachdem, was zuerst eintritt. Bei Motoren mit nur einem Drucksieb wird das Öl häufiger gewechselt, typisch alle fünfundzwanzig Stunden. Befolgen Sie immer die Anweisungen des Herstellers.
+Ablauf eines Ölwechsels: Den Motor warmlaufen lassen, damit die Verunreinigungen in der Schwebe sind und das Öl gut abläuft. Öl ablassen, Filter und Siebe ausbauen. Filtereinsatz und Siebe auf Metall prüfen. Neuen Filter mit neuer Dichtung einbauen, mit dem vorgeschriebenen Drehmoment anziehen und mit Sicherungsdraht sichern. Mit der richtigen Sorte und Menge auffüllen. Motor laufen lassen, auf Undichtheiten und Öldruck prüfen. Ölstand erneut prüfen.
+Filterprüfung: Die Filterdose mit dem Spezialschneider öffnen, den Einsatz auseinanderfalten und nach Metall suchen. Eisenhaltige Teilchen lassen sich mit einem Magneten erkennen. Geringe Mengen feiner Teilchen können normal sein, aber Späne, Flitter oder große Mengen deuten auf innere Schäden hin, und die Anweisungen des Motorherstellers entscheiden, ob der Motor ausgebaut werden muss.
+Ölanalyse, auch spektrometrische Ölanalyse genannt: Bei jedem Ölwechsel wird eine Ölprobe entnommen und an ein Labor geschickt. Das Labor misst den Gehalt an Metallen in Teilen pro Million, Eisen, Aluminium, Chrom, Kupfer, Nickel, Silber und andere. Jedes Metall weist auf bestimmte Bauteile hin. Eisen auf Zylinder, Nockenwelle und Zahnräder. Aluminium auf Kolben und Kurbelgehäuse. Chrom auf Kolbenringe und manche Zylinderwände. Kupfer auf Buchsen und Lager. Der Verlauf ist wichtiger als ein Einzelwert. Prüfungsantwort: Bleibt der Aluminiumgehalt über mehrere Ölanalysen gleich, zeigt das normalen Verschleiß an. Ein plötzlicher Anstieg deutet auf ein Problem hin.
+Spänemelder: Magnetstopfen im Sumpf oder in der Ölrücklaufleitung ziehen eisenhaltige Teilchen an. Elektrische Spänemelder haben zwei voneinander isolierte Kontakte. Überbrücken Späne den Spalt zwischen den Kontakten, schließt sich ein Stromkreis, und im Cockpit leuchtet eine Warnleuchte. Manche Anlagen haben eine Abbrennfunktion. Ein Strom wird durch die Kontakte geschickt, um feine Fasern abzubrennen. Erlischt die Leuchte, war es wahrscheinlich eine Fehlanzeige. Überbrücken echte Späne die Kontakte, bleibt die Leuchte an. Spänemelder werden bei Ölwechseln ausgebaut und gereinigt, und die Teilchen werden untersucht.
+
+Fehler
+Zu niedriger Öldruck: zu wenig Öl, falsche Sorte, Öl zu heiß, ein offen klemmendes Überdruckventil, ein verstopftes Saugsieb, eine verschlissene Pumpe, verschlissene Lager mit zu großem Spiel oder eine fehlerhafte Anzeige.
+Zu hoher Öldruck: Öl zu kalt, falsche Sorte, ein zu hoch eingestelltes oder geschlossen klemmendes Überdruckventil oder ein verstopfter Kanal hinter dem Messpunkt.
+Zu hohe Öltemperatur: zu wenig Öl, ein verstopfter Kühler, ein offen klemmendes Thermostatventil, beschädigte Leitbleche, zu mageres Gemisch oder langer Steigflug mit geringer Geschwindigkeit.
+Hoher Ölverbrauch: verschlissene Kolbenringe oder Zylinderwände, verschlissene Ventilführungen, Undichtheiten oder Überfüllung, durch die Öl aus der Entlüftung geblasen wird.
+Schaumbildung: falsches Öl, Überfüllung oder ein Problem bei der Rückförderung.
+
+Fehler und Schwachstellen im Buch
+Erstens: Die Antwort neun drei sagt, die Ölpumpe könne von der Kurbelwelle oder von Zahnrädern im Zubehörgehäuse angetrieben werden. Das stimmt, aber beachten Sie, dass die Zahnräder im Zubehörgehäuse selbst von der Kurbelwelle angetrieben werden. Letztlich treibt also immer die Kurbelwelle die Pumpe an.
+Zweitens: Das Buch stellt die durch den Ölsumpf geführten Ansaugrohre als Vorteil zur Vorwärmung des Gemisches dar. Das gilt nur für bestimmte Motorbauarten, nicht für Nasssumpfmotoren allgemein.
+Drittens: Das Buch verwendet die Begriffe Öltemperaturregler, Thermostatventil, Viskositätsventil und Durchflussregelventil teilweise mit unterschiedlicher Bedeutung. Halten Sie sich in der Prüfung an die Funktion: Kaltes Öl umgeht den Kühlerkern, heißes Öl strömt hindurch.
+
+Prüfungsfallen
+Falle eins: Kolbenflugmotoren haben eine Druckschmierung.
+Falle zwei: Die Trockensumpfschmierung ist bei größeren Motoren am häufigsten, und die Rückförderpumpe fördert mehr als die Druckpumpe.
+Falle drei: Ein Hauptstromfilter sitzt zwischen Pumpe und Lagern und hat ein Umgehungsventil.
+Falle vier: Gehäusefilter haben austauschbare Einsätze.
+Falle fünf: Der Flüssigkeitsschlag entsteht durch Öl, das an den Ringen vorbei in die unteren Zylinder sickert. Den Motor zum Beheben niemals rückwärts drehen.
+Falle sechs: Das Druckstoßschutzventil leitet Öl mit zu hohem Druck am Kühler vorbei in den Behälter.
+Falle sieben: Öl und Filter alle fünfzig Stunden oder vier Monate wechseln, je nachdem, was zuerst eintritt.
+Falle acht: Bei der Ölanalyse bedeutet ein gleichbleibender Wert normalen Verschleiß, entscheidend ist der Verlauf.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt neun zusammen.
+Eins. Kolbenflugmotoren haben eine Druckschmierung, unterstützt durch Spritzöl.
+Zwei. Nasssumpfmotoren lagern das Öl im Kurbelgehäuse, Trockensumpfmotoren in einem eigenen Behälter mit größeren Rückförderpumpen.
+Drei. Zahnrad- und Innenzahnradpumpen sind Verdrängerpumpen, daher begrenzt ein Überdruckventil den Druck.
+Vier. Hauptstromfilter sitzen zwischen Pumpe und Lagern und haben ein Umgehungsventil für verstopfte Filter oder kaltes Öl.
+Fünf. Das Thermostatventil leitet kaltes Öl am Kühler vorbei und heißes Öl hindurch, das Druckstoßschutzventil schützt den Kühler vor Druckstößen.
+Sechs. Die Entlüftung entlastet das Kurbelgehäuse und muss gegen Zufrieren geschützt sein.
+Sieben. Der Flüssigkeitsschlag ist eine Gefahr bei Stern- und hängenden Motoren und wird durch Durchdrehen des Propellers von Hand vor dem Anlassen verhindert.
+Acht. Ölwechsel, Filterprüfung, der Verlauf der Ölanalyse und Spänemelder warnen frühzeitig vor inneren Schäden.
+Prüfen Sie sich jetzt selbst. Verfolgen Sie den Ölweg durch einen Boxermotor. Erklären Sie, warum die Rückförderpumpe größer ist als die Druckpumpe. Und sagen Sie mir, was Sie tun, wenn der Propeller eines Sternmotors beim Durchdrehen vor dem Anlassen blockiert. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

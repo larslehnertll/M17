@@ -1,0 +1,105 @@
+### 16.10 Triebwerksanzeigen
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt zehn, Triebwerksanzeigen.
+Der Lehrplan nennt: Motordrehzahl, Zylinderkopftemperatur, Kühlmitteltemperatur, Öldruck und Öltemperatur, Abgastemperatur, Kraftstoffdruck und Kraftstoffdurchfluss sowie Ladedruck.
+Für die Lizenz der Kategorie B eins gilt Stufe zwei. Sie müssen verstehen, was jedes Anzeigegerät misst, wo der Geber sitzt, wie er grundsätzlich arbeitet und was die Anzeigen über den Motor aussagen.
+
+Kennzeichnung der Anzeigegeräte
+Bevor wir die einzelnen Geräte betrachten, sehen wir uns die Farbmarkierungen an, denn sie sind an allen Triebwerksanzeigen gleich.
+Ein grüner Bogen kennzeichnet den normalen Betriebsbereich.
+Ein gelber Bogen kennzeichnet einen Vorsichtsbereich. Prüfungsantwort: Ein überhöhter, aber nicht dringender Wert wird durch einen gelben Bogen angezeigt oder durch Lücken zwischen dem grünen Bogen und dem roten Strich. Der Betrieb im gelben Bereich ist zeitlich begrenzt oder nur unter bestimmten Bedingungen erlaubt.
+Ein roter Strich kennzeichnet einen Höchst- oder Mindestgrenzwert, der nicht überschritten werden darf.
+Ein roter Bogen kennzeichnet einen Bereich, der gemieden werden muss, zum Beispiel einen Drehzahlbereich mit gefährlichen Propellerschwingungen. Der Motor darf ihn durchfahren, aber nicht darin verweilen.
+Ein blauer Bogen oder Strich findet sich an manchen älteren Geräten, etwa für den Sparflugbereich am Ladedruckmesser oder für den Betrieb mit magerem Gemisch.
+Eine weiße Verdrehmarke, ein kurzer weißer Strich vom Deckglas zum Zifferblatt, zeigt, ob sich das Deckglas verdreht hat. Verdreht sich das Glas, stimmen die auf das Glas gemalten Markierungen nicht mehr mit dem Zifferblatt überein, deshalb ist die Verdrehmarke bei Prüfungen zu kontrollieren.
+In modernen Glascockpits gelten dieselben Farben auf den Bildschirmen.
+
+Motordrehzahl, der Drehzahlmesser
+Der Drehzahlmesser zeigt die Kurbelwellendrehzahl in Umdrehungen pro Minute. Bei einem Getriebemotor kann er die Propellerdrehzahl oder die Motordrehzahl anzeigen, Sie müssen also wissen, welche.
+Es gibt mehrere Bauarten.
+Der mechanische Drehzahlmesser hat eine biegsame Welle vom Motor zum Gerät. Im Gerät dreht sich ein Magnet in einer Aluminiumtrommel. Der drehende Magnet erzeugt in der Trommel Wirbelströme, und diese ziehen die Trommel gegen eine Spiralfeder mit. Je schneller der Magnet dreht, desto weiter bewegen sich Trommel und Zeiger. Das ist der Wirbelstromdrehzahlmesser. Viele dieser Drehzahlmesser enthalten auch einen Betriebsstundenzähler, der die Laufzeit des Motors abhängig von der Drehzahl zählt.
+Der elektrische Drehzahlmesser hat einen Drehzahlgeber am Motor, einen kleinen Drehstromgenerator. Seine Ausgangsfrequenz ist der Motordrehzahl verhältnisgleich. Im Anzeigegerät folgt ein Synchronmotor dieser Frequenz und treibt ein Wirbelstrommesswerk an. Eine Stromversorgung aus dem Bordnetz ist nicht nötig.
+Elektronische Drehzahlmesser zählen Impulse, zum Beispiel vom Unterbrecher des Magnetzünders, von einem Induktivgeber an einem Zahnrad oder von einem Hallgeber. Sie werden mit Glascockpits und Motorüberwachungsgeräten verwendet.
+Prüfungsantwort: Wird der grüne Bogen am Drehzahlmesser nahe dem roten Strich schmaler, bedeutet das, dass sich die Höchstdrehzahlgrenzen mit der Höhe ändern. Die verjüngten Markierungen zeigen die verschiedenen Grenzen für verschiedene Bedingungen.
+
+Ladedruck
+Der Ladedruckmesser zeigt den absoluten Druck im Ansaugrohr hinter der Drosselklappe. Er ist in Zoll Quecksilbersäule oder in Hektopascal geeicht. Bei Motoren mit Verstellpropeller konstanter Drehzahl ist er das wichtigste Leistungsanzeigegerät.
+Das Messwerk ist eine Druckdose, ein luftleer gepumpter, dicht verschlossener Metallbalg in einem Gehäuse, das mit dem Ansaugrohr verbunden ist. Die Dose dehnt sich mit dem absoluten Druck aus und zieht sich zusammen, und ein Gestänge bewegt den Zeiger. Weil die Dose luftleer ist, zeigt das Gerät den absoluten Druck. Bei stehendem Motor zeigt es den aktuellen Luftdruck, an einem Normtag in Meereshöhe etwa neunundzwanzig Komma neun zwei Zoll. Das ist eine gute Prüfung des Geräts.
+Bei einem laufenden Saugmotor im Leerlauf ist der Ladedruck niedrig, vielleicht zwölf Zoll, weil die Drosselklappe den Durchfluss drosselt. Bei Vollgas nähert er sich dem Umgebungsdruck, abzüglich eines kleinen Verlusts. Bei einem Motor mit Abgasturbolader kann er höher sein als der Umgebungsdruck.
+Prüfungsantwort: Die drei Größen, die den Ladedruck beeinflussen, sind der Umgebungsluftdruck, die Motordrehzahl und die Stellung der Drosselklappe.
+Die Verbindungsleitung hat eine Drosselstelle zur Dämpfung von Druckschwankungen und ein Ablass- oder Spülventil. Feuchtigkeit in der Leitung kann gefrieren und falsche Anzeigen verursachen.
+Prüfungsantwort: Eis im Vergaser senkt den Ladedruck. Bei einem Festpropeller sehen Sie einen Drehzahlabfall. Bei einem Verstellpropeller konstanter Drehzahl bleibt die Drehzahl gleich und der Ladedruck fällt, also zeigt der Ladedruckmesser die Vergaservereisung an.
+
+Drehmoment
+Prüfungsantwort: Der Drehmomentmesser gibt die genaueste Anzeige der Leistung eines Kolbenmotors. Leistung ist Drehmoment mal Drehzahl. Kennt man Drehmoment und Drehzahl, kennt man die tatsächliche Leistung an der Propellerwelle.
+Bei großen Sternmotoren mit Untersetzungsgetriebe ist der Drehmomentmesser hydraulisch. Die Abstützkraft am feststehenden Hohlrad des Planetengetriebes wird von kleinen Hydraulikkolben aufgenommen. Der Öldruck in diesen Kolben ist dem Drehmoment verhältnisgleich, und ein Anzeigegerät zeigt diesen Druck als Drehmoment an, in Pfund pro Quadratzoll oder in Prozent. Bei kleinen Kolbenmotoren sind Drehmomentmesser selten. Propellerturbinen haben immer einen.
+
+Abgastemperatur
+Die Abgastemperatur wird mit einem Thermoelement im Abgasrohr nahe am Zylinder gemessen, typisch wenige Zoll hinter dem Auslasskanal. Ein Thermoelement besteht aus zwei verschiedenen Metallen, die an der heißen Lötstelle verbunden sind. Ein Temperaturunterschied zwischen der heißen Lötstelle und der kalten Lötstelle im Anzeigegerät erzeugt eine kleine Spannung von wenigen Millivolt. Für die Abgastemperatur verwendet man Nickel-Chrom und Nickel-Aluminium, Nickellegierungen, die hohe Temperaturen aushalten. Die Leitungen des Thermoelements dürfen weder gekürzt noch durch gewöhnlichen Kupferdraht ersetzt werden, denn ihr Widerstand und ihr Werkstoff gehören zur Eichung.
+Prüfungsantwort: Der Hauptzweck der Abgastemperaturanzeige ist das Einstellen des Kraftstoff-Luft-Gemisches. Magert man ausgehend von fett ab, steigt die Abgastemperatur, bis sie etwa beim chemisch richtigen Gemisch ihren Höchstwert erreicht. Magert man weiter ab, fällt sie wieder. Der Pilot magert bis zum Höchstwert ab und reichert dann um eine vom Hersteller angegebene Gradzahl an, zum Beispiel für beste Leistung oder für geringsten Verbrauch.
+Eine Anlage mit nur einem Fühler misst nur einen Zylinder, meist den heißesten. Eine Anlage mit mehreren Fühlern, ein Motorüberwachungsgerät, misst alle Zylinder. Das zeigt die Unterschiede zwischen den Zylindern und hilft bei der Fehlersuche. Ein kalter Zylinder kann auf eine verschmutzte Zündkerze, ein defektes Zündkabel, eine verstopfte Einspritzdüse oder ein Leck im Ansaugrohr hinweisen. Ein sehr heißer Zylinder kann auf ein mageres Gemisch oder Klopfen hinweisen. Ein plötzlicher Anstieg an einem Zylinder kann eine Glühzündung anzeigen.
+Prüfungsantwort: Fällt die Abgastemperaturanzeige aus, können Drehzahlmesser oder Fahrtmesser verwendet werden, um den besten Motorwirkungsgrad zu finden. Bei einem Festpropeller magert man ab, bis die Drehzahl ihren Höchstwert erreicht.
+Bei Motoren mit Abgasturbolader verwendet man oft stattdessen einen Fühler für die Turbineneintrittstemperatur. Er misst die Temperatur des Gases vor der Turbine, für die ein Grenzwert gilt.
+
+Zylinderkopftemperatur
+Die Zylinderkopftemperatur wird mit einem Thermoelement aus Eisen und Konstantan oder mit einem Widerstandsgeber gemessen. Der Fühler ist entweder ein Bajonettfühler, der in eine Gewindebohrung im Zylinderkopf geschraubt wird, oder ein Dichtringfühler, der wie eine Unterlegscheibe unter eine Zündkerze gelegt wird. Der Fühler sitzt normalerweise am heißesten Zylinder, den der Hersteller in Flugversuchen ermittelt hat. Motorüberwachungsgeräte zeigen alle Zylinder.
+Die Zylinderkopftemperatur zeigt, ob die Kühlung des Motors ausreicht. Eine zu hohe Temperatur bedeutet zu mageres Gemisch, Klopfen, beschädigte Leitbleche, zu geringe Geschwindigkeit im Steigflug oder geschlossene Kühlklappen. Eine zu niedrige Temperatur kann schlechte Kraftstoffverdampfung, Bleiablagerungen und einen Kälteschock verursachen, wenn die Temperatur zu schnell fällt, etwa bei einem schnellen Sinkflug mit wenig Leistung.
+Ein typischer roter Strich liegt bei etwa vierhundertsechzig bis fünfhundert Grad Fahrenheit, also rund zweihundertvierzig bis zweihundertsechzig Grad Celsius, aber viele Motoren laufen am besten deutlich darunter, bei etwa dreihundertachtzig bis vierhundert Grad Fahrenheit, also rund zweihundert Grad Celsius.
+
+Kühlmitteltemperatur
+Bei flüssigkeitsgekühlten Motoren, etwa dem Rotax neunhundertzwölf mit seinen flüssigkeitsgekühlten Zylinderköpfen, wird die Kühlmitteltemperatur mit einem Widerstandsgeber am Kühlmittelaustritt gemessen. Ein Widerstandsgeber ist ein Heißleiter oder ein Draht, dessen Widerstand sich mit der Temperatur ändert. Bei manchen Rotax-Einbauten wird statt der Kühlmitteltemperatur die Zylinderkopftemperatur gemessen, und das Handbuch erklärt, welcher Grenzwert gilt.
+
+Öltemperatur
+Die Öltemperatur wird am Öleintritt in den Motor hinter dem Kühler mit einem Widerstandsgeber gemessen. Ältere Anlagen verwendeten ein Dampfdruckthermometer mit Kapillarrohr. Der Widerstandsgeber arbeitet mit einer Brückenschaltung oder einem Kreuzspulinstrument, das Strom braucht. Fällt der Strom aus, fällt der Zeiger an ein Ende. Ist der Geber oder seine Leitung unterbrochen, zeigen viele Geräte einen Wert über dem Skalenende.
+Das Öl darf für den Flug nicht zu kalt sein, weil dickes Öl schlecht fließt und den Motor verschleißt. Und nicht zu heiß, weil heißes Öl zu dünn wird und sich zersetzt.
+
+Öldruck
+Der Öldruck wird im Hauptölkanal hinter der Pumpe abgenommen. Das klassische Messgerät ist eine Rohrfeder, ein gebogenes, abgeflachtes Metallrohr, das sich streckt, wenn innen Druck wirkt. Ein Gestänge bewegt den Zeiger. Weil die Ölleitung ins Cockpit bei einem Leck eine Brandgefahr wäre, sitzt am Motor eine Drosselstelle in der Leitung. Moderne Anlagen verwenden einen elektrischen Druckgeber am Motor und ein elektrisches Anzeigegerät, so entfallen Ölleitungen im Cockpit.
+Viele Flugzeuge haben zusätzlich eine Warnleuchte für zu niedrigen Öldruck oder einen Druckschalter. Prüfungsantwort: Der Betriebsstundenzähler wird in vielen Flugzeugen von einem Öldruckschalter betätigt. Läuft der Motor und ist Öldruck vorhanden, schließt der Schalter, und der Zähler läuft. Bei anderen Flugzeugen betätigt ein Fahrtschalter, ein Fahrwerksschalter oder die Generatorspannung den Betriebsstundenzähler.
+
+Kraftstoffdruck
+Prüfungsantwort: Der Kraftstoffdruck wird normalerweise am Vergasereintritt gemessen. Bei Einspritzmotoren ist der Kraftstoffdruckmesser am Kraftstoffverteiler oder am Ausgang der Zumesseinheit angeschlossen. Das Messgerät ist wieder eine Rohrfeder oder ein elektrischer Geber. Eine Warnleuchte für den Kraftstoffdruck warnt vor zu niedrigem Druck, etwa bei Ausfall einer Kraftstoffpumpe.
+
+Kraftstoffdurchfluss
+Bei Continental-Einspritzmotoren ist der klassische Durchflussmesser in Wirklichkeit ein Druckmesser, der am Kraftstoffverteiler angeschlossen ist. Weil der Druck an den Düsen dem Durchfluss durch sie entspricht, ist der Druckmesser in Gallonen oder Pfund pro Stunde geeicht. Das hat eine wichtige Folge. Prüfungsantwort: Verschmutzte Einspritzdüsen zeigen sich durch einen erhöhten Wert am Kraftstoffdurchflussmesser. Ist eine Düse verstopft, steigt der Druck, und das Gerät zeigt mehr Durchfluss an, obwohl tatsächlich weniger Kraftstoff den Zylinder erreicht. Eine gebrochene oder undichte Leitung zu einer Düse bewirkt das Gegenteil: Der Druck fällt, das Gerät zeigt weniger Durchfluss, während in Wirklichkeit mehr Kraftstoff aus dem Leck fließt. So oder so kann diese Bauart täuschen.
+Echte Durchflussmesser messen das tatsächliche Volumen. Die häufigste Bauart ist ein Turbinen- oder Flügelraddurchflussmesser: Kraftstoff strömt durch ein kleines Gehäuse und dreht ein Laufrad. Jede Umdrehung erzeugt einen Impuls. Die Impulse werden gezählt und ergeben den Durchfluss. Solche Geber versorgen Motorüberwachungsgeräte, die auch den verbrauchten und den verbleibenden Kraftstoff berechnen.
+Ältere große Motoren verwendeten einen Stauklappendurchflussmesser, bei dem der Durchfluss eine federbelastete Klappe auslenkt.
+
+Vergaserlufttemperatur
+Die Anzeige der Vergaserlufttemperatur misst die Temperatur der in den Vergaser eintretenden Luft, bei manchen Anlagen die Gemischtemperatur hinter dem Lufttrichter. Sie hilft dem Piloten, Vereisungsbedingungen zu erkennen und die Vergaservorwärmung richtig einzusetzen. Prüfungsantwort: Eine höher als normale Vergaserlufttemperatur weist auf Bedingungen hin, die zum Klopfen führen. Heiße Ansaugluft verringert den Abstand zur Klopfgrenze und mindert außerdem die Leistung.
+
+Strommesser und Lastmesser
+Der Strommesser ist eigentlich kein Triebwerksanzeigegerät, steht aber im Triebwerkskapitel des Buches. Ein Strommesser mit Nullpunkt in der Mitte zeigt Laden und Entladen der Batterie. Prüfungsantwort: Ein Zustand, in dem mehr elektrische Leistung verbraucht wird, als der Generator nachliefern kann, wird direkt vom Strommesser angezeigt, der dann Entladung zeigt. Ein Lastmesser zeigt nur die Generatorabgabe, von null aufwärts.
+
+Motorüberwachungsgeräte und Glascockpits
+Moderne Flugzeuge und viele Nachrüstungen haben elektronische Motorüberwachungsgeräte oder Mehrzweckbildschirme. Alle Werte werden als Zahlen und als Balken oder Rundskalen gezeigt. Das Gerät zeichnet Daten auf, warnt bei Grenzwertüberschreitungen und erlaubt Verlaufsanalysen, zum Beispiel der Abgas- und Zylinderkopftemperatur jedes Zylinders. Für die Instandhaltung sind die aufgezeichneten Daten sehr wertvoll, weil man sieht, was vor einem Fehler geschah. Das Personal sollte in der Bedienung und im Auslesen der Daten geschult sein.
+
+Instandhaltung der Triebwerksanzeigen
+Prüfen Sie die Geräte auf richtige Markierungen, Verdrehmarken, gesprungenes Glas und lockere Befestigung. Prüfen Sie Druckleitungen auf Undichtheiten, Scheuerstellen und richtige Drosseln. Prüfen Sie die Leitungen der Thermoelemente auf Beschädigung und richtige Länge, und kürzen Sie sie niemals. Prüfen Sie, dass die Fühler fest sitzen und sauber sind. Vergleichen Sie die Anzeigen mit bekannten Werten, etwa den Ladedruckmesser mit dem Platzluftdruck vor dem Anlassen. Ersetzen Sie fehlerhafte Geräte, denn Reparaturen im Inneren der Geräte führen zugelassene Gerätewerkstätten aus.
+
+Fehler und Schwachstellen im Buch
+Erstens: Das Buch antwortet, der schmaler werdende grüne Bogen nahe dem roten Strich bedeute sich mit der Höhe ändernde Höchstdrehzahlgrenzen. Das ist die Deutung des Buches. Allgemeiner zeigen verjüngte oder schraffierte Bögen und gestufte Markierungen Grenzwerte, die sich mit den Bedingungen ändern. Für die Prüfung die Antwort des Buches kennen.
+Zweitens: Das Buch sagt, der Betriebsstundenzähler werde über den Öldruck betätigt. Das gilt für viele Flugzeuge, andere verwenden aber einen Fahrtschalter, einen Fahrwerksschalter oder den Generator. Die Antwort des Buches kennen, aber die Alternativen im Kopf behalten.
+Drittens: Beim Kraftstoffdurchflussmesser Vorsicht. Das Buch sagt nur, verschmutzte Düsen ergäben einen erhöhten Wert. Der Grund ist, dass das Gerät den Druck misst und nicht den wahren Durchfluss. Das ist das entscheidende Verständnis.
+
+Prüfungsfallen
+Falle eins: Ein gelber Bogen bedeutet Vorsicht, überhöht, aber nicht dringend.
+Falle zwei: Der Drehmomentmesser gibt die genaueste Leistungsanzeige.
+Falle drei: Der Ladedruck hängt vom Umgebungsluftdruck, der Drehzahl und der Drosselklappenstellung ab.
+Falle vier: Vergasereis senkt den Ladedruck, beim Verstellpropeller konstanter Drehzahl bleibt die Drehzahl gleich.
+Falle fünf: Die Abgastemperaturanzeige dient vor allem dem Einstellen des Gemisches.
+Falle sechs: Ohne Abgastemperaturanzeige findet man den Höchstwert mit Drehzahlmesser oder Fahrtmesser.
+Falle sieben: Der Kraftstoffdruck wird am Vergasereintritt gemessen.
+Falle acht: Verschmutzte Einspritzdüsen ergeben einen erhöhten Durchflusswert, weil das Gerät den Druck misst.
+Falle neun: Hohe Vergaserlufttemperatur bedeutet Bedingungen, die zum Klopfen führen.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt zehn zusammen.
+Eins. Grün ist normal, gelb Vorsicht, der rote Strich ein Grenzwert, der rote Bogen ein zu meidender Bereich, und die weiße Verdrehmarke zeigt, ob sich das Glas verdreht hat.
+Zwei. Drehzahlmesser gibt es als mechanische Wirbelstromgeräte, als elektrische Geräte mit Drehzahlgeber oder als elektronische Impulszähler.
+Drei. Der Ladedruckmesser ist ein Dosengerät, das den absoluten Druck zeigt, und bei stehendem Motor den Umgebungsdruck.
+Vier. Der Drehmomentmesser gibt die genaueste Leistungsanzeige.
+Fünf. Die Abgastemperatur wird mit Thermoelementen aus Nickel-Chrom und Nickel-Aluminium gemessen und dient dem Abmagern, die Zylinderkopftemperatur zeigt die Kühlung und wird am heißesten Zylinder gemessen.
+Sechs. Die Öltemperatur wird am Motoreintritt gemessen, der Öldruck im Hauptölkanal hinter der Pumpe.
+Sieben. Ein druckgestützter Durchflussmesser zeigt bei verstopften Düsen zu viel an.
+Acht. Motorüberwachungsgeräte zeichnen alle Werte auf und sind wertvolle Hilfen für die Instandhaltung.
+Prüfen Sie sich jetzt selbst. Erklären Sie, wie ein Wirbelstromdrehzahlmesser arbeitet. Sagen Sie mir, was der Ladedruckmesser bei stehendem Motor anzeigt. Und erklären Sie, warum verstopfte Einspritzdüsen einen höheren Durchfluss anzeigen. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

@@ -1,0 +1,84 @@
+### 16.13 Lagerung und Konservierung des Triebwerks
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt dreizehn, Lagerung und Konservierung des Triebwerks.
+Der Lehrplan nennt: Konservierung und Entkonservierung des Motors sowie seines Zubehörs und seiner Systeme.
+Für die Lizenz der Kategorie B eins gilt Stufe zwei. Sie müssen wissen, warum Motoren konserviert werden müssen, welche Lagerungsarten es gibt, wie Konservierung und Entkonservierung ablaufen und was geschieht, wenn man sie vernachlässigt.
+
+Warum Konservierung nötig ist
+Ein Flugmotor, der nicht läuft, ist in Gefahr. Das klingt seltsam, aber ein Motor, der regelmäßig fliegt, lebt länger als einer, der monatelang steht. Der Feind ist die Korrosion.
+Im Motor gibt es viele Stahlteile: Zylinderwände, Kurbelwelle, Nockenwelle, Stößel, Kolbenringe, Ventilfedern. Läuft der Motor, sind alle mit Öl bedeckt. Steht der Motor, läuft das Öl in den Sumpf hinab. Nach einigen Tagen haben Zylinderwände und Nocken nur noch einen sehr dünnen Film. Feuchte Luft dringt durch Auspuff, Ansauganlage und Entlüftung in den Motor. Jeden Tag atmet die Luft im Motor mit den Temperaturschwankungen ein und aus. Feuchtigkeit schlägt sich auf den kalten Stahlflächen nieder. Verbrennungsrückstände, Säuren aus der Verbrennung und aus den Durchblasgasen, bleiben ebenfalls im Öl und auf den Oberflächen. Zusammen mit Wasser greifen sie den Stahl an. Rost bildet sich an den Zylinderwänden und den Nocken der Nockenwelle. Wird der Motor dann angelassen, wirken die Rostteilchen wie Schmirgel, und Nockenwelle und Stößel verschleißen schnell. Das ist eine bekannte Ursache für vorzeitigen Nockenwellenschaden an Motoren, die wenig fliegen.
+Prüfungsantwort: Die zwei Hauptziele jedes Lagerungsverfahrens sind, die Schmierung zu erhalten und die Kondensation von Luftfeuchtigkeit zu verhindern. Mit anderen Worten: einen Schutzfilm auf allen Oberflächen halten und Feuchtigkeit fernhalten.
+Motoren in feuchtem Klima und in Meeresnähe sind besonders gefährdet. Motoren mit Stahlzylinderlaufbuchsen ohne Verchromung oder Nickel-Siliziumkarbid-Beschichtung rosten am leichtesten.
+
+Der schlechte Einfall kurzer Bodenläufe
+Viele Halter glauben, es helfe, den Motor anzulassen und am Boden einige Minuten laufen zu lassen, damit das Öl umläuft. Prüfungsantwort: Einen wenig genutzten Motor nur zum Umwälzen des Öls am Boden laufen zu lassen ist schlecht, weil dabei Kondenswasser entsteht, ohne dass genug Wärme und Zeit vorhanden sind, um es wieder zu verdampfen. Die Verbrennung erzeugt Wasserdampf. Ein kurzer Bodenlauf erwärmt den Motor nur wenig. Das Öl erreicht nicht die Temperatur, die zum Auskochen des Wassers nötig ist, wie wir in sechzehn Punkt zwölf gelernt haben etwa einhundertachtzig Grad Fahrenheit, also zweiundachtzig Grad Celsius, und muss diese auch eine Zeit lang halten. Nach dem Bodenlauf ist also mehr Wasser im Motor als vorher. Richtig ist, den Motor entweder mindestens dreißig Minuten bis eine Stunde mit Öl auf Betriebstemperatur zu fliegen oder ihn gar nicht laufen zu lassen und richtig zu konservieren.
+
+Die Lagerungsarten
+Motorhersteller wie Lycoming und Continental legen Lagerungsarten nach der zu erwartenden Stillstandszeit fest. Bezeichnungen und Zeiträume unterscheiden sich etwas zwischen den Herstellern, das Prinzip ist aber gleich.
+Flugbereite Lagerung: für Motoren, die bis zu dreißig Tage stillstehen. Der Motor bleibt flugbereit. Üblicherweise wird der Propeller alle paar Tage von Hand um einige Blattstellungen weitergedreht, damit Nockenwelle und Kolben in anderen Stellungen stehen bleiben und frische Ölfilme auf die Flächen gelangen. Besser noch wird das Flugzeug einmal pro Woche mindestens dreißig Minuten geflogen, wobei das Öl Betriebstemperatur erreicht. Prüfungsantwort: Nach dreißig Tagen Stillstand soll man von der flugbereiten Lagerung zur vorübergehenden Lagerung übergehen.
+Vorübergehende Lagerung: für Motoren, die bis zu etwa neunzig Tage stillstehen. Der Motor wird mit Konservierungsöl konserviert, und die Öffnungen werden verschlossen.
+Unbefristete Lagerung, auch Langzeitlagerung genannt: für längere Zeiträume oder für ausgebaute Motoren, die zur Überholung gehen oder als Ersatz bereitliegen. Der Motor wird vollständig konserviert, verschlossen und oft in einem Behälter oder Beutel mit Trockenmittel verpackt.
+
+Konservierungsverfahren
+Gehen wir ein typisches Verfahren für die vorübergehende oder unbefristete Lagerung durch. Befolgen Sie immer die Anweisungen des jeweiligen Herstellers.
+Erstens das Öl. Das Motoröl wird abgelassen, am besten nach einem Flug, solange das Öl warm ist und die Verunreinigungen in der Schwebe sind. Der Ölfilter wird gewechselt. Der Motor wird mit Konservierungsöl befüllt, einem Korrosionsschutzgemisch. Das ist ein besonderes Öl, oft Mineralöl mit Korrosionsschutzzusätzen, nach einer Spezifikation wie der amerikanischen Militärnorm C sechs fünf zwei neun Typ zwei. Manche Hersteller erlauben eine Mischung aus normalem Öl und einem Korrosionsschutzkonzentrat.
+Zweitens wird der Motor am Boden laufen gelassen oder geflogen, damit das Konservierungsöl durch den ganzen Motor umläuft und Betriebstemperatur erreicht. Dann wird er abgestellt.
+Drittens werden die Zylinder eingesprüht. Solange der Motor noch warm ist, werden die Zündkerzen ausgebaut, und das Konservierungsöl wird mit einer luftlosen Sprühpistole durch die Kerzenlöcher in jeden Zylinder gesprüht, während der Kolben im unteren Totpunkt steht, damit die ganze Zylinderwand benetzt wird. Dann wird der Propeller ohne Kerzen einige Male durchgedreht, um das Öl zu verteilen, und die Zylinder werden erneut eingesprüht, ohne die Kurbelwelle danach noch zu bewegen.
+Viertens werden die Kerzenlöcher mit Trockenmittelstopfen verschlossen. Das sind Stopfen, die mit Kieselgel und einem Anzeigestoff gefüllt sind. Prüfungsantwort: Verwendet man bei der Langzeitlagerung Trockenmittelstopfen anstelle der Zündkerzen, zeigt ein Farbumschlag an, ob der Stopfen noch Feuchtigkeit aufnehmen kann. Typisch wechselt die Farbe bei einem Stopfen mit Kobaltchlorid von blau nach rosa. Blau heißt trocken und wirksam. Rosa heißt mit Feuchtigkeit gesättigt, dann muss der Stopfen ersetzt oder getrocknet werden. Manche neueren Anzeigestoffe verwenden andere Farben, also die Anleitung beachten.
+Fünftens werden alle Öffnungen verschlossen: Ansauganlage, Auspuffrohre, Entlüftung und alle übrigen Öffnungen, mit Stopfen, Klebeband oder Abdeckungen. In Ansaug- und Auspufföffnungen kommen Trockenmittelbeutel. Die Verschlüsse halten feuchte Luft fern. Verschlossene Stellen sind mit Warnanhängern zu kennzeichnen, damit niemand versucht, den Motor anzulassen, ohne sie zu entfernen.
+Sechstens die Außenflächen. Unlackierte Stahlteile, etwa der Propellerflansch, werden mit Konservierungsfett oder Konservierungsöl überzogen.
+Siebtens das Zubehör. Prüfungsantwort: Für die Langzeitlagerung von Vergasern wird empfohlen, die Ablassschraube der Schwimmerkammer zu entfernen, den Kraftstoff abzulassen und das Innere mit Korrosionsschutzöl zu spülen. Im Vergaser verbliebener Kraftstoff verdunstet und hinterlässt Harz und Lackrückstände, die die Düsen verstopfen und den Schwimmer festkleben lassen. Auch Einspritzanlagen werden nach Herstellerangabe gespült und mit Konservierungsöl gefüllt. Magnetzünder werden vor Feuchtigkeit geschützt.
+Achtens die Dokumentation. Datum, Verfahren und verwendete Stoffe der Konservierung werden im Motorbordbuch eingetragen, und am Motor wird ein Anhänger befestigt, der besagt, dass er konserviert ist und weder durchgedreht noch angelassen werden darf. Manche Verfahren verlangen eine regelmäßige Kontrolle der Trockenmittelanzeigen, zum Beispiel alle dreißig Tage oder bei feuchtem Klima alle fünfzehn Tage.
+Ausgebaute Motoren für die unbefristete Lagerung kommen in einen Versandbehälter, oft einen Metallbehälter oder einen dicht verschlossenen Kunststoffbeutel mit Trockenmittel. Eine Feuchtigkeitsanzeigekarte wird so angebracht, dass man sie durch ein Fenster sehen kann. Der Behälter wird trocken gelagert, und die Feuchtigkeitsanzeige wird regelmäßig geprüft. Steigt die Luftfeuchtigkeit über einen Grenzwert, typisch dreißig oder vierzig Prozent, muss das Trockenmittel ersetzt werden.
+
+Prüfung während der Lagerung
+Während der Lagerung wird der Motor in regelmäßigen Abständen geprüft. Die Farbe der Trockenmittelstopfen und Anzeigen wird kontrolliert. Zeigen sie hohe Feuchtigkeit, wird das Trockenmittel ersetzt und die Zylinder werden mit dem Endoskop auf Korrosion untersucht. Viele Hersteller schreiben vor, die Zylinder nach einer bestimmten Zeit erneut einzusprühen, zum Beispiel alle neunzig Tage, wenn der Motor in vorübergehender Lagerung bleibt.
+Während einer langen Lagerung soll der Propeller nicht gedreht werden, denn das Drehen würde den Schutzfilm abwischen. Deshalb trägt der konservierte Motor den Anhänger Propeller nicht drehen.
+
+Entkonservierung, die Wiederinbetriebnahme
+Soll der Motor wieder in Betrieb gehen, werden die Konservierungsschritte umgekehrt.
+Erstens alle Verschlüsse, Abdeckungen, Stopfen und Trockenmittelbeutel von Ansaug-, Auspuff- und Entlüftungsöffnungen entfernen. Zählen Sie sie und prüfen Sie, dass nichts vergessen wurde, besonders in Ansaug- und Abgasanlage.
+Zweitens die Trockenmittelstopfen entfernen. Die Zylinder mit dem Endoskop auf Korrosion untersuchen. Bei Korrosion sind die Anweisungen des Herstellers zu befolgen. Leichter Flugrost kann nach dem Reinigen manchmal zulässig sein, tiefere Korrosionsnarben erfordern eine Zylinderinstandsetzung.
+Drittens das Konservierungsöl ablassen. Viele Konservierungsöle sind nicht für den Flugbetrieb geeignet, deshalb müssen sie abgelassen werden. Filter wechseln. Mit der richtigen Sorte Motoröl befüllen.
+Viertens bei noch ausgebauten Zündkerzen den Motor mit dem Anlasser oder von Hand durchdrehen, um überschüssiges Konservierungsöl aus den Zylindern zu blasen. Ein Flüssigkeitsschlag ist zu vermeiden, besonders bei Stern- oder hängenden Motoren, also müssen die unteren Zylinder entleert werden.
+Fünftens den Motor vorölen. Prüfungsantwort: Ein Motor soll vorgeölt werden beim ersten Anlassen eines neuen Motors, beim ersten Anlassen nach einer Grundüberholung und nach längerer Lagerung. Vorölen heißt, die Ölkanäle und Lager zu füllen, bevor der Motor angelassen wird, damit der Motor in den ersten Sekunden nicht trocken läuft. Ein Druckvorölgerät pumpt Öl über einen Anschluss in den Ölkanal, oder der Motor wird bei ausgebauten Zündkerzen mit dem Anlasser durchgedreht, bis die Öldruckanzeige Druck zeigt.
+Prüfungsantwort: Baut sich beim Vorölen kein messbarer Öldruck auf, ist der wahrscheinliche Grund, dass die Ölpumpe angefüllt werden muss. Die Pumpe hat Luft gezogen und kann kein Öl ansaugen. Man füllt die Pumpe an, indem man ihren Einlass nach Handbuch mit Öl befüllt.
+Sechstens die Zündkerzen reinigen und einbauen, die Zündkabel prüfen und alle Leitungen anschließen.
+Siebtens die Kraftstoffanlage entkonservieren. Vergaser oder Einspritzanlage mit Kraftstoff spülen, bis alles Konservierungsöl entfernt ist. Kraftstofffilter und Ablassstellen prüfen.
+Achtens den Motor gründlich prüfen: Träger, Schläuche auf Alterung, Bedienelemente, Verkabelung und Magnetzünder.
+Neuntens den Motor laufen lassen. Einen vollständigen Bodenlauf durchführen und alle Werte prüfen. Rechnen Sie zu Beginn mit etwas Rauch, wenn das restliche Konservierungsöl verbrennt. Auf Undichtheiten prüfen. Nach dem ersten Flug den Ölfilter auf Verunreinigungen prüfen.
+Zehntens die Entkonservierung im Motorbordbuch eintragen.
+
+Konservierung anderer Bauteile und Systeme
+Propeller: Metallpropeller werden gereinigt und mit einem Konservierungsmittel überzogen. Holzpropeller werden waagerecht gelagert, damit sich keine Feuchtigkeit in einem Blatt sammelt und eine Unwucht erzeugt. Bei Verstellpropellern konstanter Drehzahl muss die Nabe unter Umständen mit Öl gefüllt werden.
+Kraftstoffanlage: Kraftstofftanks werden je nach Hersteller entleert oder ganz gefüllt, denn halb gefüllte Tanks begünstigen Kondenswasser. Gummitanks dürfen nicht lange trocken stehen, sonst reißen sie. Manche Hersteller empfehlen, sie innen mit Öl zu benetzen.
+Batterien werden ausgebaut, kühl gelagert und regelmäßig geladen.
+Gummiteile, Schläuche, Dichtungen und Schwingungsdämpfer altern auch ohne Benutzung. Nach langer Lagerung müssen sie sorgfältig geprüft und ersetzt werden, wenn sie hart oder rissig sind. Viele Hersteller legen für Schläuche eine Kalenderlebensdauer fest, unabhängig von den Flugstunden.
+
+Kalenderzeit und Überholungsabstand
+Ein wichtiger Punkt: Motoren haben einen Überholungsabstand in Stunden und in Kalenderjahren. Lycoming empfiehlt zum Beispiel die Überholung nach einer bestimmten Stundenzahl oder nach zwölf Jahren, je nachdem, was zuerst eintritt. Ein Motor, der wenig fliegt, erreicht die Kalendergrenze vor der Stundengrenze. Die Korrosion ist der Grund für diese Kalendergrenze. Nach manchen Betriebsvorschriften ist die Kalendergrenze für den privaten Betrieb eine Empfehlung, und der Motorzustand wird stattdessen durch zustandsabhängige Prüfungen beurteilt. Der Grundsatz bleibt aber: Wenig Nutzung heißt nicht wenig Verschleiß.
+
+Fehler und Schwachstellen im Buch
+Erstens: Die Antwort des Buches, nach dreißig Tagen zur vorübergehenden Lagerung überzugehen, ist der typische Wert von Lycoming. Andere Hersteller und andere Lagerungsarten verwenden andere Zeiträume, prüfen Sie also immer das jeweilige Handbuch.
+Zweitens: Der Farbumschlag der Trockenmittelstopfen von blau nach rosa gilt für Kobaltchlorid-Anzeigen. Kobaltchlorid ist inzwischen in vielen Ländern aus Gesundheitsgründen eingeschränkt, und neuere Anzeigen können zum Beispiel von orange nach grün wechseln. Prüfen Sie die Beschreibung der Anzeige.
+Drittens: Das Buch erwähnt nicht klar, dass das Konservierungsöl vor dem Flug abgelassen werden muss. Viele Konservierungsöle sind nicht als Motoröl für den Flug zugelassen. Befolgen Sie immer die Anweisungen.
+
+Prüfungsfallen
+Falle eins: Kurze Bodenläufe schaden, weil sie Kondenswasser erzeugen, ohne genug Wärme, es zu entfernen.
+Falle zwei: Nach dreißig Tagen von der flugbereiten zur vorübergehenden Lagerung übergehen.
+Falle drei: Die zwei Ziele der Lagerung sind, die Schmierung zu erhalten und Kondensation zu verhindern.
+Falle vier: Blaues Trockenmittel heißt trocken, rosa heißt gesättigt, bei Kobaltchlorid.
+Falle fünf: Vergaser werden entleert und mit Korrosionsschutzöl gespült.
+Falle sechs: Vorölen beim ersten Anlassen eines neuen Motors, nach einer Grundüberholung und nach längerer Lagerung.
+Falle sieben: Kein Öldruck beim Vorölen heißt, die Pumpe muss angefüllt werden.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt dreizehn zusammen.
+Eins. Stillstehende Motoren korrodieren, weil der Ölfilm abläuft und sich Feuchtigkeit auf den Stahlteilen niederschlägt.
+Zwei. Die zwei Ziele der Lagerung sind, die Schmierung zu erhalten und Kondensation zu verhindern.
+Drei. Kurze Bodenläufe verschlimmern die Lage, ein Flug von mindestens dreißig Minuten mit heißem Öl ist gut.
+Vier. Die flugbereite Lagerung gilt bis dreißig Tage, die vorübergehende Lagerung bis etwa neunzig Tage, danach die unbefristete Lagerung.
+Fünf. Konserviert wird mit Konservierungsöl, eingesprühten Zylindern, Trockenmittelstopfen, verschlossenen Öffnungen und Anhängern.
+Sechs. Trockenmittelstopfen wechseln bei Sättigung die Farbe von blau nach rosa.
+Sieben. Bei der Entkonservierung werden alle Verschlüsse entfernt, auf Korrosion geprüft, das Konservierungsöl abgelassen und der Motor vor dem Anlassen vorgeölt.
+Acht. Auch Gummiteile, Kraftstoffanlage, Batterien und Propeller brauchen bei der Lagerung Aufmerksamkeit, und Kalendergrenzen gibt es wegen der Korrosion.
+Prüfen Sie sich jetzt selbst. Erklären Sie, warum ein kurzer Bodenlauf einem stillstehenden Motor schadet. Zählen Sie die Schritte der Konservierung für die vorübergehende Lagerung auf. Und sagen Sie mir, was Sie tun, wenn sich beim Vorölen kein Öldruck aufbaut. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

@@ -1,0 +1,175 @@
+### 16.12 Engine Monitoring and Ground Operation
+Module sixteen, Piston Engine. Sub-module sixteen point twelve, Engine Monitoring and Ground Operation.
+The EASA syllabus lists: procedures for starting and ground run up. Interpretation of engine power output and parameters. And inspection of engine and components to criteria, tolerances and data specified by the engine manufacturer.
+For the B one licence this is level three. This is the only level three sub-module in this module. Level three means a detailed knowledge of the theory and practical application, and the ability to combine and apply the knowledge in a logical way, to interpret results and to take corrective action. In practice: you must be able to run an engine, read what it is telling you, and decide what is wrong and what to do. So this lecture is longer and very practical.
+
+Part one, before starting the engine
+Safety comes first. An aircraft engine on the ground is one of the most dangerous things in a hangar or on the apron. A turning propeller is almost invisible. Every year, people are killed or severely injured by propellers.
+Rules for the propeller: always treat a propeller as if the magnetos were live. Never stand in the propeller arc. When you move a propeller by hand, assume it can fire. A broken magneto ground wire makes the magneto hot even when the switch is off. Turn the propeller only in the direction of rotation, and hold it so that you can move away if it kicks.
+Exam answer, things to inspect prior to starting an engine: the oil level. Control travel, free and clear. Loose wires and plumbing. Propeller security. Puddles of fuel or oil under the aircraft. Air inlets free and clear. Engine mount condition and security. Tools or rags left on the engine or the aircraft. And nearby objects, equipment and people on the ground. You should be able to name at least five of these.
+Also: check the fuel quantity and drain samples for water and contamination, check that the cowlings are closed and secured, check that the chocks are in place, and that a fire extinguisher is available and a person is standing by as fire guard. Check the area behind the aircraft, because the propeller slipstream can blow objects, dust and stones onto people or other aircraft.
+Exam answer: when operating an engine for ground inspection, the aircraft should be pointed into the wind. Reasons: the engine is cooled better, the propeller loads are more even, and the readings are more representative. With a tailwind, hot exhaust and air can be drawn back into the cowling, and the engine can overheat.
+Persons running engines must be trained and authorised by their organisation. They must know the aircraft procedures, the emergency procedures, especially for an engine fire on start, and how to communicate with ground staff and air traffic control.
+Before start, the brakes must be set and checked, and the area must be clear. The classic call is clear prop, and you wait for a reply or a signal before engaging the starter.
+
+Part two, starting procedures
+The exact procedure is always in the aircraft flight manual or the pilot's operating handbook. What follows is the typical principle.
+
+Carburettor engines
+Exam answer: before starting a carburettor engine, three controls need to be in the on position: the master switch, the magneto switch, and the fuel valve.
+Typical sequence: fuel selector on the fullest tank or both. Carburettor heat cold, because the heated air passes through an unfiltered inlet and dirt could enter the engine, and because the carburettor heat valve can be damaged by a backfire. Mixture full rich. Throttle cracked open, about a quarter to half an inch. Propeller control, if fitted, fully forward to fine pitch, high r p m. Master switch on. Prime the engine if it is cold, with the primer or by pumping the throttle on engines with an accelerator pump. Be careful with throttle pumping, because extra fuel can collect in the intake and cause an induction fire. Clear the propeller. Magneto switch to start, which engages the starter. Many engines start on the left magneto only, which has the impulse coupling, and the right magneto is switched off by the switch during starting.
+When the engine fires, release the switch to both, adjust the throttle to about one thousand r p m, and check the oil pressure.
+Exam knowledge: oil pressure must be indicated within thirty seconds, in cold weather within sixty seconds. If not, shut down immediately, otherwise the bearings will be destroyed.
+Check that the starter has disengaged. A starter warning light, if fitted, must go out. If the starter stays engaged, the starter motor and its drive can be destroyed.
+Do not crank the starter for long periods. Starters have duty cycle limits, for example ten seconds on and then twenty seconds off, and after several attempts a longer cooling period. Overheated starters burn out.
+
+Fuel injected engines
+Exam answer: the additional system that must be turned on when starting a fuel injected engine compared to a carburettor engine is the fuel boost pump, the electric auxiliary fuel pump. On a cold engine, the boost pump with the mixture rich primes the engine by spraying fuel through the nozzles into the intake ports for a few seconds. Then the mixture is set to idle cutoff, and the starter is engaged. When the engine fires, the mixture is moved to rich.
+
+Hot starting
+A hot fuel injected engine is notoriously hard to start. After shut down, the heat from the engine soaks into the fuel lines and the fuel injection system, and the fuel boils into vapour. On start, the pump delivers vapour instead of fuel. The procedure for a hot start usually involves running the boost pump with the mixture in cutoff for some time to flush the vapour back to the tank and cool the lines, then starting with the throttle open a little more. Always follow the manufacturer's procedure.
+
+Flooded start
+If the engine has received too much fuel, it is flooded. The mixture in the cylinders is too rich to ignite. Signs: fuel dripping from the intake drain or the exhaust, a strong smell of fuel, the engine does not fire. Typical procedure: mixture to idle cutoff, throttle fully open, magnetos on, crank the engine. The open throttle lets air in, the cutoff stops fuel, and the excess fuel is blown out. When the engine fires, immediately close the throttle and move the mixture to rich.
+Danger of an induction fire: when an engine is over primed, fuel collects in the intake. A backfire can ignite it. If a fire occurs during start, the standard advice is to keep cranking, because the airflow will suck the fire into the engine. If the engine starts, run it up for a moment and the fire usually goes out. If not, shut off fuel and use the fire extinguisher.
+
+Starting with external power
+Many aircraft can be started with a ground power unit. The correct voltage and polarity are essential. The aircraft master switch procedure is different for different aircraft, so always follow the manual. After start, the ground power is disconnected before taxi.
+
+Hand starting
+Hand propping is very dangerous and should only be done by trained persons, with a trained person at the controls, the brakes set and the aircraft chocked or tied down. Clear communication is essential: switches off, fuel on, throttle closed, brakes on. Then contact. The person swinging the propeller stands in a stable position and moves away from the propeller after the swing.
+
+Part three, warm up and run up
+After start, the engine must warm up before high power is applied. The oil must reach its minimum temperature. Run at about one thousand to twelve hundred r p m. Too low an idle speed can foul the spark plugs and give poor cooling. Watch the oil pressure, oil temperature, cylinder head temperature and other instruments.
+Exam answer: water in the system and crankcase begins to evaporate when the oil temperature reaches about one hundred and eighty degrees Fahrenheit, about eighty two degrees Celsius. That is why after a flight or a ground run, the oil should reach this temperature, so that condensation water and acids are boiled out. Short ground runs that never reach this temperature are harmful, because they create condensation and corrosion inside the engine.
+
+The run up
+The run up checks the engine at higher power before flight or after maintenance. Typical sequence, following the manual.
+Throttle up to the run up r p m, typically seventeen hundred to two thousand r p m. Check all engine instruments are in the green.
+Magneto check. Exam answer: during a successful magneto check, when one magneto is turned off, the exhaust gas temperature increases and the manifold pressure increases. Why? With only one plug firing in each cylinder, the combustion is slower. The flame takes longer to burn the mixture, so the burning continues longer into the power stroke, and more heat goes into the exhaust. The power falls, the r p m falls, and at a fixed throttle the manifold pressure rises slightly, because the engine draws less air at the lower speed.
+How to check: switch from both to right, note the r p m drop, back to both, wait for the r p m to stabilise, then switch to left, note the drop, then back to both. Exam answer: during a magneto check, the maximum permissible r p m drop from either magneto, prior to removing the aircraft from service, is one hundred and fifty r p m, according to the book. In addition, the difference between the two magnetos is limited, usually to fifty r p m. The actual figures are in the engine or aircraft manual and vary, for example one hundred and twenty five or one hundred and seventy five r p m.
+Interpretation of the magneto check: a normal drop, smooth running, and similar values for both magnetos is good. A larger drop with rough running on one magneto points to a problem in that magneto's circuit. Exam answer: if an engine runs rough during a magneto check, the most likely faulty component is a fouled spark plug. Other causes: a defective ignition lead, a defective magneto, or incorrect timing. No drop at all on one magneto is also a fault: it can mean the magneto is not switching off, the ground wire is broken, so that magneto is hot. Or the timing is too far advanced. A very smooth but large drop on both magnetos can point to late timing.
+Fouled plugs can often be cleared by running the engine at higher power, leaning the mixture for a short time, to burn off the lead or carbon deposits, and then repeating the check. If the fault remains, the plug must be cleaned or replaced.
+
+Propeller check
+Exam answer: during a propeller cycle check, when changing from high pitch to low pitch, the r p m will increase and the manifold pressure will decrease. The reverse also holds: when you pull the propeller control back to coarse pitch, the blade angle increases, the r p m falls and the manifold pressure rises. The propeller is cycled two or three times to circulate warm oil through the propeller hub. Then the governor function is checked at a set r p m.
+Carburettor heat check: apply carburettor heat. The r p m should drop, because the hot air is less dense. If there is ice, the r p m drops and then rises as the ice melts. Return to cold.
+Alternator and electrical check: check the ammeter or loadmeter shows a charge. Exam answer: if the alternator or another component of the charging system fails, the voltmeter will indicate battery voltage, for example around twelve or twenty four volts, instead of the higher charging voltage of about fourteen or twenty eight volts.
+Idle check: close the throttle. The engine should idle smoothly at the specified r p m, without stopping. Then return to about one thousand r p m.
+Vacuum or suction check, if gyro instruments are driven by an engine pump.
+
+Static r p m check
+With a fixed pitch propeller, a full power static r p m check shows whether the engine produces its power. The aircraft is held with the brakes, the throttle fully open, mixture rich, carburettor heat cold. The r p m must reach the value given by the manufacturer, within a tolerance, often plus or minus fifty r p m. A lower r p m means less power, for example from low compression, wrong timing, a restricted intake or exhaust, or wrong mixture. A higher r p m can mean a wrong propeller or a propeller that is too fine.
+With a constant speed propeller, the full power check verifies manifold pressure, r p m, and fuel flow against the manufacturer's values.
+
+Idle mixture check
+The idle mixture is checked with the engine at idle. The mixture control is pulled slowly towards idle cutoff, while watching the tachometer. As the mixture becomes leaner, the r p m first rises slightly and then falls as the engine stops. Exam answer: if, during idle cutoff of a carburettor engine, the engine increases by fifty r p m before stopping, no problem exists. This is normal. The typical acceptable rise is about twenty five to fifty r p m, as specified by the manufacturer.
+Exam answer: a significant increase in r p m during idle cutoff normally indicates an excessively rich idle mixture. If there is no rise at all, or the r p m drops immediately, the idle mixture is too lean. The idle mixture is adjusted on the carburettor or the fuel injection servo, and then the idle speed is set.
+With a manifold pressure gauge, the mixture can also be judged: the manifold pressure falls slightly as the r p m rises.
+
+Shut down
+Exam answer: the proper method for shutting down a reciprocating engine is to turn off electrical devices such as radios and lights. Then turn the mixture control to full lean, idle cutoff. Then the magneto switch off and the master switch off.
+Before shut down, many manufacturers recommend running at about one thousand to twelve hundred r p m for a short time to stabilise the temperatures, and on turbocharged engines a longer cool down. Many procedures also include a quick magneto grounding check at idle: switch the magnetos briefly to off. The engine should start to die. Then immediately back to both. If the engine keeps running with the switch off, a ground wire is broken and the magneto is hot. That is dangerous for anyone touching the propeller. Some manufacturers prefer to do this check during the run up instead.
+Why shut down with the mixture and not the magneto switch? Shutting down with the mixture empties the cylinders and the intake of fuel. If the engine is stopped with the magnetos, fuel mixture remains in the cylinders. If the propeller is then moved, and a magneto is hot, the engine could fire.
+After shut down: fuel selector off if required, controls locked, chocks in, propeller in a safe position, tie down.
+
+Part four, interpretation of engine parameters
+Level three means you must be able to interpret what the instruments tell you.
+
+Oil pressure
+Exam answer: three factors that cause low oil pressure are insufficient oil quantity, high oil temperature, and too low an oil viscosity. Others: a defective relief valve, a worn pump, worn bearings, a clogged suction screen, or a leak.
+Exam answer: a fluctuating mechanical type oil pressure gauge is often caused by air in the instrument line. Other causes: low oil quantity, the pump drawing air, or a sticking relief valve.
+High oil pressure: cold oil, wrong grade, a relief valve stuck closed or set too high.
+
+Oil temperature
+High: low oil quantity, a defective cooler or thermostatic valve, too lean a mixture, damaged baffles, prolonged climb.
+Low: a thermostatic valve stuck open, cold weather, or a defective gauge.
+
+Cylinder head and exhaust gas temperatures
+A high C H T on all cylinders: too lean, poor cooling, damaged baffles, detonation, or too steep a climb.
+A high C H T on one cylinder: a missing baffle, a leaking intake causing a lean mixture, or a clogged injector.
+A low E G T on one cylinder: a fouled plug, a defective ignition lead, or a clogged injector so that the cylinder is not firing properly.
+A high E G T on one cylinder: a lean condition in that cylinder, an intake leak.
+A sudden rise of E G T with roughness can indicate a burnt or sticking exhaust valve.
+
+Fuel flow and pressure
+High fuel flow indication with low power on a pressure type system: clogged nozzles.
+Low fuel pressure: a failing engine driven pump, a clogged filter, an air leak in the suction side, or vapour lock.
+Exam answer about vapour lock in flight: vapour lock can occur at high altitudes when the ambient pressure is reduced. The boiling point of fuel falls as pressure falls. Hot fuel in the lines then boils and forms vapour bubbles, which block the pump. Vapour lock is also very common on the ground on hot days, after shut down, or with high volatility fuel such as automobile gasoline. Boost pumps in the tank push fuel under pressure and prevent vapour lock.
+
+Manifold pressure
+Manifold pressure too high at idle: a leak in the intake allows air past the throttle, or the idle r p m is too low.
+Manifold pressure lower than expected at full power: a restricted air filter, an alternate air door stuck, carburettor ice, or on turbocharged engines a wastegate problem.
+
+Rough running
+The classic approach to rough running: first find out when it happens. At all power settings, at idle only, at high power only, on one magneto only. Rough at idle only: idle mixture wrong, induction leaks, or fouled plugs. Rough at high power: ignition problems, because higher cylinder pressure makes sparks harder to produce, or fuel supply problems. Rough on one magneto only: ignition, as discussed. Rough with carburettor heat: ice or a too rich mixture.
+
+Part five, inspection of the engine and components
+Inspections are done to the manufacturer's criteria, tolerances and data. This means you use the maintenance manual, the service bulletins, the airworthiness directives and the specified tolerances. You do not decide by feeling.
+
+Compression testing
+The compression test checks how well the cylinder seals: the rings, the valves and the cylinder head.
+There are two methods.
+The direct compression test: a compression gauge is screwed into the spark plug hole, the engine is cranked, and the highest pressure reached is noted. This is common on cars, but on aircraft engines it is less used because it gives only a relative value and requires a running starter.
+The differential compression test is the standard method for aircraft engines. Compressed air, typically at eighty P S I, is fed through a calibrated orifice into the cylinder. Two gauges show the supply pressure and the pressure in the cylinder. The more the cylinder leaks, the lower the cylinder pressure. A reading of eighty over seventy two means seventy two P S I remain in the cylinder with eighty supplied.
+Exam answer: the piston must be at top dead centre on the compression stroke, both valves closed. If the piston is slightly off, the air pressure will push the piston down and turn the engine, so the propeller must be held firmly. This is dangerous. The person holding the propeller must be ready for it to move. Make sure the magnetos are off and grounded.
+Exam answer: a differential compression test is done at normal operating temperature for two reasons: the internal tolerances due to heat expansion are similar to those during operation, and all components are properly lubricated. So run the engine first, or test immediately after a flight.
+The limit: in the past, a fixed rule of thumb was used, for example a loss of more than twenty five percent was not acceptable. Today, Continental and others use a master orifice. The master orifice tool is used with the same tester to establish the minimum acceptable cylinder pressure on that day, with that tester and that air supply. The cylinder reading must be above this value.
+Finding the source of leakage: listen for escaping air. Exam answer: a hissing sound from the exhaust system during a differential compression check indicates a leaking exhaust valve or seat. Air from the intake or the air filter means a leaking intake valve. Air from the oil filler, the breather or the dipstick tube means air past the piston rings. Air bubbling in the coolant on liquid cooled engines or from an adjacent cylinder's spark plug hole means a leaking cylinder head gasket or a crack.
+A low reading is not immediately a reason to remove the cylinder. The manufacturer's guidance allows for further steps: run the engine and retest, because a piece of carbon may have held a valve open. Tap the valve gently with a soft mallet while the cylinder is pressurised to seat it. Then use a borescope to inspect the cylinder.
+Exam answer: a cylinder with low compression may be indicated by a large accumulation of carbon flakes within the pleats of an oil filter. Carbon that passes the rings means blow by.
+
+Borescope inspection
+The borescope is an optical or video instrument that is inserted through the spark plug hole. It shows the cylinder wall, the piston crown, the valves and the valve seats. Today video borescopes with articulating tips are common. Signs to look for:
+On exhaust valves: an uneven colour pattern, a hot spot or a crescent shape that shows a valve is starting to burn. A burnt valve is often seen as a chipped edge or a dark area.
+On cylinder walls: scoring, scratches, corrosion, and the condition of the honing pattern. A shiny wall without a crosshatch means wear.
+On the piston: deposits, damage from detonation, cracks.
+The borescope is used with compression testing and as a regular inspection tool. Many manufacturers now recommend borescope inspection at every hundred hour or annual inspection.
+
+Oil filter and screen inspection
+We covered this in sixteen point nine. At every oil change, the filter is cut open and inspected. The amount and type of material is compared with the manufacturer's criteria. Lycoming and Continental have service publications with tables that tell you what to do with the quantities of metal found. Ferrous and non ferrous particles are separated with a magnet.
+
+Spark plug inspection
+The plug condition tells you a lot. Normal: light brown or grey deposits. Black sooty: too rich mixture or prolonged idling. Oily black: oil passing the rings or valve guides, often in the lower plugs of inverted or horizontally opposed engines. Lead fouling: grey or tan glazed deposits from leaded fuel, especially with cool running. Worn electrodes: the gap becomes too large, the plug needs higher voltage, misfires at high power. The plugs are rotated, top to bottom and from one side to the other, at each cleaning to equalise wear.
+
+Ignition timing check
+The magneto to engine timing is checked with a timing light or a timing buzzer, at the specified number of degrees before top dead centre. The internal timing, the E gap, is checked as described in sixteen point five.
+
+Valve clearance
+Engines with hydraulic lifters have no routine clearance adjustment, but the dry tappet clearance is checked after assembly. Engines with solid lifters, such as some radial engines and some Rotax and other engines, need regular valve clearance checks.
+
+Other checks
+Check the induction system for leaks, the exhaust system for cracks and leaks, especially at the slip joints and the heat exchanger for the cabin heat, because a crack there allows carbon monoxide into the cabin. Check the engine mount, the baffles, the controls for full travel, the fuel system for leaks, and the hoses for condition. Record all findings and use the manufacturer's tolerances.
+
+Engine troubleshooting principles
+Level three means you must be able to apply logic. A good method: gather information, from the pilot report and the instruments. Reproduce the problem on the ground if possible. Think of the three things an engine needs: air, fuel and spark, plus compression. Isolate: is it one cylinder or all? Is it ignition or fuel? Use the manufacturer's troubleshooting charts. Make one change at a time and check the result. Document everything.
+
+Errors and weak points in the source book
+First, the book gives the permissible magneto drop as one hundred and fifty r p m. This is a typical value only. The actual value, and the maximum difference between the two magnetos, is given in the engine or aircraft manual. Always use the manual.
+Second, the book converts one hundred and eighty degrees Fahrenheit to eighty three degrees Celsius. The exact conversion is about eighty two degrees Celsius. A minor point, but correct numbers matter.
+Third, the book answer that vapour lock occurs at high altitudes is incomplete. Vapour lock is also very common on the ground in hot weather and with high volatility fuel, and on fuel injected engines after shut down.
+Fourth, the book's list of controls to be on before starting a carburettor engine, master, magneto, and fuel valve, is correct as an exam answer. In practice, the magnetos are switched on only at the moment of starting, after the propeller is clear, and many key switches combine the magneto and the starter.
+
+Exam traps
+Trap one: the aircraft is pointed into the wind for ground runs.
+Trap two: carburettor engines need master, magneto and fuel valve on, fuel injected engines need the boost pump as well.
+Trap three: during a successful magneto check, E G T increases and manifold pressure increases.
+Trap four: the book's maximum magneto drop is one hundred and fifty r p m, rough running points to a fouled plug.
+Trap five: high pitch to low pitch, r p m increases, manifold pressure decreases.
+Trap six: a fifty r p m rise at idle cutoff is normal, a large rise means too rich.
+Trap seven: shut down with electrical off, mixture to cutoff, then magnetos and master off.
+Trap eight: differential compression test at top dead centre compression, at operating temperature.
+Trap nine: hissing from the exhaust means a leaking exhaust valve, carbon flakes in the filter mean low compression.
+Trap ten: water evaporates from the oil at about one hundred and eighty degrees Fahrenheit.
+
+Summary
+Let us sum up sub-module sixteen point twelve.
+One. Before any engine run, the area, the aircraft and the propeller are checked, and the aircraft is pointed into the wind.
+Two. Starting procedures differ for carburettor and fuel injected engines, and the oil pressure must show within thirty seconds.
+Three. Flooded, hot and cold starts need special procedures, and an induction fire is fought first by continuing to crank.
+Four. The magneto check shows a small drop with rising E G T and manifold pressure, and a rough drop points to a fouled plug.
+Five. The idle mixture check should give a small rise of about twenty five to fifty r p m, and a large rise means too rich.
+Six. Shut down with the mixture, never with the magnetos, and check that the magnetos ground properly.
+Seven. The differential compression test is done warm, at top dead centre compression, with the master orifice, and the sound of escaping air locates the leak.
+Eight. Borescope, filter, spark plug and timing inspections against the manufacturer's data complete the picture.
+Test yourself now. Describe a complete run up with magneto, propeller and idle mixture checks, and what each result means. Tell me how you find the source of a leak in a differential compression test. And explain why we shut down with the mixture. If you can do that, you have mastered this sub-module.

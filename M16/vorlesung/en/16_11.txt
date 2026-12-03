@@ -1,0 +1,99 @@
+### 16.11 Powerplant Installation
+Module sixteen, Piston Engine. Sub-module sixteen point eleven, Powerplant Installation.
+The EASA syllabus lists: configuration of firewalls, cowlings, acoustic panels, engine mounts, anti vibration mounts, hoses, pipes, feeders, connectors, wiring looms, control cables and rods, lifting points and drains.
+For the B one licence this is level two. You must know what each part of the installation does, how it is built, and what to look for during inspection and maintenance.
+The powerplant installation is everything that connects the engine to the aircraft: structurally, mechanically, electrically, and through fluids. The engine itself may be in perfect condition, but if the installation is faulty, the aircraft is in danger.
+
+The firewall
+The firewall separates the engine compartment from the rest of the aircraft. On a single engine aircraft, it is the bulkhead between the engine and the cabin. On a twin, it is the rear wall of the engine nacelle in front of the wing structure. Its purpose is to stop an engine fire from spreading into the airframe and the cabin, at least for long enough for the crew to act and land.
+Firewalls are made of fire resistant materials, typically stainless steel sheet, titanium, or in some cases terne plate or galvanised steel. Certification standards require that the firewall withstands a flame of about two thousand degrees Fahrenheit, roughly one thousand one hundred degrees Celsius, for fifteen minutes without burning through. This is called fireproof. A material that withstands the flame for five minutes is called fire resistant.
+Every opening in the firewall for wires, hoses, cables and controls is a weak point. Exam answer: any opening in the firewall made for the passage of wires, hoses and other devices must be carefully sealed to prevent the flow of smoke or fumes in the event of a fire. In fact it must also stop flames. Approved fireproof grommets, bulkhead fittings and fire resistant sealants are used. Fluid lines pass through steel bulkhead fittings. Wires pass through fireproof grommets or sealed connectors.
+Anything mounted on the firewall on the engine side must be fire resistant. Brake fluid reservoirs, fuel selector valves and other parts on the cabin side are protected by the firewall.
+During inspection, check the firewall for cracks, especially around the engine mount attachment points, for corrosion, for loose rivets, and for gaps around the penetrations. Any unused hole must be closed with an approved patch.
+
+Cowlings
+The cowling is the removable cover around the engine. Exam answer: the three primary functions of an engine cowling are the aerodynamic function, engine cooling, and establishing correct pneumatic pressures around the engine. In words: the cowling gives the front of the aircraft a smooth, low drag shape. It guides the cooling air into the engine baffles and out at the bottom, creating the pressure difference across the cylinders that drives the cooling airflow, as we learnt in sixteen point six. And it protects the engine from the weather and the surroundings, and protects people from the hot and rotating parts.
+Cowlings are made of aluminium alloy sheet, or more often of composite materials such as glass fibre or carbon fibre. Areas near the exhaust are protected with heat shields or stainless steel. The cowling consists of an upper and a lower half, sometimes with access doors for the oil dipstick and the filler. They are held by quick release fasteners, such as Camloc or Dzus fasteners, quarter turn fasteners, or by hinges with removable pins. Some cowlings carry cowl flaps, which we covered in sixteen point six.
+Inspection: check for cracks, especially at fastener holes and attachment points, for chafing where the cowling touches the engine or exhaust, for heat damage and delamination of composites, for loose or missing fasteners, and for damaged seals. A loose cowling in flight can separate and strike the propeller or the tail.
+A very important practical rule: after any maintenance with open cowlings, check that all fasteners are closed and secured before flight. Forgotten cowling fasteners are a well known cause of incidents.
+
+Acoustic panels
+Acoustic panels reduce the noise from the engine and the propeller reaching the cabin and the environment. On piston aircraft they are mainly found as insulation blankets on the cabin side of the firewall and in the cabin walls. Inside the engine compartment, sound absorbing materials must be fire resistant and must not absorb fuel or oil, because a soaked panel would be a fire hazard. Damaged or oil soaked acoustic panels must be replaced. In turbine engine nacelles, acoustic panels are honeycomb sandwich panels with perforated skins, which is more a topic for module fifteen.
+
+Engine mounts
+The engine mount carries the engine and transmits all loads from the engine to the airframe: the weight, the thrust or pull of the propeller, the torque reaction, the gyroscopic loads, and the inertial loads during manoeuvres and landings.
+On light aircraft, the engine mount is usually a welded tubular structure made of chrome molybdenum steel tubes, often called four one three zero steel. It is bolted to the firewall at four or more points, and the engine is attached to it through rubber mounts. The mount is designed so that the engine can be removed and installed with the mount staying on the aircraft, or as a quick engine change unit with the mount.
+Two mounting types exist on opposed engines: the conical mount, where the rubber mounts are at an angle and the engine is held at the back of the crankcase, and the dynafocal mount. In the dynafocal mount, the rubber mounts are tilted so that their lines of action point towards the centre of gravity of the engine and propeller. This allows the engine to vibrate around its centre of gravity and decouples the torque vibrations from the airframe very effectively. Radial engines are mounted on a ring at the rear.
+Inspection of engine mounts: check the welded tubes for cracks, especially at the welds and near the attachment points. Use a magnifying glass, dye penetrant, or magnetic particle inspection if a crack is suspected. Check for corrosion, especially inside the tubes, and for bending, denting and chafing. Check bolts for correct torque and safety. Some mounts have a small hole drilled into the tube for inspection, or are filled with oil to protect the inside against corrosion. A crack in an engine mount is never left until the next inspection. It must be repaired by an approved repair or the mount must be replaced.
+
+Anti vibration mounts
+Between the engine and the mount are the anti vibration mounts, also called shock mounts or isolators. They are rubber bushings bonded to metal parts, sometimes in the form of a sandwich of rubber and metal plates. They isolate the airframe from engine vibration, reduce noise and fatigue, and allow the engine some movement.
+Rubber ages. It hardens, cracks, swells when soaked with oil, and sags under load. Inspect for cracks in the rubber, separation from the metal, oil contamination, and permanent set or sagging. A sagging engine can be seen when the gap between the spinner and the cowling is no longer even, or when the engine is lower than normal. Anti vibration mounts are normally replaced at engine overhaul or according to their condition. They must be torqued to the specified value. Overtightening squeezes the rubber and destroys its function.
+Because the engine moves on its rubber mounts, all connections between engine and airframe must be flexible. That is the topic of the next part.
+Also important: because the engine is isolated by rubber, it has no good electrical connection to the airframe. Bonding straps, braided copper or aluminium straps, connect the engine to the airframe. They carry the starter return current and prevent static charges and radio interference. A broken bonding strap can cause starting problems or radio noise, and in the worst case, starter current tries to find another path, for example through control cables, fuel lines or the throttle cable, and can damage them.
+
+Hoses, pipes, feeders and connectors
+Fluid lines carry fuel, oil, hydraulic fluid and air between the engine and the airframe.
+Exam answer: rigid tubing is not used when connecting items on the firewall to the engine, because the relative movement of the engine on its mounts would quickly cause the tube to fail. That is why flexible hoses are used across the gap between the firewall and the engine.
+Flexible hoses on the engine are usually made of synthetic rubber, for example Buna N or neoprene, with fabric or wire braid reinforcement. Hoses in the fire zone carrying flammable fluids must be fire resistant, which means they have a fire sleeve, an orange or red silicone coated glass fibre cover, or are made of polytetrafluoroethylene with a steel braid. Fire sleeves protect the hose in a fire for a limited time.
+Hoses must be installed with some slack, about five to eight percent, because a hose shortens slightly under pressure. They must not be twisted. The lay line, a coloured line printed along the hose, shows if a hose is twisted. Minimum bend radii must be respected. Hoses must be supported by clamps at regular intervals and must not touch the exhaust or sharp edges.
+Rigid pipes are used on the engine itself and in the airframe. They are made of aluminium alloy, stainless steel or titanium. Pipes are joined by flared fittings, flareless fittings, or beaded ends with hose clamps for low pressure lines.
+Feeders, in this syllabus, are the supply lines and the electrical feeder cables to the engine, for example the main power cable from the starter relay to the starter.
+Connectors include fluid line fittings and electrical connectors. Fluid fittings must be tightened to the correct torque, not overtightened, and safety wired where required. Electrical connectors must be locked and protected from moisture.
+Lines are identified with colour coded tape or bands. For example, fuel is red, oil is yellow, hydraulic fluid is blue and yellow, and fire protection is brown. The exact codes are listed in the standards, and you should know the main ones.
+Inspection: check hoses for cracks, hardening, swelling, leaks, chafing and correct support. Check for oil or fuel stains, which point to leaks. Replace hoses according to their age or condition, as specified by the manufacturer. Many engine manufacturers specify hose replacement at engine overhaul or after a certain number of years.
+
+Wiring looms
+The wiring loom, or harness, is a bundle of wires tied together. It carries power and signals between the engine and the airframe: the starter cable, the alternator output, the magneto ground wires, the sensor leads for the instruments, and the wiring for electric fuel pumps.
+Wires in the engine compartment must be resistant to heat and fluids. They are tied together with lacing cord or cable ties, and supported by cushioned clamps every few inches. They must be routed away from hot parts and fluid lines, and above fluid lines where possible, so that a leaking line does not drip onto the wires. Drip loops are made where a wire enters a connector from above, so that water runs off the loop instead of into the connector.
+Exam answer: the principal danger of using rubber inserts on conduit clamps, also called cushion clamps, when securing control cable conduits is that the rubber cushion will degrade over time. The rubber can be destroyed by heat, oil or fuel, and then the clamp no longer holds and the wire or conduit can chafe against the metal clamp. In the fire zone, clamps with fire resistant cushions must be used.
+Inspection: check for chafing, broken insulation, overheated or discoloured wires, loose connectors, corroded terminals and missing clamps. Pay attention to the magneto ground wires, because a broken ground wire makes the magneto hot.
+
+Control cables and rods
+The engine controls, throttle, mixture, propeller, carburettor heat, alternate air and cowl flaps, connect the cockpit to the engine. Three types exist.
+Push pull cables, also called Bowden cables or flexible push pull controls: an inner cable or wire moves inside a flexible sheath. They can push and pull, but only over limited forces.
+Solid push pull rods: rigid tubes or rods with rod ends, connected by bellcranks. Exam answer: the advantage of push pull rods over braided control cables is that braided cables can only exert force in the pulling direction. So a single braided cable needs a second cable or a return spring, while a rod can both push and pull.
+Braided steel control cables with pulleys: these are used on larger aircraft and need a closed loop, two cables, one for each direction.
+All engine controls must be adjusted so that the control lever reaches its stop in the cockpit and the engine lever reaches its stop on the engine, with a little cushion or springback at both ends. Exam level knowledge: you check full travel, freedom of movement, correct direction of movement, friction lock function, and cushion at the stops. On the throttle, mixture and propeller controls, the stop on the engine must be reached before the stop in the cockpit, so that the engine component sees its full travel.
+Control rod ends must be safetied and their threads must be visible in the inspection hole, to show that the rod end is screwed in far enough. Clamps on cables must not crush them.
+A special point: some engines have a spring on the mixture or throttle linkage, so that if the cable breaks, the lever goes to full rich or full power. This is a safety feature. Know the direction for your aircraft.
+
+Lifting points
+Engines have designated lifting points, lugs or eyes on the crankcase. Only these points and the approved lifting sling or hoist must be used. Never lift the engine by the propeller, the exhaust, the intake pipes or the accessories.
+Exam answer: when lifting an engine for removal from an airframe, a critical concern is that all wires, hoses, linkages, supports and so on have been completely disconnected and moved out of the way. As the engine is lifted, a forgotten connection can tear lines, damage connectors, or cause the engine to swing.
+During the lift, the weight is taken up slowly, the engine mount bolts are removed, and the engine is moved away carefully while somebody watches all sides. The aircraft's centre of gravity changes dramatically when the engine is removed. A tail dragger or a nose wheel aircraft may tip onto its tail, so the tail must be supported before the engine is taken off.
+
+Drains
+Drains carry away fluids that must not collect in the engine compartment. These are fuel from the carburettor or fuel injection overflow, the fuel pump seal drain, the oil from the breather, the vapour return, and water. Drain lines are led overboard at the bottom of the cowling, clear of the exhaust and hot parts. They must be free and unobstructed. Never block a drain line. If fluid comes out of a drain, it tells you something. For example, fuel from the fuel pump seal drain means a leaking seal, and the manufacturer specifies how much is acceptable.
+Some installations have drain collectors or drain tanks to prevent fluid from being spilled onto the runway, which is more common on turbine aircraft.
+The cowling also has drain holes at the lowest points so that fuel and water do not collect inside.
+
+Quick engine change unit
+To save time, engines are often prepared as a quick engine change unit. It contains the engine with all accessories, the mount, the baffles, and sometimes the exhaust and the cowling, ready to be installed. This means the aircraft is out of service for a much shorter time.
+
+Errors and weak points in the source book
+First, the book answer for firewall openings mentions only smoke and fumes. Fire seals must also stop flames and hot gases. In the exam, the book wording is the expected answer, but the real purpose is to maintain the firewall's fire resistance.
+Second, the book's three cowling functions, the aerodynamic function, engine cooling, and correct pneumatic pressures, overlap. Cooling and correct pressures are actually the same thing, since the pressures drive the cooling. Protection of the engine from the outside and of people from the engine is missing. Know the book answer, but understand the whole picture.
+Third, the book uses the term feeder without a clear definition. Understand it as the supply lines, fluid and electrical, to the engine.
+
+Exam traps
+Trap one: openings in the firewall must be sealed to prevent the flow of smoke or fumes in a fire.
+Trap two: the three cowling functions are aerodynamic, cooling, and establishing correct pneumatic pressures.
+Trap three: rigid tubing is not used between firewall and engine because the engine moves on its mounts.
+Trap four: before lifting an engine, everything must be disconnected and out of the way.
+Trap five: push pull rods can push and pull, braided cables can only pull.
+Trap six: rubber cushions on clamps degrade over time.
+Trap seven: the dynafocal mount points the rubber mounts at the centre of gravity of the engine.
+Trap eight: bonding straps are needed because the rubber mounts isolate the engine electrically.
+
+Summary
+Let us sum up sub-module sixteen point eleven.
+One. The firewall is fireproof, typically stainless steel or titanium, and all openings must be sealed.
+Two. The cowling provides low drag, guides the cooling air and creates the pressure difference, and must be checked for secure fasteners.
+Three. The engine mount carries all engine loads to the airframe and must be inspected for cracks at welds and attachment points.
+Four. Anti vibration mounts isolate vibration but age, and bonding straps must bridge them electrically.
+Five. Flexible hoses with slack bridge the gap between the moving engine and the airframe, and fire sleeves protect hoses in the fire zone.
+Six. Wiring looms must be clamped, protected against heat and fluids, and routed above fluid lines.
+Seven. Engine controls must reach full travel with cushion at both stops, and rods can push and pull, cables only pull.
+Eight. Engines are lifted only by the approved points after everything is disconnected, and drains must never be blocked.
+Test yourself now. Explain why there are no rigid pipes between firewall and engine. Name the three cowling functions from the book. And tell me why bonding straps are needed between the engine and the mount. If you can do that, you have mastered this sub-module.

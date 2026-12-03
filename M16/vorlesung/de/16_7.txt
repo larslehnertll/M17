@@ -1,0 +1,103 @@
+### 16.7 Aufladung und Turboaufladung
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt sieben, Aufladung und Turboaufladung.
+Der Lehrplan der Agentur der Europäischen Union für Flugsicherheit nennt: Grundsätze und Zweck der Aufladung und ihre Auswirkungen auf die Motorkenngrößen. Aufbau und Arbeitsweise von Lader und Abgasturbolader. Die Fachbegriffe der Anlage. Die Regelsysteme. Und den Schutz der Anlage.
+Für die Lizenz der Kategorie B eins gilt Stufe zwei. Sie müssen erklären können, warum man auflädt, wie die Anlagen aufgebaut sind, wie die Regler den Ladedruck in Grenzen halten und was schiefgehen kann. Die Fachbegriffe sind ein beliebtes Prüfungsthema, achten Sie also genau auf die Begriffsbestimmungen.
+
+Warum aufladen?
+Wir haben in sechzehn Punkt zwei gelernt, dass ein Saugmotor mit zunehmender Höhe Leistung verliert, weil die Luft dünner wird und jeder Ansaugtakt eine kleinere Luftmasse aufnimmt. In zehntausend Fuß Höhe bleiben nur noch etwa zwei Drittel der Leistung in Meereshöhe.
+Aufladen heißt, die Ansaugluft zu verdichten, bevor sie in die Zylinder gelangt, damit der Motor je Takt mehr Luftmasse aufnimmt, als er von selbst ansaugen würde. Ein Lader ist nichts anderes als eine Luftpumpe in der Ansauganlage. Mehr Luftmasse bedeutet, dass mehr Kraftstoff verbrannt werden kann, und damit entsteht mehr Leistung.
+Es gibt zwei Ziele. Erstens die Leistung in Meereshöhe bis in größere Höhen zu erhalten. Das ist der Höhenausgleich. Zweitens mehr als die Leistung in Meereshöhe zu erzeugen, indem der Ladedruck schon am Boden über den Umgebungsdruck angehoben wird. Das ist die Bodenaufladung. Motoren, die in der Höhe nur den Ladedruck von Meereshöhe wiederherstellen, nennt man höhennormalisiert. Motoren, die über den Druck in Meereshöhe hinaus aufladen, nennt man bodenaufgeladen.
+Denken Sie an sechzehn Punkt eins: Mit Aufladung kann der Liefergrad über einhundert Prozent liegen.
+
+Auswirkungen auf die Motorkenngrößen
+Die Aufladung erhöht den Ladedruck. Damit steigen auch Druck und Temperatur am Ende der Verdichtung, weil die Verdichtung die Wirkung des Ladedrucks vervielfacht. Beim Verdichten erwärmt sich die Luft außerdem, die Ansauglufttemperatur steigt also. Höhere Drücke und Temperaturen erhöhen die Klopfgefahr. Deshalb haben aufgeladene Motoren in der Regel ein niedrigeres Verdichtungsverhältnis als Saugmotoren, brauchen Kraftstoff mit hoher Oktanzahl, laufen bei hoher Leistung mit fetterem Gemisch und benötigen einen genau begrenzten höchsten Ladedruck. Zylinderkopftemperatur und Abgastemperatur steigen, und die thermische und mechanische Belastung von Kolben, Ringen, Ventilen und Lagern nimmt zu. Ein Abgasturbolader erzeugt zudem einen Gegendruck im Abgas, der die Ladungswechselverluste etwas erhöht. Die Aufladung bringt also viel Leistung, muss aber genau geregelt werden.
+
+Mechanisch angetriebene Lader
+Ein mechanischer Lader wird über Zahnräder direkt von der Kurbelwelle angetrieben. Prüfungsantwort: Ein Lader wird direkt von der Kurbelwelle angetrieben, ein Abgasturbolader von den Abgasen.
+Das Herzstück ist ein Radialverdichter, ein Laufrad. Bei Sternmotoren sitzt es im Laderteil zwischen Vergaser und Zylindern. Das Laufrad dreht über ein Übersetzungsgetriebe sehr schnell, typisch mit dem sechs- bis zwölffachen der Kurbelwellendrehzahl. Das Gemisch tritt in der Mitte ein, am Laufradauge, und wird vom Laufrad mit hoher Geschwindigkeit nach außen geschleudert. Um das Laufrad herum liegt der Diffusor, ein Kranz aus sich erweiternden Leitschaufeln oder Kanälen. Prüfungsantwort: Der Diffusor verringert die Geschwindigkeit der aus dem Verdichter austretenden Luft und erhöht ihren Druck. Die Bewegungsenergie wird in Druck umgewandelt. Vom Diffusor gelangt das verdichtete Gemisch in die Ansaugrohre.
+Ein nützlicher Nebeneffekt: Bei Sternmotoren vermischt das Laufrad Kraftstoff und Luft gründlich und verteilt das Gemisch gleichmäßig auf alle Zylinder.
+Mechanische Lader gibt es einstufig mit fester Übersetzung, mit zwei Gängen oder sogar stufenlos. Ein Zweiganglader hat eine niedrige Übersetzung für Start und geringe Höhen und eine hohe Übersetzung für große Höhen, umgeschaltet über Kupplungen. Der Nachteil mechanischer Lader: Sie entnehmen der Kurbelwelle Leistung, oft eine erhebliche Menge, und ihr Ladedruck hängt direkt von der Motordrehzahl ab.
+
+Abgasturbolader
+Ein Abgasturbolader nutzt die Energie im Abgas, die sonst verloren ginge. Er besteht aus einer Turbine und einem Verdichter auf einer gemeinsamen Welle. Das Abgas treibt die Turbine an. Die Turbine treibt den Verdichter an. Der Verdichter verdichtet die Ansaugluft.
+Das Turbinenrad sitzt im Turbinengehäuse, das mit der Abgasanlage verbunden ist. Bevor das Gas das Turbinenrad erreicht, strömt es durch eine sich verengende Düse, die Teil des schneckenförmigen Turbinengehäuses ist. Prüfungsantwort: Die Abgase werden in einer sich verengenden Düse beschleunigt, bevor sie in die Turbine eintreten. Das schnelle Gas trifft auf die Turbinenschaufeln und dreht das Rad mit sehr hoher Drehzahl, bei kleinen Turboladern oft über einhunderttausend Umdrehungen pro Minute. Turbinenräder bestehen aus hitzebeständigen Nickellegierungen.
+Das Verdichterrad ist ein Radiallaufrad aus Aluminiumlegierung. Es saugt gefilterte Luft an, beschleunigt sie nach außen, und Diffusor und schneckenförmiges Verdichtergehäuse wandeln Geschwindigkeit in Druck um.
+Die Welle läuft in Lagern, meist schwimmenden Gleitlagerbuchsen, die mit Motoröl unter Druck geschmiert und gekühlt werden. Öldichtungen an beiden Enden halten das Öl aus Verdichter und Turbine fern. Das Öl fließt durch Schwerkraft oder über eine Rückförderpumpe in den Ölsumpf des Motors zurück.
+Die verdichtete Luft aus dem Turbolader nennt man Luft im Ladeluftbereich vor der Drosselklappe, ihren Druck den Druck vor der Drosselklappe oder Laderdruck. Sie strömt zum Drosselklappengehäuse und dann durch die Drosselklappe in das Ansaugrohr. Der Druck hinter der Drosselklappe ist der Ladedruck im Ansaugrohr.
+
+Das Abgasbypassventil
+Wie regelt man einen Abgasturbolader? Man regelt, wie viel Abgas durch die Turbine strömt. Das Bauteil dafür ist das Abgasbypassventil, eine Drosselklappe oder ein Tellerventil in einer Umgehungsleitung um die Turbine. Ist das Bypassventil offen, umgeht der größte Teil des Abgases die Turbine und strömt ins Freie, die Turbine dreht langsam und liefert wenig Ladedruck. Schließt das Bypassventil, wird mehr Abgas durch die Turbine gezwungen, die Turbine wird schneller und der Ladedruck steigt. In großer Höhe ist das Bypassventil fast ganz geschlossen, um den Ladedruck zu halten.
+Bypassventile gibt es fest eingestellt, von Hand betätigt oder selbsttätig geregelt.
+Ein fest eingestelltes Bypassventil, auch feste Umgehungsblende genannt, hat eine feste Öffnung. Es ist einfach, aber der Pilot muss den Leistungshebel sorgfältig bedienen und den Ladedruck beobachten.
+Ein handbetätigtes Bypassventil verstellt der Pilot über ein Bedienelement. Er muss es vor dem Zurücknehmen der Leistung öffnen und mit der Höhe nachstellen. Das ist anspruchsvoll und fehleranfällig.
+Ein selbsttätiges Bypassventil wird von einem hydraulischen Stellzylinder mit Motoröldruck verstellt. Der übliche Stellzylinder arbeitet so: Der Öldruck wirkt auf einen Kolben und schließt das Bypassventil gegen eine Feder. Die Feder öffnet das Bypassventil. Prüfungsantwort: Steigt der Öldruck im Stellzylinder, schließt das Bypassventil und die Drehzahl des Turboladers steigt. Den Öldruck im Stellzylinder bestimmt ein Regler, der Öl aus dem Stellzylinder zum Motor zurückfließen lässt. Mehr Ablauf, weniger Druck, das Bypassventil öffnet. Weniger Ablauf, mehr Druck, das Bypassventil schließt.
+Diese Bauart ist in eine Richtung ausfallsicher: Fällt der Öldruck aus, öffnet die Feder das Bypassventil, und der Motor verliert nur Ladedruck, wird aber nicht überladen. Prüfungsantwort jedoch: Klemmt das Bypassventil in geschlossener Stellung, kann die Turbine überdrehen und der Motor überladen werden.
+
+Regelsysteme
+Die Regler erfassen Drücke und entscheiden, wie viel Öl aus dem Stellzylinder abfließt. Das Buch beschreibt die Regler von Lycoming sowie von Cessna und Continental. Prüfungsantwort auf die Frage, welche Größen selbsttätige Bypassregler überwachen können: den Ladedruck im Ansaugrohr, den Druck am Verdichteraustritt vor der Drosselklappe, die Änderungsgeschwindigkeit dieses Drucks und den Druck in der Triebwerksgondel oder den Umgebungsdruck.
+
+Die Anlage von Lycoming
+Der Dichteregler begrenzt den höchsten Ladedruck bei Vollgas. Er enthält einen mit trockenem Stickstoff gefüllten Federbalg, der Druck und Temperatur der Luft vor der Drosselklappe erfasst. Prüfungsantwort: Der Dichteregler überwacht Druck und Temperatur der Luft vor der Drosselklappe. Er regelt also die Dichte der Ladung, nicht nur ihren Druck. Ist die Luft kalt und dicht, lässt er weniger Druck zu, ist sie warm, lässt er mehr zu. Er arbeitet nur bei Vollgas.
+Der Differenzdruckregler arbeitet im Teillastbereich. Er erfasst den Druckunterschied an der Drosselklappe, also zwischen dem Druck vor der Drosselklappe und dem Ladedruck im Ansaugrohr. Prüfungsantwort: Er vergleicht den Druck vor der Drosselklappe mit dem Ladedruck. Er hält diesen Unterschied klein, typisch einige Zoll Quecksilbersäule, indem er das Bypassventil verstellt. So verhindert er, dass der Turbolader in Teillast viel mehr Druck erzeugt als nötig, was die Luft erhitzen und Energie verschwenden würde, und er vermindert das Selbstaufschaukeln.
+Ein Überdruckventil für den absoluten Druck schützt vor Überladung. Übersteigt der Druck in der Ansauganlage einen festgelegten Wert, öffnet es und lässt Luft ab.
+
+Die Anlagen von Cessna und Continental
+Der Absolutdruckregler begrenzt den höchsten Druck vor der Drosselklappe. Er enthält eine Druckdose, die den absoluten Druck erfasst. Erreicht der Druck den Sollwert, dehnt sich die Dose aus, öffnet ein Tellerventil, lässt Öl aus dem Stellzylinder ab, und das Bypassventil öffnet.
+Der veränderliche Absolutdruckregler ist mit dem Leistungshebel verbunden. Er gibt einen Solldruck je nach Stellung des Leistungshebels vor, sodass der Ladedruck dem Leistungshebel folgt.
+Der Druckverhältnisregler arbeitet in größeren Höhen. Er begrenzt das Verhältnis zwischen dem Druck vor der Drosselklappe und dem Umgebungsdruck, um ein Überdrehen des Turboladers in dünner Luft zu verhindern.
+Der Druckanstiegsregler begrenzt, wie schnell der Druck vor der Drosselklappe steigen kann, wenn der Leistungshebel schnell nach vorn geschoben wird. Er verhindert Überladung und Überschwingen. Ohne ihn müsste der Pilot den Leistungshebel sehr langsam vorschieben und dabei das Anzeigegerät beobachten. Häufig ist er mit dem Absolutdruckregler in einem Gehäuse vereint.
+Das Ladedruck-Überdruckventil, ein federbelastetes Tellerventil, öffnet, wenn der Druck eine voreingestellte Grenze überschreitet. Trotz seines Namens sitzt es vor der Drosselklappe, also stromauf, und nicht im Ansaugrohr. Warum? Säße es im Ansaugrohr, entstünde bei jedem Öffnen ein Leck, und das Kraftstoff-Luft-Gemisch würde gestört. Vor der Drosselklappe, vor der Kraftstoffzumessung, senkt das Öffnen nur den Druck, ohne das Gemisch durcheinanderzubringen.
+
+Warum die Anlage träge reagiert
+Eine Turboladeranlage reagiert verzögert. Die Regler müssen die Änderung erfassen, Öl muss fließen, das Bypassventil muss sich bewegen, der Abgasstrom durch die Turbine muss sich ändern, die Turbine muss gegen ihre eigene Trägheit beschleunigen, und erst dann ändert sich der Druck vor der Drosselklappe. Deshalb verlangen Motoren mit Abgasturbolader weiche, langsame Bewegungen des Leistungshebels, und deshalb gibt es Druckanstiegsregler.
+
+Ladeluftkühler
+Beim Verdichten erwärmt sich die Luft erheblich. Heiße Luft hat eine geringere Dichte, mindert die Leistung und erhöht die Klopfgefahr. Ein Ladeluftkühler, ein Luft-Luft-Wärmetauscher zwischen Verdichter und Drosselklappengehäuse, kühlt die verdichtete Luft mit Staudruckluft. Das erhöht die Ladungsdichte und die Leistung und senkt die Klopfgefahr, sodass der Motor sicher mit höherem Ladedruck betrieben werden kann. Ladeluftkühler findet man typisch an leistungsstarken Motoren mit Abgasturbolader, zum Beispiel an manchen Flugzeugen mit Druckkabine.
+
+Abgasturbolader und Kabinendruck
+Bei vielen zweimotorigen Kolbenflugzeugen mit Druckkabine wird die Kabine mit Luft aus dem Verdichter des Turboladers bedruckt, entnommen vor der Drosselklappe. Ein Schallgeschwindigkeits-Venturi oder ein Durchflussbegrenzer regelt die Luftmenge zur Kabine, und die Luft durchströmt einen Wärmetauscher oder wird gemischt. Deshalb muss der Verdichter auch bei geringer Leistung genug Luft liefern können, und deshalb verbindet das Buch Ladeluftkühler und Kabinendruck.
+
+Fachbegriffe der Anlage
+Nun die Begriffe, die Sie kennen müssen.
+Volldruckhöhe, Prüfungsantwort: die größte Höhe, in der der Motor eine festgelegte Leistung, meist seine Nennleistung, noch erzeugen oder bei einer gegebenen Drehzahl den festgelegten Ladedruck noch halten kann. Oberhalb der Volldruckhöhe ist das Bypassventil ganz geschlossen, und die Leistung fällt mit der Höhe wie bei einem Saugmotor.
+Druck vor der Drosselklappe: der Druck zwischen Verdichteraustritt und Drosselklappe.
+Ladedruck: der absolute Druck im Ansaugrohr, hinter der Drosselklappe.
+Überladung: ein Ladedruck über dem zulässigen Höchstwert. Sie kann den Motor durch Klopfen und Überbeanspruchung schädigen.
+Überschwingen: ein kurzzeitiges Ansteigen des Ladedrucks über den gewählten Wert, wenn der Leistungshebel schnell vorgeschoben wird, bevor der Regler nachkommt. Es ist ein kleineres Problem als die Überladung, belastet den Motor aber.
+Selbstaufschaukeln: ein instabiles, sich selbst verstärkendes Wandern des Ladedrucks. Eine kleine Leistungszunahme gibt mehr Abgas, das beschleunigt die Turbine, das gibt mehr Ladedruck, das gibt mehr Leistung, und so weiter. Oder umgekehrt. Der Ladedruck wandert auf und ab, ohne dass der Pilot den Leistungshebel bewegt. Es tritt vor allem in Teillast bei geschlossenem Bypassventil auf. Der Differenzdruckregler vermindert es.
+Höhennormalisierung: Aufladung nur so weit, dass in der Höhe der Ladedruck von Meereshöhe wiederhergestellt wird.
+Bodenaufladung: Aufladung über den Druck in Meereshöhe hinaus.
+Ansprechverzögerung des Turboladers: die Verzögerung, mit der der Ladedruck einer Änderung des Leistungshebels folgt.
+
+Schutz der Anlage
+Schutz vor Überladung bieten die Regler, die Überdruckventile und eine richtige Wartung und Einstellung. Ist eine Überladung aufgetreten, schreibt der Motorhersteller Prüfungen vor, abhängig davon, wie hoch und wie lange sie war.
+Schutz des Turboladers selbst: Er läuft mit extremen Drehzahlen und Temperaturen. Die Schmierung muss einwandfrei sein. Nach der Landung verlangt der Hersteller oft eine Abkühlzeit im Leerlauf vor dem Abstellen. Wird der Motor heiß abgestellt, kommt das Öl im heißen Lagergehäuse des Turboladers zum Stillstand und verkokt. Verkoktes Öl verstopft die Ölkanäle und zerstört Lager und Dichtungen. Eine defekte Turboladerdichtung zeigt sich durch Ölrauch im Abgas oder Öl in der Ansauganlage.
+Schutz vor zu hohen Temperaturen: Grenzwerte für die Turbineneintrittstemperatur oder die Abgastemperatur, die der Pilot überwacht, und ein fettes Gemisch bei hoher Leistung.
+Prüfung von Turboladeranlagen: Prüfen Sie Abgasanlage und Turboladeraufhängung auf Risse und Undichtheiten, denn Abgaslecks in der Nähe des Turboladers sind eine Brandgefahr und mindern den Ladedruck. Prüfen Sie die Ansauganlage auf Undichtheiten, denn Lecks dort senken den Ladedruck. Prüfen Sie das Bypassventil auf Leichtgängigkeit und richtigen Sitz, Stellzylinder und Ölleitungen auf Undichtheiten, und Turbinen- und Verdichterrad auf Beschädigung, freien Lauf und Berührung mit dem Gehäuse. Zu großes Wellenspiel oder Anstreifen bedeutet Lagerverschleiß.
+
+Fehler und Schwachstellen im Buch
+Erstens: Die Antwort auf Frage sieben sechs sagt, ein Ladeluftkühler sei erwünscht, wenn die Luft des Turboladers auch zur Bedruckung der Kabine genutzt wird. Das ist zu eng gefasst und irreführend. Der Hauptzweck eines Ladeluftkühlers ist es, die Ladeluft für den Motor zu kühlen, um Dichte und Leistung zu erhöhen und die Klopfgefahr zu senken. Die Kabinenluft wird gesondert geregelt. Nennen Sie in der Prüfung zuerst den Zweck für den Motor.
+Zweitens: Die Fachbegriffe sind im Buch über viele Seiten verstreut. Volldruckhöhe, Druck vor der Drosselklappe, Überladung, Überschwingen und Selbstaufschaukeln sind alle wichtig. Sorgen Sie dafür, dass Sie jeden davon in einem Satz erklären können.
+
+Prüfungsfallen
+Falle eins: Ein Lader wird von der Kurbelwelle angetrieben, ein Abgasturbolader vom Abgas.
+Falle zwei: Der Diffusor verringert die Geschwindigkeit und erhöht den Druck.
+Falle drei: Das Abgas wird vor der Turbine in einer sich verengenden Düse beschleunigt.
+Falle vier: Bypassventil geschlossen heißt mehr Ladedruck. Ein in geschlossener Stellung klemmendes Bypassventil kann eine Überladung verursachen.
+Falle fünf: Der Öldruck schließt das Bypassventil, die Feder öffnet es.
+Falle sechs: Der Dichteregler von Lycoming erfasst Druck und Temperatur, der Differenzdruckregler vergleicht den Druck vor der Drosselklappe mit dem Ladedruck.
+Falle sieben: Das Ladedruck-Überdruckventil sitzt vor der Drosselklappe und nicht im Ansaugrohr.
+Falle acht: Die Volldruckhöhe ist die größte Höhe, in der die festgelegte Leistung noch gehalten werden kann.
+Falle neun: Selbstaufschaukeln ist ein instabiles Wandern des Ladedrucks.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt sieben zusammen.
+Eins. Aufladung verdichtet die Ansaugluft, um die Leistung in der Höhe zu erhalten oder zu steigern, und der Liefergrad kann dann über einhundert Prozent liegen.
+Zwei. Sie erhöht Ladedruck, Ladungstemperatur und Klopfgefahr, daher sind die Verdichtungsverhältnisse niedriger, und Kraftstoffgüte und Gemisch sind entscheidend.
+Drei. Mechanische Lader nutzen Kurbelwellenleistung, Abgasturbolader nutzen Abgasenergie über Turbine und Verdichter auf einer Welle.
+Vier. Ein Bypassventil leitet Abgas an der Turbine vorbei, der Öldruck schließt es, eine Feder öffnet es.
+Fünf. Regler erfassen den Druck vor der Drosselklappe, den Ladedruck, die Temperatur und die Druckänderungsgeschwindigkeit und lassen Öl aus dem Stellzylinder ab, um den Ladedruck einzustellen.
+Sechs. Überdruckventile vor der Drosselklappe schützen vor Überladung.
+Sieben. Volldruckhöhe, Druck vor der Drosselklappe, Überladung, Überschwingen und Selbstaufschaukeln sind die wichtigsten Begriffe.
+Acht. Abkühlzeiten, einwandfreie Schmierung und dichte Abgas- und Ansauganlagen schützen Turbolader und Motor.
+Prüfen Sie sich jetzt selbst. Erklären Sie, warum ein in geschlossener Stellung klemmendes Bypassventil gefährlich ist. Erklären Sie die Begriffe Volldruckhöhe und Selbstaufschaukeln. Und sagen Sie mir, warum das Ladedruck-Überdruckventil vor der Drosselklappe sitzt. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

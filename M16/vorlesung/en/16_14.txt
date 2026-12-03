@@ -1,0 +1,107 @@
+### 16.14 Alternate Piston Engine Constructions
+Module sixteen, Piston Engine. Sub-module sixteen point fourteen, Alternate Piston Engine Constructions.
+The EASA syllabus lists: hybrid piston electric concepts, and electric power augmentation.
+For the B one licence this is level one. You need a familiarity with the principal elements. This is a new sub-module, added because electric and hybrid aircraft are entering service. The technology is developing fast, so understand the principles rather than memorising product details.
+
+Why electric propulsion?
+Electric propulsion means that an electric motor turns the propeller or a fan. The electrical energy comes from batteries, from a generator driven by an engine, from fuel cells, or from a combination.
+There are two main concepts. All electric: batteries alone power the electric motor. Hybrid electric: an electric motor works together with a conventional engine, a piston engine or a turbine.
+The book lists the advantages of electric motors compared with internal combustion engines.
+Energy efficiency: electric motors convert well over ninety percent of their electrical input into mechanical power. A piston engine converts only about a quarter to a third of the fuel energy into useful work, as we learnt in sixteen point one.
+Power to weight ratio: an electric motor alone is much lighter than a piston engine of the same power.
+Zero emissions: no exhaust gas at the aircraft. Note that this is true at the point of use only. The electricity has to be produced somewhere, and the emissions depend on how it was generated.
+Quieter: electric motors make very little noise. The propeller then becomes the main noise source.
+Also: fewer moving parts, less maintenance, no mixture, no ignition, no carburettor icing, and no power loss with altitude, because the motor does not need air.
+The big disadvantage: batteries have a much lower energy density than fuel. Avgas contains about twelve kilowatt hours of energy per kilogram. Today's lithium ion batteries store only about a quarter of a kilowatt hour per kilogram at cell level. Even accounting for the better efficiency of the electric drive, a battery is many times heavier than fuel for the same useful energy. And a battery does not become lighter as it is discharged, unlike a fuel tank. That is why all electric aircraft today have short endurance, often about one hour, and are used mainly for training or short flights.
+Examples mentioned in the book: small unmanned drones, the Pipistrel Alpha Electro and its successor the Velis Electro, a two seat trainer, which was the first fully electric aircraft type certificated by EASA in twenty twenty. And the Eviation Alice, a nine passenger commuter aircraft prototype.
+
+Electric motor construction and operation
+Let us look at how the motor works. The principle is magnetic attraction and repulsion. A current through a coil, the winding, makes it an electromagnet. Its magnetic field interacts with the field of permanent magnets, and the resulting force turns the rotor. By switching the current in the windings in the right sequence, the magnetic field rotates and the rotor follows.
+The basic components of any electric motor are the housing, a control system, the stator, the bearings and the rotor.
+The rotor is the rotating part.
+The stator is the stationary part.
+The windings are coils of copper wire, normally enamel insulated, wrapped around an iron core made of thin laminated sheets to reduce eddy current losses.
+The bearings support the shaft and are pressed into the end caps.
+Modern aircraft propulsion motors are almost always brushless permanent magnet motors. The permanent magnets are on the rotating part and the windings are on the stationary part. There are no brushes, so there is no wear and no sparks. Electronics switch the current in the windings instead of a mechanical commutator.
+
+Inrunner and outrunner
+There are two configurations.
+In an inrunner, the rotor with its magnets turns on the inside, and the stator with the windings is outside, forming the housing. This is the classic configuration of most electric motors. It runs at high speed with relatively low torque, and often needs a reduction gearbox for a propeller.
+In an outrunner, it is the other way round. The stator with the windings is in the middle and stationary, and the outer case is the rotor, carrying the permanent magnets on its inside and the shaft. The outside of the motor spins. Because the magnets are at a larger radius, an outrunner produces a higher torque at lower speed. It can therefore drive a propeller directly, without a gearbox. That is why many electric propulsion motors are outrunners. Cooling is achieved by the rotating case drawing air through vents in the end caps, or by liquid cooling on larger motors.
+
+Radial flux and axial flux
+A further distinction is the direction of the magnetic flux.
+In a radial flux motor, which includes the normal inrunner and outrunner, the magnetic flux crosses the air gap radially, perpendicular to the axis of rotation. The motor is long and slim.
+In an axial flux motor, the flux runs parallel to the axis of rotation. The rotor and stator are flat discs facing each other. The motor is short and of large diameter, like a pancake. The benefit is that a greater part of the magnetic field acts in the useful working area at a large radius, so the axial flux motor generates a higher torque from the same weight. It has a high torque to weight ratio and is now the favoured choice for many aircraft propulsion motors. The book shows the Evolito D fifteen hundred as an example.
+
+Energy storage, batteries
+Lithium ion batteries are the most common type in electric aircraft. Basically the same type of battery is used in electric cars and many small devices.
+A cell consists of an anode, a cathode, a separator, an electrolyte, and two current collectors, positive and negative. During discharge, lithium ions move from the anode through the electrolyte and the separator to the cathode. At the same time, electrons flow from the anode through the external circuit, through the consumer, the motor, to the cathode. The separator lets the ions through, but blocks the electrons inside the cell, so they must take the external path. During charging, the process is reversed: the lithium ions move back from the cathode to the anode.
+Many cells are connected in series to get a high voltage, often several hundred volts, and in parallel to get capacity. A battery management system monitors the voltage and temperature of each cell, balances the cells, and protects them against overcharging, deep discharge, overcurrent and overtemperature.
+Lithium ion batteries are sufficient for small aircraft, but they do not meet the performance requirements for large aircraft. New technologies are being developed, especially solid state batteries, which promise a higher energy density and faster charging, and hybrid systems.
+
+Thermal management
+Thermal management is critical. Lithium ion batteries can overheat and even ignite, in a process called thermal runaway. If one cell overheats, it releases heat and flammable gases, which can heat the neighbouring cells, so the fire can spread from cell to cell. Such a fire is very hard to extinguish. Keeping the battery within its temperature range is therefore essential for safety, and also for performance and battery life. Too cold, the battery delivers less power and must not be charged quickly. Too hot, it ages fast.
+Cooling methods:
+Air cooling: simple and light, but less efficient when much heat is generated. In the Pipistrel aircraft, cooling air enters the battery compartment in flight through inlets and leaves through a duct under the fuselage. During charging on the ground, fans in the battery casings are needed.
+Liquid cooling: more effective, but adds complexity and weight.
+Phase change materials: materials that absorb heat by melting from solid to liquid. This gives passive cooling, which buffers temperature peaks.
+For maintenance, battery systems need special training. They operate at high voltages that can kill. Specific procedures for isolating the system, personal protective equipment, and insulated tools are required. Damaged batteries must be handled according to the manufacturer's instructions, because they can ignite hours later.
+
+Control systems
+The motor control unit, also called the motor controller or inverter, manages the electrical power distribution. It converts the direct current from the battery into the alternating current needed by the motor windings and controls the torque and speed of the motor. It takes into account the flight phase, the battery state of charge, and the required thrust.
+Typical functions listed in the book:
+Thrust control: adjusting the motor power to maintain the desired thrust in take off, cruise and landing.
+Load management: optimising the power use for efficient operation.
+Load balancing: distributing power evenly across multiple electric motors.
+Monitoring and diagnosis, and automatic safety measures when needed, for example reducing power if temperatures are too high.
+In a sense, the motor control unit is the brain of the propulsion system. The pilot usually has a single power lever, and the controller does the rest. This is similar in concept to the full authority digital engine control we met in sixteen point four.
+
+Hybrid piston electric concepts
+A hybrid uses both a combustion engine and an electric motor. The book says hybrid electric combines an electric motor with a conventional engine, using the electric motor for take off and landing and the engine for flight. That describes only one possible strategy. In general there are two main architectures.
+Series hybrid: the piston engine does not drive the propeller. It drives a generator, which produces electricity. The electricity drives the electric motor, which turns the propeller, and charges the battery. The engine can run at its most efficient speed all the time. The battery supplies extra power for take off and climb. The disadvantage is the weight of the generator and the conversion losses. A series hybrid is also called a range extender concept.
+Parallel hybrid: the piston engine and the electric motor are both mechanically connected to the propeller shaft, for example through a gearbox or on the same shaft. Both can drive the propeller together, or each alone. The electric motor can add power during take off and climb, and in cruise, the engine can drive the electric motor as a generator to recharge the battery.
+There are also combinations of both, called series parallel hybrids.
+The book shows a hybrid configuration by M G M Compro with a small piston engine coupled to an electric motor, supported by batteries and a direct current control system.
+Advantages of hybrids: smaller engines can be used, because the electric motor covers the power peaks. Fuel consumption and emissions are lower. Some redundancy: if the engine fails, the battery can give power for a limited time to reach a landing site. Disadvantages: complexity, weight of two systems, and new failure modes.
+
+Electric power augmentation
+Electric power augmentation means that an electric motor is integrated with a traditional piston engine to boost its power output and efficiency, and sometimes to reduce emissions. The electric motor acts as an auxiliary power source.
+Key aspects from the book:
+Boosting power: the electric motor delivers additional torque in demanding situations, such as take off, climb and go around. It effectively boosts the engine's power output.
+Improved efficiency: by assisting the piston engine during peak load periods, the electric motor allows a smaller piston engine that runs more often at its most efficient load. The engine is sized for cruise, not for take off.
+Reduced emissions: less fuel is burned, and the engine runs more in its efficient range.
+Energy recovery: in descent, a windmilling propeller can drive the electric motor as a generator to recharge the battery. This is called regeneration. The gain is limited, but it exists.
+A safety aspect: if the electric system fails, the aircraft must still be able to fly with the piston engine alone, or the certification must cover this case. If the electric boost is needed for take off, its failure is like a partial power loss.
+
+Maintenance considerations
+For the technician, electric and hybrid systems bring new topics: high voltage safety, battery handling and storage, insulation resistance testing, inspection of high voltage cables with their orange colour marking, connectors, cooling systems and software. Many failures will be shown by the motor control unit as fault codes. Training on the specific aircraft type is mandatory.
+
+Errors and weak points in the source book
+First, the book says that the rotor windings and the stator windings are made of uninsulated bare copper wire. That is wrong. Motor windings are made of enamel insulated copper wire, called magnet wire. Bare wire would short circuit between the turns.
+Second, the book describes the stator of an inrunner as the outside holding the magnets. That is the arrangement of a classic brushed direct current motor. In the brushless motors used for aircraft propulsion, the magnets are on the rotor and the windings on the stator, in both inrunners and outrunners.
+Third, the book says outrunners typically have better power output than inrunners, and calls them outrigger configuration in one place. The correct term is outrunner, and its real advantage is higher torque at lower speed, which allows direct propeller drive without a gearbox.
+Fourth, the book describes hybrids as using the electric motor for take off and landing and the engine for flight. That is only one possible operating strategy. Know the series and parallel architectures.
+Fifth, zero emissions applies only at the aircraft. The overall emissions depend on how the electricity is produced. The book also misspells the manufacturer Pipistrel.
+
+Exam traps
+Trap one: all electric uses batteries only, hybrid electric combines an electric motor and a combustion engine.
+Trap two: electric motors are more efficient and have a better power to weight ratio, but batteries have a much lower energy density than fuel.
+Trap three: in an outrunner, the outer case rotates and carries the magnets, the windings are stationary in the middle.
+Trap four: axial flux motors have the flux parallel to the axis and a higher torque to weight ratio.
+Trap five: lithium ion batteries consist of anode, cathode, separator, electrolyte and two current collectors, and the separator blocks the electrons.
+Trap six: thermal management uses air cooling, liquid cooling or phase change materials, and thermal runaway is the main hazard.
+Trap seven: the motor control unit controls torque and speed, manages loads and protects the system.
+Trap eight: electric power augmentation boosts the piston engine during take off, climb and go around.
+
+Summary
+Let us sum up sub-module sixteen point fourteen.
+One. Electric propulsion can be all electric with batteries or hybrid electric with a combustion engine.
+Two. Electric motors are efficient, light, quiet and emission free at the aircraft, but batteries store far less energy per kilogram than fuel.
+Three. Propulsion motors are brushless permanent magnet motors, built as inrunners or outrunners.
+Four. Outrunners give high torque at low speed for direct propeller drive, axial flux motors give the best torque to weight ratio.
+Five. Lithium ion batteries need a battery management system and careful thermal management because of thermal runaway.
+Six. The motor control unit is the brain of the system, controlling torque, speed, loads and protection.
+Seven. Series hybrids use the engine as a generator, parallel hybrids couple engine and motor to the propeller shaft.
+Eight. Electric power augmentation boosts a smaller piston engine in high demand phases and improves efficiency.
+Test yourself now. Explain the difference between an inrunner and an outrunner. Describe a series hybrid and a parallel hybrid. And tell me why thermal management of lithium ion batteries is so important. If you can do that, you have mastered this sub-module and the whole of Module sixteen. Well done.

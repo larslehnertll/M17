@@ -1,0 +1,108 @@
+### 16.8 Schmierstoffe und Kraftstoffe
+Modul sechzehn, Kolbentriebwerk. Teilmodul sechzehn Punkt acht, Schmierstoffe und Kraftstoffe.
+Der Lehrplan nennt: Eigenschaften und Spezifikationen von Schmierstoffen und Kraftstoffen. Kraftstoffzusätze. Und Sicherheitsvorkehrungen.
+Für die Lizenz der Kategorie B eins gilt Stufe eins. Das heißt, Sie müssen mit den wesentlichen Grundzügen vertraut sein. Die Prüfung fragt aber viele Einzelheiten zu Ölsorten, Kraftstofffarben und Kraftstoffeigenschaften ab, deshalb behandeln wir sie gründlich.
+
+Teil eins, Schmierstoffe
+Die Aufgaben des Motoröls
+Motoröl leistet weit mehr, als nur die Reibung zu verringern. Das Buch nennt die klassischen Aufgaben, und Sie sollten sie aufzählen können.
+Eins. Schmieren. Das Öl bildet einen Film zwischen bewegten Teilen, sodass Metall nicht auf Metall reibt. Das verringert Reibung und Verschleiß.
+Zwei. Kühlen. Das Öl führt Wärme von Kolben, Lagern und Zylinderwänden ab. In einem luftgekühlten Motor führt das Öl einen großen Teil der Wärme aus dem Inneren des Motors ab, und der Ölkühler gibt sie nach außen ab.
+Drei. Abdichten. Der Ölfilm zwischen Kolbenringen und Zylinderwand hilft, den Brennraum abzudichten.
+Vier. Reinigen. Das Öl trägt Schmutz, Ölkohle und Abriebteilchen zum Filter.
+Fünf. Korrosionsschutz. Der Ölfilm schützt die Stahlteile vor Feuchtigkeit und Säuren.
+Sechs. Dämpfen. Der Ölfilm zwischen Lagern und Lagerzapfen fängt die Stoßbelastungen aus der Verbrennung ab.
+Sieben. In vielen Motoren dient das Öl zusätzlich als Hydraulikflüssigkeit, etwa für den Propellerdrehzahlregler, den Stellzylinder des Abgasbypassventils am Turbolader oder die hydraulischen Ventilstößel.
+
+Viskosität
+Die wichtigste Eigenschaft eines Öls ist die Viskosität, also seine Zähigkeit, sein Widerstand gegen das Fließen. Dickes Öl hat eine hohe Viskosität, dünnes Öl eine niedrige. Ein Öl muss dick genug sein, um zwischen hoch belasteten Teilen bei Betriebstemperatur einen Film zu halten, aber dünn genug, um beim Kaltstart schnell an alle Stellen zu fließen und nicht zu viel Widerstand zu erzeugen.
+Die Viskosität sinkt mit steigender Temperatur. Alle Öle werden heiß dünner. Der Viskositätsindex beschreibt, wie stark sich die Viskosität mit der Temperatur ändert. Ein hoher Viskositätsindex bedeutet, dass sich die Viskosität mit der Temperatur nur wenig ändert. Das ist erwünscht.
+Gemessen wird die Viskosität mit einem Viskosimeter. Das herkömmliche Maß sind die Saybolt-Sekunden, also die Zeit in Sekunden, die sechzig Kubikzentimeter Öl brauchen, um bei festgelegter Temperatur durch eine geeichte Öffnung zu fließen. Bei Flugmotorenölen misst man meist bei zweihundertzehn Grad Fahrenheit, das sind knapp einhundert Grad Celsius.
+
+Ölsorten nach Viskosität
+Öle für Flugkolbenmotoren tragen eine Kennzahl, die ungefähr der Viskosität in Saybolt-Sekunden entspricht. Übliche Sorten sind achtzig, einhundert und einhundertzwanzig. Die Viskositätsklassen der Kraftfahrzeugöle nach der Norm der Gesellschaft der Kraftfahrzeugingenieure, kurz S A E, sind ungefähr halb so groß. Prüfungsantwort: Die Luftfahrtsorte einhundert entspricht etwa der Klasse S A E fünfzig, die Luftfahrtsorte achtzig etwa S A E vierzig, die Luftfahrtsorte einhundertzwanzig etwa S A E sechzig. Merken Sie sich also: Luftfahrtsorte geteilt durch zwei ergibt ungefähr die S A E Klasse.
+Höhere Sorten verwendet man in warmem Klima und bei Motoren mit größeren Lagerspielen, niedrigere Sorten in kaltem Klima. Mehrbereichsöle, etwa der Klassen fünfzehn W fünfzig oder zwanzig W fünfzig, verhalten sich kalt wie ein dünnes Öl und heiß wie ein dickes Öl. Das W steht für Winter. Mehrbereichsöle verringern den Verschleiß beim Kaltstart.
+Weitere wichtige Eigenschaften des Öls: der Flammpunkt, die Temperatur, bei der sich die Dämpfe bei Annäherung einer Flamme kurz entzünden. Der Brennpunkt, etwas höher, bei dem das Öl weiterbrennt. Der Stockpunkt, die tiefste Temperatur, bei der das Öl noch fließt. Für kaltes Klima braucht man einen niedrigen Stockpunkt. Außerdem der Trübungspunkt, die Dichte, die Farbe, der Verkokungsrückstand und der Aschegehalt.
+
+Ölarten
+Reines Mineralöl ist raffiniertes Erdölprodukt ohne Zusätze, abgesehen vielleicht von Alterungsschutzstoffen. Man verwendet es in der Einlaufzeit neuer oder überholter Motoren, typisch für die ersten fünfzig Stunden oder bis sich der Ölverbrauch eingependelt hat. Es lässt die Kolbenringe einlaufen und sich an die Zylinderwand anpassen. Mineralöl hält Verunreinigungen nicht in der Schwebe, deshalb lagern sich Ölkohle und Schlamm im Motor ab.
+Aschefreies dispergierendes Öl ist das Standardöl für den normalen Betrieb. Es enthält Zusätze, die Verunreinigungen, Schlamm und Ölkohle in der Schwebe halten, sodass sie zum Filter getragen werden, statt sich im Motor abzulagern. Aschefrei heißt, dass die Zusätze beim Verbrennen keine metallische Asche hinterlassen, anders als die Reinigungszusätze in Kraftfahrzeugölen. Metallische Asche würde im Flugmotor Glühzündungen und verschmutzte Zündkerzen verursachen. Deshalb dürfen Sie niemals Kraftfahrzeugöl in einem Flugmotor verwenden.
+Wichtig: Stellt man einen älteren Motor, der lange mit Mineralöl betrieben wurde, auf aschefreies dispergierendes Öl um, können die Zusätze die Ablagerungen lösen und Ölkanäle und Filter verstopfen. Die Anweisungen des Herstellers sind zu befolgen.
+Auch vollsynthetische und teilsynthetische Öle werden verwendet. Sie sind bei hohen Temperaturen beständiger und fließen bei Kälte besser. Manche Flugmotorenöle enthalten Verschleißschutzzusätze, etwa für Motoren mit bekannten Nockenwellenproblemen.
+Mischen von Ölen: Öle verschiedener Arten oder Hersteller sollen nicht gemischt werden, es sei denn, der Hersteller erlaubt es. Zugelassene Öle sind in den Unterlagen des Motorherstellers und in Spezifikationen aufgeführt, etwa der Norm S A E J eins acht neun neun für aschefreie dispergierende Öle und S A E J eins neun sechs sechs für Mineralöle.
+
+Teil zwei, Kraftstoffe
+Flugbenzin
+Kolbenflugmotoren verwenden überwiegend Flugbenzin. Es ist ein Gemisch aus Kohlenwasserstoffen, das durch Raffinieren von Rohöl hergestellt wird, mit Zusätzen. Flugbenzin ist in Normen festgelegt, etwa der amerikanischen Norm A S T M D neun eins null oder der britischen Verteidigungsnorm einundneunzig neunzig.
+
+Sorten und Farben
+Die Flugbenzinsorten werden durch Kennzahlen und Farben unterschieden. Prüfungsantwort: Einhundert L L, also niedrig verbleit, ist blau. Einhundert, die alte hoch verbleite Sorte, ist grün. Achtzig ist rot. Die Farbe ist ein zugesetzter Farbstoff, der die Unterscheidung erleichtert. Werden Sorten gemischt, kann sich die Farbe ändern oder verschwinden, daher ist farbloser oder ungewöhnlich gefärbter Kraftstoff verdächtig. Turbinenkraftstoff ist klar oder strohgelb und enthält keinen Farbstoff. Unverbleite Flugbenzinsorten, etwa U L einundneunzig, sind oft ungefärbt oder haben eigene Farbkennzeichen.
+Die Kennzahlen beziehen sich auf die Klopffestigkeit. Die alte Bezeichnung einhundert durch einhundertdreißig bedeutete zum Beispiel eine Klopffestigkeit von einhundert bei magerem und einhundertdreißig bei fettem Gemisch. Heute heißt die Sorte einfach einhundert L L.
+Zapfpistolen und Tankstutzen sind mit der Sorte gekennzeichnet. Zapfpistolen für Flugbenzin haben einen kleineren Durchmesser als die für Turbinenkraftstoff, sodass eine Turbinenkraftstoff-Zapfpistole nicht in einen Flugbenzin-Tankstutzen passt. Das hilft, Falschbetankungen zu verhindern.
+
+Oktanzahl und Leistungszahl
+Die Klopffestigkeit wird ermittelt, indem man den Kraftstoff in einem Prüfmotor mit Bezugskraftstoffen vergleicht. Die Bezugskraftstoffe sind Isooktan, das sehr klopffest ist und den Wert einhundert erhält, und Normalheptan, das leicht klopft und den Wert null erhält. Ein Kraftstoff mit der Oktanzahl neunzig verhält sich wie ein Gemisch aus neunzig Prozent Isooktan und zehn Prozent Heptan.
+Kraftstoffe, die klopffester sind als Isooktan, werden mit Leistungszahlen über einhundert bewertet. Eine Leistungszahl von einhundertdreißig bedeutet, dass der Kraftstoff etwa dreißig Prozent mehr Leistung bis zum Klopfen erlaubt als reines Isooktan.
+Je höher die Oktanzahl oder Leistungszahl, desto klopffester ist der Kraftstoff. Prüfungsantwort: Ein Kraftstoff mit niedrigerer Sorte als vorgeschrieben kann Klopfen und Motorschäden verursachen. Eine höhere Sorte als vorgeschrieben ist im Allgemeinen für begrenzte Zeit zulässig, kann aber bei stark verbleiten Kraftstoffen Bleiablagerungen und verschmutzte Zündkerzen verursachen.
+
+Flüchtigkeit und Dampfdruck
+Flüchtigkeit ist die Neigung einer Flüssigkeit zu verdampfen. Flugbenzin muss flüchtig genug sein, um leicht zu starten und in der Ansauganlage gut zu verdampfen, aber nicht so flüchtig, dass es in den Kraftstoffleitungen siedet und Dampfblasen bildet.
+Gemessen wird die Flüchtigkeit über den Dampfdruck nach Reid, also den Druck, den der Dampf über der Flüssigkeit in einem geschlossenen Behälter bei einhundert Grad Fahrenheit ausübt, das sind knapp achtunddreißig Grad Celsius. Je höher der Dampfdruck, desto flüchtiger der Kraftstoff. Flugbenzin hat einen Dampfdruck nach Reid von etwa fünfeinhalb bis sieben Pfund pro Quadratzoll, also etwa vierzig bis fünfzig Kilopascal. Kraftfahrzeugbenzin hat einen höheren Dampfdruck, das ist ein Grund, warum es im Flugzeug häufiger zu Dampfblasenbildung führt.
+Die Flüchtigkeit wird außerdem durch die Siedekurve beschrieben, also die Temperaturen, bei denen zehn, vierzig, fünfzig und neunzig Prozent des Kraftstoffs verdampft sind.
+Zu hohe Flüchtigkeit: Dampfblasenbildung, Sieden des Kraftstoffs in der Höhe und stärkere Vergaservereisung, weil die Verdunstung die Luft abkühlt. Zu niedrige Flüchtigkeit: schlechtes Anspringen, ungleichmäßige Verteilung auf die Zylinder und Kraftstoff, der das Öl von den Zylinderwänden wäscht.
+
+Weitere Kraftstoffeigenschaften
+Heizwert: die Energie je Kilogramm. Für Flugbenzin etwa dreiundvierzigeinhalb Megajoule je Kilogramm.
+Dichte: Flugbenzin hat etwa null Komma sieben zwei Kilogramm je Liter, Turbinenkraftstoff etwa null Komma acht.
+Gefrierpunkt: Flugbenzin muss mindestens bis minus achtundfünfzig Grad Celsius flüssig bleiben.
+Wassergehalt: Wasser kann gelöst oder frei vorliegen. Freies Wasser sammelt sich am Tankboden und muss abgelassen werden.
+Lagerbeständigkeit: Kraftstoff darf bei der Lagerung keine Harze oder Lackrückstände bilden.
+
+Kraftstoffzusätze
+Bleitetraethyl ist der klassische Zusatz zur Erhöhung der Klopffestigkeit. Es erhöht die Oktanzahl. Blei bildet jedoch Bleioxidablagerungen an Zündkerzen, Ventilen und im Brennraum. Um das zu verhindern, setzt man einen Bleifänger zu, Ethylendibromid. Es wandelt das Blei in flüchtiges Bleibromid um, das mit dem Abgas austritt. Trotzdem bleiben Bleiablagerungen ein Problem, besonders bei geringer Leistung und magerem Gemisch, deshalb sind verbleite Zündkerzen häufig.
+Weitere Zusätze: Farbstoffe zur Kennzeichnung, Alterungsschutzstoffe und Harzbildungshemmer für die Lagerbeständigkeit, Korrosionsschutzstoffe und in manchen Kraftstoffen Vereisungsschutzzusätze, besonders im Turbinenkraftstoff.
+Aus Umweltgründen setzt sich unverbleites Flugbenzin durch. Unverbleite Kraftstoffe wie U L einundneunzig, U L vierundneunzig und neuere hochoktanige unverbleite Kraftstoffe werden für immer mehr Motoren zugelassen. Verwendet werden dürfen nur Kraftstoffe, die in der Musterzulassung des Motors oder in einer genehmigten Ergänzung zur Musterzulassung aufgeführt sind.
+
+Andere Kraftstoffe
+Kraftfahrzeugbenzin darf in manchen Motoren und Flugzeugen verwendet werden, wenn es zugelassen ist, zum Beispiel bei vielen Rotax-Motoren oder über eine Ergänzung zur Musterzulassung. Es darf keinen Alkohol enthalten, sofern das nicht ausdrücklich erlaubt ist, denn Ethanol greift Gummiteile und manche Kunststoffe an, nimmt Wasser auf und verändert das Kraftstoff-Luft-Verhältnis. Kraftfahrzeugbenzin hat einen höheren Dampfdruck, die Gefahr der Dampfblasenbildung steigt.
+Turbinenkraftstoff und Dieselkraftstoff: Selbstzündermotoren für Flugzeuge, etwa die Dieselmotoren von Continental und Austro, verbrennen Turbinenkraftstoff vom Typ Jet A eins oder Dieselkraftstoff. Prüfungsantwort zum Energiegehalt: Turbinenkraftstoff hat je Kilogramm einen etwas geringeren Energiegehalt als Flugbenzin, wegen seiner höheren Dichte aber mehr Energie je Liter. Turbinenkraftstoff in einem Ottomotor würde heftiges Klopfen verursachen, denn Turbinenkraftstoff ist sehr wenig klopffest. Eine Falschbetankung eines Ottomotors mit Turbinenkraftstoff kann den Motor innerhalb von Minuten zerstören, oft kurz nach dem Start, wenn das restliche Flugbenzin in den Leitungen verbraucht ist.
+
+Einspritzung gegen Klopfen
+Manche leistungsstarken Sternmotoren früherer Zeiten verwendeten eine Wasser-Methanol-Einspritzung gegen Klopfen. Bei Startleistung wird ein Gemisch aus Wasser und Methanol in die Ansauganlage gespritzt. Das Wasser nimmt Wärme auf, kühlt die Ladung und unterdrückt das Klopfen, sodass ein höherer Ladedruck möglich ist. Das Gemisch kann dann gegenüber der sonst zur Kühlung nötigen sehr fetten Einstellung abgemagert werden. Das Methanol verhindert das Gefrieren.
+
+Teil drei, Sicherheitsvorkehrungen
+Kraftstoff und Öl sind brennbar und gesundheitsschädlich.
+Brandschutz: nicht rauchen, kein offenes Feuer, keine Funken in der Nähe von Kraftstoff. Kraftstoffdämpfe sind schwerer als Luft und sammeln sich an tiefen Stellen, etwa in Gruben und Abläufen. In Bereichen mit Kraftstoffdampf nur zugelassene Werkzeuge und Leuchten verwenden.
+Statische Aufladung: Strömender Kraftstoff erzeugt elektrostatische Ladungen. Vor dem Betanken müssen Flugzeug, Tankfahrzeug und Erde miteinander leitend verbunden werden, und die Zapfpistole muss mit dem Flugzeug verbunden werden, bevor der Tankdeckel geöffnet wird. Das gleicht das Potenzial aus, sodass kein Funke überspringen kann. Die Reihenfolge lautet: zuerst Flugzeug mit Erde, dann Tankfahrzeug mit Flugzeug, dann Zapfpistole mit Flugzeug, dann den Deckel öffnen.
+Feuerlöscher müssen bereitstehen. Nicht bei Gewitter betanken und während des Betankens weder Funkgeräte noch Radar betreiben.
+Kraftstoffprüfung: Vor dem ersten Flug des Tages und nach dem Betanken Proben aus allen Ablassstellen nehmen. Auf Wasser, Bodensatz, richtige Farbe und Geruch prüfen.
+Gesundheit: Flugbenzin enthält Blei- und Benzolverbindungen. Hautkontakt und Einatmen der Dämpfe vermeiden. Handschuhe und Augenschutz tragen. Altöl enthält schädliche Stoffe und kann Hauterkrankungen verursachen. Hände gründlich waschen.
+Entsorgung: Altöl und Kraftstoff sind als Sondermüll zu entsorgen, niemals in Abläufe oder ins Erdreich.
+Verschütteter Kraftstoff: Betankung beenden, Zündquellen entfernen, bei größeren Mengen die Feuerwehr verständigen und in der Nähe keine Motoren anlassen, bis alles beseitigt ist.
+
+Fehler und Schwachstellen im Buch
+Erstens: Der Text des Buches zum Dampfdruck ist verwirrend formuliert und dreht an einer Stelle den Zusammenhang offenbar um. Merken Sie sich die richtige Regel: Hoher Dampfdruck heißt hohe Flüchtigkeit, also leichteres Verdampfen und besseres Anspringen, aber mehr Gefahr von Dampfblasenbildung und Vergaservereisung. Niedriger Dampfdruck bedeutet das Gegenteil.
+Zweitens: Das Buch vergleicht den Energiegehalt von Turbinenkraftstoff und Flugbenzin, ohne klar zwischen je Kilogramm und je Liter zu unterscheiden. Richtig ist: Je Kilogramm hat Turbinenkraftstoff etwas weniger Energie als Flugbenzin. Je Liter hat Turbinenkraftstoff wegen seiner höheren Dichte mehr Energie.
+Drittens: Das Buch nennt noch die Sorten einhundert durch einhundertdreißig und achtzig durch siebenundachtzig mit alten Farbkennzeichen. Diese sind weitgehend Geschichte. Heute herrscht die Sorte einhundert L L, blau, vor, und unverbleite Sorten werden zum Standard.
+
+Prüfungsfallen
+Falle eins: Die Luftfahrtsorte einhundert entspricht etwa S A E fünfzig. Durch zwei teilen.
+Falle zwei: Einhundert L L ist blau, einhundert ist grün, achtzig ist rot, Turbinenkraftstoff ist klar oder strohgelb.
+Falle drei: Aschefreies dispergierendes Öl hält Verunreinigungen in der Schwebe. Mineralöl ist für die Einlaufzeit.
+Falle vier: Ein hoher Viskositätsindex bedeutet geringe Viskositätsänderung mit der Temperatur.
+Falle fünf: Hoher Dampfdruck heißt hohe Flüchtigkeit und mehr Gefahr der Dampfblasenbildung.
+Falle sechs: Bleitetraethyl erhöht die Klopffestigkeit, Ethylendibromid entfernt die Bleiablagerungen.
+Falle sieben: Turbinenkraftstoff in einem Ottomotor verursacht heftiges Klopfen.
+Falle acht: Zuerst Flugzeug mit Erde verbinden, dann das Fahrzeug, dann die Zapfpistole, dann den Deckel öffnen.
+
+Zusammenfassung
+Fassen wir Teilmodul sechzehn Punkt acht zusammen.
+Eins. Motoröl schmiert, kühlt, dichtet, reinigt, schützt vor Korrosion, dämpft Stöße und kann als Hydraulikflüssigkeit dienen.
+Zwei. Die Viskosität sinkt mit der Temperatur, ein hoher Viskositätsindex ist erwünscht.
+Drei. Luftfahrtsorten sind etwa doppelt so groß wie die S A E Klasse, Mehrbereichsöle erleichtern den Kaltstart.
+Vier. Mineralöl ist für die Einlaufzeit, aschefreies dispergierendes Öl für den Normalbetrieb, und Kraftfahrzeugöl mit Reinigungszusätzen darf nie verwendet werden.
+Fünf. Flugbenzinsorten werden an der Farbe erkannt, einhundert L L ist blau.
+Sechs. Oktanzahl und Leistungszahl beschreiben die Klopffestigkeit, und eine niedrigere Sorte als vorgeschrieben ist verboten.
+Sieben. Der Dampfdruck beschreibt die Flüchtigkeit, zu hoch führt zu Dampfblasen, zu niedrig zu schlechtem Anspringen.
+Acht. Leitende Verbindung, Brandschutz, Kraftstoffproben und Gesundheitsschutz sind beim Umgang mit Kraft- und Schmierstoffen unverzichtbar.
+Prüfen Sie sich jetzt selbst. Nennen Sie die sieben Aufgaben des Öls. Sagen Sie mir die Farbe von einhundert L L. Und erklären Sie, warum Turbinenkraftstoff in einem Ottomotor so gefährlich ist. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

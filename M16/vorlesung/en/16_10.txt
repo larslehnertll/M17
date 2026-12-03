@@ -1,0 +1,105 @@
+### 16.10 Engine Indication Systems
+Module sixteen, Piston Engine. Sub-module sixteen point ten, Engine Indication Systems.
+The EASA syllabus lists: engine speed, cylinder head temperature, coolant temperature, oil pressure and temperature, exhaust gas temperature, fuel pressure and flow, and manifold pressure.
+For the B one licence this is level two. You must understand what each instrument measures, where the sensor is, how it works in principle, and what the readings tell you about the engine.
+
+Instrument markings
+Before we look at the individual instruments, let us look at the colour markings, because they are the same on all engine instruments.
+A green arc marks the normal operating range.
+A yellow arc marks a caution range. Exam answer: an above normal, but not urgent reading is indicated by a yellow arc, or by gaps between the green arc and the red line. Operation in the yellow range is permitted for a limited time or under certain conditions.
+A red line marks a maximum or minimum limit that must not be exceeded.
+A red arc marks a range that must be avoided, for example an engine speed range with dangerous propeller vibrations. The engine may pass through it, but not stay in it.
+A blue arc or blue line is used on some older instruments, for example for the economy cruise range on a manifold pressure gauge or for lean mixture operation.
+A white slippage mark, a short white line from the glass to the dial, shows whether the cover glass has turned. If the glass turns, the markings painted on the glass no longer match the dial, so the slippage mark must be checked during inspections.
+On modern glass cockpits, the same colours are used on digital displays.
+
+Engine speed, the tachometer
+The tachometer shows the crankshaft speed in revolutions per minute. On a geared engine it may show the propeller speed or the engine speed, so you must know which.
+There are several types.
+The mechanical tachometer uses a flexible drive shaft from the engine to the instrument. In the instrument, a magnet rotates inside an aluminium drag cup. The rotating magnet induces eddy currents in the cup, and these drag the cup round against a hairspring. The faster the magnet turns, the further the cup and the pointer move. This is the magnetic drag cup or eddy current tachometer. Many of these tachometers also contain an hour meter that counts engine running time based on speed.
+The electrical tachometer uses a tacho generator on the engine, a small three phase alternator. Its output frequency is proportional to engine speed. In the indicator, a synchronous motor follows this frequency and drives a drag cup mechanism. No electrical supply from the aircraft is needed.
+Electronic tachometers count pulses, for example from the magneto points, from a magnetic pickup near a gear, or from a Hall effect sensor. These are used with glass cockpits and engine monitors.
+Exam answer: when the green arc reduces to smaller widths near the red line on a tachometer, it means that the maximum r p m limits change at various altitudes. The narrowing marks show the different limits for different conditions.
+
+Manifold pressure
+The manifold pressure gauge shows the absolute pressure in the intake manifold, after the throttle. It is calibrated in inches of mercury, or in hectopascals or millibars. It is the most important power instrument on engines with a constant speed propeller.
+The instrument is an aneroid capsule, an evacuated and sealed metal bellows, inside a case connected to the intake manifold. The capsule expands and contracts with the absolute pressure, and a linkage moves the pointer. Because the capsule is evacuated, the gauge shows absolute pressure. When the engine is stopped, the gauge shows the current atmospheric pressure, about twenty nine point nine two inches at sea level on a standard day. This is a good check for the instrument.
+On a running naturally aspirated engine at idle, the manifold pressure is low, perhaps twelve inches, because the throttle restricts the flow. At full throttle, it approaches ambient pressure, minus a small loss. On a turbocharged engine, it can be higher than ambient.
+Exam answer: the three factors that affect manifold pressure are ambient barometric pressure, engine r p m, and throttle position.
+The connecting line has a restriction or a snubber to dampen pulsations, and a drain or purge valve. Moisture in the line can freeze and cause wrong readings.
+Exam answer: ice building up in the carburettor reduces the manifold pressure. With a fixed pitch propeller you see a drop in r p m. With a constant speed propeller, the r p m stays constant and the manifold pressure falls, so the manifold pressure gauge is the instrument that shows carburettor icing.
+
+Torque
+Exam answer: the torquemeter gives the truest indication of power output on a reciprocating engine. Power is torque multiplied by speed. So if you know torque and speed, you know the real power at the propeller shaft.
+On large radial engines with reduction gears, the torquemeter is hydraulic. The reaction force on the fixed ring gear of the planetary reduction gearbox is taken by small hydraulic pistons. The oil pressure in these pistons is proportional to the torque, and a gauge shows this pressure as torque, in pounds per square inch or in percent. On small piston engines, torquemeters are rare. Turboprops always have one.
+
+Exhaust gas temperature
+The exhaust gas temperature, E G T, is measured by a thermocouple in the exhaust pipe close to the cylinder, typically a few inches from the exhaust port. A thermocouple consists of two different metals joined at the hot junction. A temperature difference between the hot junction and the cold junction in the instrument produces a small voltage, a few millivolts. For E G T, the metals are chromel and alumel, nickel alloys that withstand high temperatures. The thermocouple leads must not be shortened or replaced with ordinary copper wire, because their resistance and their material are part of the calibration.
+Exam answer: the primary purpose of the exhaust gas temperature gauge is to adjust the fuel air mixture. As the mixture is leaned from rich, the E G T rises until it reaches a peak at about the chemically correct mixture. Leaning further, the E G T falls again. The pilot leans to peak and then enriches by a certain number of degrees according to the manufacturer, for example to best power or best economy.
+A single probe system measures only one cylinder, usually the hottest. A multiple probe system, or engine monitor, measures all cylinders. This shows the differences between cylinders and helps find faults. A cold cylinder can mean a fouled spark plug, a failed ignition lead, a clogged injector or an intake leak. A very hot cylinder can mean a lean condition or detonation. A sudden rise in one cylinder can show preignition.
+Exam answer: with the E G T gauge inoperative, the tachometer or the airspeed indicator may be used to assess peak engine efficiency. With a fixed pitch propeller, you lean until the r p m peaks.
+On turbocharged engines, a turbine inlet temperature probe, T I T, is often used instead. It measures the temperature of the gas entering the turbine, which has a limit.
+
+Cylinder head temperature
+The cylinder head temperature, C H T, is measured by a thermocouple, iron and constantan, or by a resistance sensor. The probe is either a bayonet type screwed into a threaded well in the cylinder head, or a gasket type placed under a spark plug like a washer. The probe is normally installed in the hottest cylinder, determined by the manufacturer during flight tests. Engine monitors show all cylinders.
+The C H T gauge shows whether the engine cooling is sufficient. Too high a C H T means too lean a mixture, detonation, damaged baffles, too low an airspeed in climb, or closed cowl flaps. Too low a C H T can cause poor fuel vaporisation, lead fouling and shock cooling if the temperature falls too fast, for example during a fast descent at low power.
+A typical red line is about four hundred and sixty to five hundred degrees Fahrenheit, but many engines run best well below, around three hundred and eighty to four hundred.
+
+Coolant temperature
+On liquid cooled engines, such as the Rotax nine twelve with its liquid cooled cylinder heads, the coolant temperature is measured with a resistance sensor in the coolant outlet. A resistance sensor is a thermistor or a wire whose resistance changes with temperature. On some Rotax installations, the cylinder head temperature is measured instead of the coolant temperature, and the manual explains which limit applies.
+
+Oil temperature
+The oil temperature is measured at the oil inlet to the engine, after the cooler, with a resistance sensor, a bulb type sensor. Older systems used a vapour pressure capillary tube. The resistance sensor works with a Wheatstone bridge or a ratiometer indicator, which needs electrical power. If the power fails, the needle falls to one end. If the sensor or its wire is open, many indicators show off scale high.
+Oil must not be too cold for flight, because thick oil does not flow well and wears the engine. And not too hot, because hot oil is too thin and breaks down.
+
+Oil pressure
+The oil pressure is taken from the main gallery after the pump. The classic gauge is a Bourdon tube, a curved, flattened metal tube that straightens when pressure acts inside it. A linkage moves the pointer. Because the oil line to the cockpit would be a fire hazard if it leaked, there is a restriction in the line at the engine. Modern systems use an electrical pressure transmitter on the engine and an electrical indicator, which avoids oil lines in the cockpit.
+Many aircraft also have a low oil pressure warning light or a pressure switch. Exam answer: the hour meter in many aircraft is driven by an oil pressure switch. When the engine runs and there is oil pressure, the switch closes and the hour meter runs. On other aircraft, an airspeed or squat switch, or the alternator output, operates the hour meter.
+
+Fuel pressure
+Exam answer: fuel pressure is normally measured at the inlet to the carburettor. On fuel injected engines, the fuel pressure gauge is connected to the flow divider or the metering unit outlet. The gauge is again a Bourdon tube or an electrical transmitter. A fuel pressure warning light warns of low fuel pressure, for example when a fuel pump fails.
+
+Fuel flow
+On fuel injected Continental engines, the classic fuel flow gauge is really a pressure gauge connected to the fuel manifold valve, the flow divider. Because the pressure at the nozzles is proportional to the flow through them, the pressure gauge is calibrated in gallons per hour or pounds per hour. This has an important consequence. Exam answer: dirty fuel injector nozzles would be indicated by an increased reading on a fuel flow gauge. If a nozzle is clogged, the pressure rises and the gauge shows more flow, although less fuel actually reaches the cylinder. A broken or leaking line to a nozzle does the opposite: the pressure falls, so the gauge shows less flow, while in reality more fuel is flowing out of the leak. Either way, this type of gauge can mislead you.
+True fuel flow meters measure the actual volume. The most common type is a turbine or rotor flowmeter: fuel flows through a small housing and turns a rotor. Each revolution produces a pulse. The pulses are counted and give the flow. Such transmitters feed engine monitors that also calculate fuel used and fuel remaining.
+Older large engines used a vane type flowmeter, where the flow deflects a spring loaded vane.
+
+Carburettor air temperature
+The carburettor air temperature gauge measures the temperature of the air entering the carburettor, or in some systems the mixture temperature after the venturi. It helps the pilot to detect icing conditions and to use carburettor heat correctly. Exam answer: a higher than normal carburettor air temperature indicates conditions leading to detonation. Hot induction air reduces the margin to detonation, and it also reduces power.
+
+Ammeter and loadmeter
+The ammeter is not strictly an engine instrument, but it is in the engine section of the book. A centre zero ammeter shows charge and discharge of the battery. Exam answer: a condition in which electrical power is being consumed faster than the alternator can replenish it is directly indicated by an ammeter, which then shows a discharge. A loadmeter shows only the alternator output, from zero upwards.
+
+Engine monitors and glass cockpits
+Modern aircraft and many retrofits have electronic engine monitors or multifunction displays. All parameters are shown digitally and as bars or dials. The monitor records data, warns when limits are exceeded, and allows trend analysis, for example of the E G T and C H T of each cylinder. For maintenance, the recorded data is very valuable, because you can see what happened before a fault. Maintenance staff should be trained in using and downloading the data.
+
+Maintenance of engine instruments
+Check the instruments for correct markings, slippage marks, cracked glass, and loose mounting. Check pressure lines for leaks, chafing and correct restrictors. Check thermocouple leads for damage and correct length, and never shorten them. Check that the probes are tight and clean. Compare the readings against known values, for example the manifold pressure gauge with the airfield pressure before start. Replace faulty instruments, as repair inside instruments is done by approved instrument workshops.
+
+Errors and weak points in the source book
+First, the book answers that the green arc reducing near the red line means changing maximum r p m limits at various altitudes. That is the book's interpretation. More generally, narrowing or shaded arcs and stepped markings show limits that change with conditions. Know the book answer for the exam.
+Second, the book says the hour meter is driven by oil pressure. That is true for many aircraft, but others use an airspeed switch, a squat switch or the alternator. Know the book answer, but be aware of the alternatives.
+Third, on the fuel flow gauge, be careful. The book only says dirty nozzles cause an increased reading. The reason is that the gauge measures pressure, not true flow. That is the key understanding.
+
+Exam traps
+Trap one: a yellow arc means caution, above normal but not urgent.
+Trap two: the torquemeter gives the truest indication of power.
+Trap three: manifold pressure depends on ambient pressure, r p m and throttle position.
+Trap four: carburettor ice reduces manifold pressure, with a constant speed propeller the r p m stays constant.
+Trap five: the E G T gauge is mainly used to adjust the mixture.
+Trap six: without an E G T gauge, use the tachometer or the airspeed indicator to find peak.
+Trap seven: fuel pressure is measured at the carburettor inlet.
+Trap eight: dirty injector nozzles give an increased fuel flow reading, because the gauge measures pressure.
+Trap nine: high carburettor air temperature means conditions leading to detonation.
+
+Summary
+Let us sum up sub-module sixteen point ten.
+One. Green is normal, yellow caution, red line is a limit, red arc is a range to avoid, and the white slippage mark shows if the glass has turned.
+Two. Tachometers can be mechanical drag cup, electrical with a tacho generator, or electronic pulse counters.
+Three. The manifold pressure gauge is an aneroid instrument showing absolute pressure, and shows ambient pressure with the engine stopped.
+Four. The torquemeter gives the truest indication of power.
+Five. E G T is measured with chromel alumel thermocouples and is used for leaning, C H T shows cooling and is measured on the hottest cylinder.
+Six. Oil temperature is measured at the engine inlet, oil pressure in the main gallery after the pump.
+Seven. A fuel flow gauge based on pressure reads high with clogged nozzles.
+Eight. Engine monitors record all parameters and are valuable tools for maintenance.
+Test yourself now. Explain how a magnetic drag cup tachometer works. Tell me what the manifold pressure gauge shows with the engine stopped. And explain why clogged injectors show a higher fuel flow. If you can do that, you have mastered this sub-module.

@@ -1,0 +1,102 @@
+### 16.6 Induction, Exhaust and Cooling Systems
+Module sixteen, Piston Engine. Sub-module sixteen point six, Induction, Exhaust and Cooling Systems.
+The EASA syllabus lists: construction and operation of induction systems, including alternate air systems. Exhaust systems. And engine cooling systems, air and liquid.
+For the B one licence this is level two. These systems are less complicated than ignition or fuel injection, but they are inspected at every hundred hour or annual inspection, and faults here can cause engine failure, fire, or carbon monoxide poisoning. So the practical inspection points matter as much as the theory.
+
+The induction system: purpose and layout
+The induction system brings clean air to the fuel metering device and the fuel air mixture, or on injected engines the air, to the cylinders. It must deliver as much air as possible with low losses, filter out dust and dirt, protect against icing, and distribute the charge evenly.
+A typical carbureted light aircraft induction system consists of the following parts, in the direction of flow. The air scoop or intake opening in the cowling, located in the slipstream, often in the propeller wash, so that ram air pressure helps to fill the engine. The air filter. The carburettor air box or heat box, with the carburettor heat valve that selects cold filtered air or warm unfiltered air. The carburettor. The intake manifold, often running through or along the oil sump on opposed engines, and the individual intake pipes to the cylinders, connected by rubber hoses and clamps to allow movement and expansion.
+Many intake systems have a small drain hole at the lowest point. Exam answer: it drains excess fuel and oil that may overflow from the carburettor or collect in the system, for example after over priming. If fuel collected in the induction system, it could cause a fire on the next start.
+
+Induction system filtering
+Dust is the enemy of every piston engine. Fine sand that passes the induction system acts like grinding paste on the cylinder walls and rings, and the engine wears out in a fraction of its normal life. Every induction system therefore has an air filter.
+Filter types include pleated paper filters, often called dry filters, polyurethane foam filters, which are often oiled, and cotton gauze filters. Some installations use inertial separators or louvres in front of the filter: heavy particles such as sand and water drops cannot follow a sharp turn of the airflow and are separated. Filters must be inspected, cleaned or replaced at the intervals and according to the instructions for that type. A clogged filter reduces power. A damaged or badly seated filter lets dirt in.
+In flight, the filter can ice up in freezing rain or snow, or become soaked by rain and then freeze. That is why alternate air systems are needed.
+
+Alternate air systems
+If the main air inlet or filter becomes blocked, by ice, snow or dirt, the engine must still get air. That is the job of the alternate air system.
+On carbureted engines, the carburettor heat system is the alternate air source. Selecting carburettor heat takes air from inside the cowling through the heat exchanger, bypassing the filter.
+On fuel injected engines, which do not need carburettor heat, there is an alternate air door. Many are automatic: a spring loaded door, sometimes held closed by a magnet, opens by itself when the pressure downstream of a blocked filter drops below a certain value. The engine then breathes warm, unfiltered air from inside the cowling. Others are manual, operated by a control in the cockpit. Alternate air is warmer and enters with less ram pressure, so there is a small loss of power, visible as a drop in manifold pressure.
+Inspection: check that the door moves freely, closes and seals properly, and that the spring or magnet works. A door stuck open lets unfiltered air in during ground operation, a door stuck closed is useless in icing.
+
+Carburettor heat, induction icing and intake temperatures
+We discussed icing and the carburettor heat check in sub-module sixteen point four. Only one point from the induction side: the induction air temperature is a compromise. Too cold, and the carburettor ices. Too hot, and the engine loses power because of reduced volumetric efficiency, and the risk of detonation rises, especially at take off and high power. The carburettor heat system must therefore give the greatest protection against icing while avoiding detonation. Partial heat should only be used when a carburettor air temperature gauge is fitted.
+
+Supercharged induction systems
+On supercharged or turbocharged engines, the compressor sits in the induction system. If it sits before the carburettor or throttle body and pushes air into it, the system is called pressurised or blow through. If it sits after the carburettor and draws the mixture through it, the system is called draw through. On radial engines the internal supercharger, the impeller, sits after the carburettor and also distributes the mixture to the cylinders. Some turbocharged engines have an intercooler between compressor and throttle body to cool the compressed air. We cover this in sub-module sixteen point seven.
+
+Exhaust systems: purpose and construction
+On a non supercharged engine, the primary purpose of the exhaust system is to dispose of the hot, toxic exhaust gases safely, without danger to the crew and without damage to the airframe. On many aircraft it is also the heat source for cabin heat, windshield defrost, and carburettor heat, and on turbocharged engines it drives the turbine.
+Construction. The exhaust system starts at the exhaust port of each cylinder. A flange, welded to the exhaust pipe or stack, is bolted to the port with studs and special high temperature nuts, with a gasket in between. From there, short stacks may discharge directly, or the pipes from several cylinders are joined in a collector or crossover pipe, then into a muffler, and a tailpipe leads the gases out under the cowling.
+Materials: corrosion resistant steel, stainless steel, or for very hot parts, nickel alloys such as Inconel. Older aircraft may have mild steel systems, which corrode.
+Thermal expansion is large. A hot exhaust grows considerably, so the parts are joined with slip joints, ball joints and flexible couplings, and clamped with V band or other clamps. If a slip joint seizes, the system cracks.
+On radial engines, an exhaust collector ring around the engine collects the gases from all cylinders.
+Some aircraft use augmentor tubes or exhaust ejectors. The exhaust gas is discharged into a larger tube at high velocity. Like a jet pump, it draws additional cooling air through the engine compartment, which improves cooling, and the extra flow adds a little thrust.
+
+Heat exchangers and carbon monoxide
+The muffler on most light aircraft is surrounded by a shroud, a sheet metal jacket. Fresh air flows between the muffler and the shroud and picks up heat. This heated air goes to the carburettor heat valve and to the cabin heater and defroster. That is a simple and clever system, but it has a serious risk. If the muffler is cracked or burnt through inside the shroud, exhaust gas enters the heating air. That brings carbon monoxide into the cabin and exhaust gas into the carburettor. Carbon monoxide is colourless, odourless and tasteless. It blocks the blood's ability to carry oxygen, and causes headache, drowsiness, confusion, unconsciousness and death. Many aircraft have carbon monoxide detectors.
+Muffler failures inside shrouds have caused fatal accidents, which is why many manufacturers and authorities require periodic removal of the shroud and close inspection of the muffler, or a pressure test.
+
+Exhaust system inspection
+The exhaust system works under extreme conditions: high temperatures, rapid heating and cooling, vibration, and corrosive gases. Inspection is critical. Typical points:
+Look for cracks, especially at welds, around flange welds and at bends. Look for bulges, thin spots, burnt through areas and erosion.
+Look for leaks. Exhaust leaks leave typical traces: grey, white or light brown powdery deposits or sooty streaks, depending on the fuel, around joints, at cracks and on the adjacent cowling. Any such trace needs investigation.
+Check the gaskets at the exhaust ports. Leaking port gaskets are common and can burn the cylinder head and the stud area.
+Check the clamps and attaching hardware. The nuts and bolts on exhaust clamps corrode and become brittle. Replace corroded hardware.
+Check the heat exchanger shrouds and the muffler inside them. Check that baffles inside the muffler are not loose, because loose internal baffles can block the outlet and cause loss of power.
+Never mark exhaust parts with a lead or graphite pencil. When heated, the carbon diffuses into the metal and causes brittleness and cracks. Use chalk or a special marker.
+Some systems can be checked by pressurising them with air, for example with a vacuum cleaner on blow, and spraying soap solution on the joints and the muffler.
+Exhaust leaks also have engine effects: a leak at a port can disturb scavenging and power, a leak inside the carburettor heat shroud gives an excessive r p m drop when heat is applied, and a leak near fuel lines, wiring or the firewall is a fire hazard.
+
+Engine cooling: why cooling is needed
+Remember the heat balance from sub-module sixteen point one. Only about a quarter of the fuel's energy becomes useful work. Roughly half of the heat goes out with the exhaust, and the rest is absorbed by the engine. Part of that is taken away by the oil and the oil cooler. The cooling system takes care of the rest. The book adds a nice illustration: one gallon of avgas has enough heat to boil about seventy five gallons of water.
+Excessive heat is undesirable for three main reasons, exam answer. It affects the combustion: hot cylinders preheat the mixture and cause pre-ignition and detonation. It weakens engine parts and shortens their life: aluminium cylinder heads and pistons lose strength rapidly at high temperatures. And it impairs lubrication: oil thins out, breaks down and the oil film fails.
+But an engine can also be too cold. Too cold cylinders give poor vaporisation, condensation in the crankcase, sludge, and on rapid cooling, shock cooling, the cylinders can crack. The aim is to keep temperatures in a narrow, optimum band.
+
+Air cooling
+Most aircraft piston engines are air cooled. The cylinders and heads have fins, which multiply the surface in contact with the air. A cylinder of the size of a gallon jug presents a barrel sized surface to the cooling air. If too much fin area is broken off, a hot spot develops. Manufacturers therefore specify limits for broken or missing fins, and a cylinder may have to be replaced if too much fin area is missing.
+Fins alone are not enough. Cowling and baffles force the air over and between the fins.
+The cowling is shaped so that air enters through inlets at the front, behind the propeller, and leaves through an outlet at the bottom or rear. Modern light aircraft use pressure cooling, also called downdraft cooling. The air enters the upper part of the engine compartment, the upper plenum, where it builds up a higher pressure. The baffles and baffle seals separate this high pressure area above the cylinders from the low pressure area below. The only way down for the air is through the narrow gaps between the cylinder fins. So the pressure difference forces air through the fins, and the heat is carried out at the bottom.
+Baffles are sheet metal plates around and between the cylinders. They guide the air close to the fins and prevent stagnant hot air pockets. Inter cylinder baffles sit between the cylinders and force the air around the rear of each cylinder.
+Baffle seals are flexible strips, made of rubber, silicone or fabric reinforced material, attached to the edges of the baffles. They seal against the cowling and close the gap so that air cannot bypass the fins. Exam answer: worn out, torn or missing baffle seals are often the cause of a gradually overheating engine. Seals must be in good condition and must lie in the correct direction, bent towards the high pressure side so that the pressure presses them against the cowling.
+
+Cowl flaps
+Many higher performance aircraft have cowl flaps at the cooling air outlet. They are adjustable doors, operated manually or electrically. Opening them increases the size of the outlet, which lowers the pressure below the engine and increases the airflow through the fins, at the cost of more drag. Exam answer: cowl flaps are normally open during ground operation and take off, when the airspeed is low and the power is high, and closed during cruise, when the airspeed is high. In climb they are often open or partially open. During descent they are closed to avoid shock cooling.
+The pilot controls cylinder head temperature with cowl flaps, with mixture, because a richer mixture cools, and with climb speed, because a higher climb speed gives more cooling air.
+
+Cooling system inspection
+At every inspection: check the baffles for cracks, especially near the attachment points, and for correct fit. Check the baffle seals for wear, tears, hardening and correct position. Check the cylinder fins for cracks, broken pieces and blockage by dirt, bird nests or debris. Check the cowling for cracks and loose fasteners, and the cowl flaps for proper operation and full travel. Check the cylinder head temperature probe and its wiring, because a faulty probe can hide overheating.
+
+Liquid cooling
+Liquid cooling transfers the heat from the cylinders to a coolant, a mixture of water and glycol, which absorbs a lot of heat, and carries it to a radiator, where it is passed to the air. Components: water jackets around the cylinders and heads, a coolant pump, usually engine driven, a thermostat that bypasses the radiator until operating temperature is reached, a radiator in the airstream, sometimes with a shutter or flap, an expansion or overflow tank, and hoses.
+Advantages: very even and stable temperatures, less risk of shock cooling, closer tolerances possible, and high specific power. The liquid cooled engines of the Second World War produced great power from a small frontal area.
+Disadvantages, exam answer: it adds weight and complexity, the radiator causes aerodynamic drag, and an in flight coolant leak can be catastrophic, because the engine overheats and fails within minutes.
+Combined systems are common on modern light aircraft engines. The Rotax nine one two, for example, has liquid cooled cylinder heads and air cooled cylinders, plus an oil cooler. The heads, the hottest parts, get the precise liquid cooling.
+Maintenance: check coolant level and mixture strength, hoses for cracks and swelling, clamps, the radiator for leaks and blockage, and change the coolant at the specified interval. Never open a hot pressurised cooling system.
+
+Errors and weak points in the source book
+First, the book says that fins increase heat transfer by radiation. Fins mainly increase heat transfer by convection, to the air flowing over them. Radiation plays only a small part. In the exam, say the fins increase the surface area for heat transfer to the cooling air.
+Second, the book's heat balance in this chapter, about a quarter useful work and half lost through the exhaust, is slightly different from the figures in sub-module sixteen point one, which put the exhaust losses at about forty to forty five percent. Both are rough averages. Remember: about a quarter to a third becomes work, the largest loss is the exhaust.
+Third, the book mostly describes carbureted induction systems. Do not forget alternate air for injected engines, which is explicitly in the syllabus.
+
+Exam traps
+Trap one: the small drain hole in the induction system drains overflowed fuel and oil.
+Trap two: on injected engines the alternate air door opens automatically when the filter is blocked, with a slight loss of manifold pressure.
+Trap three: carburettor heat air is unfiltered, so its use on the ground is limited.
+Trap four: never mark exhaust parts with a lead pencil.
+Trap five: a cracked muffler inside the heater shroud can bring carbon monoxide into the cabin.
+Trap six: worn baffle seals cause gradual overheating.
+Trap seven: cowl flaps are open on the ground and for take off, closed in cruise.
+Trap eight: liquid cooling means weight, drag and the risk of a catastrophic leak.
+
+Summary
+Let us sum up sub-module sixteen point six.
+One. The induction system brings filtered air from the scoop through the filter, the air box and the carburettor or throttle body to the cylinders, with a drain at the lowest point.
+Two. Alternate air is provided by carburettor heat on carbureted engines and by an automatic or manual alternate air door on injected engines.
+Three. Exhaust systems of stainless steel or Inconel use slip joints for expansion and must be inspected for cracks, leaks and corroded hardware.
+Four. Heater shrouds around the muffler supply cabin and carburettor heat, and a muffler crack can cause carbon monoxide poisoning.
+Five. Excess heat disturbs combustion, weakens parts and impairs lubrication.
+Six. Air cooled engines use fins, baffles and baffle seals with pressure cooling from a high pressure area above to a low pressure area below.
+Seven. Cowl flaps regulate the cooling airflow: open for ground and take off, closed for cruise.
+Eight. Liquid cooling gives even temperatures but adds weight, drag and leak risk.
+Test yourself now. Why is a lead pencil forbidden on exhaust parts? How does pressure cooling work and what role do baffle seals play? And when are the cowl flaps open? If you can answer these, you are ready.

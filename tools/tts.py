@@ -2,6 +2,7 @@ import sys, re, wave, subprocess, os, numpy as np
 from piper import PiperVoice
 from kokoro_onnx import Kokoro
 V, script, outdir, lang = sys.argv[1:5]
+ALBUM = sys.argv[5] if len(sys.argv) > 5 else ""
 SR = 24000
 kok = Kokoro(f"{V}/kokoro-v1.0.onnx", f"{V}/voices-v1.0.bin")
 de = PiperVoice.load(f"{V}/de-kerstin-low.onnx") if lang == "de" else None
@@ -39,12 +40,15 @@ for c in re.split(r"^### ", txt, flags=re.M)[1:]:
                 else: out.append(ge(seg.strip()))
         out.append(sil(0.6))
     audio = np.clip(np.concatenate(out), -32767, 32767).astype(np.int16)
-    slug = re.sub(r"[^A-Za-z0-9]+", "_", title).strip("_")
-    pre = "M17_DE" if lang == "de" else "M17_EN"
-    wav = f"{outdir}/tmp.wav"
+    t2 = title
+    for a, b in (("ä","ae"),("ö","oe"),("ü","ue"),("Ä","Ae"),("Ö","Oe"),("Ü","Ue"),("ß","ss")): t2 = t2.replace(a, b)
+    slug = re.sub(r"[^A-Za-z0-9]+", "_", t2).strip("_")
+    mod = num.split(".")[0]
+    pre = f"M{mod}_{lang.upper()}"
+    wav = f"{outdir}/tmp_{num}.wav"
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(audio.tobytes())
     mp3 = f"{outdir}/{pre}_{slug}.mp3"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-af", "loudnorm=I=-16", "-ar", "24000", "-ac", "1", "-b:a", "64k",
-        "-metadata", f"title={pre} {title}", "-metadata", "album=Modul 17 Propeller", "-metadata", f"track={num.split('.')[1]}", mp3], check=True)
+        "-metadata", f"title={pre} {title}", "-metadata", f"album={ALBUM or 'Modul ' + mod}", "-metadata", f"track={num.split('.')[1]}", mp3], check=True)
     os.remove(wav); print(os.path.basename(mp3), round(len(audio)/SR/60, 1), "min", flush=True)
