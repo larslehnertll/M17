@@ -1,0 +1,71 @@
+### 17.4 Synchronisierung
+Modul siebzehn, Propeller. Submodul siebzehn Punkt vier, Propellersynchronisierung.
+Der EASA Syllabus nennt für dieses Submodul folgenden Inhalt: Anlagen zur Synchronisierung und Phasensynchronisierung.
+Für die Lizenz B eins ist dieses Submodul auf Level zwei. Die Syllabuszeile ist kurz, aber du solltest erklären können, warum es diese Systeme gibt, wie sie funktionieren, was die wichtigsten Bauteile sind und was der Unterschied zwischen Synchronisierung und Phasensynchronisierung ist.
+
+Das Problem: die Schwebungsfrequenz
+Stell dir vor, du sitzt in der Kabine einer zweimotorigen Turboprop. Jeder Propeller erzeugt einen Druckstoß, wenn ein Blatt am Rumpf vorbeiläuft. Drehen beide Propeller genau gleich schnell, hörst du einen gleichmäßigen Ton. Dreht aber ein Propeller nur ein klein wenig schneller als der andere, laufen die beiden Schallwellen langsam in Phase und wieder aus der Phase. Sind sie in Phase, addieren sie sich, und es wird laut. Sind sie gegenphasig, löschen sie sich teilweise aus, und es wird leiser. Das Ergebnis ist ein langsames, rhythmisches An- und Abschwellen des Brummens, wuuu, wuuu, wuuu. Das nennt man Schwebung, und ihre Frequenz, die Schwebungsfrequenz, entspricht der Differenz der beiden Blattfolgefrequenzen.
+Schwebungen ermüden und nerven Passagiere und Besatzung. Schlimmer noch: Die zugehörigen Schwingungen belasten die Flugzeugstruktur und können zur Materialermüdung beitragen. Deshalb will man sie beseitigen.
+
+Synchronisierung von Hand
+Bei frühen mehrmotorigen Flugzeugen synchronisierte der Pilot die Propeller von Hand. Wenn die Zeiger der Drehzahlmesser fast übereinander standen, machte er winzige Korrekturen an den Propellerhebeln und hörte dabei auf die Schwebung. Er verlangsamte sie so lange, bis sie verschwand. Das erforderte ständige Aufmerksamkeit, denn jede Änderung von Leistung oder Fahrt brachte das Gleichgewicht wieder durcheinander. Manche Flugzeuge hatten ein Synchronoskop, ein kleines Instrument mit einer drehenden Scheibe, die sich in Richtung des schnelleren Motors dreht, als Hilfe für den Piloten.
+
+Automatische Synchronisierung
+Moderne Flugzeuge haben eine automatische Synchronisieranlage. Ihre Aufgabe ist einfach: die Drehzahl aller Triebwerke genau gleich zu halten.
+Das System braucht für jeden Propeller ein Signal, das proportional zur Drehzahl ist. Es kommt meist von einem Tachogenerator, einem Frequenzgeber oder von magnetischen Aufnehmern am Propeller. Ein Steuergerät vergleicht die Signale und schickt Korrektursignale an die Drehzahlregler der Folgemotoren.
+Es gibt zwei Hauptbauarten.
+Beim System Typ eins ist ein Motor fest als Leitmotor festgelegt. Die anderen Motoren sind Folgemotoren. Der Leitmotor läuft mit der Drehzahl, die der Pilot gewählt hat, und die Folgemotoren werden nach oben oder unten angepasst.
+Beim System Typ zwei gibt es keinen festen Leitmotor. Der Motor mit der höchsten Drehzahl wird zum Leitmotor, und die Folgemotoren werden auf seine Drehzahl angehoben. Ein System Typ zwei kann die Drehzahl der Folgemotoren nur erhöhen, niemals verringern.
+Damit bei einem Fehler keine große Drehzahländerung entsteht, hat die Synchronisieranlage nur einen begrenzten Eingriffsbereich. Sie arbeitet nur, wenn die Folgemotoren bereits nahe am Leitmotor liegen, typischerweise innerhalb von etwa hundert Umdrehungen pro Minute. Der Pilot stellt die Hebel ungefähr gleich, und die Anlage übernimmt die Feinabstimmung.
+Bei Start und Landung ist die Synchronisierung normalerweise ausgeschaltet. In diesen Phasen braucht der Pilot die volle, direkte und berechenbare Kontrolle über jedes Triebwerk, und der Ausfall eines Motors darf niemals den anderen mitreißen.
+
+Phasensynchronisierung
+Die Synchronisierung sorgt für gleiche Drehzahl. Aber auch bei gleicher Drehzahl können die Blätter des einen Propellers in jeder beliebigen Stellung zu den Blättern des anderen stehen. Und es zeigt sich, dass diese relative Stellung, der Phasenwinkel, einen großen Einfluss auf Lärm und Vibration in der Kabine hat.
+Die Phasensynchronisierung ist eine Verfeinerung der Synchronisierung. Sie hält nicht nur die Drehzahl gleich, sondern auch einen bestimmten, optimalen Phasenwinkel zwischen den Blättern des Leitpropellers und denen der Folgepropeller. Der optimale Winkel hängt vom Flugzeug ab, von der Lage der Triebwerke und davon, wie die Schallwellen den Rumpf erreichen. Er wird durch Versuche ermittelt und lässt sich bei manchen Flugzeugen einstellen.
+Dafür muss das System wissen, wo die Blätter stehen. Deshalb hat jeder Propeller einen magnetischen Impulsgeber. Ein Magnet am drehenden Teil des Propellers läuft einmal pro Umdrehung an einer Aufnehmerspule am feststehenden Teil vorbei, meist wenn Blatt Nummer eins einen festen Punkt passiert. Der Impuls verrät dem Phasensynchronisierungsgerät die genaue Stellung jedes Propellers. Vergleicht es den zeitlichen Abstand der Impulse von Leit- und Folgepropeller, kann es die Phasendifferenz messen und korrigieren, indem es den Folgepropeller ganz leicht beschleunigt oder verlangsamt.
+
+Die Anlage der C hundertdreißig als Beispiel
+Dein Skript beschreibt die Phasensynchronisierung der C hundertdreißig Hercules, einer viermotorigen Turboprop. Gehen wir die Bauteile durch, denn sie sind typisch.
+Gemeinsame Bauteile, die es einmal für das ganze Flugzeug gibt:
+Das Phasensynchronisierungsgerät, eingebaut in einem Elektronikgestell unter dem Cockpit. Es enthält die elektronischen Schaltungen, die die Signale vergleichen und Korrekturen berechnen.
+Der Leitmotor-Wahlschalter auf der Mittelkonsole. Mit ihm wählt man, welcher Motor der Leitmotor ist, Motor zwei oder Motor drei, also einer der inneren Motoren.
+Der Schalter für Neusynchronisierung, ebenfalls auf der Mittelkonsole, mit zwei Stellungen, normal und neu synchronisieren. Damit stellt man die richtige Phasenbeziehung wieder her, wenn sie verloren gegangen ist.
+Einzelbauteile, die es an jedem Triebwerk gibt:
+Der Drehzahl-Stellmotor am feststehenden Steuerteil des Propellers. Er setzt elektrische Befehle des Phasensynchronisierungsgeräts in eine kleine mechanische Verstellung des Drehzahlreglers um und verschiebt so die Propellerdrehzahl ein wenig nach oben oder unten.
+Der magnetische Impulsgeber mit Teilen am drehenden und am feststehenden Teil, der den Impuls für die Blattstellung liefert.
+Das Vorhalte-Potentiometer, verbunden mit dem Leistungshebel. Es meldet dem Phasensynchronisierungsgerät im Voraus, wenn der Pilot die Leistung ändert, damit das System den Blattwinkel korrigieren kann, bevor sich die Drehzahl tatsächlich ändert. Das ergibt ein viel ruhigeres Verhalten.
+Der Umschalter für die Reglerart, der den Drehzahl-Stellmotor vom Phasensynchronisierungsgerät trennt, wenn mechanische Regelung gewählt ist.
+Ein Schalter für die Kraftstoffregelung, mit dem man beim Testen den Drehzahl-Stellmotor nutzt, um das Triebwerk leicht zu überdrehen.
+Und der Tachogenerator des Triebwerks. Er gehört nicht direkt zur Anlage, aber sein Frequenzsignal wird genutzt, um das Regelverhalten zu verbessern.
+Die Stromversorgung kommt von der wichtigen Wechselstromschiene mit hundertfünfzehn Volt und der wichtigen Gleichstromschiene mit achtundzwanzig Volt.
+
+Die Betriebsarten
+Die Propellersteuerung der C hundertdreißig hat drei Betriebsarten, und ihre Unterscheidung ist ein gutes Prüfungsthema.
+Mechanische Regelung. Der Propeller wird nur durch den hydromechanischen Regler gesteuert, ganz ohne elektrischen Eingriff. Er hält die Drehzahl auf hundert Prozent, plus minus null Komma zwei fünf Prozent. Er reagiert erst, nachdem er eine Drehzahländerung bemerkt hat. Das ist die Rückfallebene bei Ausfall der Elektrik.
+Normale Regelung. Hier fügen elektronische Schaltungen eine Vorhaltefunktion hinzu. Mit Signalen wie dem des Vorhalte-Potentiometers korrigiert das System den Blattwinkel, bevor sich die Drehzahl tatsächlich ändert. Das ergibt eine bessere Drehzahlstabilität im ganzen Flug.
+Phasensynchronisierung. Sie fügt der normalen Regelung Synchronisierung und Phasensteuerung hinzu. Der wichtige Punkt: Die Phasensynchronisierung ist kein eigener Regler. Sie verfeinert nur Drehzahl und Phase. Die eigentliche Drehzahlregelung übernimmt immer der Drehzahlregler.
+
+Triebwerke mit voll digitaler Regelung
+Bei modernen Turboprops mit voll digitaler Triebwerksregelung gibt es kein separates Phasensynchronisierungsgerät. Die Phasensynchronisierung ist eine Funktion der Triebwerkssteuergeräte.
+Das Steuergerät des Leitmotors schickt sein Drehzahl- und Phasensignal an das Steuergerät des Folgemotors. Das Steuergerät des Folgemotors vergleicht es mit seinen eigenen Blattstellungsimpulsen und trimmt seinen eigenen Regler so, dass Drehzahl und Phasenwinkel zum Leitmotor passen.
+Die Phasensynchronisierung läuft automatisch bei Vorwärtsschub im Konstantdrehzahlbetrieb. Sie schaltet sich automatisch ab, wenn die Drehzahldifferenz zwischen den Triebwerken mehr als etwa hundert Umdrehungen pro Minute beträgt, wenn die Triebwerke nicht im Konstantdrehzahlbetrieb sind, zum Beispiel im Beta-Bereich, oder beim Abstellen der Triebwerke.
+
+Aktive Lärm- und Schwingungsunterdrückung
+Manche neueren Turboprops gehen noch weiter. Die Bombardier Dash acht Q vierhundert hat eine aktive Lärm- und Schwingungsunterdrückung.
+Mikrofone und Beschleunigungssensoren in der Kabine messen Lärm und Vibration. Ein Rechner analysiert die Signale bei der Blattfolgefrequenz und erzeugt Gegensignale. Diese steuern Lautsprecher in der Kabine und aktive Schwingungstilger an, kleine Aktuatoren an den Rumpfspanten. Der Gegenschall und die Gegenschwingung löschen einen großen Teil des ursprünglichen Lärms aus. Das ist dasselbe Prinzip wie bei einem Kopfhörer mit Geräuschunterdrückung, nur für eine ganze Kabine.
+Die Q vierhundert hat außerdem einen sechsblättrigen Verbundpropeller von Dowty, der relativ langsam dreht, um Lärm zu verringern, und eine passive Schalldämmung in der Struktur. Zusammen machen diese Maßnahmen die Kabine viel leiser als bei älteren Turboprops.
+
+Warnung bei niedrigem Ölstand
+Dein Skript nennt hier noch ein kleines System. Bei manchen Propellern hat das Verstellsystem eine eigene Ölversorgung, unabhängig vom Triebwerk, mit eigenem Behälter. Dann braucht die Besatzung eine Warnung, wenn dieses Öl knapp wird. Ein Schwimmerschalter im Behälter schließt, wenn der Ölstand unter einen festgelegten Wert sinkt, bei manchen Anlagen etwa knapp zwei Liter. Dadurch wird ein Stromkreis zu einer Warnleuchte geschlossen, und bei modernen Flugzeugen erscheint ein Hinweis auf der Triebwerksanzeige. Am Boden prüft man den Ölstand mit einem Messstab oder Schauglas.
+
+Prüfungsfallen zu siebzehn Punkt vier
+Erstens. Die Schwebungsfrequenz entsteht durch leicht unterschiedliche Drehzahlen.
+Zweitens. Synchronisierung heißt gleiche Drehzahl. Phasensynchronisierung heißt gleiche Drehzahl plus ein festgelegter Phasenwinkel.
+Drittens. Typ eins: fester Leitmotor. Typ zwei: Der schnellste Motor ist der Leitmotor, die Folgemotoren werden nur hochgeregelt.
+Viertens. Begrenzter Eingriffsbereich von etwa hundert Umdrehungen pro Minute, und bei Start und Landung ausgeschaltet.
+Fünftens. Die Blattstellung liefert ein magnetischer Impulsgeber.
+Sechstens. Die Phasensynchronisierung ist kein Regler.
+
+Zusammenfassung
+Kleine Drehzahlunterschiede zwischen den Propellern erzeugen Schwebungen, die Lärm und Vibration verursachen. Die Synchronisierung bringt alle Triebwerke auf dieselbe Drehzahl, entweder mit festem Leitmotor, Typ eins, oder mit dem schnellsten Motor als Leitmotor, Typ zwei. Sie hat einen begrenzten Eingriffsbereich und ist bei Start und Landung aus. Die Phasensynchronisierung steuert zusätzlich den Phasenwinkel zwischen den Blättern, mit magnetischen Impulsgebern und Drehzahl-Stellmotoren. Bei Flugzeugen mit voll digitaler Regelung übernehmen das die Triebwerkssteuergeräte. Die aktive Lärm- und Schwingungsunterdrückung ergänzt das mit Kabinenmikrofonen und Gegensignalen.
+Das war Submodul siebzehn Punkt vier. Frag dich: Wenn ich in der Kabine ein langsames wuuu, wuuu, wuuu höre, was passiert da, und welches System behebt es?

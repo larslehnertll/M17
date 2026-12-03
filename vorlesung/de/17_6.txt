@@ -1,0 +1,124 @@
+### 17.6 Wartung
+Modul siebzehn, Propeller. Submodul siebzehn Punkt sechs, Propellerwartung.
+Der EASA Syllabus nennt für dieses Submodul folgende Inhalte. Statisches und dynamisches Auswuchten. Die Spurlaufkontrolle der Blätter. Die Bewertung von Blattschäden, Erosion, Korrosion, Schlagschäden und Delamination. Behandlungs- und Reparaturverfahren. Und der Triebwerksprobelauf.
+Für die Lizenz B eins ist dieses Submodul auf Level drei. Das ist die höchste Stufe. Du brauchst ein detailliertes Verständnis der Verfahren, der Grenzwerte und der Gründe dahinter, und du musst sie auf echte Situationen anwenden können. Rechne mit Prüfungsfragen mit Zahlen und mit Szenariofragen wie: Du findest diesen Schaden, was tust du?
+
+Grundsätze
+Alle Wartungs- und Reparaturarbeiten am Propeller werden nach den genehmigten Unterlagen durchgeführt: dem Wartungshandbuch des Flugzeugs, dem Wartungshandbuch des Propellers, dem Komponentenhandbuch und allen Herstellermitteilungen und Lufttüchtigkeitsanweisungen. Verlass dich niemals auf dein Gedächtnis oder auf allgemeine Regeln, wenn ein Handbuch konkrete Grenzwerte nennt. Die Grenzwerte, die ich dir hier nenne, stammen aus deinem Skript und dienen dem Prüfungsverständnis. In der Praxis gilt immer das Handbuch für genau diesen Propeller.
+Der Propeller wird vor und nach jedem Flug geprüft und bei den periodischen Inspektionen genauer. Die periodischen Inspektionen umfassen alles aus der Vorflugkontrolle und zusätzliche Punkte. Tiefergehende Wartung und Reparatur finden meist im ausgebauten Zustand statt, in einem Propellerbetrieb, durch Techniker mit Spezialausbildung und Spezialwerkzeug.
+
+Worauf du achtest: die Sichtprüfung
+Gehen wir einmal um den Propeller herum, so wie bei einer Inspektion.
+Die Propellerhaube. Sie glättet die Strömung über die Nabe und in die Triebwerksgondel. Achte auf Dellen, auf Risse, besonders um die Befestigungsschrauben, und auf festen Sitz. Eine Delle erzeugt turbulente Strömung und Widerstand, und eine gerissene Haube kann im Flug zerbrechen.
+Der Blattsitz. Mit der Zeit oder durch schlechte Wartung können sich Blätter in ihren Klemmen oder ihrer Halterung lockern. Prüfe auf ungewöhnliches Spiel und halte dich an die Grenzwerte im Handbuch, denn manche Bauarten haben ein kleines zulässiges Spiel. Ein Blatt, das sich im Flug oder am Boden löst, ist eine Katastrophe.
+Schlagschäden. Steine, Kies und andere Fremdkörper auf verschmutzten Pisten und Rollwegen werden in die drehenden Blätter geschleudert. Jede Kerbe und jede Delle ist eine Spannungsspitze. Unter den sehr hohen Fliehkräften und Schwingungslasten kann aus einer Kerbe ein Ermüdungsriss wachsen. Denk daran, dass Lack Risse verdecken kann. Schau also genau hin, und melde auch kleine Schäden.
+Erosion. Der Betrieb in sandigen oder steinigen Gegenden oder Flüge durch starken Regen oder Hagel tragen Lack und Metall ab, besonders an den Vorderkanten nahe den Spitzen. Ist die Schutzschicht weg, folgt Korrosion. Melde freiliegende Stellen. Bei Flugzeugen, die von unbefestigten Pisten fliegen, werden die Vorderkanten mit dickem Kunststoff-Erosionsschutzband beklebt, das regelmäßig erneuert wird.
+Ölundichtigkeiten. Öl aus dem Nabenbereich deutet auf ein Problem in der Verstellmechanik hin, zum Beispiel eine defekte Dichtung. Läuft im Flug das ganze Öl aus, kann die Mechanik festgehen oder bei manchen Bauarten der Zylinder beschädigt werden. Alle Ölundichtigkeiten müssen gemeldet werden.
+Fettaustritt. Fett, das an den Blattklemmen oder Lagern austritt, bedeutet entweder, dass zu viel Fett verwendet wurde, oder dass das falsche Fett verwendet wurde und geschmolzen ist. Dein Skript gibt einen guten Tipp: Fettspuren sind kurz und dick, Ölspuren sind lang und dünn.
+Korrosion. Wurde bei der Montage falsches oder zu wenig Fett verwendet, kann Feuchtigkeit eindringen und Nabe und Klemmen angreifen. Korrosion kann zu Rissen an Nabe oder Klemmen führen. Falsches Fett kann außerdem überhitzen, schmelzen und aus den Lagern laufen. Ohne Schmierung verschleißen und korrodieren die Lager und gehen schließlich fest. Fehlende Schmierung oder das falsche Öl können auch innere Teile wie Drehzahlregler und Überdruckventile korrodieren lassen.
+Verbrannte Enteisungsmatten, die wir in siebzehn Punkt fünf besprochen haben, verursacht durch Einschalten des Bordstroms bei eingeschalteter Enteisung.
+Delamination bei Verbundblättern. Verbundblätter sind in Schichten aufgebaut. Schläge, Ölverschmutzung oder Feuchtigkeit können die Schichten voneinander lösen. Das verringert die Festigkeit und kann zum Versagen führen. Delamination sofort melden.
+Blitzschlagschäden. Ein Blitzschlag hinterlässt kleine geschmolzene oder verbrannte Stellen an den Ein- und Austrittspunkten am Propeller. Der Propeller muss geprüft und repariert werden, und auch der Rest des Flugzeugs muss nach den Blitzschlagprüfungen im Wartungshandbuch untersucht werden. Denk daran, dass der Strom durch die Propellerlager und das Triebwerk geflossen sein kann, also kann das Handbuch auch Prüfungen an Triebwerk und Getriebe verlangen.
+
+Bewertung von Blattschäden
+Wird ein Schaden gefunden, muss ein lizenzierter Techniker ihn bewerten und entscheiden, ob er innerhalb der Grenzen liegt, ob er am Flugzeug repariert werden kann oder ob der Propeller ausgebaut werden muss.
+Das Wartungshandbuch des Propellers, in deinem Skript Kapitel einundsechzig zehn unter Wartung, nennt die Reparaturgrenzen und die Bereiche, in denen repariert werden darf. Um Schäden genau zu lokalisieren, ist das Blatt in Prüfstationen eingeteilt, mit einem alphanumerischen Raster, zum Beispiel Buchstaben entlang der Profiltiefe und Zahlen entlang der Blattlänge.
+Reparaturtabellen geben für jede Station die kleinste zulässige Blattdicke oder Profiltiefe an. Du suchst die Station im Raster, liest den Mindestwert ab und vergleichst ihn mit dem gemessenen Maß nach der Reparatur. Würde eine Reparatur das Blatt unter diesen Mindestwert bringen, ist sie nicht zulässig. Zusätzliche Anmerkungen nennen Ausnahmen und besondere Grenzen.
+Eine Regel sticht hervor: An der Blattwurzel und am Blatthals darf kein Material abgetragen werden. Das ist der am höchsten belastete Bereich des Blattes, er trägt die volle Fliehkraft, und seine Festigkeit ist entscheidend.
+
+Größere und kleinere Reparaturen
+Reparaturen werden in größere und kleinere Reparaturen eingeteilt.
+Größere Reparaturen übersteigen die Möglichkeiten des Betreibers. Ein Beispiel ist das Richten eines verbogenen Stahl- oder Aluminiumblattes nach einer Bodenberührung. Solche Reparaturen macht der Hersteller oder ein genehmigter Propeller-Instandhaltungsbetrieb.
+Kleinere Reparaturen liegen im Rahmen des Betreibers. Dazu gehört das Entfernen kleiner Dellen, Kerben, Kratzer und leichter Korrosion durch Ausarbeiten, innerhalb der Grenzen des Handbuchs.
+Bist du dir jemals unsicher, ob ein Schaden innerhalb der Grenzen liegt, baue das Blatt oder den Propeller aus und schicke ihn zur Untersuchung.
+
+Ausarbeiten und Ausrunden
+Das Standardverfahren zur Reparatur von Kerben und Dellen an Metallblättern ist das Ausarbeiten, auch Ausrunden genannt. Das Ziel ist, den Schaden vollständig zu entfernen und eine glatte, allmählich verlaufende Form zu hinterlassen, damit keine scharfe Kerbe die Spannung konzentriert.
+Die Werkzeuge sind feine Feilen, Abziehsteine und Schmirgelleinen. Man arbeitet längs des Blattes, nicht quer, und schließt mit feinem Schleifmittel und Polieren ab. Die fertige Ausrundung muss eine glatte, flache, schüsselförmige Mulde sein, niemals eine scharfkantige Kerbe.
+Scharfe Eindrücke, Riefen und tiefe Kerben müssen umgehend behandelt werden, weil sie Risse auslösen können. Kleine Mängel wie winzige Pünktchen oder Narben dürfen bis zur nächsten Grundüberholung bleiben, wenn das Handbuch das erlaubt.
+
+Reparaturgrenzen an Vorder- und Hinterkante
+Dein Skript nennt für Kantenschäden diese Grenzen.
+Die Ausrundung muss mindestens zehnmal so lang sein wie der Schaden tief ist. Eine Kerbe von null Komma null fünf Zoll Tiefe braucht also eine Ausrundung von mindestens einem halben Zoll Länge.
+Die gesamte Länge aller ausgerundeten Bereiche an einer Kante beträgt höchstens sieben Zoll. Nahe beieinanderliegende Schäden dürfen zusammen ausgerundet werden, solange die Gesamtlänge sieben Zoll nicht übersteigt.
+Prüfe anhand der Tabelle, dass die Mindestprofiltiefe nach der Reparatur eingehalten ist.
+Besondere Vorsicht gilt bei Blättern mit schmalen Spitzen und in Bereichen, in denen die Vorderkante für Enteisungsmatten vertieft ist. Schäden dort brauchen unter Umständen eine andere Behandlung.
+
+Reparaturgrenzen an Druckseite und Blattrücken
+Für Schäden an der flachen Druckseite oder am gewölbten Blattrücken sind die Grenzen enger.
+Die größte Ausarbeitungstiefe beträgt null Komma null vier null Zoll.
+Die Ausrundung muss mindestens dreißigmal so lang sein wie der Schaden tief ist.
+Die Dicke darf im Reparaturbereich um höchstens fünfundzwanzig Prozent der ursprünglichen Dicke verringert werden.
+Die fertige Ausrundung darf sich über höchstens fünfundzwanzig Prozent der Profiltiefe oder vier Zoll erstrecken, je nachdem, was kleiner ist.
+Vermeide es, zu viel Metall abzutragen, und achte darauf, dass mehrere Ausrundungen nicht quer über das Blatt in einer Linie liegen und so eine Schwachstelle bilden. Prüfe die Gegenseite des Blattes auf frühere Reparaturen an derselben Station. Liegt der Schaden nahe einer Enteisungsmatte, baue die Matte zuerst ab, damit sie nicht beschädigt wird.
+Nachdem der sichtbare Schaden vollständig entfernt ist, trägt man noch etwas mehr Material ab, um sicherzugehen, dass keine Mikrorisse bleiben. Null Komma null null zwei Zoll mehr bei Riefen und Kratzern, und null Komma null zwei null Zoll mehr bei Brandstellen, auch bei Blitzschlagstellen, mit polierter Oberfläche. Die Endtiefe einschließlich dieser Zugabe muss weiterhin innerhalb der Tabellengrenzen liegen.
+
+Reparatur von Blitzschlagschäden
+Brandstellen durch Blitzschlag an einem Metallblatt behandelt man wie Schäden an Druckseite oder Blattrücken, trägt aber die zusätzlichen null Komma null zwei null Zoll Material ab, weil die Hitze das Metall auch um die sichtbare Brandstelle herum verändert. Danach folgt eine zerstörungsfreie Prüfung und natürlich die Blitzschlagprüfung am Flugzeug.
+
+Zerstörungsfreie Prüfung
+Nach jeder Ausrundung muss der Bereich geprüft werden, um sicherzugehen, dass kein Riss bleibt. Dein Skript nennt vier Verfahren.
+Die Farbeindringprüfung. Ein farbiges oder fluoreszierendes Eindringmittel wird aufgetragen und dringt in jeden Oberflächenriss ein. Der Überschuss wird entfernt, und ein Entwickler zieht das Eindringmittel wieder heraus, sodass der Riss sichtbar wird. Man nutzt sie für Oberflächenrisse an Metallblättern.
+Die Wirbelstromprüfung. Eine Sonde mit einer Wechselstromspule erzeugt Wirbelströme im Metall. Ein Riss stört die Wirbelströme, und das Gerät zeigt ein Signal. Sie findet Risse an der Oberfläche und knapp darunter. Dein Skript sagt, sie sei für Eisenmetalle. Das ist zu eng. Die Wirbelstromprüfung funktioniert an jedem elektrisch leitfähigen Metall und wird an Aluminiumblättern sehr häufig eingesetzt. Für ferromagnetische Werkstoffe wie Stahlnaben gibt es außerdem die Magnetpulverprüfung.
+Die Ultraschallprüfung. Hochfrequenter Schall wird in den Werkstoff geschickt, und Reflexionen an inneren Fehlern werden erfasst. Sie funktioniert an Metall, Verbundwerkstoff und Holz und findet auch innere Fehler.
+Der Münzklopftest. Man klopft mit einer Münze oder einem kleinen Hammer auf die Oberfläche und hört hin. Ein gesunder Bereich klingt hell. Ein delaminierter oder abgelöster Bereich klingt dumpf und flach. Man nutzt ihn bei Verbund- und Holzblättern.
+
+Reparaturen an Verbundblättern
+Dein Skript sagt, dass der Betreiber derzeit keine Reparaturen an Verbundblättern durchführen darf, weil dafür besondere Verfahren nötig sind, und dass beschädigte Blätter zum Hersteller zurückgehen. In der Praxis erlauben manche Hersteller in ihren Handbüchern begrenzte kleinere Reparaturen, also immer das Handbuch prüfen. Für die Prüfung merkst du dir den Grundsatz: Reparaturen an Verbundwerkstoff sind Spezialistenarbeit.
+Was der Betreiber tun kann, ist prüfen: auf Kerben, Risse, abgenutzte Erosionsschutzstreifen, beschädigten Kantenschutz, beschädigte Enteisungsmatten und Blitzschlagschäden achten, und mit einer Münze mit runder Kante einen Klopftest durchführen, um Delamination oder Ablösung vom Schaumkern zu erkennen.
+Schäden an Enteisungsmatten, wie Schnitte, Kerben oder Risse, dürfen als kleinere Reparatur behoben werden, wenn die Matte elektrisch noch funktioniert und das Blatt darunter unbeschädigt ist. Eine abgenutzte Mattenspitze darf nicht gekürzt oder abgeschnitten werden. Beschädigte oder fehlende Erosionsschutzstreifen dürfen als kleinere Reparatur ersetzt werden, nachdem ein darunterliegender Blattschaden repariert wurde. Ist eine Matte eingerissen oder hat sie sich gelöst, zieht man sie vorsichtig zurück und sucht darunter nach Korrosion. Leichte Korrosion wird entfernt und ausgerundet. Starke Korrosion bedeutet, dass die Matte herunter muss und das Blatt nachgearbeitet wird.
+
+Auswuchten: die drei Arten von Unwucht
+Jetzt zu den ersten beiden Syllabuspunkten: Auswuchten und Spurlauf.
+Ein unwuchtiger Propeller vibriert einmal pro Umdrehung. Diese Vibration belastet Triebwerksaufhängung, Kurbelwelle oder Getriebe, Zelle und Instrumente, und sie ist unangenehm. Unwucht kann durch falsche Handhabung, Verschleiß, Schäden, Reparaturen, Eis oder falsch montierte Teile entstehen.
+Es gibt drei Arten von Unwucht.
+Statische Unwucht. Der Schwerpunkt des Propellers liegt nicht auf der Drehachse. Eine Seite ist schwerer als die andere.
+Dynamische Unwucht. Die Schwerpunkte der Blätter laufen nicht in derselben Ebene. Zum Beispiel sitzt ein Blatt etwas weiter vorne als ein anderes. Selbst wenn der Propeller statisch ausgewuchtet ist, entsteht beim Drehen ein taumelndes Kräftepaar.
+Aerodynamische Unwucht. Die Blätter erzeugen nicht den gleichen Schub, zum Beispiel weil ihre Blattwinkel leicht unterschiedlich sind oder ihre Profile voneinander abweichen.
+
+Die Spurlaufkontrolle
+Vor dem Auswuchten prüft man den Spurlauf. Die Spurlaufkontrolle stellt sicher, dass alle Blattspitzen auf derselben Bahn laufen, in derselben Ebene. Ein Blatt, das nicht in der Spur läuft, erzeugt sowohl dynamische als auch aerodynamische Unwucht.
+Hier das Verfahren aus deinem Skript für einen Propeller an einem Leichtflugzeug. Das Flugzeug steht still, auf ebenem Boden, mit angezogener Bremse und Bremsklötzen, und der Motor ist gesichert, die Zündung aus. Ein feststehender Bezug, zum Beispiel ein Brett oder Block, wird so aufgestellt, dass er höchstens einen Viertel Zoll von der Bahn der Blattspitze entfernt ist. Man kann ein Blatt Papier mit einer Bezugslinie daran kleben. Den Propeller langsam von Hand drehen und die Lage jeder Blattspitze beim Vorbeilaufen markieren. Dann die Markierungen vergleichen.
+Die größte zulässige Spurabweichung beträgt ein Sechzehntel Zoll bei Metallpropellern und ein Achtel Zoll bei Holzpropellern.
+Liegt der Spurlauf leicht außerhalb der Grenze, ist die Ursache oft ein ungleichmäßiges Anzugsmoment. Also die Nabenbolzen lösen und neu anziehen. Den Flansch auf Schmutz oder Beschädigung prüfen. Läuft der Propeller danach immer noch nicht in der Spur, kann der Propeller oder der Flansch verbogen sein, und das ist ein Fall für den Propellerbetrieb.
+
+Aerodynamisches Auswuchten
+Bleibt die Vibration, obwohl der Spurlauf stimmt, prüft man die aerodynamische Wuchtung. Dein Skript beschreibt, den Propeller auf einen Prüftisch zu bringen und die Blattwinkel zueinander so einzustellen, dass alle Blätter den gleichen Schub erzeugen. Bei einem verstellbaren Propeller heißt das: Nabenbolzen lösen, die Blattwinkel mit einem Winkelmesser an der Referenzstation einstellen und die Bolzen wieder anziehen.
+
+Statisches Auswuchten
+Das statische Auswuchten geschieht auf der Werkbank, mit ausgebautem Propeller. Der zusammengebaute Propeller wird auf einen Dorn gesetzt, der auf Schneiden oder in einer frei drehenden Vorrichtung fast reibungsfrei gelagert ist. Bleibt er in jeder Stellung stehen, in die man ihn bringt, ist er statisch ausgewuchtet. Dreht er sich immer so, dass ein bestimmter Teil nach unten wandert, ist dieser Teil schwer.
+Ein zweiblättriger Propeller wird mit waagerechten und mit senkrechten Blättern geprüft. Korrigiert wird genau nach Handbuch: Wuchtgewichte auf der leichten Seite anbringen oder auf der schweren Seite Material oder Gewichte entfernen. Entferne niemals Material von einem Blatt, wenn das Handbuch es nicht ausdrücklich erlaubt.
+
+Dynamisches Auswuchten
+Das dynamische Auswuchten geschieht am Flugzeug, mit eingebautem Propeller und laufendem Triebwerk. Es ist genauer als das statische Auswuchten, weil die ganze drehende Baugruppe, Propeller, Haube und Triebwerk, unter echten Betriebsbedingungen gewuchtet wird.
+Ein Schwingungsaufnehmer wird am Triebwerk befestigt, und ein optischer Drehzahlgeber oder ein Stroboskop erfasst die Propellerstellung über eine Reflexmarke an einem Blatt. Das Messgerät misst die Schwingungsstärke in Zoll pro Sekunde und den Phasenwinkel, also die Lage der schweren Stelle. Dann berechnet es, wo wie viel Gewicht angebracht werden muss. Die Gewichte werden angebracht, meist an der Grundplatte der Haube, und der Lauf wird so lange wiederholt, bis die Schwingung innerhalb der Grenzen liegt. Manche Flugzeuge haben fest eingebaute Schwingungsüberwachung, die man direkt nutzen kann.
+Bringt das dynamische Auswuchten die Schwingung nicht in die Grenzen, geht man zurück und prüft den ganzen Ablauf erneut: Spurlauf, Blattwinkel, statische Wuchtung, Haube und Triebwerksaufhängung.
+
+Der Triebwerksprobelauf
+Der letzte Syllabuspunkt ist der Probelauf, also Bodenläufe für die Wartung. Bodenläufe sind gefährlich, also gehen wir die Vorsichtsmaßnahmen aus deinem Skript sorgfältig durch.
+Vorsichtsmaßnahmen am Flugzeug. Vor allen Arbeiten, bei denen der Hochdruck-Kraftstoffhahn geöffnet werden muss, sicherstellen, dass die Förderpumpen aus sind, und mindestens fünfzehn Minuten nach dem Abstellen oder fünf Minuten nach dem Stillstand warten. Das Flugzeug gegen den Wind stellen, frei von anderen Flugzeugen, Gebäuden und losen Gegenständen.
+Vorsichtsmaßnahmen für Personen. Unbeteiligte halten mindestens fünfzig Fuß vor und hundertfünfzig Fuß hinter dem Flugzeug Abstand. Bei laufenden Triebwerken Gehörschutz tragen. Keine lose Kleidung. Muss man im Propellerstrahl stehen, darf das Triebwerk nicht über die normale Leerlaufdrehzahl gehen.
+Vor dem Bodenlauf. Die Räder vorne und hinten mit Bremsklötzen sichern. Löschgerät und Feuerwehr bereithalten. Motoröl, Kraftstoff und Hydrauliköl prüfen. Das technische Bordbuch bereithalten. Außentemperatur und Platzluftdruck ermitteln, die man braucht, um die erwartete Triebwerksleistung zu berechnen. Vor dem Anlassen eine Sprechverbindung zum Cockpit herstellen.
+Beim Leistungstest. Die Turbinengastemperatur darf die Grenzwerte oder die korrigierten Werte nicht überschreiten. Der Drehmomentdruck muss über dem kleinsten zulässigen Wert liegen. Die Niederdruckdrehzahl muss innerhalb der Grenzen liegen. Läufe mit hoher Leistung so kurz wie möglich halten. Nach dem Leistungstest das Triebwerk mindestens zwei Minuten im Bodenleerlauf abkühlen lassen. Der thermische Vereisungsschutz sollte bei Startleistung ausgeschaltet sein.
+Beim Anlassen. Immer das Verfahren aus dem Wartungshandbuch verwenden. Die Leistungshebel langsam und gleichmäßig bewegen, um schnelle Temperaturwechsel zu vermeiden. Steigt die Turbinengastemperatur plötzlich, sind Anzeigen ungewöhnlich oder hörst du ungewöhnliche Geräusche, abstellen und die Ursache suchen. Die Verkleidungen geschlossen lassen, außer für Dichtheitsprüfungen und Einstellungen. Bei Bodenläufen sind die Steuersperren gesetzt, was den Propeller in der Boden-Feinstellung hält und das Vergrößern der Steigung verhindert.
+
+Sicherheit am Propeller
+Beim Kolbenmotor ist die Zündanlage immer scharf, solange die Magnetzünder nicht geerdet sind. Dreht jemand bei Wartungsarbeiten den Propeller, kann der Motor zünden und anspringen, wenn ein zündfähiges Gemisch im Zylinder ist. Deshalb vor den Arbeiten mit dem Zündhauptschalter im Cockpit die Zündung trennen und Warnschilder anbringen, damit niemand sie einschaltet. Behandle jeden Propeller so, als könnte der Motor anspringen.
+Niemals ein Flugzeug am Propeller schieben oder ziehen. Das bringt Biegelasten auf die Blattwurzeln, für die sie nicht ausgelegt sind, und kann später im Flug zum Blattbruch führen. Benutze die richtige Schlepp- oder Lenkstange.
+Fahrzeuge in der Nähe laufender Propellerflugzeuge: Vom Propellerbereich fernbleiben. Nie vor den Propellern anhalten, denn Mitfahrer könnten durch den Propellerkreis laufen. Nicht hinter den Flächen parken, weil zum Rangieren die Umkehrstellung genutzt werden kann. Weit genug entfernt parken, für die Besatzung sichtbar, und so, dass man schnell wegfahren kann. Und denk daran: Ein drehender Propeller ist fast unsichtbar.
+Lies vor jeder neuen Arbeit die Sicherheits- und Wartungshinweise und die Flugzeugunterlagen, und vermeide Routine und Nachlässigkeit.
+
+Prüfungsfallen zu siebzehn Punkt sechs
+Erstens. Kein Materialabtrag an der Blattwurzel.
+Zweitens. Vorder- und Hinterkante: Ausrundung mindestens zehnmal die Tiefe, insgesamt höchstens sieben Zoll.
+Drittens. Druckseite und Blattrücken: höchstens null Komma null vier null Zoll tief, Ausrundung mindestens dreißigmal die Tiefe, höchstens fünfundzwanzig Prozent der Profiltiefe oder vier Zoll, der kleinere Wert gilt.
+Viertens. Zusätzlicher Abtrag: null Komma null null zwei bei Riefen, null Komma null zwei null bei Brandstellen.
+Fünftens. Nach dem Ausrunden immer eine zerstörungsfreie Prüfung.
+Sechstens. Die Wirbelstromprüfung funktioniert an allen leitfähigen Metallen, auch an Aluminium.
+Siebtens. Spurlauf: Metall ein Sechzehntel, Holz ein Achtel Zoll.
+Achtens. Dynamisches Auswuchten ist genauer als statisches.
+Neuntens. Abstände beim Bodenlauf: fünfzig Fuß vorne, hundertfünfzig Fuß hinten.
+
+Zusammenfassung
+Die Wartung von Propellern folgt immer den Handbüchern. Die Sichtprüfung umfasst Haube, Blattsitz, Schlagschäden, Erosion, Öl- und Fettaustritt, Korrosion, verbrannte Matten, Delamination und Blitzschlagschäden. Schäden werden über Blattstationen lokalisiert und mit Reparaturtabellen bewertet. Kleinere Reparaturen erfolgen durch Ausrunden innerhalb strenger Grenzen, niemals an der Wurzel, gefolgt von einer zerstörungsfreien Prüfung. Verbundblätter werden vor allem geprüft, mit dem Münzklopftest, und von Spezialisten repariert. Das Auswuchten umfasst statische, dynamische und aerodynamische Unwucht, mit dem Spurlauf zuerst, dem statischen Auswuchten auf der Werkbank und dem dynamischen Auswuchten am Flugzeug. Und Bodenläufe brauchen sorgfältige Vorbereitung, sichere Abstände und ständige Überwachung.
+Das war Submodul siebzehn Punkt sechs. Nimm ein Szenario: eine Kerbe an der Vorderkante, null Komma null vier Zoll tief. Sprich dir jeden Schritt vor, vom Finden bis zur Freigabe.

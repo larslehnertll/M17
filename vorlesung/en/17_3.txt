@@ -1,0 +1,140 @@
+### 17.3 Propeller Pitch Control
+Module seventeen, Propellers. Sub-module seventeen point three, Propeller Pitch Control.
+The EASA syllabus lists the following content for this sub-module. Speed control and pitch change methods, mechanical and electrical or electronic. Feathering and reverse pitch. And overspeed protection.
+For the B one licence this sub-module is at level two. This is the largest theory topic in Module seventeen, and it produces many exam questions. You must be able to explain how a governor works, step by step, and how feathering, beta and reverse are achieved and protected.
+
+Why we need pitch control
+Remember from the fundamentals: the angle of attack depends on forward speed and r p m. A fixed blade angle is only ideal for one flight condition. The answer is to change the blade angle in flight, so that the angle of attack stays close to its best value, and so that the engine can always turn at the r p m where it produces the power we need.
+A good comparison is the gearbox of a car. Fine pitch is like a low gear: the engine turns fast and produces full power, ideal for pulling away, for take-off and climb. Coarse pitch is like a high gear: the engine turns slower for the same road speed, ideal for cruising on the motorway.
+
+A warning about your notes
+In one place your summary says that coarse pitch is used for take-off and climbing, and flight fine for cruising and diving. For the EASA exam, remember it the other way round. Take-off and climb use fine pitch and high r p m. Cruise uses a coarser pitch and lower r p m. Also, the two position propeller uses low pitch for take-off and high pitch for cruise.
+What is true is that during the take-off run of a constant speed propeller, as speed builds up, the blade angle increases to hold the r p m. But the propeller starts the take-off in fine pitch.
+
+The blade positions
+There are five main blade positions, and you must know them in order, from the largest blade angle to the smallest.
+Feather. About ninety degrees. The chord line is in line with the airflow, the leading edge points straight forward. In this position the propeller produces almost no drag and does not windmill. It is used after an engine failure in flight, so that the dead engine is not driven round by the airflow, which would cause more drag and possibly more damage.
+Coarse. The largest working blade angle. Used for high speed cruise, where forward speed is high and a large blade angle is needed to keep a good angle of attack.
+Flight fine. The smallest blade angle allowed in flight. It is limited by a mechanical stop, the flight fine pitch stop. It protects against the propeller going so fine in flight that it creates huge drag and over-speeds the engine.
+Ground fine. A blade angle smaller than flight fine, only available on the ground. Used to reduce the torque needed to turn the propeller during starting and ground running, and to reduce thrust while taxiing.
+Reverse. A negative blade angle. The propeller now throws air forwards and produces reverse thrust, a very effective brake after landing, and on some aircraft it allows limited backing up on the ground.
+Between ground fine and reverse is zero pitch, also called the disking position, where the propeller produces no thrust at all.
+
+Propeller load and engine conditions
+Now let's think like a governor. The load on the propeller changes all the time.
+The load increases when the aircraft climbs, when forward speed decreases, or when the r p m tends to fall. In each case the angle of attack has increased and the pitch is now too coarse. A finer pitch is needed to keep the r p m constant.
+The load decreases when the aircraft descends, when forward speed increases, or when the r p m tends to rise. The angle of attack has decreased and the pitch is now too fine. A coarser pitch is needed to keep the r p m constant.
+An engine with a constant speed propeller is always in one of three conditions.
+On-speed: the engine is turning exactly at the r p m selected by the pilot. The system always works to return to on-speed.
+Under-speed: the load has increased and the r p m has fallen below the selected value.
+Over-speed: the load has decreased and the r p m has risen above the selected value.
+
+The governor
+The heart of the constant speed system is the governor, also called the constant speed unit, or C S U. It is mounted on the engine and driven by the engine, so its speed is proportional to engine r p m.
+Inside the governor there are four key parts.
+Flyweights. Two or more small weights on a rotating head. As r p m increases, centrifugal force throws them outwards. As r p m decreases, they move inwards.
+The speeder spring. A coil spring that presses down on the flyweights, opposing their outward movement. The pilot's propeller lever in the cockpit is connected to the top of this spring. Pushing the lever forward compresses the spring more, which means the flyweights need more centrifugal force, more r p m, to balance it. So the lever selects r p m by setting the spring force.
+The pilot valve, also called the control valve. A spool valve moved up and down by the flyweights. It directs oil to or from the pitch change mechanism in the propeller.
+The governor pump. A small gear pump inside the governor, which boosts engine oil pressure to the higher pressure needed to move the blades.
+
+On-speed
+When the engine is on-speed, the centrifugal force of the flyweights exactly balances the speeder spring. The flyweights stand upright and the pilot valve is in the middle, closing the oil port to the propeller. No oil goes in or out. The oil trapped in the pitch change cylinder holds the blades at their current angle. This is called a hydraulic lock.
+
+Under-speed
+Now the aircraft pitches up into a climb. Airspeed falls, the angle of attack on the blades increases, the propeller load increases, and r p m begins to drop.
+The flyweights slow down, their centrifugal force decreases, and the speeder spring pushes them inwards. They are now in what we call the underspeed position. This moves the pilot valve down and opens the oil port.
+In the system described in your notes, governor oil pressure now flows into the pitch change cylinder. Oil pressure, helped by the centrifugal twisting moment, moves the blades towards fine pitch, against the spring, the counterweights and the aerodynamic twisting moment.
+The smaller blade angle reduces the angle of attack and the load. The engine speeds up. As r p m returns to the selected value, the flyweights move back upright, the pilot valve returns to the middle, and the hydraulic lock is restored, now with the blades at a finer angle.
+
+Over-speed
+Now the aircraft pushes over into a descent. Airspeed increases, angle of attack and load decrease, and the r p m begins to rise.
+The flyweights speed up, centrifugal force increases, and they tilt outwards against the speeder spring. This lifts the pilot valve and opens the port the other way. Oil drains from the pitch change cylinder back to the engine.
+With less oil pressure holding them fine, the spring, the counterweights and A T M move the blades towards coarse pitch. The load increases, the r p m falls back, the flyweights return upright, and the hydraulic lock is restored with the blades at a coarser angle.
+
+What the pilot does with the lever
+If the pilot pushes the propeller lever forward, the speeder spring is compressed more. The flyweights are now too weak for the spring, so the governor sees this as an under-speed. It moves the blades finer until the r p m has risen to the new, higher selection. Pulling the lever back does the opposite: the governor sees an over-speed and coarsens the pitch until the r p m has fallen to the new value.
+
+Single acting and double acting systems
+There are two basic families of hydraulic pitch change systems.
+In a single acting system, oil pressure acts on only one side of the piston. The force in the other direction comes from something else: a spring, counterweights, the twisting moments, or a gas charge in the dome. Single acting systems are used on smaller aircraft.
+Which direction the oil pushes depends on the design. On many feathering propellers for twins, as described in your notes, oil pressure drives the blades to fine, and the spring and counterweights drive them to coarse and feather. The great safety advantage is that if oil pressure is lost, for example after an engine failure, the propeller automatically goes to feather. On many non-feathering single-engine propellers it is the other way round: oil drives towards coarse, and C T M drives towards fine. So if oil pressure is lost, the propeller goes to fine, giving maximum r p m. Always check the manual for the particular design.
+In a double acting system, the cylinder is closed at both ends and oil pressure can act on either side of the piston. Governor oil is directed to one side, while the other side is opened to drain. Double acting systems are used on larger propellers, where the forces are too large for springs and counterweights. Your notes mention around three hundred and fifty p s i of governor pressure to drive towards coarse against centrifugal effects, while engine oil pressure of around sixty p s i, together with C T M, is enough to drive towards fine.
+
+The mechanical arrangements
+There are three main ways of turning the linear movement of a piston into rotation of the blades.
+The moving piston: the piston moves inside a fixed cylinder and is linked to the blade roots, usually by pins or links engaging an offset pin on each blade root. As the piston moves forward or back, each blade is rotated.
+The moving cylinder: here the piston is fixed to the hub and the cylinder moves over it. The cylinder is linked to the blade roots. Oil is fed to one side or the other of the fixed piston, and the cylinder moves.
+The geared or Hydromatic type: a dome contains a piston that moves back and forth. Rollers on the piston run in helical slots in two cylindrical cams, one fixed and one free to turn. The piston's straight movement makes the inner cam rotate, and a bevel gear on this cam meshes with bevel gear segments on each blade root, rotating all blades together.
+
+Electric and electronic pitch control
+The syllabus also mentions electrical and electronic methods.
+Some older propellers, like the electric propellers on early Beechcraft Bonanzas, use an electric motor in the hub, driving the blades through a gearbox. The pilot controls the motor with a switch.
+On modern turboprops, the hydromechanical governor is increasingly controlled or replaced by electronics. A propeller electronic control, or the FADEC, the full authority digital engine control, reads r p m, power lever and condition lever positions, and controls an electro-hydraulic servo valve that meters oil to the pitch change actuator. The principle is the same, sense r p m, compare with the selected r p m, move the blades finer or coarser, but the sensing and decision-making is electronic. These systems also handle synchronising and synchrophasing, which we'll meet in seventeen point four.
+
+Feathering
+Feathering means turning the blades to about ninety degrees, edge on to the airflow. Why does this matter so much?
+When an engine fails in flight, the airflow keeps turning the propeller. The propeller now drives the engine, which is called windmilling. A windmilling propeller at fine pitch creates a large amount of drag, more than a stopped propeller. On a twin, this drag on the dead side adds to the asymmetric thrust and makes the aircraft much harder to control. A windmilling engine with a mechanical failure can also be damaged further. Feathering stops the rotation and reduces drag to a minimum.
+To prevent accidental feathering, there is a coarse pitch stop. In normal operation it stops the piston from moving to the feather position. The pilot must deliberately release it by moving the propeller lever past a gate into the feather position.
+On a typical double acting system, the feathering procedure is: close the throttle, pull the r p m lever to minimum, then through the gate into feather. This lifts the pilot valve, so that oil drains from one side of the piston and governor oil goes to the other side, driving the blades coarse. But as the engine slows down, the governor pump produces less and less pressure. So the pilot presses the feathering button, which starts an electric feathering pump. This pump supplies oil from a reserve in the oil tank to drive the blades fully into feather. When the blades reach feather, pressure rises and a pressure cut-out switch stops the pump.
+Unfeathering reverses this. The pilot moves the lever out of feather, for example to minimum and then forward, and presses the unfeathering button. The feathering pump, or on some systems an accumulator, supplies oil to the other side of the piston and turns the blades out of feather towards fine. The propeller begins to windmill, which helps turn the engine for an air start.
+On single acting feathering propellers on twins, the spring and counterweights drive to feather as soon as oil is drained, so no feathering pump is needed. Unfeathering then uses an accumulator, because the dead engine cannot supply oil pressure.
+
+Start locks
+If a single acting feathering propeller went to feather every time the engine was shut down on the ground, starting would be very difficult, because a feathered propeller resists turning. So these propellers have start locks, or start latches. As the engine slows during shutdown, below about eight hundred r p m, spring-loaded latches engage and stop the blades going past a low blade angle of about one to two degrees. When the engine is started and r p m rises, centrifugal force withdraws the latches and normal operation resumes.
+
+Turboprop power management
+Turboprops use two levers per engine instead of throttle and propeller lever.
+The condition lever selects the propeller r p m for flight and controls fuel shut off. Its typical positions are ground stop, which shuts off fuel and stops the engine, run, where fuel is on and the governor controls r p m, feather, which shuts off fuel and feathers the propeller, and on some aircraft air start, a spring-loaded position that turns on fuel and unfeathers the propeller for an air restart, then returns to run. Your notes compare the condition lever to the H P cock, the high pressure fuel cock.
+The power lever is like the throttle. It has two ranges, separated by a mechanical gate.
+The alpha range, from flight idle to take-off power, is the flight range. Here the pilot selects power by fuel flow, and the governor keeps r p m constant by adjusting blade angle. This is normal constant speed operation.
+The beta range, from flight idle back through ground idle to full reverse, is the ground range. Here the governor is overridden, and the power lever directly controls blade angle. The pilot can reduce thrust below flight idle for taxiing, get very low torque for starting, select zero thrust, and select reverse.
+The advantage of this power management is simple: the pilot selects r p m once with the condition lever, and from then on controls thrust, forward and reverse, with the power lever alone.
+
+Reverse and its protection
+To produce reverse thrust, the blades are moved past zero to a negative blade angle. On a hydraulic system, the power lever is moved fully rearward. This energises a solenoid that withdraws the fine pitch stop, allowing additional oil to move the piston fully, turning the blades into negative pitch. The propeller now pushes air forwards, which brakes the aircraft strongly.
+Note: your notes say that reverse pitch produces forward thrust to help stop the aircraft. That is a slip of wording. Reverse pitch produces reverse thrust, directed forward, which slows the aircraft down.
+Selecting reverse in flight would be catastrophic. So the fine pitch stop and the reverse solenoid are protected by a weight on wheels switch, also called a squat switch, on the landing gear. Only when the gear is compressed by the weight of the aircraft is the electrical circuit to the solenoid completed. In flight, reverse cannot be selected.
+
+Disking and windmill braking
+Disking means setting the blades to zero blade angle, so that the chord lines lie in the plane of rotation and the propeller looks like a flat disc. It produces no thrust and requires minimum torque. The pilot moves the power lever below ground idle while watching the torque gauge. At minimum torque, the propeller is disked. Ground crew can then safely approach the aircraft from behind a running engine.
+Windmill braking happens in flight with the engine at idle. The governor moves the blades fine, the blade angle of attack becomes slightly negative, and the propeller is driven by the airflow. The drag produced helps to slow the aircraft, for example during a steep approach.
+
+Negative torque and over-torque
+Positive torque is normal. The engine drives the propeller, and torque bending force acts against rotation.
+Negative torque occurs when the propeller drives the engine instead, for example in a dive, after a flame-out, or on the ground as the propeller runs down after shutdown. It is undesirable because a failed engine is driven and damaged further, a running engine may over-speed, and it creates large drag. Many turboprops have a negative torque sensing system, N T S, which detects negative torque at the reduction gearbox and automatically moves the blades towards coarse, reducing the drag. On a twin this is an important safety system after an engine failure.
+Over-torque occurs when the torque on the shaft exceeds the limit. Your notes describe a gust suddenly increasing the angle of attack, faster than the governor can respond. On a torque gauge, normal torque is in the green arc, over-torque goes into the red.
+Torque meters are essential on turboprops, because power equals torque times r p m. With r p m held constant by the governor, torque is directly proportional to power. A sensor on the propeller shaft or in the reduction gearbox measures the twist of the shaft, hydraulically or electrically, and the cockpit gauge displays it.
+
+Reduction gearboxes
+Turbine engines turn at very high r p m, typically eight thousand to forty-five thousand. Propellers must turn at a fraction of that, usually below about two thousand five hundred r p m, because of tip speed. So turboprops use a reduction gearbox, usually a planetary, or epicyclic, gearbox.
+A planetary gearbox has a sun gear in the centre, several planet gears meshing with it and mounted on a carrier, and an outer ring gear, also called the annulus. If one of these three is held still, one is the input and one is the output. A common arrangement in turboprops is: the sun gear is the input from the turbine, the ring gear is fixed to the case, and the planet carrier is the output to the propeller shaft. Your notes describe a variant with the sun fixed, the ring as input and the carrier as output. Either way, the result is a large speed reduction and a large increase in torque.
+There are two types of turboprop engine. In a single shaft engine, the propeller gearbox is driven by the same shaft as the compressor and turbine, so propeller r p m is tied to engine r p m. In a free turbine engine, such as the P T six, a separate power turbine, not connected to the compressor, drives the propeller through the gearbox.
+
+Overspeed protection
+The last syllabus item is overspeed protection. A propeller over-speed is dangerous: it can overstress blades, hub and engine, and produce very high drag. So there are several layers of protection.
+The first layer is the normal governor itself, which corrects over-speeds by coarsening the pitch.
+The second layer, on many turboprops, is a separate overspeed governor. It is set a few percent above the normal maximum, typically around one hundred and four to one hundred and six percent. If the primary governor fails and r p m rises to that value, the overspeed governor dumps oil from the pitch change system, so that the blades move towards coarse.
+The third layer is a fuel topping governor, part of the engine fuel control, which reduces fuel flow if propeller r p m exceeds a limit, so the turbine has less power to over-speed the propeller.
+The fourth layer is mechanical. A pitch lock prevents the blades from moving towards fine if oil pressure is lost, for example if the pitch change oil leaks away. The blades are then locked at the angle they had, which prevents a runaway over-speed. And the flight fine pitch stop prevents the blades going finer than the minimum flight angle.
+Finally, the red line on the tachometer tells the crew the maximum permitted r p m.
+
+Advanced propeller designs
+Your notes add some designs that fit here.
+Counter-rotating propellers: on a twin, the two engines turn in opposite directions, so the torque reaction and P factor cancel, and there is no critical engine. The cost is two different gearboxes and propellers.
+Contra-rotating propellers: two propellers on the same shaft line, behind each other, turning in opposite directions, driven by one engine through a special gearbox. They absorb more power with a smaller diameter, cancel torque reaction, and the second propeller removes the swirl from the slipstream of the first, which improves efficiency and handling. The Russian Tu ninety-five and the Antonov twenty-two are famous examples.
+Remember the exam trap: contra-rotating is one engine, two propellers on one axis. Counter-rotating is two engines turning in opposite directions.
+Scimitar tips: modern composite blades often have swept-back, curved tips. Sweep delays shock wave formation, so the propeller can turn faster or be larger, and it reduces noise. These propellers often have six or eight blades and full pitch range from feather to reverse.
+
+Exam traps for seventeen point three
+One. Order of blade angles: feather, coarse, flight fine, ground fine, zero, reverse.
+Two. Take-off in fine pitch and high r p m.
+Three. Under-speed: flyweights in, pilot valve down, blades finer. Over-speed: flyweights out, pilot valve up, blades coarser.
+Four. The propeller lever changes speeder spring compression.
+Five. Alpha range is governor controlled. Beta range is pilot controlled blade angle on the ground.
+Six. Reverse needs weight on wheels.
+Seven. Overspeed protection: governor, overspeed governor, fuel topping, pitch lock, flight fine stop.
+Eight. Contra-rotating is one engine. Counter-rotating is two engines.
+
+Summary
+Pitch control keeps the angle of attack near its best value and lets the engine run at the selected r p m. The governor uses flyweights against a speeder spring to move a pilot valve, sending oil to or from the pitch change mechanism. Under-speed means finer, over-speed means coarser, on-speed means hydraulic lock. Single acting systems use oil against springs and counterweights, double acting systems use oil on both sides. Feathering reduces drag after engine failure and is protected by a coarse pitch stop. Turboprops use a condition lever and a power lever with alpha and beta ranges. Reverse is protected by the fine pitch stop and weight on wheels. And overspeed protection has several layers.
+That was sub-module seventeen point three. Try to describe a full governor cycle, from cruise into a climb and back, without looking at any notes.

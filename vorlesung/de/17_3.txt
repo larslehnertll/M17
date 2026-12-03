@@ -1,0 +1,140 @@
+### 17.3 Blattverstellung
+Modul siebzehn, Propeller. Submodul siebzehn Punkt drei, Blattverstellung.
+Der EASA Syllabus nennt für dieses Submodul folgende Inhalte. Drehzahlregelung und Verstellverfahren, mechanisch sowie elektrisch und elektronisch. Segelstellung und Umkehrstellung. Und der Überdrehzahlschutz.
+Für die Lizenz B eins ist dieses Submodul auf Level zwei. Es ist das umfangreichste Theoriethema in Modul siebzehn und bringt viele Prüfungsfragen. Du musst erklären können, wie ein Drehzahlregler Schritt für Schritt arbeitet und wie Segelstellung, Beta-Bereich und Umkehrstellung funktionieren und abgesichert sind.
+
+Warum man die Blätter verstellt
+Erinnere dich an die Grundlagen: Der Anstellwinkel hängt von Fahrt und Drehzahl ab. Ein fester Blattwinkel ist nur für einen Flugzustand ideal. Die Antwort ist, den Blattwinkel im Flug zu verändern, damit der Anstellwinkel nahe seinem besten Wert bleibt und der Motor immer mit der Drehzahl laufen kann, bei der er die gewünschte Leistung abgibt.
+Ein guter Vergleich ist das Getriebe im Auto. Kleine Steigung ist wie ein kleiner Gang: Der Motor dreht schnell und bringt volle Leistung, ideal zum Anfahren, also für Start und Steigflug. Große Steigung ist wie ein großer Gang: Der Motor dreht bei gleicher Geschwindigkeit langsamer, ideal zum Dahingleiten auf der Autobahn.
+
+Ein Hinweis zu deinem Skript
+An einer Stelle steht in deiner Zusammenfassung, große Steigung werde für Start und Steigflug verwendet und Flug-Feinstellung für Reiseflug und Sturzflug. Für die EASA Prüfung merkst du dir das umgekehrt. Start und Steigflug mit kleiner Steigung und hoher Drehzahl. Reiseflug mit größerer Steigung und niedrigerer Drehzahl. Auch der Zweistellungspropeller nutzt für den Start die kleine Steigung und für den Reiseflug die große.
+Richtig ist allerdings: Beim Startlauf eines Propellers mit Drehzahlregelung wird der Blattwinkel mit zunehmender Fahrt größer, damit die Drehzahl gehalten wird. Aber der Start beginnt in kleiner Steigung.
+
+Die Blattstellungen
+Es gibt fünf wichtige Blattstellungen, und du musst ihre Reihenfolge kennen, vom größten zum kleinsten Blattwinkel.
+Segelstellung. Etwa neunzig Grad. Die Profilsehne liegt in Strömungsrichtung, die Vorderkante zeigt genau nach vorne. In dieser Stellung erzeugt der Propeller fast keinen Widerstand und dreht nicht im Fahrtwind mit. Man nutzt sie nach einem Triebwerksausfall im Flug, damit der ausgefallene Motor nicht vom Fahrtwind weitergedreht wird. Das würde mehr Widerstand und womöglich weitere Schäden verursachen.
+Große Steigung. Der größte Arbeits-Blattwinkel. Für schnellen Reiseflug, bei dem die Fahrt hoch ist und ein großer Blattwinkel nötig ist, um einen guten Anstellwinkel zu halten.
+Flug-Feinstellung. Der kleinste Blattwinkel, der im Flug erlaubt ist. Er wird durch einen mechanischen Anschlag begrenzt, den Flug-Feinanschlag. Er verhindert, dass der Propeller im Flug so fein wird, dass er riesigen Widerstand erzeugt und den Motor überdreht.
+Boden-Feinstellung. Ein Blattwinkel kleiner als die Flug-Feinstellung, nur am Boden verfügbar. Er verringert das Drehmoment, das zum Drehen des Propellers beim Anlassen und beim Bodenlauf nötig ist, und den Schub beim Rollen.
+Umkehrstellung. Ein negativer Blattwinkel. Der Propeller wirft die Luft jetzt nach vorne und erzeugt Umkehrschub, eine sehr wirksame Bremse nach der Landung. Bei manchen Flugzeugen ermöglicht er auch begrenztes Rückwärtsrollen am Boden.
+Zwischen Boden-Feinstellung und Umkehrstellung liegt die Nullstellung, bei der der Propeller überhaupt keinen Schub erzeugt.
+
+Propellerlast und Betriebszustände
+Jetzt denken wir wie ein Drehzahlregler. Die Last am Propeller ändert sich ständig.
+Die Last steigt, wenn das Flugzeug steigt, wenn die Fahrt abnimmt oder wenn die Drehzahl abfallen will. In jedem dieser Fälle ist der Anstellwinkel gestiegen, und die Steigung ist jetzt zu groß. Eine kleinere Steigung ist nötig, um die Drehzahl konstant zu halten.
+Die Last sinkt, wenn das Flugzeug sinkt, wenn die Fahrt zunimmt oder wenn die Drehzahl steigen will. Der Anstellwinkel ist gesunken, und die Steigung ist jetzt zu klein. Eine größere Steigung ist nötig, um die Drehzahl konstant zu halten.
+Ein Motor mit Drehzahlregelung befindet sich immer in einem von drei Zuständen.
+Solldrehzahl: Der Motor dreht genau mit der vom Piloten gewählten Drehzahl. Das System arbeitet immer darauf hin, zur Solldrehzahl zurückzukehren.
+Unterdrehzahl: Die Last ist gestiegen, und die Drehzahl ist unter den gewählten Wert gefallen.
+Überdrehzahl: Die Last ist gesunken, und die Drehzahl ist über den gewählten Wert gestiegen.
+
+Der Drehzahlregler
+Das Herz des Systems ist der Drehzahlregler. Er sitzt am Motor und wird vom Motor angetrieben, seine Drehzahl ist also proportional zur Motordrehzahl.
+Im Drehzahlregler gibt es vier wichtige Teile.
+Die Fliehgewichte. Zwei oder mehr kleine Gewichte auf einem drehenden Kopf. Steigt die Drehzahl, schleudert die Fliehkraft sie nach außen. Sinkt die Drehzahl, gehen sie nach innen.
+Die Sollwertfeder. Eine Schraubenfeder, die von oben auf die Fliehgewichte drückt und ihrer Bewegung nach außen entgegenwirkt. Der Propellerhebel im Cockpit ist mit dem oberen Ende dieser Feder verbunden. Schiebt der Pilot den Hebel nach vorne, wird die Feder stärker zusammengedrückt. Dann brauchen die Fliehgewichte mehr Fliehkraft, also mehr Drehzahl, um sie auszugleichen. Der Hebel wählt also die Drehzahl, indem er die Federkraft einstellt.
+Das Steuerventil. Ein Kolbenschieber, den die Fliehgewichte auf und ab bewegen. Er leitet Öl zur Verstellmechanik im Propeller oder lässt es von dort abfließen.
+Die Reglerpumpe. Eine kleine Zahnradpumpe im Regler, die den Motoröldruck auf den höheren Druck anhebt, der zum Verstellen der Blätter nötig ist.
+
+Solldrehzahl
+Läuft der Motor auf Solldrehzahl, hält die Fliehkraft der Gewichte der Sollwertfeder genau das Gleichgewicht. Die Fliehgewichte stehen senkrecht, und das Steuerventil steht in der Mitte und verschließt den Ölkanal zum Propeller. Es fließt kein Öl hinein und keines heraus. Das im Verstellzylinder eingeschlossene Öl hält die Blätter in ihrem aktuellen Winkel. Das nennt man hydraulische Sperre.
+
+Unterdrehzahl
+Jetzt geht das Flugzeug in den Steigflug. Die Fahrt sinkt, der Anstellwinkel an den Blättern steigt, die Propellerlast steigt, und die Drehzahl beginnt zu fallen.
+Die Fliehgewichte werden langsamer, ihre Fliehkraft sinkt, und die Sollwertfeder drückt sie nach innen. Diese Stellung nennt man die Unterdrehzahlstellung. Dabei wird das Steuerventil nach unten bewegt und öffnet den Ölkanal.
+In dem System, das dein Skript beschreibt, fließt jetzt Reglerdrucköl in den Verstellzylinder. Der Öldruck, unterstützt vom Fliehkraft-Verdrehmoment, bewegt die Blätter in Richtung kleine Steigung, gegen die Feder, die Gegengewichte und das aerodynamische Verdrehmoment.
+Der kleinere Blattwinkel verringert Anstellwinkel und Last. Der Motor dreht hoch. Erreicht die Drehzahl wieder den gewählten Wert, richten sich die Fliehgewichte wieder auf, das Steuerventil kehrt in die Mitte zurück, und die hydraulische Sperre ist wiederhergestellt, jetzt mit den Blättern in einem kleineren Winkel.
+
+Überdrehzahl
+Jetzt drückt der Pilot das Flugzeug in den Sinkflug. Die Fahrt steigt, Anstellwinkel und Last sinken, und die Drehzahl beginnt zu steigen.
+Die Fliehgewichte werden schneller, die Fliehkraft steigt, und sie kippen gegen die Sollwertfeder nach außen. Das hebt das Steuerventil an und öffnet den Kanal in die andere Richtung. Öl fließt aus dem Verstellzylinder zurück zum Motor.
+Weil weniger Öldruck die Blätter fein hält, bewegen Feder, Gegengewichte und aerodynamisches Verdrehmoment die Blätter in Richtung große Steigung. Die Last steigt, die Drehzahl fällt zurück, die Fliehgewichte richten sich wieder auf, und die hydraulische Sperre ist wiederhergestellt, mit den Blättern in einem größeren Winkel.
+
+Was der Pilot mit dem Hebel macht
+Schiebt der Pilot den Propellerhebel nach vorne, wird die Sollwertfeder stärker zusammengedrückt. Die Fliehgewichte sind jetzt zu schwach für die Feder, also sieht der Regler das als Unterdrehzahl. Er stellt die Blätter feiner, bis die Drehzahl auf den neuen, höheren Wert gestiegen ist. Zieht der Pilot den Hebel zurück, passiert das Gegenteil: Der Regler sieht eine Überdrehzahl und vergrößert die Steigung, bis die Drehzahl auf den neuen Wert gefallen ist.
+
+Einfach wirkende und doppelt wirkende Systeme
+Es gibt zwei Grundfamilien hydraulischer Verstellsysteme.
+Beim einfach wirkenden System wirkt der Öldruck nur auf eine Seite des Kolbens. Die Kraft in die andere Richtung kommt von etwas anderem: einer Feder, Gegengewichten, den Verdrehmomenten oder einer Gasfüllung in der Haube. Einfach wirkende Systeme findet man an kleineren Flugzeugen.
+In welche Richtung das Öl drückt, hängt von der Bauart ab. Bei vielen Propellern mit Segelstellung für Zweimotorige, wie in deinem Skript beschrieben, drückt der Öldruck die Blätter in die kleine Steigung, und Feder und Gegengewichte drücken sie in die große Steigung und in die Segelstellung. Der große Sicherheitsvorteil: Fällt der Öldruck weg, zum Beispiel nach einem Triebwerksausfall, geht der Propeller automatisch in die Segelstellung. Bei vielen einmotorigen Propellern ohne Segelstellung ist es umgekehrt: Das Öl drückt in Richtung große Steigung, und das Fliehkraft-Verdrehmoment dreht in Richtung kleine Steigung. Fällt der Öldruck weg, geht der Propeller in die kleine Steigung und damit auf höchste Drehzahl. Prüfe für die jeweilige Bauart immer das Handbuch.
+Beim doppelt wirkenden System ist der Zylinder an beiden Enden geschlossen, und der Öldruck kann auf beide Seiten des Kolbens wirken. Reglerdrucköl wird auf eine Seite geleitet, während die andere Seite zum Ablauf geöffnet wird. Doppelt wirkende Systeme findet man an größeren Propellern, bei denen die Kräfte für Federn und Gegengewichte zu groß sind. Dein Skript nennt etwa dreihundertfünfzig P S I Reglerdruck, um gegen die Fliehkräfte in Richtung große Steigung zu stellen, während Motoröldruck von etwa sechzig P S I zusammen mit dem Fliehkraft-Verdrehmoment ausreicht, um in Richtung kleine Steigung zu stellen.
+
+Die mechanischen Bauformen
+Es gibt drei Hauptwege, die geradlinige Bewegung eines Kolbens in eine Drehung der Blätter umzusetzen.
+Der bewegliche Kolben: Der Kolben bewegt sich in einem feststehenden Zylinder und ist mit den Blattwurzeln verbunden, meist über Stifte oder Lenker, die in einen außermittigen Zapfen an jeder Blattwurzel greifen. Bewegt sich der Kolben vor oder zurück, wird jedes Blatt verdreht.
+Der bewegliche Zylinder: Hier ist der Kolben fest mit der Nabe verbunden, und der Zylinder bewegt sich über ihn. Der Zylinder ist mit den Blattwurzeln verbunden. Öl wird auf die eine oder andere Seite des festen Kolbens geleitet, und der Zylinder wandert.
+Die Hydromatic Bauart: In einer Haube bewegt sich ein Kolben vor und zurück. Rollen am Kolben laufen in schraubenförmigen Schlitzen zweier zylindrischer Kurvenwalzen, von denen eine fest steht und eine sich drehen kann. Die geradlinige Kolbenbewegung dreht die innere Kurvenwalze, und ein Kegelrad an dieser Walze greift in Kegelradsegmente an jeder Blattwurzel und verdreht alle Blätter gleichzeitig.
+
+Elektrische und elektronische Blattverstellung
+Der Syllabus nennt auch elektrische und elektronische Verfahren.
+Manche älteren Propeller, wie die elektrischen Propeller früher Beechcraft Bonanza Modelle, haben einen Elektromotor in der Nabe, der die Blätter über ein Getriebe verstellt. Der Pilot steuert den Motor mit einem Schalter.
+Bei modernen Turboprops wird der hydromechanische Regler zunehmend elektronisch gesteuert oder ersetzt. Eine elektronische Propellersteuerung oder die voll digitale Triebwerksregelung liest Drehzahl sowie Leistungshebel- und Zustandshebelstellung und steuert ein elektrohydraulisches Servoventil, das Öl zum Verstellantrieb dosiert. Das Prinzip ist dasselbe: Drehzahl messen, mit der gewählten Drehzahl vergleichen, Blätter feiner oder gröber stellen. Aber Messung und Entscheidung laufen elektronisch. Diese Systeme übernehmen auch die Synchronisierung und Phasensynchronisierung, die wir in siebzehn Punkt vier kennenlernen.
+
+Die Segelstellung
+In Segelstellung bringen heißt, die Blätter auf etwa neunzig Grad zu drehen, mit der Kante in den Wind. Warum ist das so wichtig?
+Fällt im Flug ein Triebwerk aus, dreht der Fahrtwind den Propeller weiter. Der Propeller treibt jetzt den Motor an, man sagt, er dreht im Fahrtwind mit. Ein mitdrehender Propeller in kleiner Steigung erzeugt sehr viel Widerstand, mehr als ein stehender Propeller. Bei einer Zweimotorigen addiert sich dieser Widerstand auf der ausgefallenen Seite zum unsymmetrischen Schub und macht das Flugzeug viel schwerer steuerbar. Ein mitdrehender Motor mit mechanischem Schaden kann außerdem weiter beschädigt werden. Die Segelstellung stoppt die Drehung und verringert den Widerstand auf ein Minimum.
+Damit der Propeller nicht versehentlich in Segelstellung geht, gibt es einen Anschlag für große Steigung. Im Normalbetrieb hindert er den Kolben daran, in die Segelstellung zu fahren. Der Pilot muss ihn bewusst lösen, indem er den Propellerhebel durch eine Sperre in die Segelstellung bewegt.
+Bei einem typischen doppelt wirkenden System läuft das so: Gas schließen, den Drehzahlhebel auf Minimum ziehen, dann durch die Sperre in die Segelstellung. Dadurch wird das Steuerventil angehoben, Öl fließt von einer Kolbenseite ab, und Reglerdrucköl gelangt auf die andere Seite und drückt die Blätter in Richtung große Steigung. Weil der Motor aber langsamer wird, liefert die Reglerpumpe immer weniger Druck. Deshalb drückt der Pilot den Segelstellungsknopf. Er startet eine elektrische Segelstellungspumpe, die Öl aus einer Reserve im Öltank liefert und die Blätter vollständig in die Segelstellung dreht. Erreichen die Blätter die Segelstellung, steigt der Druck, und ein Druckabschalter schaltet die Pumpe ab.
+Das Zurückstellen aus der Segelstellung läuft umgekehrt. Der Pilot bewegt den Hebel aus der Segelstellung, zum Beispiel auf Minimum und dann nach vorne, und drückt den Knopf. Die Segelstellungspumpe, bei manchen Systemen auch ein Druckspeicher, leitet Öl auf die andere Kolbenseite und dreht die Blätter aus der Segelstellung in Richtung kleine Steigung. Der Propeller beginnt im Fahrtwind zu drehen, was beim Wiederanlassen in der Luft hilft.
+Bei einfach wirkenden Propellern mit Segelstellung an Zweimotorigen drücken Feder und Gegengewichte die Blätter in die Segelstellung, sobald das Öl abfließt, also braucht man keine Segelstellungspumpe. Zum Zurückstellen nutzt man dann einen Druckspeicher, weil der ausgefallene Motor keinen Öldruck liefern kann.
+
+Startsperren
+Würde ein einfach wirkender Propeller mit Segelstellung bei jedem Abstellen am Boden in die Segelstellung gehen, wäre das Anlassen sehr schwer, denn ein Propeller in Segelstellung lässt sich kaum drehen. Deshalb haben diese Propeller Startsperren, auch Startverriegelungen genannt. Wenn der Motor beim Abstellen langsamer wird, unterhalb von etwa achthundert Umdrehungen pro Minute, rasten federbelastete Sperren ein und verhindern, dass die Blätter über einen kleinen Blattwinkel von etwa ein bis zwei Grad hinauswandern. Wird der Motor gestartet und die Drehzahl steigt, ziehen Fliehkräfte die Sperren zurück, und der normale Betrieb beginnt.
+
+Leistungsführung beim Turboprop
+Turboprops haben statt Gashebel und Propellerhebel zwei andere Hebel pro Triebwerk.
+Der Zustandshebel wählt die Propellerdrehzahl für den Flug und schaltet die Kraftstoffzufuhr. Typische Stellungen sind Bodenstopp, der den Kraftstoff absperrt und das Triebwerk abstellt, Betrieb, bei dem Kraftstoff fließt und der Regler die Drehzahl hält, Segelstellung, die den Kraftstoff absperrt und den Propeller in Segelstellung bringt, und bei manchen Flugzeugen Luftstart, eine federbelastete Stellung, die Kraftstoff freigibt und den Propeller für einen Wiederstart in der Luft aus der Segelstellung holt und dann auf Betrieb zurückspringt. Dein Skript vergleicht den Zustandshebel mit dem Hochdruck-Kraftstoffhahn.
+Der Leistungshebel entspricht dem Gashebel. Er hat zwei Bereiche, getrennt durch eine mechanische Sperre.
+Der Alpha-Bereich, vom Flugleerlauf bis zur Startleistung, ist der Flugbereich. Hier wählt der Pilot die Leistung über die Kraftstoffmenge, und der Regler hält die Drehzahl konstant, indem er den Blattwinkel anpasst. Das ist der normale Betrieb mit Drehzahlregelung.
+Der Beta-Bereich, vom Flugleerlauf zurück über den Bodenleerlauf bis zur vollen Umkehrstellung, ist der Bodenbereich. Hier wird der Regler übersteuert, und der Leistungshebel stellt den Blattwinkel direkt ein. Der Pilot kann den Schub zum Rollen unter den Flugleerlauf verringern, ein sehr kleines Drehmoment zum Anlassen erhalten, Nullschub wählen und Umkehrschub wählen.
+Der Vorteil dieser Leistungsführung ist einfach: Der Pilot wählt die Drehzahl einmal mit dem Zustandshebel und steuert danach Schub und Umkehrschub allein mit dem Leistungshebel.
+
+Umkehrstellung und ihre Absicherung
+Für Umkehrschub werden die Blätter über null hinaus auf einen negativen Blattwinkel gedreht. Bei einem hydraulischen System wird dazu der Leistungshebel ganz nach hinten bewegt. Das schaltet ein Magnetventil, das den Anschlag für kleine Steigung zurückzieht. Dadurch kann zusätzliches Öl den Kolben ganz durchfahren und die Blätter in die negative Steigung drehen. Der Propeller schiebt die Luft jetzt nach vorne und bremst das Flugzeug kräftig ab.
+Achtung: In deinem Skript steht, die Umkehrstellung erzeuge Vorwärtsschub, um das Flugzeug anzuhalten. Das ist ein Formulierungsfehler. Die Umkehrstellung erzeugt Umkehrschub, der nach vorne gerichtet ist und das Flugzeug verzögert.
+Umkehrschub im Flug wäre katastrophal. Deshalb sind der Anschlag und das Magnetventil durch einen Bodenkontaktschalter am Fahrwerk abgesichert. Nur wenn das Fahrwerk durch das Gewicht des Flugzeugs eingefedert ist, wird der Stromkreis zum Magnetventil geschlossen. Im Flug lässt sich die Umkehrstellung nicht wählen.
+
+Nullstellung und Bremsen mit mitdrehendem Propeller
+In der Nullstellung stehen die Blätter auf null Grad. Die Profilsehnen liegen in der Drehebene, und der Propeller sieht aus wie eine flache Scheibe. Er erzeugt keinen Schub und braucht das geringste Drehmoment. Der Pilot bewegt den Leistungshebel unter den Bodenleerlauf und beobachtet dabei die Drehmomentanzeige. Beim kleinsten Drehmoment steht der Propeller in der Nullstellung. Das Bodenpersonal kann sich dann gefahrlos von hinten einem laufenden Triebwerk nähern.
+Das Bremsen mit mitdrehendem Propeller geschieht im Flug bei Leerlauf. Der Regler stellt die Blätter auf kleine Steigung, der Anstellwinkel wird leicht negativ, und der Propeller wird vom Fahrtwind angetrieben. Der entstehende Widerstand hilft, das Flugzeug abzubremsen, zum Beispiel bei einem steilen Anflug.
+
+Negatives Drehmoment und Überdrehmoment
+Positives Drehmoment ist der Normalfall. Der Motor treibt den Propeller an, und die Drehmoment-Biegekraft wirkt gegen die Drehung.
+Negatives Drehmoment entsteht, wenn der Propeller stattdessen den Motor antreibt, zum Beispiel im Sturzflug, nach einem Flammabriss oder am Boden, wenn der Propeller nach dem Abstellen ausläuft. Es ist unerwünscht, weil ein ausgefallener Motor angetrieben und weiter beschädigt wird, ein laufender Motor überdrehen kann und großer Widerstand entsteht. Viele Turboprops haben ein System zur Erkennung negativen Drehmoments. Es erkennt negatives Drehmoment am Untersetzungsgetriebe und stellt die Blätter automatisch in Richtung große Steigung, wodurch der Widerstand sinkt. Bei einer Zweimotorigen ist das nach einem Triebwerksausfall ein wichtiges Sicherheitssystem.
+Überdrehmoment entsteht, wenn das Drehmoment an der Welle die Grenze überschreitet. Dein Skript beschreibt eine Böe, die den Anstellwinkel plötzlich schneller erhöht, als der Regler reagieren kann. Auf der Drehmomentanzeige liegt das normale Drehmoment im grünen Bereich, ein Überdrehmoment geht in den roten.
+Drehmomentmesser sind bei Turboprops unverzichtbar, denn Leistung ist Drehmoment mal Drehzahl. Da der Regler die Drehzahl konstant hält, ist das Drehmoment direkt proportional zur Leistung. Ein Sensor an der Propellerwelle oder im Untersetzungsgetriebe misst die Verdrehung der Welle, hydraulisch oder elektrisch, und die Anzeige im Cockpit stellt sie dar.
+
+Untersetzungsgetriebe
+Turbinen drehen sehr hoch, typischerweise achttausend bis fünfundvierzigtausend Umdrehungen pro Minute. Propeller dürfen wegen der Spitzengeschwindigkeit nur einen Bruchteil davon drehen, meist unter etwa zweitausendfünfhundert. Deshalb haben Turboprops ein Untersetzungsgetriebe, meist ein Planeten- oder Umlaufgetriebe.
+Ein Planetengetriebe hat ein Sonnenrad in der Mitte, mehrere Planetenräder, die mit ihm kämmen und auf einem Planetenträger sitzen, und ein äußeres Hohlrad. Hält man eines dieser drei fest, ist eines der Eingang und eines der Ausgang. Eine häufige Anordnung bei Turboprops ist: Das Sonnenrad ist der Eingang von der Turbine, das Hohlrad ist am Gehäuse festgehalten, und der Planetenträger ist der Ausgang zur Propellerwelle. Dein Skript beschreibt eine Variante mit festem Sonnenrad, Hohlrad als Eingang und Planetenträger als Ausgang. In jedem Fall ergibt sich eine starke Drehzahlminderung und eine starke Erhöhung des Drehmoments.
+Es gibt zwei Bauarten von Turboprop-Triebwerken. Beim Einwellentriebwerk wird das Propellergetriebe von derselben Welle angetrieben wie Verdichter und Turbine, die Propellerdrehzahl hängt also direkt an der Triebwerksdrehzahl. Beim Triebwerk mit freifahrender Turbine, zum Beispiel beim P T sechs, treibt eine eigene Arbeitsturbine, die nicht mit dem Verdichter verbunden ist, den Propeller über das Getriebe an.
+
+Überdrehzahlschutz
+Der letzte Syllabuspunkt ist der Überdrehzahlschutz. Eine Überdrehzahl des Propellers ist gefährlich: Sie kann Blätter, Nabe und Triebwerk überlasten und sehr hohen Widerstand erzeugen. Deshalb gibt es mehrere Schutzebenen.
+Die erste Ebene ist der normale Drehzahlregler selbst, der Überdrehzahlen durch größere Steigung korrigiert.
+Die zweite Ebene ist bei vielen Turboprops ein separater Überdrehzahlregler. Er ist ein paar Prozent über der normalen Höchstdrehzahl eingestellt, typischerweise bei etwa hundertvier bis hundertsechs Prozent. Versagt der Hauptregler und die Drehzahl steigt auf diesen Wert, lässt der Überdrehzahlregler Öl aus dem Verstellsystem ab, sodass die Blätter in Richtung große Steigung gehen.
+Die dritte Ebene ist ein Kraftstoff-Begrenzungsregler in der Kraftstoffregelung des Triebwerks. Er verringert die Kraftstoffmenge, wenn die Propellerdrehzahl eine Grenze überschreitet, sodass die Turbine weniger Leistung hat, um den Propeller zu überdrehen.
+Die vierte Ebene ist mechanisch. Eine Blattwinkelsperre verhindert, dass die Blätter bei Öldruckverlust in Richtung kleine Steigung wandern, zum Beispiel wenn das Verstellöl ausläuft. Die Blätter werden dann im aktuellen Winkel festgehalten, was ein Durchgehen des Propellers verhindert. Und der Flug-Feinanschlag verhindert, dass die Blätter feiner werden als der kleinste Flugwinkel.
+Schließlich zeigt die rote Linie auf dem Drehzahlmesser der Besatzung die höchste zulässige Drehzahl.
+
+Besondere Propellerbauarten
+Dein Skript ergänzt hier einige Bauarten.
+Gegenläufige Motoren: Bei einer Zweimotorigen drehen die beiden Motoren in entgegengesetzte Richtungen. Drehmomentreaktion und P-Faktor heben sich auf, und es gibt keinen kritischen Motor. Der Preis sind zwei verschiedene Getriebe und Propeller.
+Koaxial gegenläufige Propeller: zwei Propeller auf derselben Achse hintereinander, die in entgegengesetzte Richtungen drehen und von einem Motor über ein besonderes Getriebe angetrieben werden. Sie nehmen bei kleinerem Durchmesser mehr Leistung auf, heben die Drehmomentreaktion auf, und der zweite Propeller nimmt den Drall aus dem Strahl des ersten. Das verbessert Wirkungsgrad und Flugeigenschaften. Bekannte Beispiele sind die Tupolew fünfundneunzig und die Antonow zweiundzwanzig.
+Merke dir die Prüfungsfalle: Koaxial gegenläufig heißt ein Motor mit zwei Propellern auf einer Achse. Gegenläufige Motoren heißt zwei Motoren mit entgegengesetzter Drehrichtung.
+Säbelspitzen: Moderne Verbundblätter haben oft nach hinten gepfeilte, gebogene Spitzen. Die Pfeilung verzögert die Bildung von Stoßwellen, sodass der Propeller schneller drehen oder größer sein kann, und sie senkt den Lärm. Solche Propeller haben oft sechs oder acht Blätter und einen vollen Verstellbereich von der Segelstellung bis zur Umkehrstellung.
+
+Prüfungsfallen zu siebzehn Punkt drei
+Erstens. Reihenfolge der Blattwinkel: Segelstellung, große Steigung, Flug-Feinstellung, Boden-Feinstellung, Nullstellung, Umkehrstellung.
+Zweitens. Der Start erfolgt in kleiner Steigung mit hoher Drehzahl.
+Drittens. Unterdrehzahl: Fliehgewichte nach innen, Steuerventil nach unten, Blätter feiner. Überdrehzahl: Fliehgewichte nach außen, Steuerventil nach oben, Blätter gröber.
+Viertens. Der Propellerhebel verändert die Vorspannung der Sollwertfeder.
+Fünftens. Im Alpha-Bereich regelt der Regler. Im Beta-Bereich stellt der Pilot am Boden den Blattwinkel direkt ein.
+Sechstens. Umkehrstellung nur bei Bodenkontakt des Fahrwerks.
+Siebtens. Überdrehzahlschutz: Regler, Überdrehzahlregler, Kraftstoffbegrenzung, Blattwinkelsperre, Flug-Feinanschlag.
+Achtens. Koaxial gegenläufig ist ein Motor. Gegenläufige Motoren sind zwei Motoren.
+
+Zusammenfassung
+Die Blattverstellung hält den Anstellwinkel nahe seinem besten Wert und lässt den Motor mit der gewählten Drehzahl laufen. Der Drehzahlregler nutzt Fliehgewichte gegen eine Sollwertfeder, um ein Steuerventil zu bewegen, das Öl zur Verstellmechanik leitet oder abfließen lässt. Unterdrehzahl heißt feiner, Überdrehzahl heißt gröber, Solldrehzahl heißt hydraulische Sperre. Einfach wirkende Systeme arbeiten mit Öl gegen Federn und Gegengewichte, doppelt wirkende mit Öl auf beiden Seiten. Die Segelstellung verringert den Widerstand nach einem Triebwerksausfall und ist durch einen Anschlag gegen versehentliches Auslösen geschützt. Turboprops haben einen Zustandshebel und einen Leistungshebel mit Alpha- und Beta-Bereich. Die Umkehrstellung ist durch den Feinanschlag und den Bodenkontaktschalter abgesichert. Und der Überdrehzahlschutz hat mehrere Ebenen.
+Das war Submodul siebzehn Punkt drei. Versuch einmal, einen kompletten Regelzyklus zu beschreiben, vom Reiseflug in den Steigflug und zurück, ohne in irgendwelche Unterlagen zu schauen.

@@ -1,0 +1,93 @@
+### 17.7 Propeller Storage and Preservation
+Module seventeen, Propellers. Sub-module seventeen point seven, Propeller Storage and Preservation.
+The EASA syllabus lists the following content for this sub-module: propeller preservation and depreservation.
+For the B one licence this sub-module is at level two. You must understand why propellers need preservation, the main procedures for short and long term storage on and off the wing, and how a propeller is returned to service.
+
+Why preservation is needed
+In normal operation, a propeller protects itself quite well. Oil circulates through the pitch change mechanism and hub, keeping internal surfaces coated, and normal operating temperatures drive out moisture.
+When the engine is shut down, a thin film of oil remains on the internal parts and gives temporary protection. But over weeks and months that film drains and breaks down. Moisture gets in, condensation forms with daily temperature changes, and corrosion begins: on the hub, the blade bearings, the pitch change cylinder, the blade roots and the clamps. Grease in the blade bearings can separate or harden. Seals can take a set and leak when the propeller is used again.
+So any propeller that will not be used for a while must be preserved, and before it returns to service it must be depreserved. The manufacturer's instructions always define the exact procedures and time limits, which vary with the design and the environment. What follows are the principles and the typical figures from your notes.
+
+Categories of equipment
+Your notes describe three categories.
+Equipment out of service: anything removed from an aircraft or not currently installed.
+Equipment in storage: new or overhauled items placed in storage, not yet installed or used.
+And equipment that spends some time in storage and some time installed on an aircraft.
+Storage can be off wing, with the propeller removed and stored in a store or container, or on wing, with the propeller installed on a parked aircraft. For each, there is short term and long term storage, with different requirements.
+
+Calendar periods and overhaul
+Propellers have overhaul periods defined both in flying hours and in calendar time.
+The calendar period starts from the date of manufacture or the date of the last overhaul. Once the propeller has been installed, any time it spends in storage afterwards counts as installed time for calendar purposes.
+Important: the maximum permitted flying hours take precedence. If the propeller reaches its hour limit first, it must be overhauled, whatever the calendar says. Calendar limits exist mainly to catch propellers that fly very little, where internal corrosion and ageing of seals and grease are the main threats.
+Typically, propellers and their ancillary parts are overhauled every five years, or at the approved storage overhaul period, which may be five calendar years of storage time, or five years of combined storage and installed time. Spinners are maintained on condition and have no limiting calendar life. Protective treatments must be restored if they are removed or damaged. Blade bearings are exercised whenever the propeller is exercised.
+An assembled propeller entering storage does not need to be exercised or inhibited if any of these dates is within three months of the storage date: the date of manufacture, the date of the most recent overhaul or full test, or the date it was last operated or exercised on wing.
+
+Out of service equipment
+Equipment out of service must be inspected frequently for signs of deterioration, corrosion or leakage. Any rectification or modification needed should be done straight away, not left until the propeller is wanted again. The equipment is exercised and inhibited according to the propeller manufacturer's maintenance manual.
+
+Short term storage off wing
+Here is the procedure from your notes for preparing a propeller for short term storage off the aircraft.
+First, examine the propeller for damage and corrosion, paying particular attention to the blades, the spinner and the back plate. Any defects must be fixed before the propeller is accepted into storage. You never put a defective propeller into store.
+Clean the blades with a lint-free cloth and a low alkaline soap or detergent. Clean the metal surfaces at the blade roots with a lint-free cloth and the specified cleaning fluid. Apply corrosion preventive compound to the steel surfaces at the blade roots.
+Fit blade tip protectors, wrap the blades in polythene, and secure the wrapping with tape.
+Clean the hub with a lint-free cloth and cleaning fluid, taking care that no cleaning agent gets into the blade root joints, where it could wash out grease or attack seals. Coat all metal surfaces of the hub with clean propeller system oil. Protect the de-icing slip ring with a plastic cover. Wrap the hub in polythene.
+Clean the spinner with low alkaline soap or detergent, then wrap it in grease-resistant paper and tape.
+Discard any unused seals that are more than ten years old. Pack new seals properly. Treat loose bolts and washers with clean system oil. Pack all loose parts in a rigid box and tape it to the propeller hub, so nothing gets lost.
+Your notes add a warning: do not use high-pressure water to clean propellers, especially around the blade roots and bearings. It forces water past the seals, washes out grease and leads to premature corrosion.
+
+Long term storage off wing
+For long term storage off wing, the preparation is the same as for short term storage, with the same careful inspection and rectification first.
+The additional requirement is periodic exercising and re-inhibiting. Assembled propellers are exercised and re-inhibited every six months, according to the manufacturer's instructions. The first re-inhibiting must be done within six months of the start of storage.
+
+Exercising and inhibiting off wing
+What does exercising and inhibiting mean in practice? Your notes describe a typical procedure for a hydraulic propeller.
+Mount the propeller on a stand, cylinder down. Remove the crosshead cover and mark alignment lines on the hub and blades, so you can see the starting positions.
+Using blade bats, which are tools that clamp onto the blades to turn them, or a spring compressor, move the blades to full reverse. Pour five hundred to six hundred cubic centimetres of clean propeller system oil into the crosshead shaft. Then oscillate the blades through their range four to five times. This spreads fresh oil over all the internal surfaces, the bearings and the seals.
+Finally, return the blades to a position twenty-five to fifty millimetres away from the original mark, so the seals and bearings don't always rest in exactly the same position, or to feather for single oil line propellers.
+Avoid holding the piston on the start latches during this process.
+
+Exercising on wing
+For a propeller installed on a parked aircraft, regular exercising can avoid the need for full inhibiting.
+Your notes say: exercise the propeller every three months if the aircraft is under cover, or every month if it is parked outside. Exercising means operating the propeller through its full pitch range three times, either statically, using ground equipment, or with engine power if that is permitted. Avoid rapid pitch changes, because they can damage the hydraulic seals.
+If a propeller has been out of service for six to twelve months, it needs installation and functional checks before it returns to service. If it has been out of service for twelve months or more, it must be stripped, inspected and re-greased.
+Your notes also mention that propeller storage programmes are often aligned with engine storage programmes, especially on wing. That makes sense: the engine and propeller are preserved and exercised together, and they stay ready for operation on the same schedule.
+
+Depreservation and return to service
+When a propeller comes out of storage, the manufacturer may require specific maintenance before it can be used.
+After about three years of storage, inspect it for corrosion and damage, and replace preservative compounds if necessary.
+After more than five years, replace rubber parts such as seals and O-rings, carry out an internal corrosion inspection, and check the spinner and the ice protection system.
+Before installation, drain the preservation fluid, check that all O-rings are present and correctly fitted, and install the propeller at the specified clock angle, with the centering cones fitted as instructed. Then carry out the normal installation checks and the functional checks on ground run.
+
+Special cases
+Composite blades. Unlike metal blades, composite blades must not be treated with oils or greases. These can attack the resin matrix and cause delamination. Follow the manufacturer's instructions for protecting composite blades, usually just cleaning, covering and keeping them dry.
+Wooden propellers. Wood is very sensitive to moisture and temperature. Store wooden propellers horizontally, never standing on one blade. If a wooden propeller stands vertically, moisture migrates to the lower blade, which becomes heavier, and the propeller goes out of balance. If an aircraft with a wooden propeller is inactive and exposed to heavy snow or extreme heat, remove the propeller and store it indoors in a climate-controlled room. Apply preservative to the metal hub adapters to prevent corrosion.
+Salt water environments. Aircraft operating near the sea need special care: regular washing with fresh water, corrosion inhibitors, and frequent inspections to prevent salt deposits.
+
+Quality control and records
+Your notes end with quality control provisions. The correct materials and processes must be used, according to the specifications. Defects found during pre-storage inspections must be fixed before the propeller is accepted into storage. The time limits between overhauls and the calendar life given in the manufacturer's service bulletins must be followed. And every exercise, inhibiting and inspection must be recorded in the propeller log book.
+
+Exam traps for seventeen point seven
+One. Flying hours take precedence over calendar time.
+Two. Typical overhaul every five years, spinners on condition.
+Three. No inhibiting needed if manufacture, overhaul or last operation was within three months.
+Four. Long term off wing: exercise and re-inhibit every six months.
+Five. On wing: exercise every three months under cover, monthly outside, three times through the full range.
+Six. Six to twelve months out of service: functional checks. More than twelve months: strip, inspect, re-grease.
+Seven. No oil or grease on composite blades. Wooden propellers stored horizontally.
+Eight. Record everything in the propeller log book.
+
+Summary
+In operation, circulating oil protects the propeller. In storage it must be preserved. Calendar periods start at manufacture or overhaul, and flying hours take precedence. Short term storage off wing means inspection, cleaning, corrosion protection, oiling, wrapping and packing. Long term storage adds exercising and re-inhibiting every six months. On wing, exercising every one to three months keeps the oil film alive. Depreservation means inspection, replacing rubber parts after long storage, draining preservative and correct installation. Composite blades get no oil, wooden propellers are stored flat, and everything is recorded in the log book.
+That completes sub-module seventeen point seven, and the whole of Module seventeen.
+Now the ten most important points of the whole module, one last time.
+One. C T M turns the blade to fine, A T M turns it to coarse.
+Two. Take-off and climb in fine pitch with high r p m, cruise in coarse pitch.
+Three. Under-speed means go finer. Over-speed means go coarser.
+Four. Contra-rotating is one shaft with two propellers. Counter-rotating is two engines turning in opposite directions.
+Five. Slip is geometric pitch minus effective pitch, divided by geometric pitch.
+Six. Blade tracking: metal one sixteenth of an inch, wood one eighth of an inch.
+Seven. Reverse only with weight on wheels. In the beta range the pilot controls blade angle directly.
+Eight. De-icing is cyclic, one propeller at a time, with a null period. Anti-icing is continuous.
+Nine. Synchronising means equal r p m. Synchrophasing adds equal phase angle.
+Ten. No material removal at the blade root, and non-destructive testing after every blend.
+Good luck with your exam, and safe driving.

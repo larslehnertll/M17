@@ -1,0 +1,94 @@
+### 17.5 Eisschutz
+Modul siebzehn, Propeller. Submodul siebzehn Punkt fünf, Eisschutz am Propeller.
+Der EASA Syllabus nennt für dieses Submodul folgenden Inhalt: Flüssigkeits- und elektrische Enteisungsanlagen.
+Für die Lizenz B eins ist dieses Submodul auf Level zwei. Du musst verstehen, wie beide Anlagenarten funktionieren, welche Bauteile sie haben, wie sie bedient werden und wie man sie prüft und testet.
+
+Warum Propeller Eisschutz brauchen
+Fliegt ein Flugzeug bei Temperaturen um oder unter dem Gefrierpunkt durch Wolken oder Regen, treffen unterkühlte Wassertröpfchen auf die Vorderkanten und gefrieren. Ein Propeller ist besonders gefährdet, weil seine Vorderkanten sehr schnell laufen und viel Wasser einsammeln.
+Eis an den Blättern verändert das Profil. Die Strömung wird turbulent, der Widerstand steigt, der Schub sinkt, und im schlimmsten Fall reißt die Strömung an Blattabschnitten ab. Eis setzt sich nie gleichmäßig an, also wird der Propeller unwuchtig und vibriert. Und wenn Eis abbricht, wird es mit großer Wucht nach außen geschleudert und kann Rumpf, Triebwerksgondel oder das andere Triebwerk beschädigen.
+Eis kann sich auch an der Propellerhaube, an den Lippen des Lufteinlaufs und an den Einläufen der Ölkühler bilden. Eis im Einlauf kann angesaugt werden und Triebwerksschäden oder sogar einen Flammabriss verursachen.
+Deshalb haben viele Propellerflugzeuge Eisschutzanlagen.
+
+Vereisungsschutz und Enteisung
+Das ist die wichtigste Unterscheidung in diesem Submodul.
+Der Vereisungsschutz verhindert, dass sich überhaupt Eis bildet. Eine Vereisungsschutzanlage arbeitet kontinuierlich, solange man in Vereisungsbedingungen fliegt. Beispiele sind eine Flüssigkeit, die den Gefrierpunkt senkt, oder eine Dauerbeheizung.
+Die Enteisung entfernt Eis, das sich bereits gebildet hat. Eine Enteisungsanlage arbeitet mit Unterbrechungen, in Zyklen. Sie lässt eine dünne Eisschicht entstehen und entfernt sie dann.
+An Propellern gibt es klassisch den Flüssigkeits-Vereisungsschutz, die elektrische Enteisung und kombinierte Anlagen.
+
+Flüssigkeits-Vereisungsschutz
+Bei einer Flüssigkeitsanlage wird eine Schutzflüssigkeit entlang der Vorderkanten der Blätter verteilt. Die Flüssigkeit mischt sich mit dem Wasser und senkt dessen Gefrierpunkt, sodass sich kein Eis bilden kann. Hat sich schon etwas Eis gebildet, kriecht die Flüssigkeit darunter, löst die Haftung, und die Fliehkraft schleudert das Eis ab.
+Die Flüssigkeit ist meist Isopropylalkohol oder ein Gemisch auf Phosphatbasis, teilweise mit Wasser.
+Verfolgen wir den Weg der Flüssigkeit vom Tank bis zum Blatt, denn in der Prüfung wird oft nach den Bauteilen in der richtigen Reihenfolge gefragt.
+Der Tank sitzt meist im Rumpf. Vom Tank fließt die Flüssigkeit durch einen Filter zu einer elektrisch angetriebenen Pumpe. Die Pumpendrehzahl und damit die Durchflussmenge regelt der Pilot mit einem Regelwiderstand im Cockpit. Wenig Durchfluss nutzt man bei leichter Vereisung oder um auf langen Flügen Flüssigkeit zu sparen, viel Durchfluss bei starker Vereisung. Von der Pumpe fließt die Flüssigkeit durch ein Rückschlagventil, das Rückströmen verhindert und die Leitungen gefüllt hält, zum Schleuderring.
+Der Schleuderring ist eine U-förmige Rinne an der Rückseite der Propellernabe, die sich mit dem Propeller dreht. Ein feststehendes Zuleitungsrohr spritzt die Flüssigkeit in den Schleuderring. Die Fliehkraft hält die Flüssigkeit im Ring und drückt sie durch kleine Zuleitungen, eine für jedes Blatt, zu den Blattwurzeln.
+An den Vorderkanten der Blätter können Verteilerleisten aus Gummi angebracht sein. Sie haben kleine Rillen, die die Flüssigkeit gleichmäßig entlang der Vorderkante führen. Die Fliehkraft trägt die Flüssigkeit am Blatt nach außen, wo sie sich mit dem Wasser mischt und flüssig abgeschleudert wird.
+Der Anlagendruck ist gering, bis etwa zehn P S I.
+
+Inspektion der Flüssigkeitsanlage
+Nach Flügen, bei denen die Anlage benutzt wurde, reinigt man die Blätter mit Seifenwasser und Brennspiritus und füllt den Tank mit der vorgeschriebenen Flüssigkeit auf.
+Die Verteilerleisten werden auf Ablösungen, Blasen, Schnitte und beschädigte Rillen geprüft. Zuleitung, Schleuderring, Filter, Pumpe und Rückschlagventil werden auf Sauberkeit und Beschädigung geprüft.
+Wird die Anlage längere Zeit nicht benutzt, sollte man sie entleeren, mit einem Gemisch aus fünfundneunzig Prozent Brennspiritus und fünf Prozent destilliertem Wasser füllen und so lange laufen lassen, bis der Tank leer ist. So wird die Anlage gespült.
+
+Prüfung der Flüssigkeitsanlage
+Zwei Prüfungen solltest du dir merken.
+Die Durchflussprüfung kontrolliert die geförderte Menge. Pumpenfilter reinigen, Tankentlüftung prüfen und ein Amperemeter in den Pumpenstromkreis schalten. Die Zuleitung nahe dem Schleuderring abnehmen und in einen Messbehälter leiten. Die Pumpe für die vorgeschriebene Zeit laufen lassen und die geförderte Menge sowie den Strom messen. Mit den Herstellerwerten vergleichen. Bei mehrmotorigen Flugzeugen jeden Propeller prüfen. Ist der Durchfluss gering und der Strom hoch, arbeitet die Pumpe gegen einen Widerstand, also sucht man eine Verstopfung in Leitung oder Filter. Findet man keine, ist möglicherweise die Pumpe selbst defekt.
+Die Funktionsprüfung kontrolliert die Verteilung der Flüssigkeit auf den Blättern. Die Blätter werden mit Kalkfarbe gestrichen, die man trocknen lässt. Der Schutzflüssigkeit wird ein Farbstoff zugesetzt. Das Triebwerk läuft, und die Anlage wird eingeschaltet. Die gefärbte Flüssigkeit verfärbt die Kalkfarbe, und das Muster zeigt, ob die Flüssigkeit alle Blätter gleichmäßig entlang der Vorderkanten erreicht. Eine ungleichmäßige Verteilung deutet auf einen schlecht montierten Schleuderring, falsch verlegte Zuleitungen oder verstopfte Leitungen hin.
+
+Elektrische Enteisung
+Die elektrische Enteisung ist heute an Turboprops am weitesten verbreitet.
+Heizelemente sind in Gummimatten eingebettet, die auf die Vorderkanten der Blätter geklebt sind. Bei manchen Flugzeugen gibt es auch Heizelemente an der Propellerhaube und an den Verkleidungen der Lufteinläufe. Die Matten sind oft mit leitfähiger oder Polyurethanfarbe als Erosionsschutz beschichtet.
+Die Heizungen laufen nicht dauernd. Das würde sehr viel elektrische Leistung brauchen. Stattdessen schaltet ein Taktgeber sie der Reihe nach ein und aus. Es darf sich eine dünne Eisschicht bilden. Dann erwärmt die Heizung die Grenzschicht zwischen Eis und Blatt, die Haftung schmilzt, und die Fliehkraft schleudert das Eis ab. Typische Zyklen sind etwa fünfzehn Sekunden an und fünfundvierzig Sekunden aus, aber das ist je nach Flugzeug verschieden.
+
+Wie der Strom auf den drehenden Propeller kommt
+Wie bekommt man Strom auf einen drehenden Propeller? Mit einem Bürstenhalter und Schleifringen. Die Schleifringe sind Kupferringe an der Rückseite der Propellernabe oder der Grundplatte der Haube und drehen sich mit dem Propeller. Der Bürstenhalter ist am feststehenden Triebwerk befestigt, und seine Kohlebürsten drücken auf die Schleifringe. Von den Schleifringen führen Kabel zu den Heizungen an jedem Blatt.
+Der hohe Strom wird von Leistungsrelais nahe am Propeller geschaltet, die der Taktgeber ansteuert. So bleiben die langen Kabelwege vom Cockpit leicht.
+
+Der Taktgeber und die stromlose Pause
+Ein kleiner Gleichstrommotor im Taktgeber treibt ein Schaltwerk an, bei modernen Flugzeugen übernimmt das eine Elektronik. Er schaltet den Strom der Reihe nach auf jeden Propeller, sodass immer nur ein Propeller gleichzeitig beheizt wird. Das begrenzt die Last auf die Generatoren.
+Zwischen den Heizphasen gibt es eine kurze stromlose Pause von etwa einer Sekunde, in der keine Heizung Strom bekommt. So ist sichergestellt, dass niemals zwei Propeller gleichzeitig beheizt werden, auch nicht für einen Augenblick.
+Viele Matten haben zwei Heizelemente, zum Beispiel ein inneres und ein äußeres oder eines auf jeder Seite der Vorderkante, die nacheinander beheizt werden. Das verringert den Strom und verteilt die Wärme.
+Manche Anlagen haben einen Zweistufentakt, einen schnellen und einen langsamen Zyklus. Den schnellen Zyklus nutzt man bei höheren Lufttemperaturen, wenn der Wassergehalt der Luft höher ist und das Eis schneller wächst. Den langsamen Zyklus nutzt man bei tieferen Temperaturen.
+
+Bedienung im Cockpit und die Lastanzeige
+Der Pilot bedient die Anlage mit einem Ein-Aus-Schalter und bei manchen Flugzeugen mit einem Wahlschalter für schnellen oder langsamen Takt. Ein Taster für den Vollenteisungsbetrieb, den man gedrückt halten muss, heizt kurzzeitig alle Propeller gleichzeitig, zum Beispiel um vor dem Start starkes Eis zu entfernen oder im Notfall.
+Eine Lastanzeige zeigt den aufgenommenen Strom. Es kann eine Anzeige für alle Triebwerke oder eine pro Triebwerk geben, geeicht in Ampere oder in Prozent des Nennstroms. Im Betrieb zeigt die Anzeige während jeder Heizphase Strom an und fällt in der stromlosen Pause auf null. Gibt es mehrere Anzeigen, darf immer nur eine Strom zeigen, und in der Pause zeigen alle null. So hat die Besatzung eine einfache Kontrolle, ob die Anlage richtig taktet.
+
+Kombinierte Anlagen
+Große Turboprops haben oft einen kombinierten Eisschutz. Zum Beispiel enteisen elektrisch beheizte Flächen die Propellerhaube und die Vorderkanten der Einläufe, elektrisch beheizte Matten enteisen die Propellerblätter, und Heißluft aus dem Verdichter dient als Vereisungsschutz für andere Bereiche, etwa Teile des Lufteinlaufs.
+
+Eine sehr wichtige Warnung für die Praxis
+Dein Skript betont das, und es ist ein klassischer Wartungsfehler. Bevor man am Boden die Bordstromversorgung einschaltet, müssen alle Schalter für Vereisungsschutz und Enteisung der Propeller aus sein. Ist die Enteisung eingeschaltet, wenn der Batteriehauptschalter eingeschaltet wird, heizen sich die Matten ohne kühlenden Fahrtwind auf. Sie überhitzen, werfen Blasen und verbrennen sehr schnell, was teure Schäden verursacht. Verbrannte Enteisungsmatten müssen gemeldet und repariert werden.
+
+Inspektion der elektrischen Anlage
+Halte dich an den Wartungsplan. Prüfe die Matten auf Risse, Falten, Einrisse, sich lösende Kanten und Verfärbungen durch Überhitzung. Prüfe, ob sie fest verklebt sind. Eine Matte muss ersetzt werden, wenn das Heizelement freiliegt oder wenn das Gummi klebrig, aufgequollen oder zersetzt ist.
+Prüfe die Kabel auf Risse, Scheuerstellen und Reibkorrosion, und ob sie richtig befestigt sind.
+Prüfe Bürsten und Schleifringe. Die Bürsten dürfen nicht über die Grenze abgenutzt sein, müssen in ihren Haltern frei gleiten, und mindestens achtzig Prozent der Bürstenfläche müssen auf dem Schleifring aufliegen. Abgenutzte Bürsten werden zusammen mit ihren Federn ersetzt. Die Halter reinigt man mit einem trockenen Tuch oder einer kleinen Bürste, niemals mit Lösungsmittel. Die Schleifringe müssen fest sitzen, dürfen keine Riefen und keine Verfärbung haben und müssen sauber sein. Verschmutzte Schleifringe reinigt man mit einem fusselfreien Tuch und Testbenzin oder dem vorgeschriebenen Reiniger. Nach dem Einbau neuer Bürsten macht man die Funktionsprüfung der Enteisung erst nach den Triebwerksläufen, damit sich die Bürsten einlaufen können.
+
+Elektrische Prüfungen
+Es gibt drei elektrische Prüfungen.
+Durchgangs- und Widerstandsmessung. Der Widerstand jedes Heizelements wird gemessen und muss innerhalb der Grenzen für diesen Propellertyp liegen. Das macht man vor dem Einbau eines Propellers, bei den planmäßigen Inspektionen und nach jeder Reparatur an den Matten.
+Isolationswiderstandsprüfung. Sie erkennt einen Isolationsschaden zwischen den Heizelementen und dem Blatt oder zwischen Bürstenanlage und Masse. Weil das Gummi im Betrieb Feuchtigkeit aufnimmt, sinkt der Isolationswiderstand mit der Zeit. Er muss über einem Mindestwert bleiben, typischerweise zwei bis vier Megaohm. Die Grenzwerte hängen oft vom verwendeten Kleber ab und stehen als Diagramme im Handbuch.
+Hochspannungsprüfung. Sie ist bei manchen Propellertypen nach Reparaturen an Heizelementen oder Matten vorgeschrieben. Alle Heizleitungen werden zusammengeschaltet, und eine hohe Spannung, typischerweise dreizehnhundertsechzig Volt Gleichspannung oder neunhundertsechzig Volt Wechselspannung, wird zwischen den Leitungen und dem Blatt angelegt, langsam gesteigert und mindestens eine Minute gehalten. Es darf kein Durchschlag auftreten.
+Zum Schluss eine Funktionsprüfung. Bei eingeschaltetem Strom wird die Anlage betrieben, und man prüft mit der Lastanzeige oder einem Amperemeter, ob der richtige Strom zu jedem Heizelement an Blatt und Haube fließt, für die richtige Zeit und in der richtigen Reihenfolge.
+
+Austausch einer Enteisungsmatte
+Dein Skript beschreibt den Ablauf Schritt für Schritt.
+Vorbereitung. Umliegende Flächen abkleben, um sie vor Lösungsmitteln zu schützen. Schutzausrüstung tragen. Die Verkabelung notieren und die Lage der alten Matte ausmessen, um die neue genau zu positionieren.
+Ausbau. Ein Lösungsmittel wie Toluol oder Methylethylketon auf die Kante der Matte geben, um den Kleber anzulösen, und die Matte langsam abziehen. Dabei einen Schaber aus Kunststoff verwenden, damit das Blatt nicht beschädigt wird.
+Oberflächenvorbereitung. Das Blatt reinigen und bei Bedarf neu lackieren. Die Fläche zur Ausrichtung abkleben. Die neue Matte probeweise auflegen und ihre Lage markieren.
+Kleberauftrag. Beide Flächen mit dem vorgeschriebenen Lösungsmittel reinigen, auf beide Kleber auftragen und die vorgeschriebene Zeit trocknen lassen. Bei Bedarf eine zweite Schicht auftragen.
+Einbau. Die Matte an der Blattmittellinie ausrichten und mit einer Gummiwalze andrücken, von der Mitte nach außen, damit keine Luft eingeschlossen wird.
+Abschluss. Den Kleber aushärten lassen. Die Verklebung prüfen. Die Kanten versiegeln. Die Verkabelung wieder anschließen. Die Anlage elektrisch prüfen. Und bei Bedarf die Wuchtung des Propellers prüfen, wobei manche momentausgeglichenen Matten kein Nachwuchten brauchen.
+
+Prüfungsfallen zu siebzehn Punkt fünf
+Erstens. Der Vereisungsschutz arbeitet kontinuierlich und verhindert Eis. Die Enteisung arbeitet zyklisch und entfernt Eis.
+Zweitens. Weg der Flüssigkeit: Tank, Filter, Pumpe, Rückschlagventil, Schleuderring, Zuleitungen, Verteilerleisten.
+Drittens. Durchflussprüfung: wenig Durchfluss bei hohem Strom bedeutet Verstopfung.
+Viertens. Die Prüfung mit Kalkfarbe und Farbstoff kontrolliert die Verteilung.
+Fünftens. Der Strom gelangt über Bürstenhalter und Schleifringe auf den Propeller.
+Sechstens. Es wird immer nur ein Propeller gleichzeitig beheizt, mit einer stromlosen Pause dazwischen, sichtbar an der Lastanzeige.
+Siebtens. Niemals den Bordstrom einschalten, wenn die Enteisungsschalter an sind.
+
+Zusammenfassung
+Eis am Propeller verringert den Schub und verursacht Unwucht und Vibration. Der Flüssigkeits-Vereisungsschutz pumpt Alkohol über einen Schleuderring zu den Vorderkanten der Blätter, geregelt über einen Regelwiderstand, und wird mit einer Durchflussprüfung und einer Kalkfarbenprüfung kontrolliert. Die elektrische Enteisung nutzt beheizte Matten, die über Bürsten und Schleifringe versorgt und von einem Taktgeber geschaltet werden, sodass immer nur ein Propeller beheizt wird, mit einer stromlosen Pause, die an der Lastanzeige sichtbar ist. Die Inspektion umfasst Matten, Kabel, Bürsten und Schleifringe, die Prüfungen umfassen Widerstand, Isolationswiderstand, Hochspannungsfestigkeit und Funktion.
+Das war Submodul siebzehn Punkt fünf. Stell dir die Lastanzeige während eines Enteisungszyklus vor und beschreibe, was der Zeiger macht und warum.

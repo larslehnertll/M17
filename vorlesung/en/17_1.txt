@@ -1,0 +1,110 @@
+### 17.1 Fundamentals
+Module seventeen, Propellers. Sub-module seventeen point one, Fundamentals.
+Welcome. This is the first of seven lectures on Module seventeen of the EASA Part sixty-six syllabus. The module is divided into seven sub-modules: Fundamentals, Propeller Construction, Propeller Pitch Control, Propeller Synchronising, Propeller Ice Protection, Propeller Maintenance, and Propeller Storage and Preservation.
+The EASA syllabus lists the following content for this sub-module. Blade element theory. High and low blade angle, reverse angle, angle of attack, and rotational speed. Propeller slip. Aerodynamic, centrifugal and thrust forces. Torque. Relative airflow on blade angle of attack. And vibration and resonance.
+For the B one licence this sub-module is at level two. That means you must understand the theory, explain the relationships in your own words, and apply the knowledge to practical situations. You do not need to derive formulas, but you must know which way things change and why.
+Let's begin with the big picture.
+
+What a propeller does
+A propeller is a rotating wing. Each blade has an aerofoil cross-section, just like a wing, and it works on exactly the same aerodynamic principles. On a wing we call the useful force lift. On a propeller the same force points forward, and we call it thrust.
+The propeller takes the rotational power of the engine, either directly from the crankshaft or through a reduction gearbox, and converts it into thrust. It does this by accelerating a large mass of air rearwards. Newton's second law tells us that force equals mass times acceleration, and Newton's third law tells us that every action has an equal and opposite reaction. So the propeller pushes air backwards, and the air pushes the propeller, and with it the aircraft, forwards.
+Think of the sequence like this. The propeller rotates. The blades force air rearwards. This creates an area of low pressure in front of the propeller disc. The low pressure draws in more air, which we call inflow. The result is a column of accelerated air moving from front to rear, and the reaction to this is thrust.
+A propeller is most efficient when it moves a large mass of air with a modest acceleration. That is why propellers are so efficient at lower speeds, compared with a jet, which accelerates a smaller mass of air very strongly.
+
+The parts of the blade
+Before we talk about angles, let's name the parts, because the examiner uses exactly these words.
+The innermost part of the blade, where it attaches to the hub, is the root, also called the blade shank. It is usually round, so the blade can rotate in the hub for pitch change. The outermost part is the tip.
+The front edge that meets the air first is the leading edge. The rear edge is the trailing edge.
+The blade has two surfaces. The curved, cambered surface that faces forward is called the blade back. This is the equivalent of the upper surface of a wing. Here the air is accelerated and the pressure drops. The flatter surface that faces the pilot, towards the rear, is called the blade face, or thrust face. This is the equivalent of the lower surface of a wing.
+A common trap is the word back. The blade back is actually the front of the blade, the side facing forward in the direction of flight. The blade face is the side you see when you stand behind the propeller, in the cockpit.
+The chord line is an imaginary straight line from the centre of the leading edge to the centre of the trailing edge. The chord is the length of this line, in other words the width of the blade at that station.
+All the blades are mounted in the hub, and the hub is mounted on the propeller shaft. In front of the hub sits the spinner, which is attached to a back plate. The spinner gives a smooth aerodynamic shape and guides air into the engine intake.
+
+The plane of rotation and blade angle
+The plane of rotation is the plane at ninety degrees to the propeller shaft. As the blades turn, they sweep a disc in this plane.
+The blade angle is the angle between the chord line of the blade and the plane of rotation. It is a geometric angle. On a fixed pitch propeller it is built in. On a variable pitch propeller it is set by the pitch change mechanism. You can measure blade angle on the ground with a protractor, because it does not depend on airflow at all.
+A small blade angle is called fine pitch, or low pitch. A large blade angle is called coarse pitch, or high pitch. Engineers often simply say pitch when they mean blade angle.
+If the blade is rotated so far that the leading edge points straight forward, about ninety degrees, we call that feather. If it is rotated to a negative blade angle, so that the propeller pushes air forwards, we call that reverse angle. We will look at both in detail in sub-module seventeen point three.
+
+Relative airflow and angle of attack
+Now the most important idea in this whole module: the difference between blade angle and angle of attack.
+The angle of attack is the angle between the chord line and the relative airflow. And the relative airflow is not simply the air coming from in front. It is the combination of two movements.
+The first is the rotational movement of the blade. The blade section travels around in the plane of rotation, so it meets air coming along the plane of rotation. The speed of this component depends on the r p m and on how far out the section is from the hub.
+The second is the forward movement of the aircraft. This brings air into the propeller from the front, at ninety degrees to the plane of rotation. Its speed is the true airspeed.
+Add these two together as vectors and you get the resultant, the relative airflow. Picture a right-angled triangle: one side is rotational speed, the other side is forward speed, and the hypotenuse is the relative airflow.
+Now consider the aircraft standing still on the ground with the engine running. There is no forward speed. The relative airflow comes only along the plane of rotation. So in this case the angle of attack is exactly equal to the blade angle. This is a favourite exam question.
+As soon as the aircraft moves forward, the relative airflow tilts, it comes more from the front, and the angle of attack becomes smaller than the blade angle.
+For best efficiency the angle of attack should be around four to six degrees. That is where the aerofoil gives the best ratio of thrust to drag.
+
+How speed and r p m change the angle of attack
+This is the key to understanding everything about pitch control later, so let's go slowly.
+First case: forward speed increases, blade angle and r p m unchanged. The forward speed component of the triangle gets longer, the relative airflow comes more from the front, and the angle of attack decreases. Less angle of attack means less thrust and less drag on the blade, so the load on the engine falls. With the same throttle, the engine now speeds up until the load and the engine power are balanced again.
+Second case: forward speed decreases, for example when the aircraft pitches up into a climb. The angle of attack increases, the propeller load increases, and the r p m drops until balance is restored.
+Third case: r p m increases, with forward speed unchanged. The rotational component gets longer, the relative airflow comes more from the side, and the angle of attack increases. The propeller produces more thrust and the aircraft accelerates, until a new balance is reached.
+Fourth case: r p m decreases. The angle of attack decreases, thrust drops and the aircraft slows down.
+Remember the short version. More speed, less angle of attack. More r p m, more angle of attack.
+
+Propeller travel and blade twist
+Now look along the length of one blade. A section near the tip travels around a much larger circle than a section near the root, in the same time. So the tip moves much faster. We call this propeller travel.
+At the same time, every section of the blade has the same forward speed, because the whole aircraft moves forward together.
+What would happen if the blade angle were the same all along the blade? Near the tip, the rotational speed is very high compared with forward speed, so the relative airflow comes almost along the plane of rotation, and the angle of attack would be large. Near the root, the rotational speed is low, the relative airflow comes much more from the front, and the angle of attack would be small or even negative. The tip would do almost all the work, the root would do almost nothing, and there would be a huge bending moment at the root.
+The solution is blade twist. The blade angle is largest at the root and is gradually reduced towards the tip. This keeps the angle of attack roughly the same along the whole blade, about four to six degrees everywhere. Thrust is then distributed evenly, efficiency improves, and the stresses at the root and hub are reduced. Blade twist is also called wash out.
+For the same reason, blades are often tapered. The chord, the thickness, or both are reduced towards the tip. This is called blade taper.
+
+Blade element theory
+This leads directly to blade element theory, which is named explicitly in the syllabus.
+Blade element theory treats the blade as a large number of narrow strips, called blade elements, from root to tip. Each element is analysed as a small, separate aerofoil. For each element we know its radius, so we know its rotational speed. We know the forward speed. From these we get the relative airflow and, with the local blade angle, the local angle of attack. From that we can calculate the small amount of lift and drag on that element, and resolve them into a thrust part and a torque part.
+Add up the thrust of all elements and you get the total propeller thrust. Add up the torque of all elements and you get the torque the engine must supply.
+For the exam, the important message is this: blade element theory explains why each part of the blade sees a different airflow, and therefore why the blade must be twisted and tapered.
+
+Blade stations and the master station
+To talk precisely about a place on the blade, we use blade stations. A blade station is a distance from the centre of the hub, normally measured in inches. For example, the thirty-inch station is thirty inches from the hub centre. Blade stations are used to locate damage, to define repair limits, to locate markings, and to say where the blade angle should be measured.
+Because the blade is twisted, the blade angle is different at every station. So the manufacturer defines one reference point, the master station or reference station. It is often marked with a yellow line on the blade face, and its exact position is given in the propeller maintenance manual. When you check or set blade angle, you measure it at the master station. If the angle is correct there, the angles everywhere else are correct too, provided the blade is correctly manufactured.
+
+Pitch, advance and slip
+Now the screw analogy. Imagine the propeller as a screw being turned into wood. With each full turn, a screw moves forward by a fixed distance, the lead of the thread.
+Geometric pitch is the distance a propeller would move forward in one revolution if it were moving through a solid, with no slip at all. It depends on the blade angle and on the radius of the blade section. Geometric pitch is normally stated in inches, and fixed pitch propellers are identified by their diameter and their pitch, for example a seventy-four by sixty propeller.
+Effective pitch, also called advance per revolution, is the distance the propeller actually moves forward in one revolution in flight. Air is not solid, so the propeller always advances less than its geometric pitch. With the aircraft stationary the effective pitch is zero. In good flight conditions it reaches roughly eighty-five percent of geometric pitch.
+The difference between geometric pitch and effective pitch is called slip. It is usually expressed as a percentage of the geometric pitch.
+Let's do the example from your notes. Geometric pitch fifty inches, effective pitch forty inches. The difference is ten inches. Ten divided by fifty is zero point two, so the slip is twenty percent.
+Try another one in your head. Geometric pitch sixty inches, effective pitch forty-five inches. Difference fifteen. Fifteen divided by sixty, twenty-five percent slip.
+Slip is not a loss in itself. It is the air being accelerated backwards, and that is exactly what produces thrust. Your notes put it nicely: in effect, slip represents a volume of air.
+
+The forces on a rotating propeller
+The syllabus asks for aerodynamic, centrifugal and thrust forces, and torque. Classically we describe five forces on a rotating blade.
+Number one, centrifugal force. This is the biggest force by far. It tries to pull the blade out of the hub. It increases with the mass of the blade and with the square of the rotational speed. On a C one thirty Hercules it is around twenty-two tons per blade. That is why blade retention in the hub must be so strong. Centrifugal force also tends to straighten the blade and slightly reduce blade angle.
+Number two, thrust bending force. The blade pushes the air back, and the reaction pushes the blade forward. Since the blade is held at the root, this bends the blade tips forward. It produces bending stress at the root.
+Number three, torque bending force. The air resists the rotation of the blade. This aerodynamic drag tries to bend the blade backwards, against the direction of rotation. Again, the stress concentrates at the root.
+Number four, the centrifugal twisting moment, C T M. This one is subtle. The mass of the blade is spread out in front of and behind the pitch change axis. Centrifugal force tries to pull all these masses into the plane of rotation. The result is a twisting moment that turns the blade towards a smaller blade angle, towards fine pitch. C T M exists as soon as the propeller turns, even on the ground, and it is usually the stronger of the two twisting moments. Wider and thicker blades produce more C T M.
+Number five, the aerodynamic twisting moment, A T M. The centre of pressure of the blade, the point where the aerodynamic force effectively acts, lies ahead of the pitch change axis. So the aerodynamic force tries to twist the leading edge backwards, and that turns the blade towards a larger blade angle, towards coarse pitch. A T M only exists when there is forward movement and the blade is producing thrust. The centre of pressure moves forward when angle of attack increases, and backward when it decreases.
+Here is the memory aid. Centrifugal twisting moment, fine. Aerodynamic twisting moment, coarse. C T M wants fine, A T M wants coarse, and C T M usually wins.
+Pitch change mechanisms use these forces. Some designs use counterweights on the blade root to create a centrifugal force that opposes C T M and pushes towards coarse. We will see this again in seventeen point three.
+
+Torque and its effects on the aircraft
+The engine turns the propeller one way. By Newton's third law, the propeller tries to turn the engine, and with it the whole aircraft, the other way. This is torque reaction.
+On take-off, with high power and low speed, torque reaction tries to roll the aircraft opposite to propeller rotation, which also presses one main wheel harder onto the runway and causes a swing. Once airborne, it tries to roll the aircraft. The pilot counters with rudder and aileron. On large, powerful aircraft the effect is so strong that other solutions are needed, such as counter-rotating or contra-rotating propellers.
+Then there is P factor, or asymmetric blade effect. When the aircraft flies at a high angle of attack, for example in a climb, the propeller disc is tilted relative to the airflow. The descending blade meets the air at a higher angle of attack than the ascending blade, so it produces more thrust. The thrust centre moves to the side of the descending blade. With a propeller that turns clockwise as seen from the cockpit, the descending blade is on the right, so the aircraft yaws to the left. The effect is strongest at high power and high angle of attack.
+The slipstream effect: the air leaving the propeller does not flow straight back, it spirals around the fuselage. This spiral strikes one side of the fin and creates a yawing moment. With a clockwise propeller, again a yaw to the left. Designers counter this with an offset fin, a slightly angled engine mounting, and rudder trim.
+Gyroscopic precession: a spinning propeller is a gyroscope. If you apply a force to a gyroscope, the effect appears ninety degrees later in the direction of rotation. Classic example: a tailwheel aircraft on take-off. When the pilot lifts the tail, the propeller disc is tilted forward at the top. With a clockwise propeller, that force is felt ninety degrees later, and the aircraft yaws to the left.
+Finally, the critical engine. On a twin with both propellers turning clockwise, the descending blade of each engine is on its right side. For the right engine, that descending blade is further from the fuselage, so its thrust line has a longer lever arm. If the left engine fails, the right engine's thrust acts with that long lever arm, and the yaw is worst. So the left engine is the critical engine. On aircraft with counter-rotating engines, where the propellers turn in opposite directions, there is no critical engine.
+
+Vibration and resonance
+The last syllabus item is vibration and resonance.
+A propeller is exposed to many vibrating forces: engine power pulses, especially from piston engines, aerodynamic disturbances as the blades pass the wing or fuselage, imbalance, and flow disturbances at the tips. Every blade also has natural frequencies at which it likes to vibrate, like a tuning fork.
+If an exciting force happens to have the same frequency as a natural frequency of the blade, the vibration builds up with each cycle. This is resonance. The blade flexes more and more, especially at the thin tips, and this can lead to fatigue cracks and even blade failure.
+Designers choose blade stiffness and mass so that natural frequencies are outside the normal operating range. Where that is not fully possible, the tachometer has a red arc, a band of r p m where continuous operation is prohibited. The pilot may pass through that band, but must not stay in it.
+Tip speed is a related limit. If the tips approach the speed of sound, compressibility effects appear. Shock waves form, the airflow separates at the tips, thrust drops, noise and vibration increase sharply. Above the speed of sound, efficiency collapses. That is why tip speed limits both diameter and r p m, and why turboprops need reduction gearboxes.
+Balancing also matters. An unbalanced propeller vibrates at every revolution. We will cover static and dynamic balancing in sub-module seventeen point six.
+
+Exam traps for seventeen point one
+One. Blade angle is measured to the plane of rotation, angle of attack is measured to the relative airflow.
+Two. With the aircraft stationary, angle of attack equals blade angle.
+Three. More forward speed means less angle of attack. More r p m means more angle of attack.
+Four. The blade back is the cambered forward surface. The blade face is the flat rear surface.
+Five. C T M turns towards fine, A T M turns towards coarse.
+Six. Centrifugal force is the largest force on the blade.
+Seven. Slip equals geometric pitch minus effective pitch, divided by geometric pitch.
+
+Summary
+Let's recap. A propeller is a rotating aerofoil that produces thrust by accelerating air rearwards. The relative airflow is the combination of rotational speed and forward speed, and the angle of attack is measured between chord line and relative airflow. Because the tips move faster than the root, the blade is twisted and tapered, and blade element theory explains this. Geometric pitch minus effective pitch gives slip. Five forces act on the blade: centrifugal, thrust bending, torque bending, and the two twisting moments, C T M towards fine and A T M towards coarse. Torque reaction, P factor, slipstream and gyroscopic precession all cause yaw or roll, and on a twin with clockwise propellers the left engine is critical. Finally, resonance and tip speed set limits on r p m, shown by a red arc on the tachometer.
+That was sub-module seventeen point one. Before the next lecture, try to explain each syllabus item in two sentences, out loud, as if you were teaching it.

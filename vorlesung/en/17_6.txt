@@ -1,0 +1,124 @@
+### 17.6 Propeller Maintenance
+Module seventeen, Propellers. Sub-module seventeen point six, Propeller Maintenance.
+The EASA syllabus lists the following content for this sub-module. Static and dynamic balancing. Blade tracking. Assessment of blade damage, erosion, corrosion, impact damage and delamination. Propeller treatment and repair schemes. And propeller engine running.
+For the B one licence this sub-module is at level three. That is the highest level. You need a detailed understanding of the procedures, the limits and the reasons behind them, and you must be able to apply them to real situations. Expect exam questions with numbers, and scenario questions such as: you find this damage, what do you do?
+
+General principles
+All propeller maintenance and repair must be carried out in accordance with the approved data: the aircraft maintenance manual, the propeller maintenance manual, the component maintenance manual, and any service bulletins or airworthiness directives. Never rely on memory or general rules when a manual gives specific limits. The limits I'll give you here are those from your notes, for exam understanding. In real life, the manual for that particular propeller always wins.
+The propeller is checked before and after each flight, and in more detail at periodic inspections. Periodic inspections include everything in the pre-flight check, plus additional items. Deeper maintenance and repair is usually done off the aircraft, in a propeller shop, by technicians with specialist training and tools.
+
+What to look for: the visual inspection
+Let's go round the propeller as you would on an inspection.
+The spinner. It smooths the airflow over the hub and into the nacelle. Look for dents, cracks, especially around the attachment screws, and security. A dent causes turbulent airflow and drag, and a cracked spinner can come apart in flight.
+Blade security. Over time, or through poor maintenance, blades can become loose in their clamps or retention. Check for any unusual play, following the manual's limits, because some designs have a small permitted movement. A blade that detaches in flight or on the ground is a catastrophe.
+Impact damage. Stones, gravel and other foreign object debris, F O D, on dirty runways and taxiways are thrown into the spinning blades. Every nick or dent is a stress raiser. Under the very high centrifugal and vibration loads, a nick can grow into a fatigue crack. Be aware that paint can hide cracks, so look carefully, and even small damage must be reported.
+Erosion. Operating in sandy or stony areas, or flying through heavy rain or hail, erodes the paint and metal, especially at the leading edges near the tips. Once the protective coating is gone, corrosion follows. Report exposed areas. On aircraft that operate from unprepared runways, the leading edges are covered with thick plastic erosion tape, which is replaced regularly.
+Oil leaks. Oil coming from the hub area indicates a problem in the pitch change mechanism, such as a seal failure. If all the oil leaks out in flight, the mechanism can seize or, in some designs, the cylinder can be damaged. All oil leaks must be reported.
+Grease leaks. Grease coming from the blade clamps or bearings means either too much grease was applied, or the wrong grease was used and has melted. Your notes give a useful tip: grease streaks are short and thick, oil streaks are long and thin.
+Corrosion. If incorrect or insufficient grease was used during assembly, moisture can get in and corrode the hub and clamps. Corrosion can lead to cracking of the hub or the clamps. Wrong grease can also overheat, melt and run out of the bearings. Without lubrication, the bearings wear, corrode and eventually seize. Lack of lubrication or the wrong oil can corrode internal parts like governors and relief valves too.
+Burnt de-icer boots, which we discussed in seventeen point five, caused by switching on electrical power with the de-icing switches on.
+Composite delamination. Composite blades are built in layers. Impact, oil contamination or moisture can cause the layers to separate. This reduces strength and can lead to failure. Report any delamination immediately.
+Lightning damage. A lightning strike leaves small melted or burnt spots at the entry and exit points on the propeller. The propeller must be inspected and repaired, and the rest of the aircraft must also be inspected, following the lightning strike checks in the aircraft maintenance manual. Remember that the current may have passed through the propeller bearings and the engine, so the manual may require engine and gearbox checks too.
+
+Assessment of blade damage
+When damage is found, a licensed engineer must assess it to decide whether it is within limits, whether it can be repaired on the aircraft, or whether the propeller must be removed.
+The propeller maintenance manual, in your notes chapter sixty-one ten, under servicing, gives the repair limits and the areas where repairs may be carried out. To locate damage precisely, the blade is divided into checking stations, using an alpha-numeric grid: letters along the chord and numbers along the length, for example.
+Blade repair tables give the minimum allowable blade thickness, or minimum chord, at each station. You find the station on the grid, read off the minimum value, and compare it with the measured dimension after the repair. If a repair would take the blade below that minimum, it is not permitted. Additional notes give exceptions and special limits.
+One rule stands out: no material may be removed from the blade root or shank. This is the most highly stressed area of the blade, carrying the full centrifugal load, and its strength is essential.
+
+Major and minor repairs
+Repairs are classed as major or minor.
+Major repairs are beyond the capability of the operator. An example is straightening a bent steel or aluminium blade after a ground strike. These must be done by the manufacturer or an approved propeller repair organisation.
+Minor repairs are within the scope of the operator. They include removing small dents, nicks, scratches and light corrosion by dressing, within the manual limits.
+If you are ever unsure whether damage is within limits, remove the blade or propeller and send it for investigation.
+
+Blade dressing and blending
+The standard method for repairing nicks and dents on metal blades is called blade dressing, or blending. The aim is to remove the damage completely and to leave a smooth, gradual shape, so that there is no sharp notch to concentrate stress.
+The tools are fine files, abrasive stones and emery cloth. You work along the blade, not across it, and finish with fine abrasive and then polish. The finished blend must be a smooth, shallow, saucer-shaped depression, never a sharp-edged notch.
+Sharp indentations, scores and deep nicks must be dealt with promptly, because they can start cracks. Minor defects like small flecks or pitting may be left to the next overhaul, if the manual allows.
+
+Repair limits for leading and trailing edges
+Your notes give these limits for edge damage.
+The blend must extend for at least ten times the depth of the damage. So a nick zero point zero five inches deep needs a blend at least half an inch long.
+The maximum combined length of blended areas on an edge is seven inches. Damage close together can be blended as one, provided the total does not exceed seven inches.
+Check the reference table to make sure the minimum chord width is maintained after the repair.
+Take special care on blades with narrow tips and in areas where the leading edge is recessed for de-icing boots. Damage there may need different treatment.
+
+Repair limits for face and camber
+For damage on the flat face or the cambered back of the blade, the limits are tighter.
+The maximum rework depth is zero point zero four zero inches.
+The blend must extend for at least thirty times the depth of the damage.
+The reduction of thickness must not exceed twenty-five percent of the original thickness in the repair area.
+The finished blend must not extend over more than twenty-five percent of the chord, or four inches, whichever is less.
+Avoid removing too much metal, and make sure the blends do not line up across the blade to form a line of weakness. Check the other side of the blade for previous repairs at the same station. If the damage is near a de-icing boot, remove the boot first to avoid damaging it.
+After removing all visible damage, remove a little more material to make sure no micro-cracks remain. Zero point zero zero two inches more for gouges and scratches, and zero point zero two zero inches more for burns, including lightning burns, finishing with a polished surface. The final depth, including this extra, must still be within the table limits.
+
+Lightning strike repairs
+For lightning strike burns on a metal blade, treat the damage like face or camber damage, but remove the additional zero point zero two zero inches of material, because the heat affects the metal around the visible burn. Then carry out non-destructive testing, and of course do the aircraft lightning checks.
+
+Non-destructive testing
+After every blend, the area must be inspected to make sure no crack remains. Your notes list four methods.
+Dye penetrant inspection. A coloured or fluorescent penetrant is applied, it soaks into any surface-breaking crack, the excess is removed, and a developer draws the penetrant out, making the crack visible. Used for surface cracks on metal blades.
+Eddy current inspection. A probe with an alternating current coil induces eddy currents in the metal. A crack disturbs the eddy currents, and the instrument shows a signal. It detects surface and near-surface cracks. Your notes say it is for ferrous metals. That is too narrow. Eddy current works on any electrically conductive metal, and is used a lot on aluminium blades. For ferromagnetic materials, such as steel hubs, magnetic particle inspection is another option.
+Ultrasonic inspection. High-frequency sound is sent into the material, and reflections from internal defects are detected. It works on metals, composites and wood, and can find internal defects.
+Coin tap test. You tap the surface with a coin or a small hammer and listen. A sound area gives a clear ring. A delaminated or disbonded area gives a dull, flat sound. Used on composite and wooden blades.
+
+Composite blade repairs
+Your notes say that, at present, no repairs are permitted on composite blades by the operator, because of the special techniques required, and damaged blades must go back to the manufacturer. In practice, some manufacturers do allow limited minor repairs in their manuals, so always check the manual. But for exam purposes, remember the principle: composite repairs are specialist work.
+What the operator can do is inspect: look for nicks, cracks, worn erosion strips, damaged sheaths, damaged de-icing boots and lightning damage, and carry out a coin tap test with a round-edged coin to detect delamination or separation from the foam core.
+Damage to de-icing overshoes, such as cuts, nicks or tears, can be repaired as a minor repair if the overshoe still works electrically and the blade underneath is not damaged. You must not cut back or crop a worn overshoe tip. Damaged or missing anti-erosion strips may be replaced as a minor repair, after any blade damage beneath has been repaired. If an overshoe is split or lifted, peel it back carefully and look for corrosion underneath. Light corrosion is cleaned up and blended. Heavy corrosion means the overshoe must come off and the blade must be reworked.
+
+Balancing: the three types of imbalance
+Now the first two syllabus items: balancing and tracking.
+An unbalanced propeller vibrates once per revolution. This vibration loads the engine mounts, the crankshaft or gearbox, the airframe and the instruments, and it is uncomfortable. Imbalance can come from mishandling, wear, damage, repairs, ice, or incorrectly fitted parts.
+There are three kinds of imbalance.
+Static imbalance. The centre of gravity of the propeller is not on the axis of rotation. One side is heavier than the other.
+Dynamic imbalance. The centres of gravity of the blades do not rotate in the same plane. For example, one blade is slightly further forward than another. Even if the propeller is statically balanced, this produces a rocking couple when it rotates.
+Aerodynamic imbalance. The blades do not produce equal thrust, for example because their blade angles differ slightly or their profiles are different.
+
+Blade tracking
+Before balancing, check blade tracking. Tracking checks that all blade tips follow the same path, in the same plane. A blade out of track produces both dynamic and aerodynamic imbalance.
+The procedure from your notes, for a light aircraft propeller. The aircraft must be stationary, on level ground, with the brakes on and chocked, and the engine made safe, ignition off. Place a fixed reference, such as a board or block, so that it is within a quarter of an inch of the propeller arc at the tip. A sheet of paper with a reference line can be taped to it. Turn the propeller slowly by hand and mark the position of each blade tip as it passes. Then compare the marks.
+The maximum tracking difference is one sixteenth of an inch for metal propellers and one eighth of an inch for wooden propellers.
+If tracking is slightly out of limits, the cause is often uneven bolt torque, so loosen and re-torque the hub bolts. Check the flange for dirt or damage. If it still does not track, the propeller or flange may be bent, and that is a job for the propeller shop.
+
+Aerodynamic balancing
+If vibration persists after tracking is correct, check aerodynamic balance. Your notes describe removing the propeller to a bench test table and adjusting the blade angles relative to each other, so that all blades produce equal thrust. On an adjustable propeller this means loosening the hub bolts, setting the blade angles with a protractor at the master station, and re-torquing.
+
+Static balancing
+Static balancing is done on the bench, with the propeller off the aircraft. The assembled propeller is mounted on a mandrel on knife edges or in a freely rotating fixture, with almost no friction. If it stays in any position you put it, it is statically balanced. If it always rotates so that one part goes to the bottom, that part is heavy.
+For a two-bladed propeller, it is checked both with the blades horizontal and vertical. Correction is done exactly as the manual specifies: adding balance weights on the light side, or removing material or weights from the heavy side. Never remove material from a blade unless the manual specifically allows it.
+
+Dynamic balancing
+Dynamic balancing is done on the aircraft, with the propeller installed and the engine running. It is more accurate than static balancing, because it balances the whole rotating assembly, propeller, spinner and engine, in real operating conditions.
+A vibration sensor, an accelerometer, is mounted on the engine, and a phototach or a strobe light senses the propeller position using a reflective mark on a blade. The analyser measures the vibration amplitude, in inches per second, and the phase angle, the position of the heavy spot. It then calculates where to add how much weight. Weights are fitted, usually to the spinner back plate, and the run is repeated until the vibration is within limits. Some aircraft have permanently installed vibration monitoring equipment that can be used directly.
+If dynamic balancing fails to bring the vibration within limits, go back and recheck the whole process: tracking, blade angles, static balance, spinner and engine mounts.
+
+Propeller engine running
+The last syllabus item is engine running, ground runs for maintenance. Ground runs are dangerous, so let's go through the precautions in your notes carefully.
+Aircraft precautions. Before any work that needs the H P fuel cock opened, make sure the booster pumps are off, and wait at least fifteen minutes after engine shutdown, or five minutes after rotation has stopped. Position the aircraft into wind, clear of other aircraft, buildings and loose debris.
+Personnel precautions. Keep non-essential people at least fifty feet in front of and one hundred and fifty feet behind the aircraft. Wear ear defenders near running engines. Avoid loose clothing. If you have to stand in the slipstream, the engine must not exceed normal idle r p m.
+Before the ground run. Chock the wheels fore and aft. Have fire-fighting equipment and crew ready. Check engine oil, fuel and hydraulic levels. Have the technical log available. Obtain the outside air temperature and the airfield pressure, Q F E, which are needed to calculate the expected engine performance. Establish intercom with the flight deck before starting.
+During the power check. T G T, the turbine gas temperature, must not exceed the limits or corrected figures. Torque pressure must be above the minimum acceptable figure. L P speed must be within limits. Keep high power running to a minimum. After the power check, run the engine at ground idle for at least two minutes to cool down. Thermal anti-icing should be off during take-off power settings.
+Engine starting procedure. Always use the maintenance manual procedure. Operate throttles slowly and smoothly to avoid rapid temperature changes. If T G T rises suddenly, if instrument readings are abnormal, or if you hear unusual noises, shut down and investigate. Keep the cowlings closed except for leak checks and adjustments. Control locks are on during ground runs, which keeps the propeller in ground fine pitch and isolates pitch coarsening.
+
+Propeller safety
+On piston engines, the ignition system is always live while the magnetos are not earthed. If someone turns the propeller during servicing, the engine can fire and start, if there is a combustible mixture in a cylinder. So use the cockpit ignition master switch to isolate the ignition before servicing, and put up warning signs so nobody switches it on. Always treat every propeller as if the engine could start.
+Never push or pull an aircraft by the propeller. This puts bending loads on the blade roots that they are not designed for, and can cause a blade to fail later in flight. Use the correct towing arm or steering arm.
+Vehicles near running propeller aircraft: stay clear of the propeller area. Never stop in front of the propellers, because passengers may walk out through the propeller arc. Don't park behind the wings, because reversing propellers may be used for manoeuvring. Park well clear, visible to the crew, and where you can move away quickly. And remember: a spinning propeller is almost invisible.
+Before every new job, read the safety and servicing notes and the aircraft publications, and avoid complacency.
+
+Exam traps for seventeen point six
+One. No material removal at the blade root.
+Two. Leading and trailing edges: blend at least ten times the depth, maximum seven inches total.
+Three. Face and camber: maximum zero point zero four zero inches deep, blend at least thirty times the depth, maximum twenty-five percent of chord or four inches, whichever is less.
+Four. Extra removal: zero point zero zero two for gouges, zero point zero two zero for burns.
+Five. Always N D T after blending.
+Six. Eddy current works on all conductive metals, including aluminium.
+Seven. Tracking: metal one sixteenth, wood one eighth of an inch.
+Eight. Dynamic balancing is more accurate than static balancing.
+Nine. Ground run distances: fifty feet in front, one hundred and fifty feet behind.
+
+Summary
+Propeller maintenance always follows the manuals. Visual inspection covers spinner, blade security, impact damage, erosion, oil and grease leaks, corrosion, burnt boots, delamination and lightning damage. Damage is located by blade stations and assessed with repair tables. Minor repairs are done by blending within strict limits, never at the root, followed by N D T. Composite blades are mainly inspected, with the coin tap test, and repaired by specialists. Balancing covers static, dynamic and aerodynamic imbalance, with tracking first, static balancing on the bench and dynamic balancing on the aircraft. And ground runs need careful preparation, safe distances and constant monitoring.
+That was sub-module seventeen point six. Take one scenario: a nick on the leading edge, zero point zero four inches deep. Talk yourself through every step from finding it to signing it off.

@@ -1,0 +1,93 @@
+### 17.7 Lagerung und Konservierung
+Modul siebzehn, Propeller. Submodul siebzehn Punkt sieben, Lagerung und Konservierung.
+Der EASA Syllabus nennt für dieses Submodul folgenden Inhalt: Konservierung und Entkonservierung von Propellern.
+Für die Lizenz B eins ist dieses Submodul auf Level zwei. Du musst verstehen, warum Propeller konserviert werden müssen, die wichtigsten Verfahren für kurz- und langfristige Lagerung im eingebauten und ausgebauten Zustand kennen, und wissen, wie ein Propeller wieder in Betrieb genommen wird.
+
+Warum man konservieren muss
+Im normalen Betrieb schützt sich ein Propeller recht gut selbst. Öl strömt durch die Verstellmechanik und die Nabe und hält die inneren Flächen benetzt, und die normalen Betriebstemperaturen treiben Feuchtigkeit aus.
+Wird das Triebwerk abgestellt, bleibt ein dünner Ölfilm auf den inneren Teilen und schützt vorübergehend. Aber über Wochen und Monate läuft dieser Film ab und zersetzt sich. Feuchtigkeit dringt ein, durch die täglichen Temperaturwechsel bildet sich Kondenswasser, und die Korrosion beginnt: an der Nabe, an den Blattlagern, am Verstellzylinder, an den Blattwurzeln und an den Klemmen. Das Fett in den Blattlagern kann sich entmischen oder verhärten. Dichtungen können sich dauerhaft verformen und undicht werden, wenn der Propeller wieder benutzt wird.
+Jeder Propeller, der eine Zeit lang nicht benutzt wird, muss also konserviert werden, und bevor er wieder in Betrieb geht, muss er entkonserviert werden. Die Herstellervorgaben legen immer die genauen Verfahren und Fristen fest, die sich je nach Bauart und Umgebung unterscheiden. Was folgt, sind die Grundsätze und die typischen Werte aus deinem Skript.
+
+Kategorien von Ausrüstung
+Dein Skript beschreibt drei Kategorien.
+Ausrüstung außer Betrieb: alles, was von einem Flugzeug abgebaut oder derzeit nicht eingebaut ist.
+Ausrüstung im Lager: neue oder überholte Teile, die eingelagert werden, aber noch nicht eingebaut oder benutzt wurden.
+Und Ausrüstung, die zeitweise im Lager und zeitweise am Flugzeug eingebaut ist.
+Die Lagerung kann im ausgebauten Zustand erfolgen, mit abgebautem Propeller in einem Lager oder Behälter, oder im eingebauten Zustand, mit dem Propeller an einem abgestellten Flugzeug. Für beides gibt es Kurzzeit- und Langzeitlagerung mit unterschiedlichen Anforderungen.
+
+Kalenderfristen und Grundüberholung
+Propeller haben Überholungsfristen, die sowohl in Flugstunden als auch in Kalenderzeit festgelegt sind.
+Die Kalenderfrist beginnt mit dem Herstellungsdatum oder dem Datum der letzten Grundüberholung. Sobald der Propeller einmal eingebaut war, zählt jede spätere Lagerzeit für die Kalenderfrist als Einbauzeit.
+Wichtig: Die höchstzulässigen Flugstunden haben Vorrang. Erreicht der Propeller zuerst seine Stundengrenze, muss er überholt werden, egal was der Kalender sagt. Kalenderfristen gibt es vor allem für Propeller, die sehr wenig fliegen, bei denen innere Korrosion und die Alterung von Dichtungen und Fett die Hauptgefahr sind.
+Typischerweise werden Propeller und ihr Zubehör alle fünf Jahre überholt, oder nach der genehmigten Überholungsfrist für die Lagerung. Das können fünf Kalenderjahre Lagerzeit sein oder fünf Jahre aus Lagerzeit und Einbauzeit zusammen. Propellerhauben werden zustandsabhängig gewartet und haben keine begrenzende Kalenderfrist. Schutzbehandlungen müssen erneuert werden, wenn sie entfernt oder beschädigt wurden. Die Blattlager werden immer mitbewegt, wenn der Propeller durchbewegt wird.
+Ein zusammengebauter Propeller, der eingelagert wird, muss nicht durchbewegt oder konserviert werden, wenn eines dieser Daten weniger als drei Monate vor dem Einlagerungsdatum liegt: das Herstellungsdatum, das Datum der letzten Grundüberholung oder vollständigen Prüfung, oder das Datum, an dem er zuletzt im eingebauten Zustand betrieben oder durchbewegt wurde.
+
+Ausrüstung außer Betrieb
+Ausrüstung außer Betrieb muss häufig auf Anzeichen von Alterung, Korrosion oder Undichtigkeit geprüft werden. Nötige Instandsetzungen oder Änderungen sollten sofort durchgeführt werden, nicht erst, wenn der Propeller wieder gebraucht wird. Die Ausrüstung wird nach dem Wartungshandbuch des Propellerherstellers durchbewegt und konserviert.
+
+Kurzzeitlagerung im ausgebauten Zustand
+Hier das Verfahren aus deinem Skript, um einen ausgebauten Propeller für eine Kurzzeitlagerung vorzubereiten.
+Zuerst prüft man den Propeller auf Schäden und Korrosion, mit besonderem Augenmerk auf Blätter, Propellerhaube und Grundplatte. Alle Mängel müssen behoben sein, bevor der Propeller ins Lager aufgenommen wird. Ein mangelhafter Propeller kommt niemals ins Lager.
+Die Blätter mit einem fusselfreien Tuch und einer schwach alkalischen Seife oder einem Reinigungsmittel säubern. Die Metallflächen an den Blattwurzeln mit einem fusselfreien Tuch und dem vorgeschriebenen Reiniger säubern. Auf die Stahlflächen an den Blattwurzeln ein Korrosionsschutzmittel auftragen.
+Blattspitzenschützer aufsetzen, die Blätter in Polyethylenfolie einwickeln und die Folie mit Klebeband sichern.
+Die Nabe mit einem fusselfreien Tuch und Reiniger säubern und dabei darauf achten, dass kein Reinigungsmittel in die Blattwurzelfugen gelangt, wo es Fett auswaschen oder Dichtungen angreifen könnte. Alle Metallflächen der Nabe mit sauberem Propelleröl einstreichen. Den Schleifring der Enteisung mit einer Kunststoffkappe schützen. Die Nabe in Polyethylenfolie einwickeln.
+Die Propellerhaube mit schwach alkalischer Seife oder Reinigungsmittel säubern und dann in fettdichtes Papier einschlagen und mit Klebeband sichern.
+Unbenutzte Dichtungen, die älter als zehn Jahre sind, entsorgen. Neue Dichtungen richtig verpacken. Lose Bolzen und Scheiben mit sauberem Systemöl behandeln. Alle losen Teile in eine feste Kiste packen und diese an der Propellernabe festkleben, damit nichts verloren geht.
+Dein Skript ergänzt eine Warnung: Propeller nicht mit Hochdruckwasser reinigen, besonders nicht an Blattwurzeln und Lagern. Das drückt Wasser an den Dichtungen vorbei, wäscht Fett aus und führt zu vorzeitiger Korrosion.
+
+Langzeitlagerung im ausgebauten Zustand
+Für die Langzeitlagerung im ausgebauten Zustand ist die Vorbereitung dieselbe wie bei der Kurzzeitlagerung, mit derselben sorgfältigen Prüfung und Instandsetzung vorab.
+Hinzu kommt das regelmäßige Durchbewegen und Nachkonservieren. Zusammengebaute Propeller werden alle sechs Monate nach Herstellervorgabe durchbewegt und nachkonserviert. Das erste Nachkonservieren muss innerhalb von sechs Monaten nach Beginn der Lagerung erfolgen.
+
+Durchbewegen und Konservieren im ausgebauten Zustand
+Was bedeutet Durchbewegen und Konservieren in der Praxis? Dein Skript beschreibt ein typisches Verfahren für einen hydraulischen Propeller.
+Den Propeller mit dem Zylinder nach unten auf ein Gestell setzen. Die Abdeckung des Kreuzkopfs abnehmen und Ausrichtlinien auf Nabe und Blättern anzeichnen, damit man die Ausgangsstellungen sieht.
+Mit Blattschlüsseln, also Werkzeugen, die man an die Blätter klemmt, um sie zu drehen, oder mit einem Federspanner die Blätter in die volle Umkehrstellung bringen. Fünfhundert bis sechshundert Kubikzentimeter sauberes Propelleröl in die Kreuzkopfwelle gießen. Dann die Blätter vier- bis fünfmal durch ihren Bereich hin und her bewegen. Das verteilt frisches Öl über alle inneren Flächen, die Lager und die Dichtungen.
+Zum Schluss die Blätter in eine Stellung fünfundzwanzig bis fünfzig Millimeter neben der ursprünglichen Markierung bringen, damit Dichtungen und Lager nicht immer an genau derselben Stelle ruhen, oder bei Propellern mit nur einer Ölleitung in die Segelstellung.
+Dabei den Kolben nicht auf den Startsperren halten.
+
+Durchbewegen im eingebauten Zustand
+Bei einem Propeller, der an einem abgestellten Flugzeug eingebaut ist, kann regelmäßiges Durchbewegen eine vollständige Konservierung überflüssig machen.
+Dein Skript sagt: Den Propeller alle drei Monate durchbewegen, wenn das Flugzeug unter Dach steht, oder jeden Monat, wenn es im Freien steht. Durchbewegen heißt, den Propeller dreimal durch seinen ganzen Verstellbereich zu fahren, entweder im Stand mit Bodengerät oder mit Triebwerksleistung, wenn das erlaubt ist. Schnelle Verstellungen vermeiden, weil sie die Hydraulikdichtungen beschädigen können.
+War ein Propeller sechs bis zwölf Monate außer Betrieb, braucht er vor der Wiederinbetriebnahme Einbau- und Funktionsprüfungen. War er zwölf Monate oder länger außer Betrieb, muss er zerlegt, geprüft und neu gefettet werden.
+Dein Skript erwähnt außerdem, dass Lagerprogramme für Propeller oft mit denen der Triebwerke abgestimmt werden, vor allem im eingebauten Zustand. Das ist sinnvoll: Triebwerk und Propeller werden gemeinsam konserviert und durchbewegt und bleiben nach demselben Plan einsatzbereit.
+
+Entkonservierung und Wiederinbetriebnahme
+Kommt ein Propeller aus dem Lager, kann der Hersteller vor dem Einsatz bestimmte Wartungsarbeiten vorschreiben.
+Nach etwa drei Jahren Lagerung auf Korrosion und Schäden prüfen und bei Bedarf die Konservierungsmittel erneuern.
+Nach mehr als fünf Jahren Gummiteile wie Dichtungen und O-Ringe ersetzen, eine innere Korrosionsprüfung durchführen und die Propellerhaube sowie die Eisschutzanlage prüfen.
+Vor dem Einbau die Konservierungsflüssigkeit ablassen, prüfen, ob alle O-Ringe vorhanden und richtig eingesetzt sind, und den Propeller in der vorgeschriebenen Einbauwinkelstellung montieren, mit den Zentrierkonen wie vorgeschrieben. Danach folgen die normalen Einbauprüfungen und die Funktionsprüfungen beim Bodenlauf.
+
+Besondere Fälle
+Verbundblätter. Anders als Metallblätter dürfen Verbundblätter nicht mit Öl oder Fett behandelt werden. Das kann die Harzmatrix angreifen und Delamination verursachen. Halte dich an die Herstellervorgaben zum Schutz von Verbundblättern, meist nur reinigen, abdecken und trocken halten.
+Holzpropeller. Holz reagiert sehr empfindlich auf Feuchtigkeit und Temperatur. Holzpropeller werden waagerecht gelagert, niemals auf einem Blatt stehend. Steht ein Holzpropeller senkrecht, wandert die Feuchtigkeit in das untere Blatt, das dadurch schwerer wird, und der Propeller wird unwuchtig. Ist ein Flugzeug mit Holzpropeller außer Betrieb und starkem Schneefall oder großer Hitze ausgesetzt, baut man den Propeller ab und lagert ihn drinnen in einem klimatisierten Raum. Auf die metallischen Nabenadapter wird ein Korrosionsschutz aufgetragen.
+Salzwasserumgebung. Flugzeuge, die nahe am Meer betrieben werden, brauchen besondere Pflege: regelmäßiges Waschen mit Süßwasser, Korrosionsschutzmittel und häufige Inspektionen, damit sich kein Salz ablagert.
+
+Qualitätssicherung und Aufzeichnungen
+Dein Skript schließt mit Vorgaben zur Qualitätssicherung. Es müssen die richtigen Werkstoffe und Verfahren nach den Spezifikationen verwendet werden. Mängel, die bei der Prüfung vor der Einlagerung gefunden werden, müssen behoben sein, bevor der Propeller ins Lager aufgenommen wird. Die Fristen zwischen den Überholungen und die Kalenderlebensdauer aus den Herstellermitteilungen müssen eingehalten werden. Und jedes Durchbewegen, jede Konservierung und jede Prüfung wird im Propellerbetriebsbuch eingetragen.
+
+Prüfungsfallen zu siebzehn Punkt sieben
+Erstens. Flugstunden haben Vorrang vor der Kalenderzeit.
+Zweitens. Typische Grundüberholung alle fünf Jahre, Propellerhauben zustandsabhängig.
+Drittens. Keine Konservierung nötig, wenn Herstellung, Grundüberholung oder letzter Betrieb weniger als drei Monate zurückliegen.
+Viertens. Langzeitlagerung im ausgebauten Zustand: alle sechs Monate durchbewegen und nachkonservieren.
+Fünftens. Im eingebauten Zustand: unter Dach alle drei Monate, im Freien monatlich, jeweils dreimal durch den ganzen Bereich.
+Sechstens. Sechs bis zwölf Monate außer Betrieb: Funktionsprüfungen. Mehr als zwölf Monate: zerlegen, prüfen, neu fetten.
+Siebtens. Kein Öl und kein Fett an Verbundblättern. Holzpropeller waagerecht lagern.
+Achtens. Alles im Propellerbetriebsbuch eintragen.
+
+Zusammenfassung
+Im Betrieb schützt das umlaufende Öl den Propeller. Bei der Lagerung muss er konserviert werden. Die Kalenderfristen beginnen mit Herstellung oder Grundüberholung, und die Flugstunden haben Vorrang. Kurzzeitlagerung im ausgebauten Zustand heißt prüfen, reinigen, Korrosionsschutz, einölen, einwickeln und verpacken. Bei der Langzeitlagerung kommt alle sechs Monate das Durchbewegen und Nachkonservieren hinzu. Im eingebauten Zustand hält Durchbewegen alle ein bis drei Monate den Ölfilm am Leben. Entkonservieren heißt prüfen, nach langer Lagerung Gummiteile ersetzen, Konservierungsmittel ablassen und richtig einbauen. Verbundblätter bekommen kein Öl, Holzpropeller werden flach gelagert, und alles wird im Betriebsbuch eingetragen.
+Damit ist Submodul siebzehn Punkt sieben abgeschlossen und das ganze Modul siebzehn.
+Zum Schluss noch einmal die zehn wichtigsten Punkte des ganzen Moduls.
+Eins. Das Fliehkraft-Verdrehmoment dreht das Blatt in die kleine Steigung, das aerodynamische Verdrehmoment in die große Steigung.
+Zwei. Start und Steigflug mit kleiner Steigung und hoher Drehzahl, Reiseflug mit großer Steigung.
+Drei. Unterdrehzahl heißt feiner stellen. Überdrehzahl heißt gröber stellen.
+Vier. Koaxial gegenläufig heißt eine Achse mit zwei Propellern. Gegenläufige Motoren heißt zwei Motoren mit entgegengesetzter Drehrichtung.
+Fünf. Schlupf ist geometrische minus effektive Steigung, geteilt durch die geometrische Steigung.
+Sechs. Spurlauf: Metall ein Sechzehntel Zoll, Holz ein Achtel Zoll.
+Sieben. Umkehrstellung nur bei Bodenkontakt des Fahrwerks. Im Beta-Bereich steuert der Pilot den Blattwinkel direkt.
+Acht. Die Enteisung arbeitet zyklisch, immer nur ein Propeller gleichzeitig, mit stromloser Pause. Der Vereisungsschutz arbeitet kontinuierlich.
+Neun. Synchronisierung heißt gleiche Drehzahl. Phasensynchronisierung heißt zusätzlich gleicher Phasenwinkel.
+Zehn. Kein Materialabtrag an der Blattwurzel, und nach jedem Ausrunden eine zerstörungsfreie Prüfung.
+Viel Erfolg bei der Prüfung, und gute Fahrt.

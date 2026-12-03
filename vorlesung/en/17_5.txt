@@ -1,0 +1,94 @@
+### 17.5 Propeller Ice Protection
+Module seventeen, Propellers. Sub-module seventeen point five, Propeller Ice Protection.
+The EASA syllabus lists the following content for this sub-module: fluid and electrical de-icing equipment.
+For the B one licence this sub-module is at level two. You must understand how both types of system work, what the components are, how they are operated, and how they are inspected and tested.
+
+Why propellers need ice protection
+When an aircraft flies through cloud or rain at temperatures around or below freezing, supercooled water droplets hit the leading edges and freeze. A propeller is particularly exposed, because its leading edges move fast and collect a lot of water.
+Ice on the blades changes the aerofoil shape. The airflow becomes turbulent, drag increases, thrust decreases, and in severe cases the blade sections can stall. Ice never builds up evenly, so the propeller becomes unbalanced and vibrates. And when ice breaks off, it is thrown outwards with great force and can damage the fuselage, the engine nacelle, or the other engine.
+Ice can also build up on the spinner, the engine air intake lips and the oil cooler intakes. Ice in the intake can be ingested and cause engine damage or even flame-out.
+So many propeller aircraft have ice protection systems.
+
+Anti-icing versus de-icing
+This is the most important distinction in this sub-module.
+Anti-icing prevents ice from forming in the first place. An anti-icing system operates continuously while in icing conditions. Examples are a fluid that lowers the freezing point, or continuous heating.
+De-icing removes ice that has already formed. A de-icing system operates intermittently, in cycles. It allows a thin layer of ice to build up and then removes it.
+On propellers, the classic types are fluid anti-icing, electrical de-icing, and combined systems.
+
+Fluid anti-icing
+In a fluid system, an anti-icing fluid is spread along the leading edges of the blades. The fluid mixes with the water and lowers its freezing point, so ice cannot form. If some ice has already formed, the fluid seeps underneath it, loosens the bond, and centrifugal force throws the ice off.
+The fluid is usually isopropyl alcohol, or a mixture based on phosphate compounds, sometimes with water.
+Let's follow the fluid path from tank to blade, because exam questions often ask for the components in order.
+The tank is usually in the fuselage. From the tank, the fluid passes through a filter to an electrically driven pump. The pilot controls the pump speed, and so the flow rate, with a rheostat in the cockpit. Low flow can be used for light icing or to save fluid on long flights, high flow for severe icing. From the pump, the fluid passes a check valve, which prevents back-flow and stops the lines draining, and goes to the slinger ring.
+The slinger ring is a U-shaped channel mounted on the back of the propeller hub, rotating with the propeller. A stationary feed tube squirts fluid into the slinger ring. Centrifugal force holds the fluid in the ring and forces it out through small delivery tubes, one for each blade, to the blade roots.
+On the blade leading edges, rubber feed shoes, also called overshoes, may be fitted. They have small grooves that guide the fluid evenly along the leading edge. Centrifugal force carries the fluid outwards along the blade, where it mixes with the water and is thrown off as liquid.
+The system pressure is low, up to about ten p s i.
+
+Inspecting the fluid system
+After flights in which the system has been used, clean the blades with soapy water and methylated spirits, and refill the tank with the specified fluid.
+Inspect the feed shoes for adhesion failures, blisters, cuts and damage to the grooves. Check the feed pipe, the slinger ring, the filters, the pump and the check valve for cleanliness and damage.
+If the system will not be used for a long time, it should be drained, refilled with a mixture of ninety-five percent methylated spirits and five percent distilled water, and run until the tank is empty. This flushes the system.
+
+Testing the fluid system
+There are two tests to remember.
+The flow test checks the quantity of fluid delivered. Clean the pump filter, check the tank vent, and connect an ammeter in the pump circuit. Disconnect the delivery pipe near the slinger ring and direct it into a measuring container. Run the pump for the specified time and measure the volume delivered and the current drawn. Compare with the manufacturer's figures. On multi-engine aircraft, check every propeller. If the flow is low and the current is high, the pump is working hard against a restriction, so look for a blockage in the lines or filter. If there is no blockage, the pump itself may be defective.
+The functional test checks the distribution of fluid over the blades. Paint the blades with whitewash, a chalk-based paint, and let it dry. Add a dye to the anti-icing fluid. Run the engine and operate the system. The coloured fluid stains the whitewash, and the pattern shows whether the fluid is reaching all blades evenly along the leading edges. Uneven distribution points to a badly fitted slinger ring, wrongly positioned feed tubes, or blocked lines.
+
+Electrical de-icing
+Electrical de-icing is now the most common system on turboprops.
+Heating elements are embedded in rubber boots, also called overshoes, bonded to the leading edges of the blades. On some aircraft there are also heating elements on the spinner and on the intake fairings. The boots are often coated with conductive or polyurethane paint for erosion protection.
+The heaters do not run continuously. That would need a huge amount of electrical power. Instead, a cyclic timer switches them on and off in sequence. A thin layer of ice is allowed to form. Then the heater warms the interface between ice and blade, the bond melts, and centrifugal force throws the ice off. Typical cycles are something like fifteen seconds on and forty-five seconds off, but they vary by aircraft.
+
+Getting power onto a rotating propeller
+How do you get electrical power to a rotating propeller? With a brush block and slip rings. The slip rings are copper rings mounted on the back of the propeller hub or spinner back plate, rotating with the propeller. The brush block is mounted on the stationary engine, and its carbon brushes press against the slip rings. From the slip rings, wires run to the heaters on each blade.
+Heavy current is switched by power relays close to the propeller, controlled by the timer. That keeps the long cable runs from the cockpit light.
+
+The timer and the null period
+A small D C motor in the timer drives a sequencing mechanism, or on modern aircraft an electronic controller does the same job. It switches power to each propeller in turn, so that only one propeller is being heated at any time. This limits the load on the generators.
+Between the heating periods there is a short null period, about one second, where no heater is powered at all. This ensures that two propellers are never heated together, even for a moment.
+Many boots have two heating elements, for example an inner and an outer element, or one on each side of the leading edge, heated one after the other. This reduces the current and spreads the heat.
+Some systems have two speed cycling, a fast cycle and a slow cycle. The fast cycle is used at higher air temperatures, where the water content of the air is higher and ice builds up faster. The slow cycle is used at lower temperatures.
+
+Cockpit controls and the loadmeter
+The pilot controls the system with an on-off switch, and on some aircraft a selector for fast or slow cycling. A full de-ice mode switch, which must be held on, heats all propellers simultaneously for a short time, for example to clear heavy ice before take-off or in an emergency.
+A loadmeter shows the current drawn. There may be one meter for all engines or one per engine, calibrated in amps or in percent of rated current. In operation, the meter shows current during each heating period and drops to zero during the null period. If there are several meters, only one should show current at any time, and all show zero during the null period. This gives the crew a simple check that the system is cycling correctly.
+
+Combined systems
+Large turboprops may use combined ice protection. For example, electrically heated pads de-ice the spinner and intake leading edges, electrically heated boots de-ice the propeller blades, and hot air bled from the engine compressor is used for anti-icing other areas, such as parts of the intake.
+
+A very important practical warning
+Your notes stress this, and it is a classic maintenance error. Before applying electrical power on the ground, make sure all propeller anti-icing and de-icing switches are off. If the de-icing system is switched on when the battery master switch is turned on, the boots heat up with no cooling airflow. They overheat, blister and burn very quickly, causing expensive damage. Burnt de-icer boots must be reported and repaired.
+
+Inspection of electrical systems
+Refer to the maintenance schedule. Check the boots for splits, wrinkles, tears, lifting edges, and discolouration from overheating. Check they are securely bonded. Replace a boot if the heating element is exposed, or if the rubber is tacky, swollen or deteriorating.
+Check the cables for cracks, chafing or fretting, and check that they are properly secured.
+Inspect the brushes and slip rings. Brushes must not be worn beyond limits, must slide freely in their holders, and at least eighty percent of the brush face must contact the slip ring. Worn brushes are replaced along with their springs. Clean the holders with a dry cloth or small brush, never with solvent. Slip rings must be secure, not scored, not discoloured, and clean. Dirty slip rings are cleaned with a lint-free cloth and white spirit or the specified cleaning fluid. After fitting new brushes, do the functional test of the de-icing system after the engine runs, so the brushes have time to bed in.
+
+Electrical tests
+There are three electrical tests.
+Continuity and resistance checks. The resistance of each heater element is measured and must be within the limits for that propeller type. This is done before installing a propeller, at scheduled inspections, and after any repair to the boots.
+Insulation resistance checks. These detect a breakdown of insulation between the heater elements and the blade, or the brush gear and earth. Because the rubber absorbs moisture in service, the insulation resistance falls over time. It must remain above a minimum, typically two to four megohms. The limits often depend on the type of cement used and are given as graphs in the manual.
+Voltage proof check. Required for some propeller types after heater element or boot repairs. All the heater leads are connected together and a high voltage, typically one thousand three hundred and sixty volts D C or nine hundred and sixty volts A C, is applied between the leads and the blade, increased gradually and held for at least one minute. There must be no breakdown.
+Finally, a functional test. With power on, operate the system and confirm with the loadmeter or an ammeter that the correct current flows to each blade and spinner element, for the correct time, in the correct sequence.
+
+Replacing a de-icing boot
+Your notes give a step by step procedure.
+Preparation. Mask surrounding areas to protect them from solvents. Wear protective equipment. Note the wiring and measure the position of the old boot for accurate reinstallation.
+Removal. Apply a solvent such as toluene or M E K to the edge of the boot to soften the adhesive, and peel it back slowly, using a non-metallic scraper so you don't damage the blade.
+Surface preparation. Clean and, if needed, repaint the blade. Mask the area for alignment. Position the new boot temporarily and mark its location.
+Adhesive application. Clean both surfaces with the specified solvent, apply adhesive to both, and let it dry for the specified time. Apply a second coat if required.
+Installation. Align the boot with the blade centreline and press it on with a rubber roller, working from the centre outwards, so that no air is trapped.
+Final steps. Allow the adhesive to cure. Check the bond. Apply sealant around the edges. Reconnect the wiring. Test the system electrically. And check propeller balance if required, although some moment-balanced boots do not need rebalancing.
+
+Exam traps for seventeen point five
+One. Anti-icing is continuous and prevents ice. De-icing is cyclic and removes ice.
+Two. Fluid path: tank, filter, pump, check valve, slinger ring, feed tubes, feed shoes.
+Three. Flow test: low flow and high current mean a blockage.
+Four. Whitewash and dye test checks distribution.
+Five. Electrical power reaches the propeller through brush block and slip rings.
+Six. Only one propeller is heated at a time, with a null period in between, visible on the loadmeter.
+Seven. Never switch on electrical power with de-icing switches on.
+
+Summary
+Ice on propellers reduces thrust and causes imbalance and vibration. Fluid anti-icing uses alcohol pumped through a slinger ring to the blade leading edges, controlled by a rheostat, and is checked by a flow test and a whitewash test. Electrical de-icing uses heated boots powered through brushes and slip rings, cycled by a timer so that only one propeller is heated at a time, with a null period shown on the loadmeter. Inspection covers boots, cables, brushes and slip rings, and testing covers resistance, insulation resistance, voltage proof and function.
+That was sub-module seventeen point five. Picture the loadmeter during a de-icing cycle, and describe what the needle does and why.

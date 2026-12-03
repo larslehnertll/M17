@@ -1,0 +1,87 @@
+### 17.2 Propeller Construction
+Module seventeen, Propellers. Sub-module seventeen point two, Propeller Construction.
+The EASA syllabus lists the following content for this sub-module. Construction methods and materials used in composite and metal propellers. Blade station, blade face, blade shank, blade back and hub assembly. Fixed pitch, controllable pitch and constant speeding propellers. And propeller and spinner installation.
+For the B one licence this sub-module is at level two. You must understand how propellers are built, why they are built that way, and be able to describe the different types and how they are installed.
+
+Power absorption: why propellers look the way they do
+Every propeller is designed to absorb the power of one particular engine. If the propeller cannot absorb the power, the engine over-speeds. If it absorbs too much, the engine cannot reach its rated r p m and power is lost.
+There are four ways to make a propeller absorb more power. You can turn it faster. You can make the blades longer. You can make the blades wider. Or you can add more blades. Each of these has a limit, and understanding those limits explains the shape of every propeller you will see.
+Turning faster is limited by tip speed. The tips must stay well below the speed of sound. As they approach it, compressibility sets in, shock waves form, the flow separates at the tips, thrust falls and noise and vibration rise sharply. That is why piston engines usually turn the propeller at no more than about two thousand five hundred r p m, and why turbine engines, which run at many thousands of r p m, need a reduction gearbox.
+Making the blades longer increases diameter. Diameter is limited by tip speed too, because a longer blade has a faster tip at the same r p m. It is also limited by ground clearance and by clearance to the fuselage. A larger diameter may require longer landing gear, a different wing position, or inverted engines, and all of that costs weight, drag and strength. EASA certification specifications, for large aircraft C S twenty-five, define minimum ground and fuselage clearances.
+Making the blades wider, increasing chord or thickness, allows more power to be absorbed, but increases profile drag, weight, and both twisting moments, C T M and A T M.
+Adding more blades also absorbs more power, but needs a larger, heavier hub, and each blade works in the disturbed air of the blade in front of it. Beyond a certain number of blades, the gain disappears.
+All of these together determine the solidity of the propeller. Solidity is the ratio of the total blade area to the area of the whole propeller disc. High solidity means more power absorption, but if the disc becomes too solid, air can no longer flow through it and be accelerated properly. So there is always a compromise.
+
+The hub assembly and blade terminology
+The syllabus specifically names blade station, blade face, blade shank, blade back and hub assembly. Let's make sure these are clear.
+The blade shank is the thick, usually round part of the blade near the hub. On a variable pitch propeller, the shank sits in bearings in the hub, so that the blade can rotate around its own axis for pitch change. The shank carries enormous loads, the full centrifugal force of the blade, plus thrust and torque bending. That is why no material may ever be removed from the shank during repairs.
+The blade back is the cambered, curved side, which faces forward. The blade face is the flatter side, which faces the rear, also called the thrust face.
+Blade stations are reference distances measured from the hub centre, in inches, used to locate damage, define repair limits and measure blade angles.
+The hub assembly holds the blades and connects them to the propeller shaft. On a fixed pitch propeller the hub is simply the solid centre of a one-piece propeller, with bolt holes for the flange. On a variable pitch propeller the hub contains blade bearings, blade clamps or retention rings, and is connected to the pitch change mechanism, a piston or cylinder, often under a dome at the front. Hubs are typically made of forged steel or aluminium alloy. They must carry the full centrifugal load of all blades, plus engine torque, so they are among the most highly stressed parts of the aircraft.
+
+Wooden propellers
+Wood was the first propeller material and is still used on light aircraft.
+A wooden propeller is not cut from a single piece of wood. It is made from many thin layers, or laminations, glued together. Laminating prevents warping and makes the propeller stronger and more consistent. Birch is the most common wood, but cherry, maple, mahogany and others are used too.
+After shaping, the propeller is often covered with fabric and varnished for protection. The leading edges near the tips are protected by metal or plastic tipping, to resist erosion from rain and gravel. The tipping has small drain holes so that moisture can escape. If moisture is trapped, the wood rots and becomes heavy on one side.
+Installing a wooden propeller needs care. The bolts must be tightened gradually, in a star or cross pattern, in several steps, until the specified torque is reached. If you overtighten, you crush the wood fibres in the hub. If you undertighten, the propeller can move and the bolts can fail. The friction of self-locking nuts must be taken into account. After tightening, the bolts are locked, usually with safety wire or cotter pins.
+Wood shrinks in dry conditions and swells in damp conditions, so bolt torque must be rechecked after significant changes in climate, for example after the first flights or when the aircraft moves from a humid to a dry area.
+
+Metal propellers
+Most modern propellers are metal, usually forged from high-strength, heat-treated aluminium alloy. After forging and machining, the blades are balanced and then protected against corrosion. Common treatments are anodizing, chemical conversion coating, painting, or a combination. A one-piece metal fixed pitch propeller is stamped with its model number, diameter and pitch, so it can be identified.
+Metal propellers are durable, relatively cheap and need little maintenance. They are thinner than wooden propellers for the same strength, which improves efficiency.
+Some older or very powerful engines used steel blades. To save weight, steel blades are usually hollow.
+Metal blades are very sensitive to nicks and scratches. Under the high centrifugal and vibratory loads, a small nick acts as a stress raiser and can start a fatigue crack. That is why we spend so much time on damage assessment in seventeen point six.
+
+Composite propellers
+Composite propellers are now common on turboprops and also on aerobatic and modern light aircraft.
+A composite material has two parts. The fibres, such as carbon, glass or Kevlar, give the strength and stiffness, especially in tension. The matrix, usually an epoxy resin, holds the fibres in place and transfers the loads between them.
+Composite blades are light, strong, have excellent fatigue resistance, and produce less noise. Because they are light, the propeller has low inertia, which makes the engine respond faster and reduces the loads on the crankshaft. Composite also makes it possible to produce complex shapes, like the swept scimitar blades of modern turboprops.
+Your notes describe several typical constructions. One is an aluminium alloy spar with a fibreglass shell, filled with plastic foam. Another is a Kevlar shell made of unidirectional and multidirectional layers bonded with epoxy, with Kevlar edges and shear webs, filled with polyurethane foam. A third uses carbon fibre spars, polyurethane foam filling, a glass fibre reinforced resin shell, a polyurethane coating, a replaceable erosion layer and a nickel sheath on the leading edge.
+The common features are worth remembering. There is usually a metal blade shank or root fitting, because the attachment to the hub must carry the centrifugal force through metal. There is a structural spar, a foam core, and an outer fibre shell. The leading edge is protected by an erosion strip or a nickel sheath, because composites erode quickly in rain and sand.
+Lightning protection is a special issue. Composites conduct electricity poorly. If lightning strikes a composite blade without protection, the current tries to pass through the laminate, heats it explosively and causes delamination or worse. So composite blades have a conductive path, typically a metal braid or mesh, sometimes combined with the metal leading edge sheath, to carry lightning current safely to the hub.
+Composite blades also have weaknesses. Impact can cause hidden delamination inside, with little visible damage on the surface. Moisture and some oils can attack the matrix. And repairs need special skills. Your notes say that no repairs are allowed on composite blades by the operator, and that damaged blades must go back to the manufacturer. We'll come back to that in seventeen point six.
+
+Fixed pitch propellers
+Now the propeller types named in the syllabus. The simplest is the fixed pitch propeller.
+It is made in one piece, usually with two blades, from wood or metal. Its blade angle cannot be changed. Its advantages are clear: it is simple, cheap to produce, light, and easy to maintain.
+The disadvantage is that a fixed blade angle is only ideal at one combination of airspeed and r p m. The designer must choose. A propeller with a small blade angle, a climb propeller, is good for take-off and climb but limits cruise speed. A propeller with a large blade angle, a cruise propeller, gives good cruise speed but poor take-off and climb.
+Let's see what happens to an average fixed pitch propeller in different flight conditions.
+At low forward speed, during the take-off run and climb, the angle of attack is larger than the ideal four degrees or so. The blade has a lot of drag, the propeller is hard to turn, and the engine cannot reach its full r p m. So it cannot develop full power. Acceleration is slow, the take-off run is long, and the climb is poor.
+At high forward speed, for example in a dive, the angle of attack becomes smaller than ideal. The propeller becomes too easy to turn, thrust falls, and the engine speeds up. The pilot has to throttle back to avoid over-speeding the engine, so not all the available power can be used, and maximum speed is limited.
+So fixed pitch propellers are best for light aircraft with low power, flying mostly at one cruise condition.
+
+Ground adjustable propellers
+A ground adjustable propeller allows the blade angle to be changed, but only on the ground with the engine stopped. The blades are held in the hub by clamps or a large nut. To adjust, the mechanic loosens the clamps, rotates each blade to the new angle measured with a propeller protractor, and tightens the clamps again.
+A lower blade angle is chosen for operations needing maximum climb performance, for example from short fields, but not so low that the engine over-speeds. A higher blade angle is chosen for efficient cruise, for example for long cross-country flights or high altitudes. Once set, the angle remains fixed for the flight, so in the air it behaves just like a fixed pitch propeller.
+
+Controllable pitch propellers
+A controllable pitch propeller can change its blade angle while the propeller is turning, in flight. The pilot selects the angle, and it stays there until the pilot changes it.
+The simplest form is the two position propeller, with only two settings: a low pitch and a high pitch. Low pitch for take-off and climb, giving high r p m and full power. High pitch for cruise, giving lower r p m and better efficiency at speed.
+A more advanced controllable pitch propeller can be set to any angle between a minimum and maximum. An example from your notes is the electric propeller on older Beechcraft Bonanzas, where the pilot uses a switch to drive an electric motor in the hub that changes the blade angle.
+The weakness of a controllable pitch propeller is that the pilot must constantly adjust it. Every change of airspeed or power changes the r p m, and the pilot must correct it by hand.
+
+Constant speed propellers
+The constant speed propeller solves this problem. The pilot selects an r p m with a lever, and a governor automatically changes the blade angle to keep that r p m constant, whatever happens to airspeed or throttle setting.
+When the aircraft climbs and the load increases, the governor reduces the blade angle just enough to prevent the r p m from dropping. When the aircraft dives and the load decreases, the governor increases the blade angle just enough to prevent over-speeding. When the pilot opens the throttle, the extra power is absorbed by a larger blade angle, so the r p m stays the same but thrust increases.
+So the pilot has two controls: the throttle for power, measured as manifold pressure on a piston engine or torque on a turboprop, and the propeller lever for r p m. Constant speed propellers are used on almost all high-performance general aviation aircraft and on all larger propeller aircraft. The detailed working of the governor is the subject of seventeen point three.
+
+Propeller and spinner installation
+The last syllabus item is installation. Your notes say clearly: fitting and removing a propeller needs specialist tools and lifting equipment, always follow the maintenance manual, never take shortcuts. Propellers are heavy, often much heavier than they look, so use correct lifting equipment.
+Here is the general sequence, which you will meet again in the practical training.
+Inspect the propeller shaft or flange and the mating surfaces for damage, corrosion and cleanliness. On a flanged shaft, check the dowel pins or drive lugs. On a splined shaft, check the splines and use the correct front and rear cones, which centre the propeller on the shaft.
+Lift the propeller with the correct sling, align it with the shaft at the specified position, sometimes called the clock angle, and slide it on. On a turboprop with a hydraulic pitch change, make sure the O-rings and oil transfer seals are correct and lubricated as specified.
+Tighten the retaining nut or bolts to the specified torque, in the specified sequence, and lock them with safety wire, cotter pins or locking plates as the manual requires.
+Fit the spinner back plate, then the spinner. Check the spinner and back plate for cracks, especially around the screw holes, and make sure the spinner sits correctly. Spinners often have alignment marks, because they are part of the balance of the propeller assembly.
+Then carry out the post-installation checks. Check blade track. Check blade angles if required. Carry out an engine ground run, check propeller operation and r p m, look for vibration and for oil leaks, and record the installation in the propeller log book.
+
+Exam traps for seventeen point two
+One. The four ways to absorb more power: r p m, length, chord, number of blades. Each has a limit.
+Two. Solidity is blade area divided by disc area.
+Three. Wooden propellers are laminated, and bolts are rechecked after climate changes.
+Four. Composite blades need a metal root fitting, erosion protection and lightning protection.
+Five. Fixed pitch: at low speed the angle of attack is too large and r p m too low. At high speed the angle of attack is too small and the engine over-speeds.
+Six. Controllable pitch means the pilot sets the angle. Constant speed means the governor sets the angle to hold r p m.
+
+Summary
+Propellers are designed around power absorption, limited by tip speed, ground clearance, drag and hub size. Wood is laminated and needs careful bolt torque. Metal is forged aluminium, anodized and stamped. Composite uses fibres in a resin matrix, with a metal root, erosion protection and lightning conductors. The types are fixed pitch, ground adjustable, two position or controllable pitch, and constant speed. Installation always follows the manual, with correct torque, locking, spinner fitting and post-installation checks.
+That was sub-module seventeen point two. Close your eyes for a moment, picture a propeller in the hangar, and name every part from the shank to the tip.

@@ -1,0 +1,110 @@
+### 17.1 Grundlagen
+Modul siebzehn, Propeller. Submodul siebzehn Punkt eins, Grundlagen.
+Herzlich willkommen. Das ist die erste von sieben Vorlesungen zu Modul siebzehn des EASA Part sechsundsechzig Syllabus. Das Modul hat sieben Submodule: Grundlagen, Aufbau des Propellers, Blattverstellung, Propellersynchronisierung, Eisschutz am Propeller, Propellerwartung sowie Lagerung und Konservierung.
+Der EASA Syllabus nennt für dieses Submodul folgende Inhalte. Die Blattelementtheorie. Großer und kleiner Blattwinkel, Umkehrwinkel, Anstellwinkel und Drehgeschwindigkeit. Der Propellerschlupf. Aerodynamische Kräfte, Fliehkräfte und Schubkräfte. Das Drehmoment. Der Einfluss der Anströmung auf den Anstellwinkel. Und Schwingung und Resonanz.
+Für die Lizenz B eins ist dieses Submodul auf Level zwei. Das heißt: Du musst die Theorie verstehen, die Zusammenhänge mit eigenen Worten erklären und auf praktische Situationen anwenden können. Formeln herleiten musst du nicht, aber du musst wissen, in welche Richtung sich etwas ändert und warum.
+Fangen wir mit dem großen Bild an.
+
+Was ein Propeller tut
+Ein Propeller ist ein rotierender Flügel. Jedes Blatt hat ein Tragflächenprofil im Querschnitt, genau wie ein Flügel, und es arbeitet nach denselben aerodynamischen Gesetzen. Beim Flügel nennen wir die nützliche Kraft Auftrieb. Beim Propeller zeigt dieselbe Kraft nach vorne, und wir nennen sie Schub.
+Der Propeller nimmt die Drehleistung des Motors auf, entweder direkt von der Kurbelwelle oder über ein Untersetzungsgetriebe, und wandelt sie in Schub um. Das geschieht, indem er eine große Luftmasse nach hinten beschleunigt. Das zweite newtonsche Gesetz sagt: Kraft gleich Masse mal Beschleunigung. Und das dritte sagt: Jede Aktion hat eine gleich große Gegenreaktion. Der Propeller drückt also Luft nach hinten, und die Luft drückt den Propeller und damit das Flugzeug nach vorne.
+Stell dir den Ablauf so vor. Der Propeller dreht sich. Die Blätter drücken Luft nach hinten. Vor der Propellerscheibe entsteht dadurch ein Unterdruck. Dieser Unterdruck saugt weitere Luft an, das nennt man Zuströmung. Es entsteht eine Säule aus beschleunigter Luft, die von vorne nach hinten strömt, und die Reaktion darauf ist der Schub.
+Ein Propeller arbeitet am wirtschaftlichsten, wenn er eine große Luftmasse nur mäßig beschleunigt. Deshalb sind Propeller bei niedrigeren Geschwindigkeiten so effizient, verglichen mit einem Strahltriebwerk, das eine kleinere Luftmasse sehr stark beschleunigt.
+
+Die Teile des Blattes
+Bevor wir über Winkel sprechen, benennen wir die Teile, denn genau diese Begriffe kommen in der Prüfung vor.
+Der innerste Teil des Blattes, dort wo es an der Nabe befestigt ist, heißt Blattwurzel oder Blatthals. Er ist meist rund, damit sich das Blatt in der Nabe zur Verstellung drehen kann. Der äußerste Teil ist die Blattspitze.
+Die vordere Kante, die zuerst auf die Luft trifft, ist die Vorderkante. Die hintere Kante ist die Hinterkante.
+Das Blatt hat zwei Flächen. Die gewölbte Fläche, die nach vorne zeigt, heißt Blattrücken. Sie entspricht der Oberseite eines Flügels. Hier wird die Luft beschleunigt, und der Druck sinkt. Die flachere Fläche, die nach hinten zum Piloten zeigt, heißt Blattfläche oder Druckseite. Sie entspricht der Unterseite eines Flügels.
+Eine typische Falle ist das Wort Rücken. Der Blattrücken ist tatsächlich die Vorderseite des Blattes, also die Seite, die in Flugrichtung zeigt. Die Druckseite ist die Seite, die du siehst, wenn du hinter dem Propeller stehst, also aus dem Cockpit.
+Die Profilsehne ist eine gedachte gerade Linie von der Mitte der Vorderkante zur Mitte der Hinterkante. Die Länge dieser Linie ist die Profiltiefe, also die Breite des Blattes an dieser Stelle.
+Alle Blätter sitzen in der Nabe, und die Nabe sitzt auf der Propellerwelle. Vor der Nabe sitzt die Propellerhaube, befestigt auf einer Grundplatte. Die Haube sorgt für eine glatte, strömungsgünstige Form und leitet die Luft zum Triebwerkseinlauf.
+
+Die Drehebene und der Blattwinkel
+Die Drehebene ist die Ebene, die im rechten Winkel zur Propellerwelle steht. Wenn sich die Blätter drehen, überstreichen sie in dieser Ebene eine Kreisscheibe.
+Der Blattwinkel ist der Winkel zwischen der Profilsehne des Blattes und der Drehebene. Er ist ein rein geometrischer Winkel. Beim Festpropeller ist er fest eingebaut. Beim Verstellpropeller wird er von der Verstellmechanik eingestellt. Am Boden kannst du ihn mit einem Winkelmesser messen, denn er hängt überhaupt nicht von der Strömung ab.
+Ein kleiner Blattwinkel heißt kleine Steigung oder Feinstellung. Ein großer Blattwinkel heißt große Steigung oder Grobstellung. Techniker sagen oft einfach Steigung, wenn sie den Blattwinkel meinen.
+Wird das Blatt so weit gedreht, dass die Vorderkante genau nach vorne zeigt, also etwa neunzig Grad, nennt man das Segelstellung. Wird es auf einen negativen Blattwinkel gedreht, sodass der Propeller die Luft nach vorne schiebt, ist das der Umkehrwinkel. Beides schauen wir uns in Submodul siebzehn Punkt drei genau an.
+
+Anströmung und Anstellwinkel
+Jetzt kommt der wichtigste Gedanke im ganzen Modul: der Unterschied zwischen Blattwinkel und Anstellwinkel.
+Der Anstellwinkel ist der Winkel zwischen der Profilsehne und der Anströmung. Und die Anströmung ist nicht einfach die Luft, die von vorne kommt. Sie setzt sich aus zwei Bewegungen zusammen.
+Die erste ist die Drehbewegung des Blattes. Der Blattabschnitt läuft in der Drehebene im Kreis und trifft daher auf Luft, die entlang der Drehebene kommt. Die Geschwindigkeit dieser Komponente hängt von der Drehzahl ab und davon, wie weit der Abschnitt von der Nabe entfernt ist.
+Die zweite ist die Vorwärtsbewegung des Flugzeugs. Dadurch kommt Luft von vorne in den Propeller, im rechten Winkel zur Drehebene. Ihre Geschwindigkeit ist die wahre Fluggeschwindigkeit.
+Setzt man beide als Vektoren zusammen, erhält man die Resultierende, die Anströmung. Stell dir ein rechtwinkliges Dreieck vor: Eine Seite ist die Drehgeschwindigkeit, die andere die Fluggeschwindigkeit, und die lange Seite ist die Anströmung.
+Jetzt stell dir das Flugzeug am Boden mit laufendem Motor vor. Es gibt keine Fluggeschwindigkeit. Die Anströmung kommt nur entlang der Drehebene. In diesem Fall ist der Anstellwinkel genau gleich dem Blattwinkel. Das ist eine beliebte Prüfungsfrage.
+Sobald das Flugzeug rollt, neigt sich die Anströmung, sie kommt mehr von vorne, und der Anstellwinkel wird kleiner als der Blattwinkel.
+Für den besten Wirkungsgrad sollte der Anstellwinkel etwa vier bis sechs Grad betragen. Dort liefert das Profil das beste Verhältnis von Schub zu Widerstand.
+
+Wie Fahrt und Drehzahl den Anstellwinkel verändern
+Das ist der Schlüssel zu allem, was später bei der Blattverstellung kommt, deshalb gehen wir langsam vor.
+Erster Fall: Die Fluggeschwindigkeit steigt, Blattwinkel und Drehzahl bleiben gleich. Die Seite für die Fluggeschwindigkeit im Dreieck wird länger, die Anströmung kommt mehr von vorne, und der Anstellwinkel sinkt. Weniger Anstellwinkel bedeutet weniger Schub und weniger Widerstand am Blatt, die Last am Motor sinkt. Bei gleicher Gasstellung dreht der Motor jetzt hoch, bis Last und Motorleistung wieder im Gleichgewicht sind.
+Zweiter Fall: Die Fluggeschwindigkeit sinkt, zum Beispiel wenn das Flugzeug in den Steigflug übergeht. Der Anstellwinkel steigt, die Propellerlast steigt, und die Drehzahl fällt, bis das Gleichgewicht wieder hergestellt ist.
+Dritter Fall: Die Drehzahl steigt bei gleicher Fluggeschwindigkeit. Die Seite für die Drehgeschwindigkeit wird länger, die Anströmung kommt mehr von der Seite, und der Anstellwinkel steigt. Der Propeller erzeugt mehr Schub, und das Flugzeug beschleunigt, bis sich ein neues Gleichgewicht einstellt.
+Vierter Fall: Die Drehzahl sinkt. Der Anstellwinkel sinkt, der Schub nimmt ab, und das Flugzeug wird langsamer.
+Merke dir die Kurzform. Mehr Fahrt, weniger Anstellwinkel. Mehr Drehzahl, mehr Anstellwinkel.
+
+Propellerweg und Blattverwindung
+Jetzt schauen wir entlang eines einzelnen Blattes. Ein Abschnitt nahe der Spitze legt in derselben Zeit einen viel größeren Kreis zurück als ein Abschnitt nahe der Wurzel. Die Spitze ist also viel schneller. Das nennt man den Propellerweg.
+Gleichzeitig hat jeder Abschnitt des Blattes dieselbe Vorwärtsgeschwindigkeit, denn das ganze Flugzeug bewegt sich gemeinsam nach vorne.
+Was würde passieren, wenn der Blattwinkel über die ganze Länge gleich wäre? Nahe der Spitze ist die Drehgeschwindigkeit im Vergleich zur Fluggeschwindigkeit sehr groß. Die Anströmung kommt fast entlang der Drehebene, und der Anstellwinkel wäre groß. Nahe der Wurzel ist die Drehgeschwindigkeit klein, die Anströmung kommt viel mehr von vorne, und der Anstellwinkel wäre klein oder sogar negativ. Die Spitze würde fast die ganze Arbeit machen, die Wurzel fast gar nichts, und an der Wurzel entstünde ein riesiges Biegemoment.
+Die Lösung ist die Blattverwindung. Der Blattwinkel ist an der Wurzel am größten und nimmt zur Spitze hin allmählich ab. Dadurch bleibt der Anstellwinkel über das ganze Blatt ungefähr gleich, überall etwa vier bis sechs Grad. Der Schub verteilt sich gleichmäßig, der Wirkungsgrad steigt, und die Spannungen an Wurzel und Nabe sinken. Die Blattverwindung wird auch Schränkung genannt.
+Aus demselben Grund werden Blätter oft zur Spitze hin verjüngt. Profiltiefe, Dicke oder beides nehmen nach außen ab. Das nennt man Blattverjüngung.
+
+Die Blattelementtheorie
+Das führt direkt zur Blattelementtheorie, die im Syllabus ausdrücklich genannt wird.
+Die Blattelementtheorie betrachtet das Blatt als viele schmale Streifen von der Wurzel bis zur Spitze, die Blattelemente. Jedes Element wird als eigenes kleines Tragflächenprofil untersucht. Für jedes Element kennen wir den Radius und damit die Drehgeschwindigkeit. Wir kennen die Fluggeschwindigkeit. Daraus ergibt sich die Anströmung und, zusammen mit dem örtlichen Blattwinkel, der örtliche Anstellwinkel. Daraus lassen sich der kleine Auftrieb und Widerstand an diesem Element berechnen und in einen Schubanteil und einen Drehmomentanteil zerlegen.
+Zählt man den Schub aller Elemente zusammen, erhält man den gesamten Propellerschub. Zählt man das Drehmoment aller Elemente zusammen, erhält man das Drehmoment, das der Motor aufbringen muss.
+Für die Prüfung ist die Kernaussage: Die Blattelementtheorie erklärt, warum jeder Teil des Blattes eine andere Anströmung sieht, und damit, warum das Blatt verwunden und verjüngt sein muss.
+
+Blattstationen und die Referenzstation
+Um eine Stelle auf dem Blatt genau zu benennen, verwendet man Blattstationen. Eine Blattstation ist ein Abstand von der Nabenmitte, meist in Zoll gemessen. Die Station dreißig liegt zum Beispiel dreißig Zoll von der Nabenmitte entfernt. Blattstationen dienen dazu, Schäden zu lokalisieren, Reparaturgrenzen festzulegen, Markierungen anzubringen und festzulegen, wo der Blattwinkel gemessen wird.
+Weil das Blatt verwunden ist, hat jede Station einen anderen Blattwinkel. Deshalb legt der Hersteller einen Bezugspunkt fest, die Referenzstation. Sie ist oft mit einer gelben Linie auf der Druckseite markiert, und ihre genaue Lage steht im Wartungshandbuch des Propellers. Wenn du den Blattwinkel prüfst oder einstellst, misst du ihn an der Referenzstation. Stimmt der Winkel dort, stimmen auch alle anderen, vorausgesetzt das Blatt ist richtig gefertigt.
+
+Steigung, Vortrieb und Schlupf
+Jetzt der Vergleich mit der Schraube. Stell dir den Propeller als Schraube vor, die in Holz gedreht wird. Mit jeder vollen Umdrehung bewegt sich eine Schraube um eine feste Strecke nach vorne, die Gewindesteigung.
+Die geometrische Steigung ist der Weg, den ein Propeller pro Umdrehung zurücklegen würde, wenn er sich durch einen festen Stoff bewegen würde, ganz ohne Schlupf. Sie hängt vom Blattwinkel und vom Radius des Blattabschnitts ab. Die geometrische Steigung wird meist in Zoll angegeben, und Festpropeller werden nach Durchmesser und Steigung bezeichnet, zum Beispiel vierundsiebzig mal sechzig.
+Die effektive Steigung, auch Vortrieb pro Umdrehung genannt, ist der Weg, den der Propeller im Flug tatsächlich pro Umdrehung zurücklegt. Luft ist nicht fest, also bleibt der Propeller immer hinter seiner geometrischen Steigung zurück. Im Stand ist die effektive Steigung null. Unter guten Flugbedingungen erreicht sie etwa fünfundachtzig Prozent der geometrischen Steigung.
+Die Differenz zwischen geometrischer und effektiver Steigung heißt Schlupf. Er wird meist in Prozent der geometrischen Steigung angegeben.
+Rechnen wir das Beispiel aus deinem Skript. Geometrische Steigung fünfzig Zoll, effektive Steigung vierzig Zoll. Die Differenz ist zehn Zoll. Zehn geteilt durch fünfzig ist null Komma zwei, der Schlupf beträgt also zwanzig Prozent.
+Versuch eins im Kopf. Geometrische Steigung sechzig Zoll, effektive Steigung fünfundvierzig Zoll. Differenz fünfzehn. Fünfzehn geteilt durch sechzig ergibt fünfundzwanzig Prozent Schlupf.
+Schlupf ist für sich genommen kein Verlust. Er steht für die Luft, die nach hinten beschleunigt wird, und genau das erzeugt den Schub. Dein Skript sagt es schön: Schlupf ist im Grunde ein Luftvolumen.
+
+Die Kräfte am rotierenden Propeller
+Der Syllabus verlangt aerodynamische Kräfte, Fliehkräfte, Schubkräfte und das Drehmoment. Klassisch beschreibt man fünf Kräfte am rotierenden Blatt.
+Erstens, die Fliehkraft. Sie ist mit Abstand die größte Kraft. Sie will das Blatt aus der Nabe ziehen. Sie wächst mit der Blattmasse und mit dem Quadrat der Drehzahl. Bei der C hundertdreißig Hercules sind das etwa zweiundzwanzig Tonnen pro Blatt. Deshalb muss die Blattbefestigung in der Nabe so stark sein. Die Fliehkraft will das Blatt außerdem strecken und den Blattwinkel etwas verkleinern.
+Zweitens, die Schub-Biegekraft. Das Blatt drückt die Luft nach hinten, und die Reaktion drückt das Blatt nach vorne. Weil das Blatt an der Wurzel gehalten wird, biegen sich die Blattspitzen nach vorne. An der Wurzel entsteht eine Biegespannung.
+Drittens, die Drehmoment-Biegekraft. Die Luft wehrt sich gegen die Drehung des Blattes. Dieser Luftwiderstand will das Blatt nach hinten biegen, entgegen der Drehrichtung. Auch hier sammelt sich die Spannung an der Wurzel.
+Viertens, das Fliehkraft-Verdrehmoment, kurz C T M. Das ist etwas trickreicher. Die Masse des Blattes ist vor und hinter der Blattdrehachse verteilt. Die Fliehkraft will alle diese Massen in die Drehebene ziehen. Das ergibt ein Verdrehmoment, das das Blatt in Richtung kleinerer Blattwinkel dreht, also in Richtung kleine Steigung. Das C T M wirkt, sobald sich der Propeller dreht, auch am Boden, und es ist meist das stärkere der beiden Verdrehmomente. Breitere und dickere Blätter erzeugen mehr C T M.
+Fünftens, das aerodynamische Verdrehmoment, kurz A T M. Der Druckpunkt des Blattes, also der Punkt, an dem die Luftkraft wirkt, liegt vor der Blattdrehachse. Die Luftkraft will daher die Vorderkante nach hinten drehen, und das dreht das Blatt in Richtung größerer Blattwinkel, also in Richtung große Steigung. Das A T M gibt es nur bei Vorwärtsbewegung, wenn das Blatt Schub erzeugt. Der Druckpunkt wandert nach vorne, wenn der Anstellwinkel steigt, und nach hinten, wenn er sinkt.
+Hier die Eselsbrücke. Fliehkraft macht fein, Luftkraft macht grob. Das C T M will in die kleine Steigung, das A T M in die große Steigung, und das C T M gewinnt meistens.
+Verstellmechanismen nutzen diese Kräfte. Manche Bauarten haben Gegengewichte an der Blattwurzel. Deren Fliehkraft wirkt dem C T M entgegen und drückt in Richtung große Steigung. Das begegnet uns in siebzehn Punkt drei wieder.
+
+Das Drehmoment und seine Wirkung auf das Flugzeug
+Der Motor dreht den Propeller in eine Richtung. Nach dem dritten newtonschen Gesetz will der Propeller den Motor und damit das ganze Flugzeug in die Gegenrichtung drehen. Das ist die Drehmomentreaktion.
+Beim Start, mit hoher Leistung und wenig Fahrt, will die Drehmomentreaktion das Flugzeug entgegen der Propellerdrehung rollen. Dabei wird ein Hauptrad stärker auf die Piste gedrückt, und das Flugzeug will ausbrechen. In der Luft will es das Flugzeug rollen. Der Pilot hält mit Seitenruder und Querruder dagegen. Bei großen, starken Flugzeugen ist der Effekt so stark, dass andere Lösungen nötig sind, zum Beispiel gegenläufige Motoren oder koaxial gegenläufige Propeller.
+Dann gibt es den P-Faktor, auch unsymmetrische Blattwirkung genannt. Fliegt das Flugzeug mit hohem Anstellwinkel, zum Beispiel im Steigflug, ist die Propellerscheibe gegenüber der Strömung geneigt. Das abwärts laufende Blatt trifft mit größerem Anstellwinkel auf die Luft als das aufwärts laufende und erzeugt mehr Schub. Der Schubschwerpunkt wandert zur Seite des abwärts laufenden Blattes. Bei einem Propeller, der vom Cockpit aus gesehen im Uhrzeigersinn dreht, liegt das abwärts laufende Blatt rechts, und das Flugzeug giert nach links. Der Effekt ist bei hoher Leistung und großem Anstellwinkel am stärksten.
+Der Propellerstrahl-Effekt: Die Luft hinter dem Propeller strömt nicht gerade nach hinten, sondern spiralförmig um den Rumpf. Diese Spirale trifft seitlich auf das Seitenleitwerk und erzeugt ein Giermoment. Bei einem rechtsdrehenden Propeller giert das Flugzeug ebenfalls nach links. Konstrukteure wirken dem mit einer leicht versetzten Seitenflosse, einem schräg eingebauten Motor und einer Seitenrudertrimmung entgegen.
+Die Kreiselpräzession: Ein drehender Propeller ist ein Kreisel. Wirkt eine Kraft auf einen Kreisel, zeigt sich die Wirkung neunzig Grad später in Drehrichtung. Klassisches Beispiel ist das Spornradflugzeug beim Start. Hebt der Pilot das Heck an, wird die Propellerscheibe oben nach vorne gekippt. Bei einem rechtsdrehenden Propeller wirkt diese Kraft neunzig Grad später, und das Flugzeug giert nach links.
+Zum Schluss der kritische Motor. Bei einer Zweimotorigen, deren Propeller beide im Uhrzeigersinn drehen, liegt das abwärts laufende Blatt jedes Motors auf seiner rechten Seite. Beim rechten Motor liegt dieses Blatt weiter vom Rumpf entfernt, sein Schub hat also einen längeren Hebelarm. Fällt der linke Motor aus, wirkt der Schub des rechten Motors mit diesem langen Hebelarm, und das Gieren ist am stärksten. Deshalb ist der linke Motor der kritische Motor. Bei Flugzeugen mit gegenläufigen Motoren, deren Propeller in entgegengesetzte Richtungen drehen, gibt es keinen kritischen Motor.
+
+Schwingung und Resonanz
+Der letzte Syllabuspunkt sind Schwingung und Resonanz.
+Ein Propeller ist vielen schwingenden Kräften ausgesetzt: den Arbeitstakten des Motors, vor allem beim Kolbenmotor, aerodynamischen Störungen, wenn die Blätter an Flügel oder Rumpf vorbeilaufen, Unwucht und Strömungsstörungen an den Spitzen. Außerdem hat jedes Blatt Eigenfrequenzen, bei denen es gerne schwingt, wie eine Stimmgabel.
+Hat eine anregende Kraft zufällig dieselbe Frequenz wie eine Eigenfrequenz des Blattes, schaukelt sich die Schwingung mit jedem Zyklus auf. Das ist Resonanz. Das Blatt biegt sich immer stärker, vor allem an den dünnen Spitzen, und das kann zu Ermüdungsrissen und sogar zum Blattbruch führen.
+Konstrukteure wählen Steifigkeit und Masse der Blätter so, dass die Eigenfrequenzen außerhalb des normalen Betriebsbereichs liegen. Wo das nicht ganz gelingt, hat der Drehzahlmesser einen roten Bereich, ein Drehzahlband, in dem kein Dauerbetrieb erlaubt ist. Der Pilot darf diesen Bereich durchfahren, aber nicht darin bleiben.
+Eine verwandte Grenze ist die Blattspitzengeschwindigkeit. Nähern sich die Spitzen der Schallgeschwindigkeit, treten Kompressibilitätseffekte auf. Es bilden sich Stoßwellen, die Strömung reißt an den Spitzen ab, der Schub sinkt, Lärm und Vibration steigen stark an. Oberhalb der Schallgeschwindigkeit bricht der Wirkungsgrad ein. Deshalb begrenzt die Spitzengeschwindigkeit sowohl den Durchmesser als auch die Drehzahl, und deshalb brauchen Turboprops ein Untersetzungsgetriebe.
+Auch die Wuchtung spielt eine Rolle. Ein unwuchtiger Propeller schwingt bei jeder Umdrehung. Statisches und dynamisches Auswuchten behandeln wir in Submodul siebzehn Punkt sechs.
+
+Prüfungsfallen zu siebzehn Punkt eins
+Erstens. Der Blattwinkel wird zur Drehebene gemessen, der Anstellwinkel zur Anströmung.
+Zweitens. Im Stand ist der Anstellwinkel gleich dem Blattwinkel.
+Drittens. Mehr Fahrt bedeutet weniger Anstellwinkel. Mehr Drehzahl bedeutet mehr Anstellwinkel.
+Viertens. Der Blattrücken ist die gewölbte Vorderseite. Die Druckseite ist die flache Rückseite.
+Fünftens. Das C T M dreht in Richtung kleine Steigung, das A T M in Richtung große Steigung.
+Sechstens. Die Fliehkraft ist die größte Kraft am Blatt.
+Siebtens. Schlupf ist geometrische Steigung minus effektive Steigung, geteilt durch die geometrische Steigung.
+
+Zusammenfassung
+Fassen wir zusammen. Ein Propeller ist ein rotierendes Tragflächenprofil, das Schub erzeugt, indem es Luft nach hinten beschleunigt. Die Anströmung setzt sich aus Drehgeschwindigkeit und Fluggeschwindigkeit zusammen, und der Anstellwinkel liegt zwischen Profilsehne und Anströmung. Weil die Spitzen schneller laufen als die Wurzel, ist das Blatt verwunden und verjüngt, und die Blattelementtheorie erklärt das. Geometrische minus effektive Steigung ergibt den Schlupf. Fünf Kräfte wirken auf das Blatt: Fliehkraft, Schub-Biegekraft, Drehmoment-Biegekraft und die beiden Verdrehmomente, C T M in Richtung kleine Steigung und A T M in Richtung große Steigung. Drehmomentreaktion, P-Faktor, Propellerstrahl und Kreiselpräzession verursachen Gieren oder Rollen, und bei einer Zweimotorigen mit rechtsdrehenden Propellern ist der linke Motor kritisch. Schließlich setzen Resonanz und Spitzengeschwindigkeit der Drehzahl Grenzen, angezeigt durch einen roten Bereich auf dem Drehzahlmesser.
+Das war Submodul siebzehn Punkt eins. Versuch vor der nächsten Vorlesung, jeden Syllabuspunkt laut in zwei Sätzen zu erklären, so als würdest du ihn jemandem beibringen.

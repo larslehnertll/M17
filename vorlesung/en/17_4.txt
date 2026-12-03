@@ -1,0 +1,71 @@
+### 17.4 Propeller Synchronising
+Module seventeen, Propellers. Sub-module seventeen point four, Propeller Synchronising.
+The EASA syllabus lists the following content for this sub-module: synchronising and synchrophasing equipment.
+For the B one licence this sub-module is at level two. The syllabus line is short, but you should be able to explain why these systems exist, how they work, what the main components are, and the difference between synchronising and synchrophasing.
+
+The problem: beat frequency
+Imagine sitting in the cabin of a twin turboprop. Each propeller produces a pressure pulse every time a blade passes the fuselage. If both propellers turn at exactly the same speed, you hear a steady sound. But if one propeller turns just a little faster than the other, the two sound waves drift in and out of step. When they are in step, they add up and it is loud. When they are out of step, they partly cancel and it is quieter. The result is a slow, rhythmic rising and falling drone, wow, wow, wow. This is called a beat, and its frequency, the beat frequency, equals the difference between the two blade passing frequencies.
+Beats are tiring and annoying for passengers and crew. Worse, the corresponding vibration loads the airframe structure and can contribute to fatigue. So we want to remove them.
+
+Manual synchronisation
+On early multi-engine aircraft, the pilot synchronised the propellers by hand. With the tachometer needles almost aligned, the pilot made very small adjustments to the propeller levers while listening for the beat, slowing it down until it disappeared. This required constant attention, because any change in power or airspeed upset the balance again. Some aircraft had a synchroscope, a small instrument with a rotating disc that turns in the direction of the faster engine, to help the pilot.
+
+Automatic synchronisers
+Modern aircraft use an automatic synchroniser. Its job is simple: keep the r p m of all engines exactly the same.
+The system needs a signal proportional to the r p m of each propeller. This usually comes from a tachometer generator or a frequency generator, or from magnetic pickups on the propeller. A synchroniser control box compares the signals and sends correcting signals to the governors of the slave engines.
+There are two main types.
+In a type one system, one engine is permanently defined as the master. The other engines are slaves. The master runs at whatever r p m the pilot has selected, and the slaves are adjusted up or down to match it.
+In a type two system, there is no fixed master. Whichever engine is running at the highest r p m becomes the master, and the slaves are increased to match it. A type two system can only increase slave r p m, never reduce it.
+To prevent a large r p m change if something fails, the synchroniser has only limited authority. It only works when the slaves are already within a small range of the master, typically about one hundred r p m. The pilot sets the levers roughly equal, and the synchroniser does the fine tuning.
+Synchronisers are normally switched off for take-off and landing. In these phases the pilot needs full, direct and predictable control of each engine, and a failure of one engine should never pull the other one with it.
+
+Synchrophasing
+Synchronising gives equal r p m. But even with equal r p m, the blades of one propeller can be in any position relative to the blades of the other propeller. And it turns out that the relative position, the phase angle, has a big influence on noise and vibration in the cabin.
+Synchrophasing is a refinement of synchronising. It not only keeps the r p m equal, it also keeps a specific, optimum phase angle between the blades of the master propeller and those of the slave propellers. The optimum angle depends on the aircraft, on the engine positions and on how the sound waves reach the fuselage. It is found by testing, and on some aircraft it can be adjusted.
+To do this, the system must know where the blades are. So a magnetic pulse generator is fitted on each propeller. A magnet on the rotating part of the propeller passes a pickup coil on the stationary part once per revolution, usually when blade number one passes a fixed point. The resulting pulse tells the synchrophaser the exact position of each propeller. By comparing the timing of the pulses from master and slave, the synchrophaser can measure the phase difference and correct it by speeding up or slowing down the slave very slightly.
+
+The C one thirty system as an example
+Your notes describe the synchrophasing system on the C one thirty Hercules, a four-engine turboprop. Let's go through its components, because they are typical.
+Common components, one for the whole aircraft:
+The synchrophaser assembly, located on an electrical rack below the flight deck. It contains the electronic circuits that compare the signals and calculate corrections.
+The synchrophaser master switch, on the centre pedestal. It selects which engine is the master, engine two or engine three, the inboard engines.
+The propeller resynchrophase switch, also on the pedestal, with two positions, normal and resync. Resync is used to re-establish the correct phase relationship after it has been lost.
+Individual components, one per engine:
+The speed bias servo assembly, on the stationary control section of the propeller. It converts electrical commands from the synchrophaser into a small mechanical adjustment of the governor setting, biasing the propeller speed up or down.
+The magnetic pulse generator, with parts on the rotating and stationary sections, giving the blade position pulse.
+The anticipation potentiometer, linked to the throttle or power lever. It tells the synchrophaser in advance when the pilot changes power, so the system can correct the blade angle before the r p m has actually changed. That gives much smoother response.
+The propeller governor control switch, which disconnects the speed bias servo from the synchrophaser when mechanical governing is selected.
+A fuel governing switch, used during testing to make the speed bias servo over-speed the engine slightly.
+And the engine tachometer generator, which is not strictly part of the synchrophaser, but whose frequency signal is used to improve governing response.
+Power comes from the essential A C bus at one hundred and fifteen volts and the essential D C bus at twenty-eight volts.
+
+Modes of operation
+The C one thirty propeller control has three modes, and the distinction is a good exam topic.
+Mechanical governing. The propeller is controlled only by the hydromechanical governor, with no electrical input. It holds the r p m at one hundred percent, plus or minus zero point two five percent. It only reacts after it senses a speed change. It is the back-up mode, used if the electrical systems fail.
+Normal governing. Here electronic circuits add anticipation. Using signals like the anticipation potentiometer, the system corrects blade angle before the speed actually changes. This gives better speed stability throughout flight.
+Synchrophaser. This adds synchronising and phase control on top of normal governing. The important point: the synchrophaser is not a governor in its own right. It only refines the speed and phase. The basic speed control is always done by the governor.
+
+FADEC controlled engines
+On modern turboprops with FADEC, full authority digital engine control, there is no separate synchrophaser box. Synchrophasing is a function of the engine control units, the E C Us.
+The master engine's E C U sends its propeller speed and phase signal to the slave engine's E C U. The slave E C U compares this with its own blade position pulses and trims its own governor to match the master's speed and phase angle.
+Synchrophasing runs automatically in forward thrust, constant speed operation. It disengages automatically if the r p m difference between the engines is more than about one hundred r p m, if the engines are not in constant speed mode, for example in beta, or during engine shutdown.
+
+Active noise and vibration suppression
+Some newer turboprops go further. The Bombardier Dash eight Q four hundred has an active noise and vibration suppression system, A N V S.
+Microphones and accelerometers in the cabin measure the noise and vibration. A computer analyses the signals at the blade passing frequency and generates opposing signals. These drive loudspeakers in the cabin and active tuned vibration absorbers, small actuators on the fuselage frames. The opposing sound and vibration cancel much of the original. It is the same principle as noise-cancelling headphones, but for a whole cabin.
+The Q four hundred also has a six-bladed Dowty composite propeller, turning relatively slowly to reduce noise, and passive acoustic treatment in the structure. Together these make the cabin much quieter than older turboprops.
+
+Propeller low oil level warning
+Your notes include one more small system here. On some propellers, the pitch change system has its own oil supply, independent of the engine, with its own reservoir. Then the crew needs a warning if that oil runs low. A float switch in the reservoir closes when the level drops below a set value, about two quarts on some installations. This completes a circuit to a warning light and, on modern aircraft, an annunciation on the engine indication display. On the ground, the level is checked with a dipstick or sight glass.
+
+Exam traps for seventeen point four
+One. Beat frequency comes from slightly different r p m.
+Two. Synchronising means equal r p m. Synchrophasing means equal r p m plus a set phase angle.
+Three. Type one: fixed master. Type two: the fastest engine is master, slaves only speed up.
+Four. Limited authority, about one hundred r p m, and off for take-off and landing.
+Five. Blade position comes from a magnetic pulse generator.
+Six. The synchrophaser is not a governor.
+
+Summary
+Slight differences in propeller r p m produce beat frequencies, which cause noise and vibration. Synchronisers make all engines run at the same r p m, either with a fixed master, type one, or with the fastest engine as master, type two. They have limited authority and are off for take-off and landing. Synchrophasers also control the phase angle between the blades, using magnetic pulse generators and speed bias servos. On FADEC aircraft, the E C Us do the job. Active noise and vibration suppression adds cabin microphones and cancelling signals.
+That was sub-module seventeen point four. Ask yourself: if I hear a slow wow, wow, wow in the cabin, what is happening and which system fixes it?
