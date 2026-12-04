@@ -1,0 +1,91 @@
+### 5.5 Logikschaltungen
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt fünf, Logikschaltungen.
+Der Lehrplan nennt zwei Teile. Erstens: Erkennen der gebräuchlichen Schaltzeichen der Logikgatter, ihrer Wahrheitstabellen und gleichwertigen Schaltungen. Zweitens: Anwendungen in Flugzeugsystemen und Schaltpläne.
+Für die Kategorie B zwei gilt in beiden Teilen Stufe zwei. Sie müssen die Gatter erkennen, ihre Wahrheitstabellen aufstellen und einfache Schaltungen aus Flugzeugsystemen deuten können.
+
+Teil eins, Grundlagen der Logik
+Logikschaltungen arbeiten mit zwei Zuständen, wahr und falsch, eins und null. In positiver Logik steht die höhere Spannung für eins und die niedrigere für null. In negativer Logik ist es umgekehrt. Bei der klassischen Transistor Transistor Logik mit fünf Volt Versorgung gilt eine Spannung über etwa zwei Volt als eins und unter etwa null Komma acht Volt als null.
+Eine Wahrheitstabelle listet für alle Kombinationen der Eingänge den Ausgang auf. Ein Gatter mit n Eingängen hat zwei hoch n Zeilen. Zwei Eingänge ergeben vier Zeilen, drei Eingänge acht Zeilen.
+Die Rechenregeln dieser Logik stammen von George Boole und heißen deshalb boolesche Algebra. Und wird als Malpunkt geschrieben, Oder als Pluszeichen, und die Umkehrung als Strich über dem Buchstaben, gesprochen nicht.
+Für die Schaltzeichen gibt es zwei Normen. Die amerikanische Norm nutzt geformte Symbole: das Und Gatter als Halbrund, das Oder Gatter als spitz zulaufende Form. Die europäische Norm nutzt Rechtecke mit einem Zeichen darin: ein kaufmännisches Und für Und, größer gleich eins für Oder, eins für die Umkehrung. Eine Umkehrung wird in beiden Normen durch einen kleinen Kreis am Ausgang oder Eingang dargestellt. In den Unterlagen der Luftfahrt finden Sie überwiegend die amerikanischen Zeichen.
+
+Teil zwei, die Grundgatter
+Das Puffergatter
+Das Puffergatter gibt den Eingang unverändert weiter. Ist der Eingang eins, ist der Ausgang eins. Wozu das? Der Puffer verstärkt das Signal und kann mehr Eingänge treiben. Sein Zeichen ist ein Dreieck.
+Das Nicht Gatter
+Das Nicht Gatter, auch Umkehrer genannt, kehrt den Eingang um. Aus eins wird null, aus null wird eins. Sein Zeichen ist ein Dreieck mit Kreis an der Spitze.
+Das Und Gatter
+Das Und Gatter gibt nur dann eins aus, wenn alle Eingänge eins sind. Merksatz: alle oder nichts. Bei zwei Eingängen ist nur die letzte Zeile der Wahrheitstabelle, eins und eins, am Ausgang eins.
+Ein Beispiel ist die Reihenschaltung zweier Schalter. Die Lampe leuchtet nur, wenn beide geschlossen sind.
+Das Oder Gatter
+Das Oder Gatter gibt eins aus, wenn mindestens ein Eingang eins ist. Nur wenn alle Eingänge null sind, ist der Ausgang null. Ein Beispiel ist die Parallelschaltung zweier Schalter.
+Das Nicht Und Gatter
+Das Nicht Und Gatter ist ein Und mit umgekehrtem Ausgang. Es gibt nur dann null aus, wenn alle Eingänge eins sind. In allen anderen Fällen gibt es eins aus. Anders gesagt: Der Ausgang ist eins, sobald mindestens ein Eingang null ist.
+Das Nicht Oder Gatter
+Das Nicht Oder Gatter ist ein Oder mit umgekehrtem Ausgang. Es gibt nur dann eins aus, wenn alle Eingänge null sind.
+Das Exklusiv Oder Gatter
+Das Exklusiv Oder Gatter gibt eins aus, wenn die Eingänge verschieden sind. Bei zwei Eingängen also bei null eins und eins null. Bei gleichen Eingängen ist der Ausgang null. Es ist der Vergleicher für Ungleichheit und das Herz jedes Addierwerks und jeder Paritätsprüfung. Sein Zeichen ist das Oder Zeichen mit einem zusätzlichen Bogen am Eingang.
+Das Exklusiv Nicht Oder Gatter
+Das Exklusiv Nicht Oder Gatter gibt eins aus, wenn die Eingänge gleich sind. Es ist der Vergleicher für Gleichheit.
+
+Teil drei, Rechenregeln und gleichwertige Schaltungen
+Die Gesetze von De Morgan
+Die beiden wichtigsten Regeln stammen von Augustus De Morgan.
+Erstens: Nicht A und B ist gleich nicht A oder nicht B. Ein Nicht Und Gatter ist also gleichwertig mit einem Oder Gatter, dessen Eingänge umgekehrt sind.
+Zweitens: Nicht A oder B ist gleich nicht A und nicht B. Ein Nicht Oder Gatter ist gleichwertig mit einem Und Gatter mit umgekehrten Eingängen.
+Merksatz: Strich brechen, Zeichen tauschen. Man trennt den langen Strich über dem Ausdruck in einzelne Striche und tauscht Und gegen Oder.
+Deshalb sehen Sie in Schaltplänen manchmal ein Oder Zeichen mit Kreisen an den Eingängen. Das ist in Wirklichkeit ein Nicht Und Gatter, gezeichnet so, dass die Funktion besser zu lesen ist. Man nennt das die gleichwertige Darstellung. Ein Kreis am Eingang bedeutet: Dieser Eingang ist aktiv, wenn er null ist.
+Universalgatter
+Nicht Und und Nicht Oder heißen Universalgatter. Aus nur einer dieser Gatterarten lässt sich jede andere Logikfunktion bauen. Ein Nicht Gatter entsteht, wenn man beide Eingänge eines Nicht Und Gatters verbindet. Ein Und entsteht aus einem Nicht Und mit nachgeschaltetem Umkehrer. Ein Oder entsteht aus drei Nicht Und Gattern. Deshalb bestehen viele integrierte Schaltungen intern nur aus Nicht Und Gattern. Das vereinfacht Fertigung und Lagerhaltung.
+
+Teil vier, besondere Ausgänge
+Ausgänge mit drei Zuständen
+Ein normaler Logikausgang ist entweder eins oder null. Ein Ausgang mit drei Zuständen kann zusätzlich hochohmig sein. Dann ist er praktisch vom Leiter getrennt. Ein Freigabeeingang schaltet zwischen normalem Betrieb und hochohmigem Zustand um.
+Wozu das? An einem gemeinsamen Datenbus im Rechner hängen viele Ausgänge an derselben Leitung. Nur einer darf gleichzeitig treiben, alle anderen müssen sich abkoppeln. Das Bauteil dafür ist der Puffer mit drei Zuständen, also ein Puffer mit Freigabe. Es gibt auch umkehrende Fassungen, aber die Grundform ist der nicht umkehrende Puffer.
+Belastbarkeit des Ausgangs
+Ein Ausgang kann nur eine begrenzte Zahl von Eingängen treiben. Diese Zahl heißt Ausgangslastfaktor. Bei der Standard Transistor Transistor Logik sind es typisch zehn Eingänge der gleichen Familie. Wird diese Zahl überschritten, sind die Pegel nicht mehr sicher, und die Schaltung arbeitet unzuverlässig oder langsam.
+Offene Kollektorausgänge
+Ein Ausgang mit offenem Kollektor kann eine Leitung nur auf null ziehen. Für die Eins braucht man einen äußeren Widerstand zur Versorgung. Mehrere solcher Ausgänge an einer Leitung ergeben eine verdrahtete Und Verknüpfung. Man nutzt sie für Lampentreiber und gemeinsame Warnleitungen.
+
+Teil fünf, Zeitdiagramme
+Ein Zeitdiagramm zeigt den Verlauf der Eingänge und Ausgänge über der Zeit. Man liest es Zeitabschnitt für Zeitabschnitt und wendet in jedem Abschnitt die Wahrheitstabelle an. Wichtig ist, jeden Abschnitt einzeln zu prüfen, auch wenn sich dort nur ein Eingang ändert. In Wirklichkeit folgt der Ausgang mit einer kleinen Verzögerung von einigen Nanosekunden, der Gatterlaufzeit.
+
+Teil sechs, Anwendungen in Flugzeugsystemen
+In Schaltplänen von Flugzeugsystemen finden Sie Logikgatter überall: in Warnsystemen, Fahrwerksanzeigen, Triebwerksüberwachung und Schaltlogiken. Oft sind sie nicht als Chips aufgebaut, sondern als Software oder als Relaisschaltung. Die Logik ist trotzdem dieselbe, und die Wartungsunterlagen zeigen sie mit Gatterzeichen.
+Beispiel Fahrwerksanzeige
+Ein Flugzeug hat drei Fahrwerksbeine. Jedes hat einen Schalter, der eins meldet, wenn es ausgefahren und verriegelt ist.
+Die grüne Lampe, alle drei unten und verriegelt, braucht ein Und Gatter mit drei Eingängen. Sie leuchtet nur, wenn alle drei Eingänge eins sind.
+Die rote Lampe soll leuchten, wenn mindestens ein Bein nicht verriegelt ist. Das ist ein Nicht Und Gatter mit denselben drei Eingängen. Sein Ausgang ist eins, sobald einer der Eingänge null ist. Nach De Morgan ist das dasselbe wie ein Oder Gatter mit umgekehrten Eingängen. In der Wirklichkeit kommen noch Bedingungen dazu, etwa die Stellung des Fahrwerkshebels und Leistungshebels, aber das Prinzip bleibt.
+Ein Nicht Oder Gatter wäre hier falsch. Es würde nur dann eins ausgeben, wenn alle drei Eingänge null sind, also wenn kein Bein verriegelt ist. Ist nur ein Bein nicht verriegelt, bliebe die rote Lampe dunkel.
+Beispiel Triebwerkswarnung
+Nehmen wir eine Warnung W, die erscheinen soll, wenn das Triebwerk nicht läuft und gleichzeitig entweder der Öldruck nicht vorhanden ist oder eine Startsperre aktiv ist. Mit T für Triebwerk läuft, P für Öldruck vorhanden und R für Sperre aktiv lautet die Gleichung: W gleich nicht T und, in Klammern gedacht, nicht P oder R. Das baut man mit zwei Umkehrern, einem Oder Gatter und einem Und Gatter.
+An solchen Beispielen erkennen Sie die Arbeitsweise. Erst die Bedingung in Worten aufschreiben, dann Und für sowohl als auch, Oder für mindestens eins, Nicht für die Umkehrung.
+Beispiel Abhebelogik
+Viele Systeme brauchen die Information Luft oder Boden. Sie kommt von Fahrwerkssensoren an mehreren Beinen. Eine Oder Verknüpfung der Bodensignale erkennt Boden, sobald ein Bein belastet ist. Eine Und Verknüpfung erkennt Boden erst, wenn alle belastet sind. Welche Variante richtig ist, hängt vom System ab. Diese Logik steuert zum Beispiel die Bodenspoiler, den Umkehrschub und die Abschaltung von Systemen.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch nutzt ein Nicht Oder Gatter für die rote Fahrwerkswarnung. Das ist falsch. Ein Nicht Oder Gatter meldet nur, wenn alle Beine nicht verriegelt sind. Richtig ist ein Nicht Und Gatter.
+Zwei. Das Buch erklärt beim Beispiel der Triebwerkswarnung ein Und Gatter so, als würde es reagieren, wenn eine der Bedingungen erfüllt ist. Ein Und verlangt, dass alle Bedingungen erfüllt sind.
+Drei. Das Buch beschreibt den Ausgang mit drei Zuständen als Erweiterung des Nicht Gatters. Die Grundform ist ein Puffer mit Freigabe, der das Signal nicht umkehrt.
+Vier. Das Buch vermischt negative Logik mit umgekehrten Eingängen. Negative Logik ist eine Vereinbarung über die Spannungspegel. Ein Kreis am Eingang ist eine Umkehrung in der Schaltung.
+Fünf. Im Zeitdiagramm des Buches wird ein Zeitabschnitt übersprungen. Prüfen Sie Zeitdiagramme immer Abschnitt für Abschnitt.
+Sechs. Im Buch steht an einer Stelle ein Wort, das wie Kohlensäure klingt, wo Kombinationen gemeint sind. Ein Druckfehler.
+
+Prüfungsfallen
+Falle eins: Nicht Und gibt nur bei allen Eingängen eins eine Null aus. Nicht Oder gibt nur bei allen Eingängen null eine Eins aus.
+Falle zwei: Exklusiv Oder ist eins bei ungleichen Eingängen.
+Falle drei: Ein Oder Zeichen mit Kreisen an den Eingängen ist ein Nicht Und.
+Falle vier: Universalgatter sind Nicht Und und Nicht Oder.
+Falle fünf: Ein Gatter mit drei Eingängen hat acht Zeilen in der Wahrheitstabelle.
+Falle sechs: Der hochohmige Zustand trennt den Ausgang vom Bus. Er ist weder eins noch null.
+
+Zusammenfassung
+Eins. Logikschaltungen arbeiten mit eins und null. Positive Logik: hohe Spannung gleich eins.
+Zwei. Die Grundgatter sind Puffer, Nicht, Und, Oder, Nicht Und, Nicht Oder, Exklusiv Oder und Exklusiv Nicht Oder.
+Drei. De Morgan: Strich brechen, Zeichen tauschen.
+Vier. Nicht Und und Nicht Oder sind Universalgatter.
+Fünf. Ausgänge mit drei Zuständen erlauben mehreren Sendern eine gemeinsame Busleitung.
+Sechs. Der Ausgangslastfaktor begrenzt die Zahl der angeschlossenen Eingänge.
+Sieben. In Flugzeugsystemen bilden Gatter Warnungen und Anzeigen ab, etwa Und für grün und Nicht Und für rot am Fahrwerk.
+Acht. Das Buch nutzt fälschlich ein Nicht Oder für die rote Fahrwerkswarnung.
+Prüfen Sie sich selbst. Stellen Sie die Wahrheitstabelle eines Exklusiv Oder Gatters auf. Zeichnen Sie im Kopf ein Nicht Gatter aus einem Nicht Und Gatter. Und erklären Sie, warum die rote Fahrwerkslampe ein Nicht Und Gatter braucht.

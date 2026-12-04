@@ -1,0 +1,101 @@
+### 5.2 Zahlensysteme
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt zwei, Zahlensysteme.
+Der Lehrplan nennt: Zahlensysteme, also das Dualsystem, das Oktalsystem und das Sechzehnersystem. Dazu die Darstellung und Umwandlung zwischen dem Zehnersystem, dem Dualsystem, dem Oktalsystem und dem Sechzehnersystem und umgekehrt.
+Für die Lizenz der Kategorie B zwei gilt Stufe zwei. Stufe zwei bedeutet: Sie kennen die theoretischen Grundlagen, Sie können sie mit Beispielen beschreiben, und Sie können einfache Rechnungen und Umwandlungen selbst ausführen. Genau das ist hier der Fall. In der Prüfung kommen Umwandlungsaufgaben, und die müssen Sie ohne Taschenrechner sicher lösen.
+
+Teil eins, was ist ein Stellenwertsystem
+Alle Zahlensysteme, die wir hier besprechen, sind Stellenwertsysteme. Der Wert einer Ziffer hängt von ihrer Stelle ab. Jede Stelle hat einen Stellenwert, der eine Potenz der Basis ist.
+Die Basis nennt man auch Grundzahl. Sie gibt an, wie viele verschiedene Ziffern es gibt. Das Zehnersystem hat die Basis zehn und die Ziffern null bis neun. Das Dualsystem hat die Basis zwei und die Ziffern null und eins. Das Oktalsystem hat die Basis acht und die Ziffern null bis sieben. Das Sechzehnersystem hat die Basis sechzehn und braucht sechzehn Ziffern, nämlich null bis neun und dazu die Buchstaben A bis F. A steht für zehn, B für elf, C für zwölf, D für dreizehn, E für vierzehn und F für fünfzehn.
+Nehmen wir die Zehnerzahl dreihundertfünfundvierzig. Die Fünf steht an der Einerstelle, also fünf mal zehn hoch null, gleich fünf. Die Vier steht an der Zehnerstelle, also vier mal zehn hoch eins, gleich vierzig. Die Drei steht an der Hunderterstelle, also drei mal zehn hoch zwei, gleich dreihundert. Zusammen dreihundertfünfundvierzig. So selbstverständlich ist das im Alltag, dass wir nicht mehr darüber nachdenken. Aber genau dieses Prinzip gilt für alle anderen Basen auch.
+Die niedrigste Stelle ganz rechts heißt niedrigstwertiges Bit oder niedrigstwertige Stelle. Die höchste Stelle ganz links heißt höchstwertige Stelle.
+Damit man nicht durcheinanderkommt, schreibt man die Basis als kleine tiefgestellte Zahl hinter die Zahl. Zehn im Dualsystem ist eins null tiefgestellt zwei, und das ist etwas ganz anderes als zehn im Zehnersystem.
+
+Warum braucht ein Rechner das Dualsystem
+Ein Digitalrechner arbeitet mit Schaltern, die nur zwei Zustände kennen: ein oder aus, Spannung hoch oder Spannung niedrig, leitend oder gesperrt. Zwei Zustände lassen sich sehr sicher unterscheiden, auch wenn die Spannung schwankt oder Störungen einkoppeln. Deshalb rechnet jeder Digitalrechner im Dualsystem. Eine Dualziffer heißt Bit, eine Abkürzung aus dem Englischen für binäre Ziffer.
+Für Menschen sind lange Dualzahlen aber schwer zu lesen. Die Zahl zweihundertfünfundfünfzig ist im Dualsystem acht Einsen hintereinander. Eine Adresse mit zweiunddreißig Bit ist eine Kolonne aus zweiunddreißig Nullen und Einsen. Da verliert man schnell den Überblick. Deshalb nutzt man das Oktalsystem und das Sechzehnersystem als Kurzschrift. Acht ist zwei hoch drei, sechzehn ist zwei hoch vier. Deshalb steht jede Oktalziffer genau für drei Bit und jede Sechzehnerziffer genau für vier Bit. Das macht die Umwandlung sehr einfach.
+In der Luftfahrt begegnet Ihnen das Oktalsystem zum Beispiel bei den Kennungen der A R I N C vier zwei neun Datenworte und beim Transpondercode. Der Transpondercode hat vier Ziffern von null bis sieben, also vier Oktalziffern, zusammen zwölf Bit, und damit viertausendsechsundneunzig mögliche Codes. Das Sechzehnersystem begegnet Ihnen bei Speicheradressen, Fehlercodes, Softwareprüfsummen und der vierundzwanzig Bit langen Flugzeugadresse des Modus S Transponders.
+
+Teil zwei, das Dualsystem
+Die Stellenwerte im Dualsystem sind die Zweierpotenzen. Von rechts nach links: eins, zwei, vier, acht, sechzehn, zweiunddreißig, vierundsechzig, hundertachtundzwanzig, zweihundertsechsundfünfzig und so weiter. Diese Reihe sollten Sie auswendig können, mindestens bis zweitausendachtundvierzig.
+Umwandlung vom Dualsystem ins Zehnersystem
+Man schreibt die Stellenwerte über die Ziffern und addiert die Stellenwerte aller Stellen, an denen eine Eins steht.
+Beispiel: eins eins null eins null eins. Von rechts: Stelle eins ist eins, also eins. Stelle zwei ist null. Stelle vier ist eins, also vier. Stelle acht ist null. Stelle sechzehn ist eins, also sechzehn. Stelle zweiunddreißig ist eins, also zweiunddreißig. Summe: zweiunddreißig plus sechzehn plus vier plus eins gleich dreiundfünfzig.
+Umwandlung vom Zehnersystem ins Dualsystem
+Dafür gibt es zwei Verfahren.
+Das erste ist die fortgesetzte Division durch zwei. Man teilt die Zahl durch zwei und notiert den Rest. Dann teilt man den Quotienten wieder durch zwei und notiert den Rest. Das wiederholt man, bis der Quotient null ist. Die Reste, von unten nach oben gelesen, also vom letzten zum ersten, ergeben die Dualzahl.
+Beispiel dreiundfünfzig. Dreiundfünfzig durch zwei gleich sechsundzwanzig Rest eins. Sechsundzwanzig durch zwei gleich dreizehn Rest null. Dreizehn durch zwei gleich sechs Rest eins. Sechs durch zwei gleich drei Rest null. Drei durch zwei gleich eins Rest eins. Eins durch zwei gleich null Rest eins. Von unten gelesen: eins eins null eins null eins. Das passt zur Probe von eben.
+Der erste Rest ist das niedrigstwertige Bit. Das ist der häufigste Fehler: die Reste in der falschen Reihenfolge abzulesen.
+Das zweite Verfahren ist das Abziehen der Zweierpotenzen. Man sucht die größte Zweierpotenz, die in die Zahl passt, schreibt an diese Stelle eine Eins, zieht sie ab und macht mit dem Rest weiter. Dreiundfünfzig: zweiunddreißig passt, Rest einundzwanzig. Sechzehn passt, Rest fünf. Acht passt nicht, also null. Vier passt, Rest eins. Zwei passt nicht, null. Eins passt, Rest null. Ergebnis wieder eins eins null eins null eins. Dieses Verfahren ist im Kopf oft schneller.
+
+Teil drei, das Oktalsystem
+Die Stellenwerte im Oktalsystem sind die Potenzen von acht: eins, acht, vierundsechzig, fünfhundertzwölf, viertausendsechsundneunzig.
+Umwandlung vom Oktalsystem ins Zehnersystem: Jede Ziffer wird mit ihrem Stellenwert multipliziert, dann wird addiert. Beispiel oktal eins sieben. Sieben mal eins gleich sieben, eins mal acht gleich acht, zusammen fünfzehn. Also ist oktal eins sieben gleich dezimal fünfzehn.
+Umwandlung vom Zehnersystem ins Oktalsystem: fortgesetzte Division durch acht, die Reste von unten nach oben gelesen. Beispiel hundert. Hundert durch acht gleich zwölf Rest vier. Zwölf durch acht gleich eins Rest vier. Eins durch acht gleich null Rest eins. Von unten: eins vier vier. Probe: eins mal vierundsechzig plus vier mal acht plus vier gleich hundert. Stimmt.
+Umwandlung zwischen Dual und Oktal: Man fasst die Dualzahl in Dreiergruppen zusammen, beginnend am Komma, also bei einer ganzen Zahl von rechts. Fehlen links Stellen, füllt man mit Nullen auf. Dann ersetzt man jede Dreiergruppe durch ihre Oktalziffer. Beispiel eins eins null eins null eins: Gruppen eins eins null und eins null eins. Eins eins null ist sechs, eins null eins ist fünf. Also oktal sechs fünf. Probe: sechs mal acht plus fünf gleich dreiundfünfzig. Stimmt.
+Umgekehrt ersetzt man jede Oktalziffer durch ihre drei Bit. Oktal sieben zwei wird eins eins eins und null eins null, also eins eins eins null eins null.
+
+Teil vier, das Sechzehnersystem
+Die Stellenwerte im Sechzehnersystem sind die Potenzen von sechzehn: eins, sechzehn, zweihundertsechsundfünfzig, viertausendsechsundneunzig, fünfundsechzigtausendfünfhundertsechsunddreißig.
+Umwandlung vom Sechzehnersystem ins Zehnersystem. Beispiel drei F. F ist fünfzehn, also fünfzehn mal eins gleich fünfzehn. Drei mal sechzehn gleich achtundvierzig. Zusammen dreiundsechzig. Also ist sechzehner drei F gleich dezimal dreiundsechzig.
+Noch ein Beispiel: zwei A C. C ist zwölf, mal eins gleich zwölf. A ist zehn, mal sechzehn gleich hundertsechzig. Zwei mal zweihundertsechsundfünfzig gleich fünfhundertzwölf. Summe sechshundertvierundachtzig.
+Umwandlung vom Zehnersystem ins Sechzehnersystem: fortgesetzte Division durch sechzehn. Reste über neun schreibt man als Buchstaben. Beispiel sechshundertvierundachtzig. Durch sechzehn gleich zweiundvierzig Rest zwölf, also C. Zweiundvierzig durch sechzehn gleich zwei Rest zehn, also A. Zwei durch sechzehn gleich null Rest zwei. Von unten: zwei A C. Stimmt.
+Umwandlung zwischen Dual und Sechzehner: Man fasst die Dualzahl in Vierergruppen zusammen, wieder beginnend am Komma. Jede Vierergruppe wird zu einer Sechzehnerziffer. Beispiel eins eins null eins null eins: auffüllen auf null zwei Gruppen, null null eins eins und null eins null eins. Null null eins eins ist drei, null eins null eins ist fünf. Sechzehner drei fünf. Probe: drei mal sechzehn plus fünf gleich dreiundfünfzig.
+Eine Vierergruppe heißt übrigens Halbbyte, zwei Vierergruppen sind ein Byte. Ein Byte lässt sich also immer mit genau zwei Sechzehnerziffern schreiben, von null null bis F F, also null bis zweihundertfünfundfünfzig.
+Umwandlung zwischen Oktal und Sechzehner: Am einfachsten über das Dualsystem. Erst jede Oktalziffer in drei Bit, dann neu in Vierergruppen teilen, dann jede Gruppe in eine Sechzehnerziffer.
+
+Teil fünf, Kommastellen
+Die Stellen rechts vom Komma haben negative Potenzen als Stellenwert. Im Dualsystem sind das ein Halb, ein Viertel, ein Achtel, ein Sechzehntel. Dual null Komma eins eins ist ein Halb plus ein Viertel, also null Komma fünf plus null Komma zwei fünf gleich null Komma sieben fünf.
+Um einen Dezimalbruch ins Dualsystem umzuwandeln, multipliziert man den Nachkommateil fortgesetzt mit zwei. Der ganzzahlige Teil jedes Ergebnisses ist die nächste Dualziffer, von oben nach unten gelesen. Null Komma sieben fünf mal zwei gleich eins Komma fünf, Ziffer eins. Null Komma fünf mal zwei gleich eins Komma null, Ziffer eins. Ergebnis null Komma eins eins.
+Wichtig: Viele Dezimalbrüche lassen sich im Dualsystem nicht genau darstellen. Null Komma eins dezimal ergibt eine unendliche periodische Dualzahl. Ein Rechner muss sie irgendwo abschneiden. Das ist eine Ursache für kleine Rundungsfehler in Digitalrechnern.
+
+Teil sechs, binär codierte Dezimalzahlen
+Neben dem reinen Dualsystem gibt es den binär codierten Dezimalcode, abgekürzt B C D. Dabei wird jede Dezimalziffer einzeln als Vierergruppe dargestellt. Die Gruppen null null null null bis eins null null eins stehen für null bis neun. Die Gruppen eins null eins null bis eins eins eins eins sind nicht erlaubt.
+Beispiel zweihundertvierundsechzig. Die Zwei wird null null eins null. Die Sechs wird null eins eins null. Die Vier wird null eins null null. Zusammen: null null eins null, null eins eins null, null eins null null.
+Zum Vergleich: Im reinen Dualsystem ist zweihundertvierundsechzig gleich eins null null null null eins null null null. Das sind neun Bit statt zwölf. Der B C D Code verschwendet also Speicherplatz. Sein Vorteil ist die einfache Anzeige. Jede Vierergruppe kann direkt eine Ziffernanzeige ansteuern, ohne Umrechnung. Deshalb nutzt man ihn in Anzeigen, Bedienteilen und Funkfrequenzwählern. In A R I N C vier zwei neun gibt es neben dem Binärformat ein eigenes B C D Format, zum Beispiel für Frequenzen und Entfernungen.
+
+Teil sieben, negative Zahlen und das Zweierkomplement
+Ein Rechner muss auch negative Zahlen darstellen. Die einfachste Idee ist ein Vorzeichenbit: Das höchstwertige Bit ist null für positiv und eins für negativ. Das hat aber Nachteile. Es gibt eine positive und eine negative Null, und das Rechenwerk braucht eigene Schaltungen für die Subtraktion.
+Deshalb nutzt man das Zweierkomplement. Man bildet es in zwei Schritten. Erstens alle Bits umkehren, aus null wird eins und aus eins wird null. Das ist das Einerkomplement. Zweitens eins addieren.
+Beispiel mit acht Bit: plus fünf ist null null null null null eins null eins. Umkehren ergibt eins eins eins eins eins null eins null. Eins addieren ergibt eins eins eins eins eins null eins eins. Das ist minus fünf.
+Probe: plus fünf und minus fünf addieren. Das Ergebnis ist acht Nullen mit einem Übertrag in die neunte Stelle, der wegfällt. Also null. Stimmt.
+Der große Vorteil: Eine Subtraktion wird zur Addition des Zweierkomplements. Das Rechenwerk braucht nur ein Addierwerk. Darauf kommen wir in Teilmodul fünf Punkt sieben zurück.
+Mit acht Bit im Zweierkomplement reicht der Bereich von minus hundertachtundzwanzig bis plus hundertsiebenundzwanzig. Das höchstwertige Bit zeigt weiterhin das Vorzeichen.
+In A R I N C vier zwei neun werden negative Binärwerte im Zweierkomplement übertragen, zum Beispiel ein Querneigungswinkel nach links.
+
+Teil acht, Übungsbeispiele
+Rechnen wir einige typische Prüfungsaufgaben.
+Erstens: Wandeln Sie dezimal fünfzehn in oktal um. Fünfzehn durch acht gleich eins Rest sieben. Eins durch acht gleich null Rest eins. Ergebnis oktal eins sieben.
+Zweitens: Wandeln Sie dezimal dreiundsechzig in sechzehner um. Dreiundsechzig durch sechzehn gleich drei Rest fünfzehn, also F. Ergebnis drei F.
+Drittens: Wandeln Sie sechzehner B sieben in dual um. B ist eins null eins eins, sieben ist null eins eins eins. Ergebnis eins null eins eins null eins eins eins.
+Viertens: Wandeln Sie dual eins null eins eins null eins eins eins in dezimal um. Hundertachtundzwanzig plus zweiunddreißig plus sechzehn plus vier plus zwei plus eins gleich hundertdreiundachtzig. Probe über sechzehner: B ist elf, mal sechzehn gleich hundertsechsundsiebzig, plus sieben gleich hundertdreiundachtzig. Stimmt.
+Fünftens: Wandeln Sie oktal sieben sieben sieben in dezimal um. Sieben mal vierundsechzig gleich vierhundertachtundvierzig, plus sieben mal acht gleich sechsundfünfzig, plus sieben. Summe fünfhundertelf. Das ist zwei hoch neun minus eins, denn neun Einsen.
+Sechstens: Wie viele verschiedene Werte lassen sich mit zwölf Bit darstellen? Zwei hoch zwölf gleich viertausendsechsundneunzig, also null bis viertausendfünfundneunzig.
+
+Fehler und Schwachstellen im Buch
+Das Buch hat in diesem Kapitel mehrere Druckfehler, die in der Prüfungsvorbereitung gefährlich sind.
+Eins. Das Buch schreibt, dezimal fünfzehn sei gleich siebzehn mit der Basis zehn. Richtig ist siebzehn mit der Basis acht, also oktal eins sieben. Dezimal siebzehn wäre natürlich etwas anderes.
+Zwei. Das Buch schreibt, dezimal dreiundsechzig sei gleich drei F mit der Basis zehn. Richtig ist die Basis sechzehn. Im Zehnersystem gibt es die Ziffer F gar nicht.
+Drei. Das Buch gibt den B C D Code von zweihundertvierundsechzig mit eins null eins null an. Das ist falsch und außerdem eine verbotene Vierergruppe. Richtig ist null null eins null, null eins eins null, null eins null null.
+Vier. An mehreren Stellen sind die Hochzahlen verloren gegangen. Es steht dort zwei, Leerzeichen, vier statt zwei hoch vier, oder zwei, Leerzeichen, drei statt zwei hoch drei. Lesen Sie solche Stellen als Potenzen.
+Fünf. Das Buch sagt, man solle dividieren, bis der Quotient kleiner als der Teiler ist. Das ist umständlich und führt leicht dazu, dass die letzte Ziffer vergessen wird. Sicherer ist: Dividieren, bis der Quotient null ist. Der letzte Rest ist dann die höchstwertige Ziffer.
+Sechs. Zur Gruppenbildung: Das Buch sagt richtig, dass man links vom Komma nach links und rechts vom Komma nach rechts gruppiert. Merken Sie sich dazu den Grundsatz: Man beginnt immer am Komma und füllt außen mit Nullen auf.
+
+Prüfungsfallen
+Falle eins: Die Reste bei der Division werden von unten nach oben gelesen. Der erste Rest ist die niedrigstwertige Stelle.
+Falle zwei: Oktal hat drei Bit pro Ziffer, Sechzehner hat vier Bit pro Ziffer. Nicht verwechseln.
+Falle drei: Im Oktalsystem gibt es keine Acht und keine Neun. Eine Zahl wie oktal acht zwei ist ungültig.
+Falle vier: B C D ist nicht dasselbe wie die reine Dualzahl. B C D codiert jede Dezimalziffer einzeln.
+Falle fünf: Mit n Bit gibt es zwei hoch n Werte, der größte Wert ist aber zwei hoch n minus eins.
+Falle sechs: Zweierkomplement heißt umkehren und eins addieren. Nur umkehren ist das Einerkomplement.
+Falle sieben: Die Basis gehört immer dazu. Eins null kann zwei, acht, zehn oder sechzehn bedeuten.
+
+Zusammenfassung
+Eins. Alle besprochenen Systeme sind Stellenwertsysteme. Jede Stelle hat als Stellenwert eine Potenz der Basis.
+Zwei. Das Dualsystem nutzt null und eins und ist die Sprache des Rechners.
+Drei. Oktal fasst drei Bit, Sechzehner vier Bit zu einer Ziffer zusammen. Gruppiert wird vom Komma aus.
+Vier. Ins Zehnersystem: Ziffern mal Stellenwert und addieren. Aus dem Zehnersystem: fortgesetzt dividieren und die Reste von unten nach oben lesen.
+Fünf. Nachkommastellen haben negative Potenzen. Viele Dezimalbrüche sind dual nicht exakt darstellbar.
+Sechs. Der B C D Code stellt jede Dezimalziffer mit vier Bit dar und ist praktisch für Anzeigen.
+Sieben. Negative Zahlen stellt der Rechner im Zweierkomplement dar. Damit wird Subtraktion zur Addition.
+Acht. Das Buch hat mehrere Druckfehler bei Basisangaben, Hochzahlen und beim B C D Beispiel.
+Prüfen Sie sich selbst. Wandeln Sie dezimal hundertachtzig ins Dualsystem, ins Oktalsystem und ins Sechzehnersystem um. Schreiben Sie siebenundneunzig im B C D Code. Und bilden Sie das Zweierkomplement von plus zwölf mit acht Bit. Die Lösungen: eins null eins eins null eins null null, oktal zwei sechs vier, sechzehner B vier. Dann null eins null eins, null eins eins eins. Und eins eins eins eins null eins null null.

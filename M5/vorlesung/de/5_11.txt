@@ -1,0 +1,108 @@
+### 5.11 Elektronische Anzeigen
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt elf, Elektronische Anzeigen.
+Der Lehrplan nennt: Arbeitsweise der gebräuchlichen Anzeigearten, die in modernen Flugzeugen verwendet werden, also Kathodenstrahlröhren, Leuchtdioden und Flüssigkristallanzeigen.
+Für B zwei gilt Stufe zwei.
+
+Teil eins, Einteilung
+Man teilt Anzeigen in zwei Gruppen ein.
+Selbstleuchtende Anzeigen erzeugen ihr Licht selbst. Dazu gehören die Kathodenstrahlröhre, die Leuchtdiode, die organische Leuchtdiode, die Elektrolumineszenzanzeige und die Plasmaanzeige.
+Nicht selbstleuchtende Anzeigen erzeugen kein Licht. Sie steuern fremdes Licht, entweder Umgebungslicht oder eine Hintergrundbeleuchtung. Dazu gehört die Flüssigkristallanzeige.
+
+Teil zwei, die Kathodenstrahlröhre
+Die Kathodenstrahlröhre war die erste Bildschirmtechnik in Flugzeugcockpits. Sie ist ein luftleerer Glaskolben. Es befindet sich also kein Gas darin, auch kein Quecksilber.
+Aufbau
+Am hinteren Ende sitzt das Elektronenstrahlsystem. Eine beheizte Kathode gibt Elektronen ab. Die Kathode ist meist aus Nickel mit einer Oxidschicht und wird von einem Heizfaden erwärmt. Das Steuergitter, auch Wehneltzylinder genannt, ist gegenüber der Kathode negativ und regelt die Zahl der Elektronen und damit die Helligkeit. Anoden mit hoher positiver Spannung beschleunigen die Elektronen und bündeln sie zu einem feinen Strahl.
+Ablenkung
+Der Strahl muss über den ganzen Bildschirm bewegt werden. Bei der elektrostatischen Ablenkung lenken zwei Plattenpaare den Strahl waagerecht und senkrecht ab. Das ist bei Oszilloskopen üblich. Bei der magnetischen Ablenkung erzeugen Spulen am Röhrenhals Magnetfelder, die den Strahl ablenken. Das ist bei Fernsehern und Bildschirmen üblich, weil man so größere Ablenkwinkel erreicht.
+Leuchtschicht
+Die Innenseite des Bildschirms ist mit einem Leuchtstoff beschichtet. Wo der Strahl auftrifft, leuchtet der Leuchtstoff auf. Das Leuchten klingt kurz nach. Diese Nachleuchtdauer bestimmt, wie oft das Bild wiederholt werden muss.
+Farbröhren
+Eine Farbröhre hat drei Elektronenstrahlsysteme, je eines für Rot, Grün und Blau. Der Bildschirm trägt winzige Leuchtpunkte in den drei Farben, immer zu dritt in Gruppen angeordnet. Hinter dem Bildschirm sitzt eine Lochmaske, eine dünne Metallplatte mit sehr vielen Löchern. Sie sorgt dafür, dass jeder Strahl nur die Punkte seiner Farbe trifft. Aus der Mischung der drei Grundfarben entstehen alle Farben. Der Abstand zwischen gleichfarbigen Punkten heißt Punktabstand. Er bestimmt die Bildschärfe.
+Farbröhren waren in Flugzeugcockpits keine kurze Episode. Sie waren von Anfang der achtziger Jahre bis etwa zur Jahrtausendwende Standard, und viele Flugzeuge fliegen noch heute damit.
+Sicherheit
+Eine Kathodenstrahlröhre arbeitet mit Hochspannung von zehn bis über zwanzig Kilovolt, die auch nach dem Abschalten noch lange gespeichert sein kann. Außerdem steht der Glaskolben unter Vakuum und kann beim Bruch nach innen zerbersten und Splitter verschleudern. Deshalb Schutzbrille und Handschuhe tragen, die Röhre nur am Gehäuse und nie am Hals anfassen und die Anode vor Arbeiten entladen.
+Nachteile
+Kathodenstrahlröhren sind schwer, tief, stromhungrig und erzeugen viel Wärme. Deshalb wurden sie durch Flachbildschirme ersetzt.
+
+Teil drei, die Leuchtdiode
+Eine Leuchtdiode ist eine Halbleiterdiode, die Licht abgibt, wenn sie in Durchlassrichtung betrieben wird. Elektronen aus dem n Gebiet treffen am Übergang auf Löcher aus dem p Gebiet und vereinigen sich. Dabei wird Energie als Licht frei. Die Farbe hängt vom Halbleitermaterial ab.
+Galliumarsenid liefert Infrarot. Galliumarsenidphosphid liefert Rot bis Gelb. Galliumphosphid liefert Grün. Galliumnitrid und Indiumgalliumnitrid liefern Blau und, mit einer Leuchtstoffschicht, Weiß. Es gibt also viele Materialien, nicht nur eines.
+Eine Leuchtdiode braucht einen Vorwiderstand, der den Strom begrenzt. Ohne ihn würde sie sofort zerstört. Die Durchlassspannung liegt je nach Farbe zwischen etwa eins Komma acht und drei Komma fünf Volt. Der typische Strom liegt bei etwa zehn bis zwanzig Milliampere.
+Anzeigeformen
+Die Siebensegmentanzeige zeigt Ziffern. Vierzehn und Sechzehnsegmentanzeigen zeigen auch Buchstaben. Punktmatrixanzeigen, zum Beispiel fünf mal sieben Punkte, zeigen beliebige Zeichen.
+Bei mehreren Leuchtdioden in einer Anzeige verbindet man entweder alle Anoden, das ist die gemeinsame Anode, oder alle Kathoden, das ist die gemeinsame Kathode.
+Bei mehrstelligen Anzeigen schaltet man die Stellen im schnellen Wechsel nacheinander ein. Das Auge sieht wegen seiner Trägheit alle Stellen gleichzeitig leuchten. Das spart Leitungen und Treiber.
+Vorteile: robust, langlebig, schnell, stoßfest und sparsam. Leuchtdioden werden heute als Kontrollleuchten, Schalteranzeigen und als Hintergrundbeleuchtung von Flüssigkristallanzeigen verwendet.
+
+Teil vier, die Flüssigkristallanzeige
+Flüssige Kristalle
+Flüssige Kristalle sind Stoffe, die wie Flüssigkeiten fließen, deren Moleküle aber wie in einem Kristall ausgerichtet sind. Ihre Ausrichtung lässt sich mit einem elektrischen Feld ändern. Damit kann man die Polarisationsrichtung von Licht beeinflussen.
+Die verdrillt nematische Zelle
+Die klassische Zelle besteht aus zwei Glasplatten mit durchsichtigen Elektroden. Dazwischen liegt eine dünne Schicht flüssiger Kristalle. Die Moleküle sind so ausgerichtet, dass sie sich von einer Platte zur anderen um neunzig Grad verdrehen. Außen auf den Platten liegen zwei Polarisationsfilter, um neunzig Grad zueinander gedreht.
+Ohne Spannung dreht die verdrillte Schicht die Polarisation des Lichts um neunzig Grad. Das Licht passiert den zweiten Filter. Die Stelle ist hell.
+Mit Spannung richten sich die Moleküle im Feld aus, die Verdrillung verschwindet. Das Licht wird nicht gedreht und vom zweiten Filter gesperrt. Die Stelle ist dunkel.
+Eine solche Anzeige heißt normal weiß, weil sie ohne Spannung hell ist.
+Wechselspannung
+Flüssigkristalle müssen mit Wechselspannung betrieben werden, typisch mit dreißig bis sechzig Hertz. Gleichspannung würde die Kristalle durch Elektrolyse zersetzen.
+Reflektierend und durchleuchtet
+Eine reflektierende Anzeige hat hinten einen Spiegel und nutzt das Umgebungslicht. Sie ist sehr sparsam, aber im Dunkeln unlesbar. Ein Beispiel ist die Armbanduhr. Eine durchleuchtete Anzeige hat eine Hintergrundbeleuchtung. Cockpitbildschirme sind durchleuchtet.
+Weitere Zellarten
+Neben der verdrillt nematischen Zelle gibt es die stark verdrillte Zelle mit größerem Drehwinkel für höheren Kontrast bei passiven Anzeigen, und neuere Zellarten mit besserem Blickwinkel.
+Passive und aktive Matrix
+Bei der passiven Matrix werden die Bildpunkte über Zeilen und Spaltenleitungen angesteuert. Bei vielen Zeilen wird das Bild kontrastarm und träge.
+Bei der aktiven Matrix sitzt an jedem Bildpunkt ein eigener Dünnschichttransistor. Er hält die Spannung am Bildpunkt, bis er wieder angesteuert wird. Das ergibt hohen Kontrast, schnelle Bilder und große Blickwinkel. Alle heutigen Cockpitbildschirme sind Aktivmatrixanzeigen.
+Farbe
+Jeder Bildpunkt besteht aus drei Teilpunkten mit roten, grünen und blauen Farbfiltern. Ein Bildschirm hat also Millionen von Teilpunkten, jeder mit eigenem Transistor.
+Kälte
+Flüssigkristalle werden bei Kälte träge. Deshalb haben Cockpitanzeigen oft eine Heizung, damit sie nach einer kalten Nacht schnell betriebsbereit sind.
+Vorteile: flach, leicht, sparsam, wenig Wärme, scharfes Bild, gut lesbar auch bei Sonnenlicht. Nachteile: begrenzter Blickwinkel bei einfachen Zellen, Kälteträgheit und Abhängigkeit von der Hintergrundbeleuchtung.
+
+Teil fünf, weitere Anzeigetechniken
+Organische Leuchtdioden bestehen aus dünnen organischen Schichten, die selbst leuchten. Sie brauchen keine Hintergrundbeleuchtung und haben tiefes Schwarz. In der Luftfahrt werden sie zunehmend in Kabinen und Bediengeräten eingesetzt.
+Elektrolumineszenzanzeigen nutzen einen Leuchtstoff zwischen zwei Elektroden, der bei Wechselspannung leuchtet. Man findet sie in Beleuchtungsfolien und Bedientafeln.
+Plasmaanzeigen nutzen kleine gasgefüllte Zellen, die durch Gasentladung leuchten. In Cockpits spielen sie kaum eine Rolle.
+Die Blickfelddarstellung projiziert Fluginformationen auf eine durchsichtige Scheibe vor den Augen des Piloten, auf unendlich fokussiert. Der Pilot sieht die Daten über der Außenwelt, ohne den Blick zu senken.
+
+Teil sechs, Anzeigen im Vergleich und in der Instandhaltung
+Vergleichen wir die drei Haupttechniken.
+Die Kathodenstrahlröhre hat sehr gute Farben, großen Blickwinkel und schnelle Bilder. Sie ist aber schwer, tief, braucht Hochspannung und viel Strom und erzeugt viel Wärme. Ihre Helligkeit lässt mit dem Alter nach, und eingebrannte Bilder sind möglich, wenn dasselbe Bild lange stehen bleibt.
+Die Leuchtdiode ist robust, langlebig und sehr hell. Als Einzelleuchte oder Ziffernanzeige ideal, als großer Bildschirm im Cockpit bisher nicht üblich, außer als Hintergrundbeleuchtung.
+Die Flüssigkristallanzeige ist flach, leicht und sparsam. Mit aktiver Matrix und Leuchtdiodenhintergrundbeleuchtung ist sie heute Standard. Schwachstellen sind Kälte, Blickwinkel bei einfachen Zellen und ausgefallene Bildpunkte.
+Prüfung von Bildschirmen
+Bei Flüssigkristallbildschirmen gibt es Grenzwerte für fehlerhafte Bildpunkte. Ein Bildpunkt kann dauernd dunkel oder dauernd hell sein. Das Wartungshandbuch oder die Komponentenwartungsanweisung legt fest, wie viele solcher Punkte in welchen Bereichen des Bildschirms erlaubt sind. In der Mitte, wo zum Beispiel die Fluglage dargestellt wird, sind die Grenzen strenger.
+Weitere Prüfpunkte sind gleichmäßige Helligkeit, Farbtreue, Ausfall der Hintergrundbeleuchtung, Flackern und Lesbarkeit bei Sonnenlicht. Die Bildschirme haben eingebaute Testbilder, die über den Wartungsrechner oder eine Taste aufgerufen werden.
+Helligkeitsregelung
+Cockpitbildschirme müssen bei direktem Sonnenlicht ebenso lesbar sein wie nachts. Der Regelbereich ist sehr groß. Ein Lichtsensor regelt selbsttätig, der Pilot kann von Hand nachstellen. Bei Nachtsichtgeräten, etwa in Hubschraubern, muss die Beleuchtung außerdem mit den Nachtsichtgeräten verträglich sein.
+Reinigung
+Bildschirmoberflächen haben entspiegelnde Beschichtungen. Sie dürfen nur mit den zugelassenen Mitteln und weichen Tüchern gereinigt werden. Scharfe Reiniger zerstören die Beschichtung.
+Kühlung
+Auch Flüssigkristallbildschirme brauchen Kühlung, vor allem wegen der Hintergrundbeleuchtung und der Elektronik. Ein Ausfall der Kühlung führt zu Überhitzung, die die Bildschirme schützend abschalten.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch sagt, in der Kathodenstrahlröhre befinde sich Quecksilbergas. Die Röhre ist luftleer.
+Zwei. Das Buch erweckt den Eindruck, Farbröhren seien im Cockpit nur kurz verwendet worden. Sie waren rund zwanzig Jahre Standard.
+Drei. Das Buch nennt Wolfram als Kathodenmaterial. Bildröhren nutzen meist indirekt beheizte Oxidkathoden.
+Vier. Das Buch nennt nur Galliumarsenidphosphid als Leuchtdiodenmaterial. Es gibt viele Materialien, je nach Farbe.
+Fünf. Das Buch verwendet aktive Anzeige im Sinne von selbstleuchtend. Aktive Matrix heißt etwas anderes, nämlich ein Transistor je Bildpunkt.
+Sechs. Das Buch spricht von tausenden Flüssigkristallzellen. Ein moderner Bildschirm hat Millionen Teilpunkte.
+Sieben. Das Buch beschreibt nur die verdrillt nematische Zelle und keine weiteren Arten.
+
+Prüfungsfallen
+Falle eins: Die Flüssigkristallanzeige erzeugt kein eigenes Licht.
+Falle zwei: Flüssigkristalle brauchen Wechselspannung.
+Falle drei: Die normal weiße Zelle ist ohne Spannung hell.
+Falle vier: Eine Leuchtdiode braucht einen Vorwiderstand.
+Falle fünf: Die Lochmaske sorgt dafür, dass jeder Strahl nur seine Farbe trifft.
+Falle sechs: Die Kathodenstrahlröhre speichert gefährliche Hochspannung auch nach dem Abschalten.
+Falle sieben: Aktive Matrix bedeutet ein Transistor je Bildpunkt.
+
+Zusammenfassung
+Eins. Anzeigen sind selbstleuchtend oder nicht selbstleuchtend.
+Zwei. Die Kathodenstrahlröhre erzeugt einen Elektronenstrahl, lenkt ihn ab und lässt einen Leuchtstoff leuchten.
+Drei. Farbröhren haben drei Strahlsysteme, Farbpunkte in Dreiergruppen und eine Lochmaske.
+Vier. Leuchtdioden geben beim Vereinigen von Elektronen und Löchern Licht ab. Die Farbe hängt vom Material ab.
+Fünf. Flüssigkristallanzeigen drehen die Polarisation des Lichts und brauchen Polarisationsfilter, Wechselspannung und meist eine Hintergrundbeleuchtung.
+Sechs. Cockpitbildschirme sind Farbaktivmatrixanzeigen mit Dünnschichttransistoren und Heizung.
+Sieben. Organische Leuchtdioden, Elektrolumineszenz und Blickfelddarstellung ergänzen das Bild.
+Acht. Das Buch irrt beim Quecksilber, beim Kathodenmaterial und beim Begriff der aktiven Anzeige.
+Prüfen Sie sich selbst. Erklären Sie, warum eine normal weiße Flüssigkristallzelle ohne Spannung hell ist. Nennen Sie zwei Gefahren beim Umgang mit Kathodenstrahlröhren. Und erklären Sie den Vorteil der aktiven Matrix.

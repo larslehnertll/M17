@@ -1,0 +1,104 @@
+### 5.9 Multiplexing
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point nine, Multiplexing.
+The EASA syllabus lists: operation, application and identification in logic diagrams of multiplexers and demultiplexers.
+For the B two licence this is level two. You must understand what a multiplexer and a demultiplexer do, how they work inside, where they are used in the aircraft, and you must recognise them in a logic diagram.
+
+Part one, transmission directions
+Before we talk about multiplexing, the book defines the directions of a communication channel. We met these terms already with the data buses.
+Simplex: data flows in one direction only, from a transmitter to one or more receivers. The receiver cannot answer on the same channel. The example in aircraft is A R I N C four two nine.
+Half duplex: data can flow in both directions, but not at the same time. The book compares it with a one lane bridge, where traffic from both sides must take turns. A two way radio with a push to talk button is half duplex. A R I N C six two nine and M I L standard one five five three are half duplex.
+Full duplex, or just duplex: data flows in both directions at the same time, like a two lane bridge. A telephone call is full duplex. Switched ethernet and A F D X are full duplex.
+The book says that simplex channels are not often used, because it is not possible to send error or control signals back to the transmitter. That is a strange statement for aviation, because the most widely used aircraft data bus, A R I N C four two nine, is simplex. In practice, if a reply is needed, a second simplex bus is installed in the other direction.
+
+Part two, the idea of multiplexing
+Multiplexing means sending several signals over one common channel. The book says it nicely: a single wire is made to think it is many wires. Instead of running one cable for each signal, all the signals share one cable, and at the other end they are separated again.
+The device that combines the signals at the sending end is the multiplexer, often abbreviated M U X. The device that separates them at the receiving end is the demultiplexer, D E M U X.
+There are two basic methods: frequency division multiplexing and time division multiplexing. In fibre optics a third method, wavelength division multiplexing, is used, which we will meet in sub-module five point ten.
+
+Frequency division multiplexing
+In frequency division multiplexing, F D M, each signal is given its own frequency band. Each signal modulates a carrier of a different frequency. All the modulated carriers are added together and sent on the same cable at the same time. At the receiving end, band pass filters separate the frequency bands, and each signal is demodulated.
+The book's example is the telephone network. A voice channel needs about three kilohertz of bandwidth. A long distance cable with a bandwidth of three megahertz could carry about one thousand voice channels side by side.
+Radio and television broadcasting are also a form of F D M: many stations share the air, each on its own frequency.
+The key point: in F D M, all signals are transmitted at the same time, but at different frequencies.
+
+Time division multiplexing
+In time division multiplexing, T D M, each signal gets the whole channel for a short time slot, one after another, in a repeating sequence. The multiplexer takes a sample from input one, then from input two, then from input three, and so on, and then starts again with input one. At the receiving end, the demultiplexer distributes each sample to the correct output, synchronised with the multiplexer.
+The key point: in T D M, all signals use the same frequency band, but at different times.
+For this to work, the multiplexer must sample each input often enough. Remember the sampling rule from sub-module five point three: at least twice the highest frequency of the signal. And the demultiplexer must know which slot belongs to which signal. This is done either by a fixed timing with synchronisation pulses, or by giving each data word a label or address. The book's note mentions this: each signal is assigned a label or address, so that the receiver can route it correctly.
+A R I N C four two nine is in fact a form of time division multiplexing. Many parameters, airspeed, altitude, vertical speed and so on, are sent one after another on the same pair of wires, and each word carries a label that tells the receiver which parameter it is. The difference to classic T D M is that there are no fixed time slots, the label does the identification.
+Digital systems use T D M almost everywhere, because it is easy to implement with logic circuits.
+
+Part three, the multiplexer as a logic circuit
+In a logic diagram, a multiplexer is a data selector. It has several data inputs, one output, and a set of select inputs, also called address inputs or control inputs. The binary number on the select inputs determines which data input is connected to the output.
+With n select inputs, you can select one of two to the power n data inputs. So a two to one multiplexer has one select line. A four to one multiplexer has two select lines. An eight to one multiplexer has three select lines. A sixteen to one multiplexer has four select lines.
+Many multiplexers also have an enable input, also called strobe. When the enable is inactive, the output is forced to zero or to high impedance, regardless of the inputs.
+
+Inside a four to one multiplexer
+Let us build a four to one multiplexer from gates. The data inputs are D zero to D three. The select inputs are S one and S zero.
+There are four AND gates, one for each data input. Each AND gate has three inputs: its data input and the two select lines, some of them inverted.
+The AND gate for D zero receives D zero, S one bar and S zero bar. So it passes D zero only when the select code is zero zero.
+The AND gate for D one receives D one, S one bar and S zero. It passes D one when the select code is zero one.
+The AND gate for D two receives D two, S one and S zero bar. It passes D two for select code one zero.
+The AND gate for D three receives D three, S one and S zero. It passes D three for select code one one.
+For any select code, exactly one AND gate is enabled. The other three have at least one zero input and give zero. The outputs of the four AND gates go to one OR gate, which delivers the selected data to the output.
+You can see that the select inputs and the inverters form a decoder, which enables one AND gate at a time. A multiplexer is a decoder with an AND OR data path added.
+If you make the select code count from zero zero to one one continuously, driven by a counter, the multiplexer takes each input in turn and puts it on the output. That is exactly time division multiplexing. The same circuit also converts parallel data to serial data: put an eight bit word on the eight data inputs of an eight to one multiplexer, count through the select codes, and the bits appear one after another at the output.
+
+The demultiplexer as a logic circuit
+A demultiplexer does the opposite. It has one data input, several outputs, and select inputs. The select code determines to which output the input data is routed. All other outputs stay at zero.
+A one to four demultiplexer has two select lines and four outputs. Inside it has four AND gates. Each AND gate receives the data input and the select lines, inverted or not, exactly as in the multiplexer. Only the AND gate whose select combination is present passes the data. There is no OR gate, because each AND gate output is a separate output.
+Now an important observation. If you hold the data input of a demultiplexer permanently at one, then the output that is selected goes high, and all others are low. That is exactly a decoder. That is why many integrated circuits are sold as decoder or demultiplexer, for example the three to eight decoder demultiplexer. The enable input of the decoder becomes the data input of the demultiplexer.
+
+Identification in logic diagrams
+How do you recognise a multiplexer or demultiplexer in a diagram?
+The usual symbol is a trapezoid, a box with one long side and one short side. For a multiplexer, the many inputs are on the long side and the single output on the short side. For a demultiplexer it is the other way round: the single input on the short side, the many outputs on the long side. The select lines enter from the top or bottom edge.
+In rectangular symbols, the box is labelled M U X or D M U X, sometimes D E M U X, with the data inputs numbered zero, one, two and so on, and the select inputs often labelled S zero, S one, or A, B, C, or G for the enable.
+If the diagram is drawn with gates, look for this pattern: several AND gates, each enabled by a different combination of the same select lines with or without inverters, and their outputs joined in an OR gate. That is a multiplexer. The same AND gates without an OR gate, but with a common data input, is a demultiplexer.
+When you interpret such a diagram, ask: which select code is present, and therefore which input is connected to which output?
+
+Analogue multiplexers
+Multiplexers can also switch analogue signals. An analogue multiplexer uses electronic switches, usually field effect transistors, instead of logic gates. This is a supplement but very common in avionics.
+A typical use is in a data acquisition unit. Instead of one expensive analogue to digital converter for each sensor, one A D C is shared. An analogue multiplexer connects the sensors one after another to the A D C. The computer sets the select code, waits for the signal to settle, starts the conversion, stores the result, and moves to the next channel.
+
+Part four, aircraft applications
+Flight data acquisition
+The flight data acquisition unit collects hundreds of parameters: analogue signals, discretes, synchro signals, and A R I N C four two nine words. It multiplexes them, converts them, and builds one serial data stream in the A R I N C seven one seven format, organised in frames and subframes with fixed time slots for each parameter. This single stream goes to the flight data recorder. The book notes that modern digital flight data recorders consolidate information from many avionics systems into one data stream. This is a textbook example of time division multiplexing.
+
+Passenger entertainment
+The book describes a basic passenger entertainment system. A multiplexer selects in turn the audio channels: for example twelve music channels, passenger announcements and video sound. An A D C digitises them, and they are sent as one serial data stream through the cabin to the seats. In each seat electronics box, a demultiplexer picks out the channel that the passenger has selected, and a D A C converts it back to audio for the headphones.
+The advantage is enormous. Without multiplexing, every seat would need a separate pair of wires for each channel. With multiplexing, one cable runs along the seat rows.
+The book's example with twelve music channels and tape signals describes an older system. Modern entertainment systems use ethernet networks and video on demand, but the principle of sharing one medium among many signals remains.
+
+Cabin systems
+Cabin systems such as the Airbus cabin intercommunication data system, which we will meet in sub-module five point fifteen, use multiplexed data buses to the decoder and encoder units in the cabin. Each unit controls lights, signs, loudspeakers and call buttons in its area. Instead of thousands of individual wires, a few data buses run through the cabin.
+
+Inside computers
+Inside every computer, multiplexers select between data sources, for example which register is connected to the A L U input. Demultiplexers and decoders select memory chips by address. And parallel to serial conversion for the data buses uses multiplexing.
+
+Errors and weak points in the source book
+One. The book says simplex channels are not often used because no error or control signals can be sent back. In aviation, the simplex A R I N C four two nine bus is the most widely used bus of all.
+Two. The book does not show how a multiplexer or demultiplexer is built from gates, or how to identify them in logic diagrams, although the syllabus asks for this explicitly.
+Three. The book's note says the address bus ensures that signals are labelled correctly. On an aircraft serial bus there is no separate address bus. The label or address is part of each data word.
+Four. The book's passenger entertainment example describes an old analogue era system with tape signals. Modern systems are network based.
+
+Exam traps
+Trap one: multiplexer, many inputs, one output. Demultiplexer, one input, many outputs.
+Trap two: with n select lines, two to the power n channels. Eight inputs need three select lines.
+Trap three: F D M, different frequencies at the same time. T D M, the same frequency at different times.
+Trap four: a demultiplexer with its data input held at one works as a decoder.
+Trap five: a multiplexer can convert parallel data into serial data.
+Trap six: in logic diagrams the multiplexer is a trapezoid with the inputs on the long side.
+Trap seven: the enable or strobe input must be active for the multiplexer to work.
+Trap eight: simplex is one way, half duplex both ways in turn, full duplex both ways at the same time.
+
+Summary
+Let us sum up sub-module five point nine.
+One. Multiplexing lets many signals share one channel and saves wiring.
+Two. Frequency division multiplexing gives each signal its own frequency band. Time division multiplexing gives each signal its own time slot.
+Three. A multiplexer is a data selector: the select code connects one of two to the power n inputs to the output.
+Four. Inside, it is a set of AND gates enabled by decoded select lines, followed by an OR gate.
+Five. A demultiplexer routes one input to one of several outputs and is closely related to the decoder.
+Six. In diagrams, look for the trapezoid symbol or the AND OR pattern with common select lines.
+Seven. Aircraft uses include flight data acquisition, entertainment systems, cabin systems and every computer.
+Eight. A R I N C four two nine is a labelled form of time division multiplexing on a simplex bus.
+Now test yourself. How many select lines does a sixteen to one multiplexer need? You should say four. Describe the gate structure of a four to one multiplexer. And explain the difference between F D M and T D M. If you can do that, you have mastered this sub-module.

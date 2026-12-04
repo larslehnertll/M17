@@ -1,0 +1,189 @@
+### 5.1 Electronic Instrument Systems
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point one, Electronic Instrument Systems.
+The EASA syllabus lists one item here: typical systems arrangements and cockpit layout of electronic instrument systems.
+For the B two licence this is level three. Level three is the highest level in the Part sixty six syllabus. It means you need a detailed knowledge of the theoretical and practical aspects. You must be able to combine and apply the separate elements of knowledge in a logical way, and you must be able to interpret results from various sources and take corrective action where appropriate. In plain words: you must not only know what a primary flight display shows, you must understand how the display system is built, where the data comes from, what happens when a part fails, and what a technician does about it.
+This lecture is therefore long. We will go from the classic instrument panel to the modern glass cockpit, then look at the Boeing and the Airbus philosophy, then at the architecture behind the screens, the reversion and switching logic, the colours and alert levels, and finally the maintenance aspects.
+
+Part one, from the classic panel to the glass cockpit
+The basic T
+Early transport aircraft used mechanical and electromechanical instruments. The flight instruments were arranged in the classic basic T. In the centre of the top row is the attitude indicator, also called the artificial horizon. To the left of it is the airspeed indicator. To the right of it is the altimeter. Below the attitude indicator is the heading instrument, first the directional gyro and later the horizontal situation indicator. The vertical speed indicator and the turn and slip indicator sit next to this T.
+The reason for the T is scanning. The attitude indicator is the master instrument. The pilot's eyes go out from the attitude indicator to speed, to altitude, to heading and back again. A fixed arrangement means that every pilot on every aircraft finds the same information in the same place. Keep this in mind, because the modern primary flight display still follows exactly the same T layout, only on one screen.
+A large classic aircraft such as the Boeing seven four seven classic had well over one hundred individual instruments, lights and gauges. The engine instruments alone filled the centre panel, and a flight engineer sat at a separate panel to monitor fuel, hydraulics, electrics and pressurisation.
+
+A D I and H S I
+The first step of improvement was the attitude director indicator, A D I, and the horizontal situation indicator, H S I. The A D I combined the artificial horizon with the flight director command bars, so the pilot saw attitude and steering commands in one instrument. The H S I combined the heading card with course deviation, glideslope deviation and distance information.
+These were still electromechanical instruments, driven by synchros, servo motors and many moving parts. They were expensive, heavy, and needed a lot of maintenance.
+
+E A D I and E H S I
+When cathode ray tubes became available in a suitable size and with acceptable reliability, the mechanical A D I and H S I were replaced by the electronic attitude director indicator, E A D I, and the electronic horizontal situation indicator, E H S I. This happened at the beginning of the nineteen eighties. The Boeing seven six seven and seven five seven, which entered service in nineteen eighty two and nineteen eighty three, and the Airbus A three ten from nineteen eighty three were the first airliners with electronic flight instrument systems.
+Now an important point. The source book says that glass cockpit technology was introduced in the late nineteen eighties with early C R T displays in the M D eighty series. That is not correct. The glass cockpit started about five years earlier, with the Boeing seven six seven and seven five seven and the Airbus A three ten. The M D eighty series mostly kept conventional instruments, and only the later M D eighty eight offered an electronic flight instrument option. Remember the Boeing seven six seven and the A three ten as the pioneers.
+On these first glass cockpits, the airspeed indicator and altimeter were often still separate electromechanical instruments, driven by the air data computers and placed around the E A D I and E H S I in the basic T arrangement. The source book mentions this too.
+
+The full glass cockpit
+A full electronic flight instrument system, E F I S, commonly called a glass cockpit, consists of a primary flight display and a navigation display for each pilot, plus a two screen display system for the engine and aircraft systems in the centre. So typically six screens. On the Airbus A three twenty all six display units are identical and carry the same part number. Four are used for E F I S, that is two primary flight displays and two navigation displays, and two for the engine and system display, which Airbus calls E C A M.
+The primary flight display, P F D, grew out of the E A D I. It now also shows speed, altitude and vertical speed. The navigation display, N D, grew out of the E H S I.
+The glass cockpit together with automatic system monitoring made the flight engineer unnecessary. The monitoring and alerting functions that the flight engineer used to perform are now done by computers which watch hundreds of parameters and present only what the crew needs.
+
+Part two, what the displays show
+The primary flight display
+The P F D is the modern basic T on one screen. In the centre is the attitude sphere, blue sky above, brown ground below, with pitch scale, roll scale and the aircraft symbol. The flight director bars or the flight path vector are shown over it.
+On the left is the speed tape. It shows the current speed, the speed trend arrow, the selected speed, and the speed limits. On an Airbus you see the red and black barber pole for maximum speed and the amber and red strip for the low speed protections. On a Boeing you see the minimum and maximum manoeuvring speed bands.
+On the right is the altitude tape with the current altitude, the selected altitude, the barometric setting below it, and next to it the vertical speed scale.
+At the bottom is the heading or track scale.
+At the top is the flight mode annunciator. It shows which autothrottle mode, which vertical mode and which lateral mode are active, and which autopilots and flight directors are engaged.
+In addition, the P F D shows the localiser and glideslope deviation scales, the radio altitude, the decision height or minimum descent altitude, and marker beacon indications.
+The source book adds a sensible point: some information, for example I L S deviation, is shown on both the P F D and the navigation display. That is intended. It gives redundancy and the pilot sees it wherever they are looking.
+
+The navigation display
+The N D shows the aircraft's position and its relation to the route, the navigation aids and the surroundings. It has several modes.
+On Boeing aircraft the modes are A P P, V O R, MAP and PLAN. A P P and V O R show a compass rose with course deviation like an old H S I. MAP mode shows the flight plan route from the flight management computer against a moving map, with the aircraft symbol fixed and the map moving under it. PLAN mode shows a static map oriented to true north, used to review the route.
+On Airbus aircraft the modes are called ROSE I L S, ROSE V O R, ROSE NAV, ARC and PLAN. ARC is the normal forward looking map view.
+In addition the N D can overlay weather radar returns, terrain from the enhanced ground proximity warning system, traffic from the collision avoidance system, and windshear warnings from the predictive windshear function of the weather radar. The source book calls the predictive windshear system a system for weather turbulence alerts. That is not precise. Predictive windshear detects windshear ahead of the aircraft by measuring the Doppler shift of rain and particle returns. It is not a turbulence warning.
+The N D also shows ground speed, true airspeed, wind, the distance and time to the next waypoint, and the source of the navigation information.
+
+Display colours
+Colours are not decoration. They carry meaning, and in the exam you must know the common conventions.
+Red means warning. A condition that needs immediate action. Also limits that must not be exceeded.
+Amber, sometimes called yellow, means caution. A condition that needs awareness and possibly action. On Boeing E F I S, failure flags are usually amber.
+Green means normal operation, engaged modes, and valid data.
+White is used for scales, titles, current values and remarks.
+Cyan, a light blue, is used for selected values and for actions the crew should carry out. On Airbus E C A M, actions to be carried out are shown in cyan.
+Magenta is used on Boeing for active flight plan and command data from the flight management computer. On Airbus magenta is used for constraints and special messages.
+The background is black, and on the attitude display sky is blue and ground is brown.
+The source book says a standard configuration uses six colours and a few pages later that the displays produce seven colours. Both statements are found in the literature, because it depends on whether you count black. Do not worry about the number, learn what each colour means.
+
+Part three, the Boeing philosophy: E F I S and E I C A S
+On Boeing aircraft the engine and system display system is called E I C A S, engine indicating and crew alerting system. It is also used by Embraer, Bombardier and other manufacturers.
+E I C A S has two display units, normally stacked one above the other in the centre of the instrument panel.
+The upper display shows the primary engine parameters, for example E P R or N one, and exhaust gas temperature. It also shows the crew alert messages.
+The lower display shows the secondary engine parameters, for example N two, fuel flow, oil pressure, oil temperature, oil quantity and vibration. Depending on the aircraft type it also shows system synoptics such as fuel, hydraulics, electrics, doors and flight controls, and the status page.
+Classic E I C A S, as on the seven five seven and seven six seven, had two E I C A S computers, left and right. One is active, the other is in standby and takes over automatically or by manual selection if the active one fails.
+
+E I C A S display modes
+The classic E I C A S has three modes.
+Operational mode is used in flight. The display shows the engine operating information and any alerts. Often the lower display is blank in flight to reduce clutter and can be selected by the crew.
+Status mode shows data needed to determine whether the aircraft can be dispatched, related to the minimum equipment list. It shows flight control surface positions, selected system parameters and equipment status messages on the lower display. It is used on the ground before flight or before shutdown.
+Maintenance mode gives maintenance engineers several pages of data for troubleshooting and testing. These pages are presented on the lower display and are not available in flight. The book says there are five maintenance formats on the classic system.
+
+E I C A S alert levels
+E I C A S monitors several hundred inputs. The source book says over four hundred sensors. The alert messages are sorted by urgency.
+Level A is a warning. It requires immediate crew action. The message is red, the red master warning light comes on, and there is an aural warning such as the fire bell or a siren.
+Level B is a caution. It requires immediate crew awareness and future action. The message is amber, the amber master caution light comes on, and there is an aural tone, a beeper.
+Level C is an advisory. It requires crew awareness only. The message is amber, but there is no master light and no sound. To distinguish it from a caution, it is indented one space to the right.
+In later Boeing aircraft there are also white memo messages that remind the crew of selected configurations, for example a parking brake set.
+Next to the displays there is a cancel switch, which removes caution and advisory messages from the display, and a recall switch, which brings them back. Warnings cannot be cancelled. When a fault clears, the message disappears and the messages below move up.
+
+The maintenance control panel
+On classic E I C A S there is a maintenance control panel for the technician. With it you select the maintenance pages and you can retrieve recorded events. Failures detected in flight are recorded automatically as an auto event. The crew or technician can also record a manual event, which stores a snapshot of the parameters at that moment. Both can be displayed through the event record switch.
+On modern Boeing aircraft such as the seven seven seven and seven eight seven, these functions have moved into the central maintenance computer and the maintenance pages are accessed through the multifunction display or a maintenance terminal.
+
+Part four, the Airbus philosophy: E F I S and E C A M
+On Airbus aircraft the equivalent system is E C A M, electronic centralised aircraft monitor. The philosophy is different from E I C A S. E C A M is built around the idea of telling the crew what has failed and what to do about it, in checklist form, together with diagrams of the affected system.
+On the A three ten, the first E C A M aircraft, the engine instruments were still conventional instruments, and the two E C A M screens showed only system information. From the A three twenty onward, the primary engine parameters moved onto the upper E C A M screen.
+On the A three twenty, the upper display is the engine and warning display. It shows the primary engine parameters, fuel on board, flap and slat position, and the warning and caution messages with the actions to be taken. The lower display is the system display. It shows system synoptic pages such as hydraulics, electrics, fuel, bleed, air conditioning, doors, wheels and flight controls, and the status page.
+
+E C A M computers
+On the A three twenty the E C A M and E F I S are fed by a set of computers.
+Two flight warning computers, F W C, generate the warnings and cautions, the aural alerts and the checklists. They receive data directly from aircraft sensors for the most important warnings, and the rest through the system data acquisition concentrators.
+Two system data acquisition concentrators, S D A C, collect data from the aircraft systems and send it to the display management computers and to the flight warning computers.
+Three display management computers, D M C, generate the images for all six display units. D M C one normally feeds the captain's P F D and N D and the upper E C A M screen. D M C two feeds the first officer's side and the lower E C A M screen. D M C three is a standby that can replace either of them by a switch.
+Note that the source book describes E I C A S and E C A M as two display units, a control panel and two computers with one active and one standby. That is true for classic E I C A S. For E C A M it is simplified. The real Airbus architecture spreads the work across flight warning computers, data concentrators and display management computers.
+
+E C A M display modes
+E C A M has four display modes.
+Flight phase related mode is the normal automatic mode. The lower display shows the page that fits the current flight phase. For example, during pre-flight it shows the door page, during engine start the engine page, and after landing the wheel page.
+Advisory mode is triggered when a parameter drifts out of its normal range before it becomes a failure. The relevant system page appears and the parameter pulses.
+Failure related mode takes priority over all other modes, including manual selection. The warning appears on the upper display with the actions in cyan, and the affected system page appears automatically on the lower display.
+Manual mode allows the crew to select any system page with push buttons on the E C A M control panel.
+Further features: a failure of a system that affects other systems is shown with the title of the affected system boxed. A primary failure has its title underlined. When the crew has done the actions, they press CLEAR. When all failures have been cleared, the status page appears. It shows the operational summary: inoperative systems, limitations, procedures for approach and landing, and the remaining landing capability.
+The source book says that the status messages appear on the left hand unit and at the same time that the units are arranged vertically. On the A three ten the two E C A M screens were side by side, with warnings on the left. On the A three twenty and all later types, they are one above the other, and status appears on the lower system display.
+
+Airbus alert levels
+Airbus uses levels counted the other way round from Boeing.
+Level three is a warning. Red, master warning light, continuous repetitive chime or a specific aural like the fire bell.
+Level two is a caution. Amber, master caution light, single chime.
+Level one is an advisory or a caution that needs only monitoring. Amber, no master light, no sound.
+Remember: Boeing level A is the most urgent, Airbus level three is the most urgent. Both use red for warnings and amber for cautions.
+
+Part five, the architecture behind the screens
+Symbol generators and display computers
+A display unit does not decide what to show. It shows what a computer tells it. In early E F I S this computer was called the symbol generator. It received analogue, discrete and digital signals from the aircraft systems, combined them, generated the symbols and sent the video signals to the display units. It also monitored the system and controlled power and brightness.
+On the seven five seven and seven six seven there were three symbol generators: left, centre and right. The centre one was a spare. If the left or right symbol generator failed, a switch on the instrument panel transferred the display to the centre symbol generator. The switching was done by relays powered by the aircraft D C supply.
+In later systems the function is called display management computer, as on Airbus, or display electronics unit, as on the Boeing seven three seven next generation. In the newest aircraft the display unit itself contains the graphics computer, and the data comes from the integrated modular avionics over a network.
+
+Inside the display unit
+A classic E F I S display unit contains several cards. A power supply that converts aircraft power into the required voltages and monitors them. A video and monitor card with a processor, the red, green and blue video amplifiers and monitoring logic. An interconnect card with digital line receivers, which takes the data from the symbol generators. And, in the C R T era, the high voltage supply and the deflection circuits.
+Early C R T displays used two drawing methods. Stroke writing, also called calligraphic writing, moves the electron beam directly along the lines of each symbol, like a pen. It gives very sharp symbols and good brightness. Raster scanning sweeps the beam line by line over the whole screen, like a television, and is used to fill large areas such as the sky and ground. Many E F I S tubes used a hybrid: raster for the background, stroke for the symbols.
+Modern displays are active matrix liquid crystal displays with L E D backlighting. We will look at the display technologies in detail in sub-module five point eleven.
+
+Inputs to the display system
+The display system is the end of a long chain. Attitude and heading come from the inertial reference system. Speed, altitude and vertical speed come from the air data computers or air data inertial reference units. Navigation data and the flight plan come from the flight management computer. Radio data comes from the I L S, V O R, D M E and radio altimeter receivers. Modes come from the flight control computers and the autothrottle. Engine data comes from the engine control units. Weather comes from the weather radar, traffic from the collision avoidance system, terrain from the ground proximity warning computer.
+All of this is transmitted over data buses, on older aircraft mainly A R I N C four two nine, on newer ones A R I N C six two nine or the switched ethernet network called A F D X. We cover these in sub-module five point four.
+For you as a technician this means: a wrong or missing indication on a display is often not a display fault. It may be a failed sensor, a failed computer, a broken data bus wire, or a wrong source selection. Level three means you must be able to follow this chain logically.
+
+Control panels
+Each pilot has an E F I S control panel. On it the pilot sets the barometric reference, the minimums, the N D mode and range, and the map options such as waypoints, airports, navigation aids, weather radar and terrain. On Airbus these panels are part of the flight control unit on the glareshield.
+There are also source selection switches. They allow the crew to choose which air data computer, which inertial reference unit, which flight management computer or which display computer feeds each side. On the Airbus these are on the switching panel, with selectors for attitude and heading, air data, E F I S display management computer, and the E C A M and N D transfer.
+A remote light sensor, a photodiode on the flight deck, measures the ambient light and adjusts the display brightness automatically. In addition the pilots have manual brightness controls.
+
+Reversion and reconfiguration
+Glass cockpits are designed so that no single failure leaves the crew without essential information. This is done by automatic and manual transfer.
+On the A three twenty, if a P F D fails, the P F D image automatically moves to the N D screen on that side. The pilot can also swap P F D and N D with a transfer push button.
+If the upper E C A M display fails, the engine and warning page automatically moves to the lower display. If both E C A M displays fail, the crew can move the engine and warning page to one of the navigation displays with the E C A M N D transfer selector.
+If a display management computer fails, the affected screens show a failure message and the crew selects D M C three.
+On Boeing aircraft, similar transfer switches exist, for example to move the primary flight display or the engine display to another screen, and to select an alternate display source.
+
+Standby instruments
+Despite all this redundancy, regulation requires independent standby instruments. On older aircraft these were a standby attitude indicator, a standby altimeter and a standby airspeed indicator, all mechanical or electromechanical. Today most aircraft have an integrated standby instrument system, which shows attitude, speed, altitude and heading on one small display. It has its own pressure sensors and inertial sensors and is powered from the essential bus or a battery, so that it remains available even after a total loss of the main display system.
+The source book says that on the A three fifty the larger displays eliminate the need for separate conventional air data instruments for each pilot. That is right in the sense that there are no separate mechanical instruments next to each P F D. But a standby instrument still exists.
+
+Typical cockpit layouts
+Let us look at some examples, because the syllabus asks for typical systems arrangements and cockpit layout.
+The Airbus A three twenty family has six identical display units: P F D and N D for each pilot, and the two E C A M screens in the centre, one above the other. Below them on the pedestal are the E C A M control panel and the multipurpose control and display units.
+The Boeing seven three seven next generation also has six display units: outboard P F D, inboard N D, and in the centre the upper engine display and a lower multifunction display.
+The Boeing seven seven seven has six flat panel liquid crystal displays of eight by eight inches. The book states this correctly.
+The Airbus A three eighty has eight large displays: P F D and N D for each pilot, the engine and warning display, the system display, and two onboard information system screens at the side consoles.
+The Boeing seven eight seven has five large fifteen inch displays and two head up displays. The Airbus A three fifty has six large displays of the same size, all interchangeable.
+The trend is clear: fewer, larger, interchangeable screens, with the content freely reconfigurable by software.
+
+Part six, maintenance aspects
+For the B two technician the electronic instrument system is everyday work. Here are the main points.
+First, interchangeability. On many aircraft all display units have the same part number. A classic troubleshooting trick is to swap two display units, if the maintenance manual allows it. If the fault moves with the unit, the unit is faulty. If the fault stays at the position, the cause is in the wiring, the computer or the source. Always follow the maintenance manual and record the swap.
+Second, built in test. Display units and display computers have built in test equipment. After replacement you run the system test from the maintenance computer or from the maintenance panel, and you check the test pattern on the screen.
+Third, cooling. Display units and computers produce heat. Most are cooled by the avionics ventilation system, which blows or sucks air through the units. A blocked filter or a failed fan can cause overheat warnings, blank screens or shortened life. Check that the cooling holes are not covered.
+Fourth, electrostatic sensitivity. Display units and computer cards contain electrostatic sensitive devices. Use a wrist strap and conductive packaging, as we discuss in sub-module five point twelve.
+Fifth, software. Display computers are loaded with software. After loading, the software part number must be checked against the approved configuration. Sub-module five point thirteen covers this.
+Sixth, interpretation. Level three means interpreting. If a flag appears on the P F D, ask: which data is missing, which source feeds it, does the other side show the same, and what happens when I select the alternate source? This logical approach is what the exam and the job expect.
+
+Errors and weak points in the source book
+Let us collect the points where the book is wrong or unclear.
+One. The book says the glass cockpit was introduced in the late nineteen eighties with C R T displays on the M D eighty series. In fact the first glass cockpits were on the Boeing seven six seven and seven five seven from nineteen eighty two, and the Airbus A three ten from nineteen eighty three.
+Two. The book describes the predictive windshear system as a weather turbulence alert. It detects windshear, not turbulence.
+Three. The book says E I C A S and E C A M both consist of two displays, a control panel and two computers with one in standby. That fits classic E I C A S. Airbus E C A M uses flight warning computers, system data acquisition concentrators and display management computers.
+Four. The book places the E C A M status messages on the left hand unit, while describing the units as vertically arranged. Side by side was the A three ten. On the A three twenty and later the status page is on the lower system display.
+Five. The book speaks of six colours in one place and seven in another. Learn the meaning of each colour rather than the count.
+Six. The book suggests that the A three fifty needs no separate air data instruments. There is still an integrated standby instrument.
+
+Exam traps
+Trap one: the P F D grew out of the E A D I, the N D grew out of the E H S I. Do not swap them.
+Trap two: on E I C A S the upper display shows the primary engine parameters and the alerts, the lower display shows secondary engine parameters and synoptics.
+Trap three: Boeing level A is the most urgent, Airbus level three is the most urgent.
+Trap four: an E I C A S advisory is amber like a caution, but indented and without master caution light and without sound.
+Trap five: warnings cannot be cancelled with the cancel switch. Cautions and advisories can.
+Trap six: E C A M failure related mode overrides manual selection.
+Trap seven: E I C A S maintenance pages are not available in flight.
+Trap eight: in PLAN mode the map is oriented to true north and does not move with the aircraft.
+Trap nine: the remote light sensor is a photodiode that adjusts brightness automatically.
+Trap ten: a missing indication is not automatically a display fault. Follow the data chain.
+
+Summary
+Let us sum up sub-module five point one.
+One. The basic T of the classic panel survives on the modern primary flight display: attitude in the centre, speed left, altitude right, heading below.
+Two. The first glass cockpits were the Boeing seven six seven and seven five seven and the Airbus A three ten, at the beginning of the nineteen eighties.
+Three. A full E F I S has a P F D and an N D for each pilot plus two central displays for engine and system data.
+Four. Boeing uses E I C A S with warning, caution and advisory levels and operational, status and maintenance modes.
+Five. Airbus uses E C A M with flight warning computers, data concentrators and display management computers, and with flight phase, advisory, failure related and manual modes.
+Six. Colours have fixed meanings: red warning, amber caution, green normal, cyan selected values and actions, magenta flight management data.
+Seven. Reversion logic and source switching make sure no single failure removes essential information, and an independent standby instrument remains.
+Eight. For maintenance: swap tests, built in test, cooling, electrostatic protection and software configuration control.
+Now test yourself. Describe the layout of a primary flight display. Explain the three E I C A S alert levels and how the crew can tell a caution from an advisory. And explain what happens on an A three twenty when the upper E C A M display fails. If you can do that, you have mastered this sub-module.

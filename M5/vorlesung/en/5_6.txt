@@ -1,0 +1,157 @@
+### 5.6 Basic Computer Structure
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point six, Basic Computer Structure.
+The EASA syllabus has two parts.
+Part a: computer terminology, including bit, byte, software, hardware, C P U, I C, and various memory devices such as RAM, ROM and P ROM. And computer technology as applied in aircraft systems.
+Part b: computer related terminology. Operation, layout and interface of the major components in a microcomputer, including their associated bus systems. Information contained in single and multi address instruction words. Memory associated terms. Operation of typical memory devices. Operation, advantages and disadvantages of the various data storage systems.
+For the B two licence both parts are level two. That is a lot of content, and the source book does not cover all of it, so some parts of this lecture are supplements to the book.
+
+Part one, hardware and software
+A computer system has two sides. Hardware is everything physical: the processor, the memory chips, the circuit boards, the power supply, the connectors, the displays and keyboards. Software is the set of programs, the instructions that tell the hardware what to do, together with the data they work on.
+Hardware alone can only do a small set of basic operations, such as adding two numbers, moving a number, or comparing two numbers. Everything else, every useful function, is achieved by software that combines these basic operations in the right order.
+Firmware is software that is stored permanently in non volatile memory inside a device, for example the start up program of a computer, or the operating program of an avionics unit. In aviation you will often hear the term loadable software, which means software that can be loaded into a unit on the aircraft with a data loader, without removing the unit.
+Software is divided into system software and application software. System software, especially the operating system, manages the hardware, schedules tasks, allocates memory and handles input and output. Application software performs the actual task, for example calculating a flight plan. In aircraft, the operating system is usually a real time operating system. That means it guarantees that certain tasks are completed within a fixed time. A flight control computer must calculate its outputs every few milliseconds, without exception.
+
+Bits, bytes and words
+A bit, binary digit, is the smallest unit of information: zero or one.
+A nibble is four bits. It is exactly one hexadecimal digit, or one B C D digit.
+A byte is eight bits. It can represent two hundred and fifty six different values.
+A word is the group of bits that a computer handles as one unit. The word length depends on the processor. Early microprocessors had four or eight bit words. Later sixteen and thirty two bits became common. Modern processors work with sixty four bit words. The word length determines how large a number can be processed in one step and usually the width of the data bus.
+
+Memory size units
+The book says that a kilobyte is one thousand bytes, a megabyte one thousand kilobytes, and a gigabyte one thousand megabytes. In everyday language and in the international system of units, that is correct. But in computer technology a kilobyte has traditionally meant one thousand and twenty four bytes, because memory comes in powers of two. Two to the power ten is one thousand and twenty four. A megabyte was then one thousand and twenty four times one thousand and twenty four bytes. To avoid confusion, the standards now use the names kibibyte and mebibyte for the binary units. In the exam, if the question uses one thousand and twenty four, follow the question. Just be aware that both conventions exist.
+
+Part two, the structure of a microcomputer
+A basic computer has four functional units: the input unit, the memory, the central processing unit, and the output unit. The book describes this correctly.
+The input unit takes data from the outside world and converts it into a form the computer can use. The memory stores the program and the data. The central processing unit, C P U, fetches the instructions from memory, interprets them and executes them. The output unit delivers the results to the outside world.
+In a microcomputer, the C P U is a single integrated circuit, the microprocessor. It is connected to separate memory chips and input and output chips. Together they form the microcomputer. If processor, memory and input and output are all on one chip, it is called a microcontroller, or a computer on a chip.
+An integrated circuit, I C, is a complete electronic circuit with many transistors, resistors and other elements made on one piece of silicon. We cover I Cs in sub-module five point eight.
+
+The three buses
+Inside the microcomputer, the units are connected by three groups of lines, called buses.
+The address bus carries the address of the memory location or input and output port that the processor wants to access. It is unidirectional. The address always comes from the processor and goes to memory and the input and output units.
+The data bus carries the data and the instructions between the processor, memory and input and output. It is bidirectional. When the processor reads, data flows into it. When it writes, data flows out of it.
+The control bus carries the control and timing signals, for example read, write, clock, reset, interrupt request, and memory or input output select. There is no standard format. Some lines are inputs to the processor, some are outputs, so the control bus as a whole is bidirectional, but each line has its own direction.
+The width of the address bus determines how many memory locations can be addressed. With n address lines, two to the power n locations. The book describes a classic eight bit microprocessor with sixteen address lines and eight data lines. Sixteen address lines give two to the power sixteen, which is sixty five thousand five hundred and thirty six locations, called sixty four kilobytes. That was typical for eight bit processors of the nineteen seventies and eighties. Modern processors have thirty two or more address lines and thirty two or sixty four data lines. So do not take sixteen and eight as general rules. They describe one classic example.
+
+Input and output
+The input and output section, the I O section, is the interface between the computer and the outside world. As we saw in sub-module five point three, it handles three kinds of signal. Analogue signals pass through A D Cs and D A Cs. Digital signals, data words from other computers, pass through bus receivers and transmitters. Discrete signals pass through interface circuits that convert, for example, twenty eight volts or ground into the logic levels of the computer, typically five volts and zero volts.
+The C P U controls the input and output. It addresses an input port, reads the data over the data bus, processes it, and writes results to an output port.
+
+Part three, the central processing unit
+The C P U contains three main elements.
+The control unit fetches instructions from memory, decodes them and generates the control signals that make all the other parts do the right thing at the right time. The book compares it with a telephone exchange: it connects the right parts together for each operation.
+The arithmetic logic unit, A L U, performs the arithmetic operations, such as addition and subtraction, and the logical operations, such as AND, OR, NOT and comparison. Multiplication and division are done by repeated addition and subtraction or by special hardware. Complex floating point calculations may be done by a separate floating point unit.
+The registers are small, very fast storage locations inside the C P U. They hold the data being worked on, addresses, and status information.
+The most important registers are the following.
+The accumulator holds one operand and receives the result of an A L U operation. Many simple processors do most calculations through the accumulator.
+The program counter holds the address of the next instruction to be fetched. After each fetch it is increased automatically, unless a jump instruction loads a new address.
+The instruction register holds the instruction currently being decoded and executed.
+The memory address register holds the address that is put on the address bus.
+The status register, also called flag register or condition code register, contains single bits that describe the result of the last operation, for example zero result, negative result, carry or overflow. Conditional jump instructions test these flags.
+General purpose registers hold intermediate values.
+The stack pointer points to an area of memory used to save return addresses and data when a subroutine is called or an interrupt occurs.
+
+The book says the CPU consists of a control section, an internal storage section, which it calls main or primary memory, and an arithmetic logic section. This is the description from the era of large mainframe computers. In a microcomputer, the main memory is outside the C P U, on separate chips. Inside the C P U there are only the registers and perhaps a small cache memory. The book's later statement that the memory section is often referred to as registers within the C P U mixes these two ideas. Keep them apart: registers are inside the processor, main memory is outside.
+
+The fetch, decode, execute cycle
+The C P U works in a continuous cycle.
+Fetch: the program counter puts the address of the next instruction on the address bus. The memory delivers the instruction on the data bus. It is loaded into the instruction register. The program counter is incremented.
+Decode: the control unit interprets the instruction. What operation? Which operands? Where are they?
+Execute: the control unit makes the A L U perform the operation, reads or writes the operands, and stores the result in a register or in memory. Some descriptions add a fourth step, store or write back, for saving the result.
+Then the cycle starts again with the next instruction.
+The cycle is timed by the clock. Each step takes a number of clock cycles. A higher clock frequency means more instructions per second, but also more power consumption and more heat. We look at the clock in sub-module five point seven.
+
+Part four, instruction words
+This part is required by the syllabus but is not in the book. So it is a supplement.
+An instruction word is the binary code of one instruction. It contains two kinds of information.
+The operation code, op code, tells the C P U what to do, for example add, load, store, jump.
+The address part, or operand part, tells the C P U where to find the data, or contains the data itself.
+Instructions are classified by how many addresses they contain.
+A zero address instruction contains only the op code. The operands are implied. For example, an instruction that clears the accumulator, or a stack machine instruction that adds the two top values of the stack.
+A single address instruction, also called one address instruction, contains the op code and one address. The second operand is implied, usually the accumulator. For example: add the content of memory address two zero zero to the accumulator. The result stays in the accumulator. Most simple microprocessors use mainly single address instructions.
+A two address instruction contains the op code and two addresses. For example: add the content of address A to address B and store the result in B.
+A three address instruction contains the op code and three addresses: two operands and the location of the result. Add A and B and put the result in C.
+Multi address instructions are more powerful, because one instruction does more work, so programs are shorter. But each instruction word is longer, needs more memory and more time to fetch. Single address instructions are short and simple, but a program needs more of them.
+The address part can also be interpreted in different ways, called addressing modes. Immediate addressing: the address part is the data itself. Direct addressing: the address part is the memory address of the data. Indirect addressing: the address part points to a location that contains the address of the data. You do not need to know every mode, but the idea that an instruction word contains an op code and one or more address fields is important.
+
+Part five, memory
+Memory terms
+Let us define the memory terms the syllabus asks for.
+A memory cell stores one bit. A memory location stores one word and has one address.
+Capacity is the total number of bits or bytes a memory can hold. It is often given as number of locations times word length, for example sixty four K by eight.
+Access time is the time from applying an address until the data is available at the output.
+Read means taking data out of memory. Write means putting data in.
+Volatile memory loses its content when power is removed. Non volatile memory keeps its content without power.
+Random access means any location can be reached directly in the same time. Sequential access means locations must be passed in order, as on a tape.
+Destructive readout means reading the data destroys it, so it must be rewritten. Non destructive readout leaves the data intact.
+Static memory keeps its data as long as power is applied. Dynamic memory must be refreshed regularly.
+
+Semiconductor memory types
+RAM, random access memory, is read and write memory. It is the working memory of the computer, like a blackboard that can be written and wiped again and again. It is volatile.
+Static RAM stores each bit in a flip flop. It is fast and needs no refresh, but needs several transistors per bit, so it is expensive. It is used for cache memory.
+Dynamic RAM stores each bit as a charge on a tiny capacitor. The charge leaks away, so it must be refreshed thousands of times per second. It needs only one transistor and one capacitor per bit, so it is dense and cheap. It is used for main memory.
+The book notes that volatile memory can be made non volatile for a time by a small battery that keeps it powered. In older avionics units this was common, for example to keep navigation data in a flight management computer when the aircraft is unpowered.
+ROM, read only memory, is programmed by the manufacturer during production with a mask. Its content can never be changed. It is non volatile. It holds fixed programs such as the start up or bootstrap program.
+P ROM, programmable read only memory, is delivered empty and can be programmed once by the user with a programming device, by blowing tiny fuses. After that, it cannot be changed.
+E P ROM, erasable programmable read only memory, can be erased by exposing the chip to ultraviolet light through a small quartz window in the package. Then it can be programmed again. During normal use the window is covered with a label. In maintenance, you may see such labels on older avionics boards, and they must not be removed.
+E E P ROM, electrically erasable programmable read only memory, can be erased and reprogrammed electrically, in the circuit, without removing the chip. It is non volatile. It is slower than RAM and has a limited number of write cycles. It is ideal for configuration data and fault memories.
+Flash memory is a development of E E P ROM. It is erased in large blocks rather than single bytes, which makes it fast and very dense. Flash memory holds the loadable software in most modern avionics units, and also the data in memory cards, U S B sticks and solid state drives. This is a supplement to the book.
+In aircraft computers the non volatile memory is especially important for the built in test equipment. Faults detected in flight are stored in non volatile memory, so that maintenance can read them after the aircraft has been shut down.
+
+Part six, data storage systems
+The syllabus asks for the operation, advantages and disadvantages of the various data storage systems.
+Magnetic tape
+A plastic tape coated with magnetic material passes a read and write head. Data is stored as magnetised areas in several parallel tracks. Advantages: very large capacity at low cost, and robust storage for long periods. Disadvantages: sequential access, so finding data can take a long time, mechanical wear, and sensitivity to magnetic fields, temperature and dirt.
+The book's example is the older digital flight data recorder, which used a tape of about four hundred and fifty feet with several tracks, recorded back and forth, giving twenty five hours of recording. The book says the tape allows retrieval from anywhere along its length. That is true only in the sense that the drive can wind to any position. The access is still sequential and slow. Modern flight data recorders no longer use tape. They use solid state flash memory, which has no moving parts and survives crashes much better.
+
+Magnetic disc
+A hard disc drive contains one or more rigid platters coated with magnetic material, spinning at high speed. Read and write heads float a tiny distance above the surfaces on an arm that moves them across the disc. Data is organised in concentric tracks, and each track is divided into sectors, traditionally of five hundred and twelve bytes.
+Advantages: large capacity, random access, relatively fast, cheap per byte. Disadvantages: moving parts that are sensitive to shock, vibration and altitude, since the heads float on an air cushion. For this reason hard discs are rare in modern avionics, but they were used in entertainment systems and some data loaders.
+Floppy discs were the flexible version, with small capacity of one point four four megabytes. Older multipurpose disc drive units and airborne data loaders used three and a half inch floppy discs to load software into avionics. You may still meet them on older aircraft.
+The book says a modern hard disc has over a thousand tracks per platter. Modern discs have many tens of thousands. That figure is outdated.
+
+Optical disc
+Data is stored as tiny pits and lands along a spiral track and read by a laser. A C D holds about six hundred and fifty to seven hundred megabytes, a D V D four point seven gigabytes per layer. C D ROM is read only. C D R or WORM, write once read many, can be written once. C D R W can be rewritten.
+Advantages: cheap, robust, removable, not sensitive to magnetic fields. Disadvantages: slower than hard discs, and the drive has moving parts. The book mentions optical discs in the digital A C M S recorder of some Airbus aircraft.
+
+Solid state storage
+Flash memory cards, U S B sticks and solid state drives store data in semiconductor flash memory. Advantages: no moving parts, resistant to shock and vibration, fast, low power, light. Disadvantages: limited number of write cycles and, historically, higher cost per byte. This is the storage technology of modern aircraft: crash protected memory in flight recorders, P C M C I A or compact flash cards in data management units, and U S B sticks in modern data loaders.
+
+Part seven, computer technology in aircraft
+Aircraft computers have the same basic structure as any other computer: C P U, memory and input and output. The differences lie in the environment and the interfaces.
+Environment: aircraft computers must work over a wide temperature range, at low pressure, with vibration, shock, humidity and electromagnetic interference. They are built in robust cases, often in standard A R I N C sizes, and are cooled by the avionics ventilation system.
+Interfaces: instead of keyboards and screens, they have A R I N C four two nine, six two nine or A F D X buses, discretes, synchros and analogue inputs.
+Safety: aircraft computers must be fail safe. A hardware or software fault must not lead to a hazardous situation. This is achieved by redundancy, for example two flight management computers, three inertial reference units, several flight control computers, and by monitoring, for example command and monitor channels that compare their results.
+Built in test: every computer monitors itself and stores faults in non volatile memory.
+The book also mentions the line replaceable unit, L R U, the standard unit that can be changed on the aircraft. Newer aircraft also use line replaceable modules in integrated modular avionics.
+
+Errors and weak points in the source book
+One. The book defines kilobyte as one thousand bytes. In computer technology, the binary kilobyte of one thousand and twenty four bytes is also widely used. Know both.
+Two. The book gives an address bus of up to sixteen lines and a data bus of eight lines as if these were general facts. They describe a classic eight bit processor. Modern processors have much wider buses.
+Three. The book says the C P U contains the main memory, and calls the memory section registers. In a microcomputer, main memory is outside the C P U. Registers are only a small fast store inside.
+Four. The book says a tape allows retrieval from anywhere along its length. Tape access is sequential and slow.
+Five. The book says hard discs have over a thousand tracks. That is outdated.
+Six. The book says microprocessors have word lengths of four, eight and sixteen bits. Today thirty two and sixty four bits are normal.
+Seven. The book does not cover instruction words with single and multiple addresses, although they are in the syllabus.
+
+Exam traps
+Trap one: the address bus is unidirectional, the data bus is bidirectional.
+Trap two: n address lines address two to the power n locations. Sixteen lines, sixty four K.
+Trap three: RAM is volatile. ROM, P ROM, E P ROM, E E P ROM and flash are non volatile.
+Trap four: E P ROM is erased with ultraviolet light, E E P ROM electrically.
+Trap five: P ROM can be programmed only once.
+Trap six: dynamic RAM needs refresh, static RAM does not.
+Trap seven: a single address instruction contains the op code and one address, the other operand is usually in the accumulator.
+Trap eight: the program counter holds the address of the next instruction.
+
+Summary
+Let us sum up sub-module five point six.
+One. Hardware is the physical equipment, software the programs, firmware the software stored permanently in the device.
+Two. A microcomputer consists of C P U, memory, and input and output, connected by address, data and control buses.
+Three. The C P U contains control unit, A L U and registers, and works in the fetch, decode, execute cycle.
+Four. Instruction words contain an op code and zero, one, two or three addresses.
+Five. RAM is volatile working memory. ROM types and flash are non volatile.
+Six. Storage systems range from tape and disc with moving parts to solid state flash without moving parts. Modern aircraft use flash.
+Seven. Aircraft computers are built for harsh environments, use aircraft buses and are fail safe through redundancy and monitoring.
+Eight. Fault data is kept in non volatile memory for maintenance.
+Now test yourself. Explain the difference between the address bus and the data bus. Name the memory types from ROM to flash and how each is programmed and erased. And explain what a single address instruction is. If you can do that, you have mastered this sub-module.

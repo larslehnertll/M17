@@ -1,0 +1,116 @@
+### 5.7 Microprocessors
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point seven, Microprocessors.
+The EASA syllabus lists: functions performed and overall operation of a microprocessor. And the basic operation of each of the following microprocessor elements: control and processing unit, clock, register, and arithmetic logic unit.
+For the B two licence this is level two. In the last sub-module we looked at the computer as a whole. Now we look inside the microprocessor, the chip that does the actual work. You should be able to describe what each element does and how they work together to execute a program.
+
+Part one, what is a microprocessor?
+A microprocessor is a complete central processing unit on a single integrated circuit. It contains the control unit, the arithmetic logic unit, the registers, the internal buses and the timing circuits. It is a programmable logic device. The same chip can perform completely different tasks, depending on the program it executes.
+The first microprocessor, the Intel four zero zero four, appeared in nineteen seventy one. It was a four bit processor with about two thousand three hundred transistors. Eight bit processors followed in the mid nineteen seventies, sixteen bit processors at the end of the seventies, thirty two bit processors in the eighties, and today sixty four bit processors with billions of transistors. The book speaks of millions of transistors. That was true some years ago. Today a modern processor has many billions.
+The microprocessor alone is not a computer. It needs memory for program and data, input and output circuits, a clock and a power supply. Together these form a microcomputer. When all of these are integrated on one chip, it is called a microcontroller. Microcontrollers are found everywhere in aircraft: in sensors, actuators, control panels, smart probes, and in the electronic boxes of almost every system.
+
+Functions performed by a microprocessor
+A microprocessor performs four basic kinds of operation, and the book lists them as four types of instruction.
+Transfer instructions move data: from memory to a register, from a register to memory, from one register to another, or between the processor and an input or output port.
+Arithmetic instructions calculate: add, subtract, increment, decrement, and on more powerful processors multiply and divide.
+Logic instructions perform Boolean operations and comparisons: AND, OR, exclusive OR, NOT, shift and rotate bits, and compare two values.
+Control instructions change the flow of the program: jump to another address, jump only if a condition is met, call a subroutine and return from it, and stop.
+With these four kinds of instruction, every task can be programmed, from a simple timer to a complete flight management function.
+
+Part two, the overall operation
+The processor works through the program one instruction at a time, in the cycle we already met in sub-module five point six.
+Fetch: the program counter sends the address of the next instruction onto the address bus. The control unit activates the read line. The memory places the instruction on the data bus, and it is loaded into the instruction register. The program counter is incremented to point to the next instruction.
+Decode: the instruction decoder in the control unit analyses the op code. It determines what has to be done, which registers or memory locations are involved, and how many more bytes of the instruction must be fetched.
+Execute: the control unit generates the sequence of internal control signals that perform the operation. Data is moved from registers into the A L U, the A L U calculates, the result is written back to a register or to memory, and the status flags are updated.
+Then the next fetch begins.
+If the instruction is a jump, the execute step loads a new address into the program counter, and the next fetch comes from there. That is how loops and decisions are made.
+
+Interrupts
+A processor must also react to events outside the program, such as a new word arriving on a data bus, a timer expiring, or a power failure. This is done with interrupts. An external circuit sends an interrupt request on a control line. The processor finishes the current instruction, saves the program counter and the status register on the stack, and jumps to an interrupt service routine. When that routine is finished, the saved values are restored, and the interrupted program continues as if nothing had happened.
+Interrupts are essential in real time systems. A flight control computer must react within microseconds to certain events. This is a supplement to the book.
+
+Part three, the elements of the microprocessor
+The syllabus names four elements: the control and processing unit, the clock, the registers and the A L U. Let us look at each in turn.
+
+The control unit
+The control unit is the manager of the processor. The book uses two pictures: a manager who tells the worker what to do, and a telephone exchange that connects the right lines.
+Its tasks are the following. It fetches instructions from memory. It decodes them in the instruction decoder. It generates the timing and control signals for every step: which register to open onto the internal bus, which operation the A L U should perform, when to read and when to write memory. It handles interrupts and reset. And it controls the external control bus, with signals such as memory read, memory write, input output request and bus acknowledge.
+The control unit determines not only what the processor does, but also how and when each operation is carried out, so that no two operations conflict.
+The syllabus speaks of the control and processing unit. This simply means the control unit together with the processing section, that is, the A L U and registers. Together they form the central processing unit.
+
+The clock
+Every operation in the processor is synchronised to a clock signal. The clock is a square wave of fixed frequency. On each clock edge, the circuits move one step forward.
+The clock is usually generated by a quartz crystal oscillator. A quartz crystal vibrates mechanically at a very stable frequency when an alternating voltage is applied, because of the piezoelectric effect. The oscillator circuit uses this to produce a precise frequency. Modern processors multiply this frequency internally with a phase locked loop to reach their high operating speed.
+The clock frequency, or clock rate, is measured in megahertz or gigahertz. A one gigahertz clock produces one billion cycles per second, so one cycle lasts one nanosecond.
+An instruction takes a certain number of clock cycles. Simple instructions take a few, complex ones more. One complete instruction cycle is often divided into machine cycles, such as the fetch cycle, the memory read cycle and the memory write cycle, and each machine cycle into clock states.
+A higher clock rate means more instructions per second. But it also means more power consumption and more heat, because every transistor switches more often. This is very important in avionics, where cooling is limited. Avionics processors therefore often run at lower clock rates than desktop processors and are chosen for reliability and predictability rather than maximum speed.
+The book says that each instruction requires a fixed number of clock ticks. More precisely: each type of instruction needs a defined number of clock cycles, but different instructions need different numbers. And with cache memories and pipelines, the actual time can vary. For that reason, the clock rate alone does not tell you how fast a processor is. A processor with a lower clock rate but more work per cycle can be faster than one with a higher clock rate.
+If a memory or an input and output device is too slow for the processor, the processor inserts wait states, extra clock cycles in which it waits for the data.
+The clock also drives the watchdog timer, which we will discuss in a moment.
+
+The registers
+Registers are small, very fast storage locations inside the processor. They are built from flip flops, one flip flop per bit. An eight bit register has eight flip flops. Data in registers can be accessed in one clock cycle, much faster than data in external memory.
+The main registers, which we introduced in sub-module five point six, are these.
+The accumulator, the main working register for arithmetic and logic operations. One operand comes from the accumulator, and the result goes back into it.
+The general purpose registers, for intermediate values and addresses.
+The program counter, which always holds the address of the next instruction.
+The instruction register, which holds the current instruction while it is decoded.
+The memory address register, which holds the address sent to the address bus.
+The memory data register or buffer register, which holds data going to or coming from memory.
+The status register or flag register, with flags such as zero, carry, sign and overflow.
+The stack pointer, which points to the top of the stack in memory.
+Registers can also shift their content left or right by one bit. A shift register moves every bit one position on each clock pulse. Shifting a binary number one place to the left multiplies it by two. Shifting it one place to the right divides it by two. Shift registers are also used to convert parallel data into serial data and back, which is exactly what a data bus interface must do.
+
+The arithmetic logic unit
+The A L U is the calculator of the processor. The book calls it the worker. It receives one or two operands from the registers, performs the operation selected by the control unit, and delivers the result and the status flags.
+Arithmetic operations: the core of the A L U is a binary adder, built from full adders, as we will see in sub-module five point eight. Subtraction is done by adding the two's complement of the number to be subtracted. So one adder does both addition and subtraction. Increment and decrement are additions of plus one and minus one. Multiplication can be done by repeated shift and add, and division by repeated shift and subtract, or by special hardware.
+Logic operations: AND, OR, exclusive OR and NOT are performed bit by bit on the whole word. For example, ANDing a word with a mask clears the bits you do not want. Comparison is a subtraction whose result is not stored, but which sets the flags. If the result is zero, the two values were equal.
+The status flags are set by every A L U operation. The zero flag shows that the result was zero. The carry flag shows that there was a carry out of the most significant bit. The sign flag shows that the result is negative in two's complement. The overflow flag shows that the result was too large for the word length in signed arithmetic. The control unit uses these flags for conditional jumps.
+For floating point numbers, many processors have a separate floating point unit, which the book mentions as a numeric coprocessor. Modern processors have it built in.
+
+Part four, internal structure and performance
+Inside the processor, the registers, the A L U and the interfaces to the external buses are connected by an internal data bus. The control unit opens and closes the paths between them with each clock step.
+Modern processors use several techniques to go faster. This is a supplement for understanding.
+Pipelining: the fetch of the next instruction begins while the current one is still being executed, like a production line.
+Cache memory: a small, fast memory inside or next to the processor keeps copies of recently used instructions and data, so the processor does not have to wait for slow main memory.
+Multiple cores: several complete processors on one chip work in parallel.
+These techniques improve average speed, but they make the exact timing harder to predict. In safety critical avionics, the worst case time is more important than the average. That is why certification authorities look closely at multi core processors and caches in flight critical systems.
+
+Part five, microprocessors in aircraft
+Reliability and monitoring
+A microprocessor can fail, and software can contain errors. Aircraft systems therefore protect against this in several ways.
+The watchdog timer: a separate timer circuit counts down continuously. The software must reset it at regular intervals. If the software hangs or runs out of control, it stops resetting the watchdog. When the timer runs out, it resets the processor or declares the unit failed. The book mentions the watchdog in the built in test section, as part of the cyclic tests.
+Command and monitor architecture: in flight control computers, two processor channels calculate the same function. One, the command channel, drives the actuator. The other, the monitor channel, checks the result. If they disagree, the computer disconnects itself and another computer takes over. On some aircraft, the channels even use different processor types and different software, called dissimilar redundancy, so that one design error cannot affect both. The Airbus A three twenty flight control computers are an example.
+Memory checks: at power up, the processor checks its program memory with a checksum or cyclic redundancy check, and tests its RAM by writing and reading patterns.
+Built in test: the processor continuously tests its inputs, outputs and data buses, and stores faults in non volatile memory.
+
+Typical applications
+Microprocessors are found in every modern avionics unit: air data computers, inertial reference units, flight management computers, autopilot and flight control computers, display computers, engine control units, the full authority digital engine control, brake control units, fuel quantity computers, cabin systems, and many sensors and actuators.
+
+Errors and weak points in the source book
+One. The book says a microprocessor contains millions of transistors. Modern processors contain billions.
+Two. The book says each instruction requires a fixed number of clock ticks, and higher clock rate means more instructions per second. Different instructions need different numbers of cycles, and clock rate alone is not a measure of performance between different processors.
+Three. The book describes the C P U as consisting of a control section, an internal storage section with main memory, and an arithmetic logic section. In a microprocessor, main memory is external. Only the registers are inside.
+Four. The book says most laptops contain one or two microprocessors. Today a laptop processor has many cores, and there are many more small microcontrollers in the machine. This is not important for the exam, but do not quote it.
+Five. In the machine cycle note, the book says saving is integrated into every stage. More precisely, writing back the result is the last part of the execute step, or a separate step in some descriptions.
+
+Exam traps
+Trap one: the control unit fetches, decodes and controls. The A L U calculates. The registers store temporarily.
+Trap two: the program counter points to the next instruction, not the current one.
+Trap three: the accumulator receives the result of the A L U operation.
+Trap four: subtraction in the A L U is done by adding the two's complement.
+Trap five: the clock is usually a quartz crystal oscillator. Higher clock rate means more heat.
+Trap six: the status register holds flags such as zero, carry, sign and overflow, used for conditional jumps.
+Trap seven: the watchdog timer resets or disables the processor if the software stops resetting it.
+Trap eight: a microcontroller has processor, memory and input and output on one chip.
+
+Summary
+Let us sum up sub-module five point seven.
+One. A microprocessor is a complete C P U on one chip and is programmable.
+Two. It performs transfer, arithmetic, logic and control instructions.
+Three. It works in the fetch, decode, execute cycle, and interrupts let it react to external events.
+Four. The control unit manages the sequence of operations and generates all control signals.
+Five. The clock, usually a quartz oscillator, synchronises every step. More speed means more power and heat.
+Six. Registers are fast flip flop stores. The most important are the accumulator, program counter, instruction register and status register.
+Seven. The A L U performs arithmetic with a binary adder and two's complement, and logic operations bit by bit, and sets the flags.
+Eight. In aircraft, watchdogs, command and monitor channels and built in tests protect against processor and software failures.
+Now test yourself. Describe what happens in the fetch, decode and execute steps. Explain how the A L U subtracts. And explain what a watchdog timer does. If you can do that, you have mastered this sub-module.

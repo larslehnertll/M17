@@ -1,0 +1,131 @@
+### 5.11 Electronic Displays
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point eleven, Electronic Displays.
+The EASA syllabus lists: principles of operation of common types of displays used in modern aircraft, including cathode ray tubes, light emitting diodes and liquid crystal displays.
+For the B two licence this is level two. You should be able to explain how each display type produces an image, what its advantages and disadvantages are, and what that means for installation and maintenance in the aircraft.
+
+Part one, overview
+Display technologies can be divided into two groups.
+Emissive displays produce their own light. The cathode ray tube, the light emitting diode, the plasma display, the electroluminescent display and the organic light emitting diode display are emissive.
+Non emissive displays do not produce light. They modulate light from somewhere else. The liquid crystal display is non emissive. It either lets light from a backlight pass through, or it reflects ambient light.
+Keep this distinction in mind, because the source book confuses it, as we will see.
+
+Part two, the cathode ray tube
+The cathode ray tube, C R T, was the display of the first glass cockpits and of all classic televisions and computer monitors.
+Construction
+A C R T is a glass vacuum tube. At the narrow end, the neck, is the electron gun. At the wide end is the screen, coated on the inside with phosphor.
+The electron gun consists of the following parts.
+A heater, a fine filament of tungsten wire, which heats the cathode.
+The cathode, a small metal cap coated with oxides that release electrons easily when hot. The release of electrons from a heated surface is called thermionic emission. The book says the tungsten wire serves as cathode. In most tubes, the tungsten filament is only the heater, and the cathode is a separate, indirectly heated, oxide coated electrode. In some very simple tubes, the filament itself is the cathode.
+The control grid, a metal cylinder with a small hole, at a negative voltage relative to the cathode. By changing this voltage, the number of electrons passing through is controlled, and therefore the brightness of the spot.
+The focusing anode and accelerating anodes, at high positive voltages, which accelerate the electrons and form them into a narrow beam that comes to a sharp point on the screen. The final anode voltage is many kilovolts, typically ten to twenty five kilovolts in a colour tube.
+Deflection
+The beam must be moved over the screen. This is done in two ways.
+Electrostatic deflection uses two pairs of plates, one for vertical and one for horizontal deflection. A voltage between the plates bends the beam towards the positive plate. This method is used in oscilloscopes. The book's figure shows a C R T with electrostatic deflection.
+Electromagnetic deflection uses coils around the neck of the tube, called the yoke. The magnetic field of the coils deflects the beam. This allows larger deflection angles and shorter tubes, and was used in televisions, monitors and aircraft display units.
+The phosphor
+When the fast electrons hit the phosphor coating on the screen, the phosphor glows. This is called luminescence. The light continues for a short time after the beam has moved on, which is called persistence. The image must be redrawn many times per second, typically fifty to sixty times or more, so that the eye sees a steady picture.
+The book says that the screen's phosphor coating and rare mercury gases emit light. That is wrong. A C R T contains a high vacuum, no gas. Only the phosphor emits light. Mercury vapour is found in fluorescent lamps, not in cathode ray tubes.
+Drawing methods
+Raster scan: the beam sweeps across the screen line by line, from top to bottom, like a television, and the brightness is switched on and off to form the image.
+Stroke or calligraphic writing: the beam is moved directly along the lines of the symbols, like a pen.
+Aircraft E F I S tubes often used both, raster for filled areas, stroke for sharp symbols and text, as we discussed in sub-module five point one.
+
+The colour C R T
+A colour C R T has three electron guns, one each for red, green and blue. The screen is covered with hundreds of thousands of tiny phosphor dots in groups of three, called triads, one red, one green and one blue dot in each.
+Just behind the screen is the shadow mask, a thin steel sheet with one hole for each triad. The three beams come from slightly different angles and pass through the same hole. Because of the angles, each beam can only hit the dots of its own colour. The red gun only reaches red dots, and so on.
+By changing the intensity of each beam, any colour can be mixed. All three at full intensity gives white. Red and green together give yellow. With eight bits for each colour, about sixteen point seven million colours are possible.
+The distance between neighbouring triads is the dot pitch. A smaller dot pitch gives a sharper picture.
+The book says that the colour C R T was used only briefly in aircraft cockpits. In fact, colour C R Ts were the standard cockpit display for about twenty years, from the Boeing seven six seven and Airbus A three ten in the early nineteen eighties until they were replaced by liquid crystal displays in the late nineteen nineties and two thousands. Many older aircraft still fly with them.
+
+Advantages and disadvantages of the C R T
+Advantages: very good image quality and contrast, good colour, wide viewing angle, fast response, good performance at low temperature.
+Disadvantages: large depth and weight, high power consumption and heat, very high voltages, a large glass vacuum envelope that can implode, sensitivity to magnetic fields which distort the image, and limited life of the cathode and phosphor. The C R T in strong sunlight also needed very high brightness, which shortened its life.
+Maintenance and safety
+The high voltage in a C R T unit can remain stored in capacitors and in the tube itself after switch off. Never open a C R T display unit on the aircraft. In the workshop, the tube must be discharged by qualified personnel before handling. Handle tubes carefully, by the face and not by the neck, and wear eye protection, because an imploding tube throws out glass splinters.
+
+Part three, the light emitting diode
+Principle
+A light emitting diode, L E D, is a semiconductor diode that emits light when it is forward biased. Electrons from the N side cross the junction into the P side and recombine with holes. In this recombination the electron falls to a lower energy level, and the energy is released as a photon, a particle of light. In a normal silicon diode the energy is released as heat. In certain compound semiconductors, much of it is released as light.
+The colour depends on the semiconductor material and its doping. The book names gallium arsenide phosphide, which gives red, orange or yellow light depending on the mixture. Gallium phosphide gives green. Gallium arsenide gives infrared. Blue and white L E Ds, which appeared in the nineteen nineties, use gallium nitride. A white L E D is usually a blue L E D with a yellow phosphor coating. The book says L E Ds are made from gallium arsenide phosphide and produce red, orange, green and yellow light. That was true for the older generation of indicator L E Ds. Modern L E Ds cover the whole spectrum.
+The light intensity is roughly proportional to the forward current within the working range. An L E D has a forward voltage of about one point five to three point five volts, depending on the colour. It must always be operated with a current limiting resistor or a constant current driver, because the current rises very steeply with voltage and the L E D would be destroyed. An L E D must not be reverse biased by more than a few volts.
+Advantages: small, robust, no filament to break, very long life, low voltage, low power, fast switching, and good visibility in bright light. Disadvantages: an L E D on its own shows only one colour, and for large displays many L E Ds are needed.
+
+L E D display types
+The seven segment display has seven bar shaped L E Ds, plus often a decimal point. It shows the digits zero to nine and a few letters. It is driven by a B C D to seven segment decoder, as we saw in sub-module five point eight.
+The fourteen and sixteen segment displays, called starburst displays, have additional diagonal and split segments. They can show all letters and digits. The sixteen segment type splits the top and bottom bars into two halves for better character shapes.
+The dot matrix display has a grid of small L E Ds, typically five columns by seven rows for one character. It can show upper and lower case letters, digits and symbols.
+Seven segment displays are either common cathode or common anode. With common cathode, all segment cathodes are joined and connected to ground, and a segment lights when its anode is made positive. With common anode, all anodes are joined to the positive supply, and a segment lights when its cathode is pulled to ground.
+To save wiring, several digits are often multiplexed: the segment lines are shared by all digits, and the digits are switched on one after another so fast that the eye sees them all lit at the same time.
+In aircraft, L E D displays are found in radio control panels, transponder panels, fuel quantity indicators, clocks, and many system control panels. L E Ds are also used as backlight in modern liquid crystal displays, in cockpit panel lighting, and in all kinds of aircraft lighting.
+
+Part four, the liquid crystal display
+Liquid crystals
+A liquid crystal is a material that flows like a liquid, but whose long rod shaped molecules line up in an ordered direction, like a crystal. The type used in displays is called nematic. The important property: the orientation of the molecules can be changed by an electric field, and the molecules affect the polarisation of light passing through them.
+Polarisation
+Normal light vibrates in all directions perpendicular to its direction of travel. A polariser is a filter that only lets through light vibrating in one direction. Two polarisers at right angles to each other block all light.
+The twisted nematic cell
+A twisted nematic cell, T N, consists of two glass plates with a thin layer of liquid crystal between them. The inner surfaces carry transparent electrodes, made of indium tin oxide, and alignment layers with fine grooves. The grooves on the two plates are at ninety degrees to each other, so the molecules form a quarter turn helix from one plate to the other. On the outside of each plate is a polariser, again crossed at ninety degrees.
+Without voltage: light passes through the first polariser. As it travels through the twisted liquid crystal, its plane of polarisation is turned by ninety degrees, following the twist of the molecules. So it now matches the second polariser and passes through. The cell is transparent, it looks light.
+With voltage: the electric field makes the molecules stand up, parallel to the field. The twist disappears. The light is no longer turned and is blocked by the second polariser. The cell is dark.
+This is called normally white mode. By applying voltage to selected electrodes, dark segments or pixels are produced on a light background.
+A C drive
+L C Ds must be driven with alternating voltage. A direct voltage would cause electrochemical reactions in the liquid crystal and destroy it within a short time. The book correctly says that L C Ds need A C to prevent degradation. Typically, a square wave with fifty percent duty cycle and a frequency of about thirty to sixty hertz is used, so that the average voltage is zero.
+Reflective and transmissive displays
+A reflective L C D has a mirror or silvered layer behind the cell. It uses ambient light. It needs very little power, but cannot be read in the dark. Watches and calculators use this type. The book's seven segment L C D with a silvered background is of this kind.
+A transmissive L C D has a backlight behind the cell. Older displays used cold cathode fluorescent lamps, modern ones use L E Ds. Aircraft displays are transmissive, because they must be readable in darkness and in bright sunlight.
+Super twisted nematic
+In the super twisted nematic, S T N, display the molecules are twisted by one hundred and eighty to two hundred and seventy degrees. This gives sharper switching and allows larger displays with more lines in a passive matrix. It was used in early laptops. Its colours were typically blue or green on a yellow or white background.
+Passive matrix and active matrix
+In a passive matrix display, the electrodes are arranged as rows on one plate and columns on the other. A pixel is where a row and a column cross. The rows are activated one after another, and the column voltages set the pixels in the active row. The pixels are only driven for a small part of the time, so contrast is poor, response is slow, and neighbouring pixels can show ghost images. T N and S T N displays in this form are passive displays.
+In an active matrix display, each pixel has its own thin film transistor, T F T, and a small storage capacitor, built directly on the glass. The transistor works as a switch: when the row is selected, the transistor connects the column voltage to the pixel, and the capacitor holds that voltage until the next refresh. This is the sample and hold principle the book mentions. Each pixel is therefore driven all the time. Active matrix displays have high contrast, fast response, no ghosting and good grey scales. All modern aircraft displays are active matrix liquid crystal displays, A M L C Ds.
+Colour
+A colour L C D divides each pixel into three sub pixels with red, green and blue colour filters. Each sub pixel has its own transistor. By controlling how much light each sub pixel passes, any colour can be mixed, just like the three phosphor dots in a colour C R T. A modern aircraft display has millions of sub pixels. The book says thousands of small L C Ds. That understates it considerably.
+The book also says that active matrix displays use a ninety degree twisted nematic arrangement. Many do, but modern cockpit displays often use other liquid crystal modes such as in plane switching or vertical alignment, which give a much wider viewing angle.
+
+Advantages and disadvantages of L C Ds in aircraft
+Advantages: flat, typically only about twenty five to fifty millimetres deep, light, low power and low heat, low operating voltage, no high voltage, no implosion risk, not affected by magnetic fields, and a sharp image without geometric distortion. They have replaced C R Ts in all new aircraft. The book's example of the Boeing seven seven seven with six flat panel L C Ds of eight by eight inches is correct.
+Disadvantages: the viewing angle is limited, especially for older types, so the display must be correctly oriented to the pilot. They need a backlight. And at low temperatures the liquid crystal becomes viscous, so the response becomes slow and moving images smear. Aircraft display units therefore often have heaters, and after a cold soak the display may need a warm up time. At very high temperatures, the liquid crystal loses its order and the display goes black. Cooling is also needed for the backlight.
+
+Part five, other display types
+These are supplements to the book, but you should have heard of them.
+Organic light emitting diode displays, O L E D, use thin layers of organic material that emit light. They are emissive, so they need no backlight, have perfect black, wide viewing angle and fast response. They are starting to appear in cabin systems and some avionics.
+Electroluminescent displays use a phosphor layer between two electrodes that glows when an alternating voltage is applied. They are robust and were used in some military and control panel displays.
+Plasma displays use tiny gas cells that glow when ionised. They were used in some ground equipment and large screens, but rarely in aircraft.
+Head up displays project flight information onto a transparent combiner glass in front of the pilot, focused at infinity, so the pilot sees the symbols overlaid on the outside view. Older head up displays used a high brightness C R T as image source, modern ones use L C D or other micro displays with L E D or laser light.
+
+Part six, display units in the aircraft
+A modern aircraft display unit contains the A M L C D panel, the L E D backlight with its driver, a graphics processor that generates the image, interfaces to the aircraft data buses or network, a power supply, heaters, temperature sensors, and built in test circuits.
+Brightness is controlled automatically by ambient light sensors and manually by the crew. The range is enormous, from full sunlight on the flight deck to a dark cockpit at night.
+Maintenance points: protect the screen surface from scratches and chemicals, clean only with approved materials, never press on the screen, observe electrostatic precautions, make sure cooling air is available, and after replacement run the built in test and check for defective pixels according to the acceptance criteria of the maintenance manual.
+
+Errors and weak points in the source book
+One. The book says that phosphor and rare mercury gases in the C R T emit light. A C R T contains a vacuum. Only the phosphor emits light.
+Two. The book says the colour C R T was only briefly used in cockpits. It was the standard display for about twenty years.
+Three. The book says the tungsten wire is the cathode. Usually the tungsten filament is the heater, and the cathode is a separate oxide coated electrode.
+Four. The book says L E Ds are made from gallium arsenide phosphide and produce red, orange, green and yellow. Modern L E Ds use several materials, including gallium nitride for blue and white.
+Five. The book calls L E D and flat panel L C D displays active displays that produce light. An L C D does not produce light. The term active in active matrix refers to the transistor at each pixel, not to light emission.
+Six. The book says a colour L C D consists of thousands of small L C Ds. Modern displays have millions of sub pixels.
+Seven. The book says active matrix displays use a ninety degree twist. Many modern cockpit displays use other modes with wider viewing angles.
+
+Exam traps
+Trap one: the C R T electron gun has heater, cathode, control grid and anodes. The grid controls brightness.
+Trap two: electrostatic deflection uses plates, electromagnetic deflection uses coils.
+Trap three: the shadow mask makes each colour beam hit only its own phosphor dots.
+Trap four: an L E D emits light when forward biased, by recombination of electrons and holes.
+Trap five: an L E D needs a series resistor to limit current.
+Trap six: L C Ds must be driven by A C, never D C.
+Trap seven: in a twisted nematic cell with crossed polarisers, no voltage means light passes, voltage means dark.
+Trap eight: active matrix means a thin film transistor at every pixel.
+Trap nine: L C Ds become slow at low temperature, so display units have heaters.
+
+Summary
+Let us sum up sub-module five point eleven.
+One. Displays are either emissive, producing their own light, or non emissive, modulating light.
+Two. The C R T uses an electron beam from a heated cathode, focused, accelerated and deflected onto a phosphor screen in a vacuum.
+Three. The colour C R T uses three guns, phosphor triads and a shadow mask, and was the cockpit standard for about twenty years.
+Four. The L E D emits light by recombination at a forward biased junction. Seven segment, starburst and dot matrix displays are built from L E Ds.
+Five. The L C D rotates polarised light with twisted liquid crystal molecules and blocks it when a voltage is applied. It needs A C drive and a backlight.
+Six. Active matrix L C Ds have a thin film transistor at every pixel and are the standard in modern cockpits.
+Seven. L C Ds are flat, light and economical, but have limited viewing angles and are slow when cold.
+Eight. C R T units are dangerous because of high voltage and implosion risk. Never open them on the aircraft.
+Now test yourself. Explain how a twisted nematic cell switches between light and dark. Name the parts of a C R T electron gun. And give three advantages and three disadvantages of L C Ds compared with C R Ts. If you can do that, you have mastered this sub-module.

@@ -1,0 +1,112 @@
+### 5.7 Mikroprozessoren
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt sieben, Mikroprozessoren.
+Der Lehrplan nennt: Funktionen eines Mikroprozessors, die Gesamtarbeitsweise, und die Grundarbeitsweise jeder seiner Teile, also Steuerwerk und Verarbeitungseinheit, Takt, Register und Rechenwerk.
+Diesen Punkt gibt es nur für die Kategorie B zwei, und zwar mit Stufe zwei.
+
+Teil eins, was ist ein Mikroprozessor
+Ein Mikroprozessor ist eine vollständige Zentraleinheit auf einem einzigen Chip. Der erste kam neunzehnhunderteinundsiebzig auf den Markt, mit rund zweitausenddreihundert Transistoren. Heutige Prozessoren haben viele Milliarden Transistoren.
+Ein Mikroprozessor allein ist noch kein Rechner. Er braucht Speicher, Ein und Ausgabe und Takt. Wenn all das zusammen auf einem Chip sitzt, spricht man von einem Mikrocontroller. Mikrocontroller stecken in fast jedem Avionikgerät, von der Bedientafel bis zum Stellantrieb.
+
+Teil zwei, die Aufgaben des Prozessors
+Ein Prozessor kann nur wenige Arten von Befehlen ausführen. Man kann sie in vier Gruppen einteilen.
+Erstens Datentransport. Werte werden zwischen Registern, Speicher und Ein und Ausgabe bewegt, also laden, speichern und übertragen.
+Zweitens Rechnen. Addieren, Subtrahieren, Erhöhen und Vermindern, bei vielen Prozessoren auch Multiplizieren und Dividieren.
+Drittens Logik. Und, Oder, Exklusiv Oder, Umkehren, Schieben und Vergleichen.
+Viertens Programmsteuerung. Sprünge, bedingte Sprünge, Unterprogrammaufrufe und Rücksprünge.
+Aus diesen einfachen Befehlen setzt die Software jede beliebige Aufgabe zusammen, von der Flugbahnberechnung bis zur Bildschirmgrafik.
+
+Teil drei, der Befehlszyklus
+Wie im vorigen Teilmodul besprochen, arbeitet der Prozessor im Kreislauf aus Holen, Entschlüsseln und Ausführen. Etwas genauer:
+Holen. Der Inhalt des Befehlszählers wird auf den Adressbus gelegt. Der Speicher liefert den Befehl über den Datenbus. Er wird ins Befehlsregister geladen, und der Befehlszähler wird erhöht.
+Entschlüsseln. Der Befehlsentschlüssler im Steuerwerk erkennt den Operationscode und erzeugt die nötigen Steuersignale.
+Ausführen. Falls nötig, werden Operanden aus dem Speicher geholt. Das Rechenwerk führt die Operation aus. Das Ergebnis wird zurückgeschrieben, und die Kennzeichenbits werden gesetzt.
+Ein Befehl kann je nach Art unterschiedlich viele Taktschritte brauchen. Ein einfacher Registerbefehl braucht wenige, ein Befehl mit Speicherzugriff mehr.
+Unterbrechungen
+Ein Rechner muss auf äußere Ereignisse reagieren, etwa wenn neue Daten von einem Bus ankommen oder ein Zeitgeber abgelaufen ist. Dafür gibt es Unterbrechungen. Ein Gerät setzt eine Unterbrechungsanforderung. Der Prozessor beendet den laufenden Befehl, rettet den Befehlszähler und die wichtigsten Register auf den Stapelspeicher und springt in ein Unterbrechungsprogramm. Danach holt er die gesicherten Werte zurück und macht dort weiter, wo er war. Unterbrechungen haben Prioritäten. Eine nicht maskierbare Unterbrechung kann nicht abgeschaltet werden und dient für sehr wichtige Ereignisse wie einen Spannungsausfall.
+
+Teil vier, das Steuerwerk
+Das Steuerwerk ist der Dirigent des Prozessors. Es enthält den Befehlsentschlüssler und die Ablaufsteuerung. Es erzeugt alle Steuersignale, die Register, Rechenwerk, Busse und Speicher brauchen, in der richtigen Reihenfolge und zum richtigen Takt.
+Es gibt zwei Bauweisen. Ein festverdrahtetes Steuerwerk erzeugt die Signale mit Logikgattern. Es ist schnell, aber schwer zu ändern. Ein mikroprogrammiertes Steuerwerk hat einen kleinen internen Festwertspeicher, in dem für jeden Befehl eine Folge von Mikrobefehlen steht. Es ist flexibler.
+
+Teil fünf, der Takt
+Der Takt ist der Herzschlag des Prozessors. Ein Taktgeber erzeugt eine Rechteckschwingung mit fester Frequenz. Mit jeder Taktflanke geht der Prozessor einen Schritt weiter. Alle Abläufe sind auf den Takt abgestimmt, damit die Signale stabil sind, wenn sie übernommen werden.
+Die Taktfrequenz wird meist von einem Schwingquarz bestimmt. Ein Quarz schwingt sehr genau auf seiner Eigenfrequenz. Eine Phasenregelschleife im Prozessor vervielfacht diese Frequenz auf die eigentliche Arbeitsfrequenz. Ein Quarz mit zehn Megahertz kann so einen Prozessor mit einem Gigahertz takten.
+Ist der Speicher langsamer als der Prozessor, fügt der Prozessor Wartetakte ein, bis die Daten bereit sind.
+Die Zahl der Takte pro Befehl ist nicht fest. Sie hängt vom Befehl und vom Prozessor ab. Moderne Prozessoren schaffen mit Fließbandverarbeitung sogar mehr als einen Befehl pro Takt.
+Eine höhere Taktfrequenz bedeutet mehr Rechenleistung, aber auch mehr Wärme. In der Avionik wählt man oft bewusst langsamere, bewährte Prozessoren, die wenig Wärme erzeugen und deren Zeitverhalten genau bekannt ist.
+
+Teil sechs, die Register
+Register sind die schnellsten Speicherplätze im Prozessor. Sie sind aus Kippgliedern aufgebaut, mit einem Kippglied pro Bit.
+Der Akkumulator nimmt einen Operanden und das Ergebnis des Rechenwerks auf.
+Allgemeine Register dienen als schnelle Zwischenspeicher.
+Der Befehlszähler enthält die Adresse des nächsten Befehls.
+Das Befehlsregister hält den aktuellen Befehl.
+Das Speicheradressregister und das Speicherdatenregister sind die Schnittstelle zu den Bussen.
+Das Zustands oder Kennzeichenregister enthält einzelne Bits, die das Ergebnis der letzten Operation beschreiben. Das Nullkennzeichen ist gesetzt, wenn das Ergebnis null war. Das Übertragkennzeichen, wenn ein Übertrag aus dem höchsten Bit entstand. Das Vorzeichenkennzeichen, wenn das Ergebnis negativ war. Das Überlaufkennzeichen, wenn das Ergebnis im Zweierkomplement zu groß für das Register war. Bedingte Sprünge werten diese Kennzeichen aus.
+Der Stapelzeiger zeigt auf die Spitze des Stapelspeichers. Der Stapel arbeitet nach dem Prinzip zuletzt hinein, zuerst heraus, wie ein Tellerstapel.
+Schieberegister
+Ein Schieberegister verschiebt seinen Inhalt mit jedem Takt um eine Stelle nach links oder rechts. Eine Verschiebung nach links um eine Stelle verdoppelt eine Dualzahl, nach rechts halbiert sie. Schieberegister wandeln außerdem parallele Daten in serielle und umgekehrt. Genau das braucht man an jeder seriellen Schnittstelle, etwa bei A R I N C vier zwei neun.
+
+Teil sieben, das Rechenwerk
+Das Rechenwerk führt arithmetische und logische Operationen aus. Es hat zwei Eingänge für die Operanden, einen Ausgang für das Ergebnis und Steuereingänge, die die Operation wählen. Es setzt außerdem die Kennzeichenbits.
+Die Grundschaltung ist das Addierwerk aus Volladdierern. Subtrahiert wird durch Addition des Zweierkomplements. Das Rechenwerk kehrt also den zweiten Operanden um, addiert eins und addiert. Eine eigene Subtrahierschaltung ist nicht nötig.
+Beispiel: Sieben minus drei mit vier Bit. Sieben ist null eins eins eins. Drei ist null null eins eins, das Zweierkomplement ist eins eins null eins. Die Summe ist eins null eins null null. Der Übertrag in die fünfte Stelle fällt weg, es bleibt null eins null null, also vier. Stimmt.
+Multiplikation entsteht durch wiederholtes Schieben und Addieren, Division durch Schieben und Subtrahieren, sofern der Prozessor kein eigenes Multiplizierwerk hat. Für Kommazahlen haben viele Prozessoren eine eigene Gleitkommaeinheit.
+
+Teil acht, Leistungssteigerung
+Fließbandverarbeitung. Während ein Befehl ausgeführt wird, wird der nächste schon entschlüsselt und der übernächste geholt. Das erhöht den Durchsatz.
+Zwischenspeicher. Ein kleiner, sehr schneller Speicher auf dem Prozessorchip hält häufig benutzte Befehle und Daten. Er überbrückt den Geschwindigkeitsunterschied zum Hauptspeicher.
+Mehrkernprozessoren. Mehrere Prozessorkerne auf einem Chip arbeiten parallel.
+In der Avionik sind diese Techniken ein Problem für den Nachweis des Zeitverhaltens. Ein Zwischenspeicher kann einen Befehl mal schnell, mal langsam machen. Mehrere Kerne können sich gegenseitig stören. Die Zulassungsbehörden haben dafür besondere Richtlinien.
+
+Teil neun, Prozessoren in Sicherheitssystemen
+Überwachungszeitgeber
+Ein Überwachungszeitgeber ist ein unabhängiger Zähler, den die Software regelmäßig zurücksetzen muss. Bleibt die Software hängen, läuft der Zähler ab und löst einen Neustart oder eine Ausfallmeldung aus. Das ist ein einfacher, aber sehr wirksamer Schutz.
+Befehls und Überwachungskanal
+Sicherheitskritische Rechner, etwa in der elektrischen Flugsteuerung, haben oft zwei Kanäle. Der Befehlskanal berechnet die Stellbefehle, der Überwachungskanal rechnet parallel und vergleicht. Weichen die Ergebnisse ab, schaltet sich der Rechner ab, und ein anderer übernimmt.
+Unähnlichkeit
+Damit nicht ein einziger Konstruktionsfehler alle Rechner gleichzeitig trifft, nutzt man unähnliche Redundanz: verschiedene Prozessoren, verschiedene Software von verschiedenen Teams. Airbus nutzt in der Flugsteuerung zum Beispiel zwei verschiedene Rechnerarten mit unterschiedlichen Prozessoren.
+
+Teil zehn, ein Rechenbeispiel durch den ganzen Prozessor
+Verfolgen wir einen einzigen Befehl durch alle Baugruppen. Der Befehl lautet: Addiere den Inhalt der Speicherzelle mit der Adresse zweihundert zum Akkumulator. Im Akkumulator steht fünf, in der Speicherzelle steht drei.
+Erster Takt. Der Befehlszähler enthält die Adresse des Befehls, sagen wir hundert. Diese Adresse geht über das Speicheradressregister auf den Adressbus. Das Steuerwerk setzt das Lesesignal auf dem Steuerbus.
+Zweiter Takt. Der Speicher legt den Befehl auf den Datenbus. Er landet im Speicherdatenregister und von dort im Befehlsregister. Der Befehlszähler wird auf hunderteins erhöht.
+Dritter Takt. Der Befehlsentschlüssler erkennt den Operationscode für Addieren mit direkter Adresse. Er weiß jetzt: Es wird ein Operand aus dem Speicher gebraucht.
+Vierter Takt. Die Adresse zweihundert aus dem Befehl geht auf den Adressbus, wieder mit Lesesignal.
+Fünfter Takt. Der Wert drei kommt über den Datenbus ins Speicherdatenregister.
+Sechster Takt. Das Rechenwerk addiert fünf und drei. Das Ergebnis acht steht im Akkumulator. Das Nullkennzeichen ist gelöscht, denn das Ergebnis ist nicht null. Das Übertragkennzeichen ist gelöscht, denn es gab keinen Übertrag.
+Danach beginnt der Kreislauf mit dem Befehl an Adresse hunderteins von vorn.
+Sie sehen: Ein einziger, einfacher Befehl braucht hier sechs Takte und drei Buszugriffe. Ein Registerbefehl ohne Speicherzugriff wäre in drei Takten fertig. Genau deshalb ist die Zahl der Takte pro Befehl nicht fest.
+
+Teil elf, Bedeutung für den Techniker
+Als Techniker der Kategorie B zwei werden Sie keinen Prozessor reparieren. Prozessoren sitzen auf Baugruppen in austauschbaren Geräten, und das ganze Gerät wird getauscht. Trotzdem hilft Ihnen das Wissen bei der Fehlersuche.
+Erstens, Meldungen der eingebauten Prüfeinrichtung. Ein Rechner meldet zum Beispiel einen Prüfsummenfehler im Programmspeicher, einen Fehler beim Speichertest, einen abgelaufenen Überwachungszeitgeber oder einen Taktfehler. Sie wissen jetzt, was dahintersteckt.
+Zweitens, zeitweilige Fehler. Ein Rechner, der sich gelegentlich neu startet, kann einen Wackelkontakt in der Stromversorgung haben, eine zu hohe Temperatur durch eine verstopfte Belüftung oder einen Fehler, der den Überwachungszeitgeber auslöst. Prüfen Sie Belüftung, Stecker und Spannungsversorgung, bevor Sie das Gerät tauschen.
+Drittens, Konfiguration. Viele Rechner lesen beim Einschalten Steckerbrücken ein, die ihnen sagen, an welcher Stelle im Flugzeug sie eingebaut sind, zum Beispiel links oder rechts, und welche Optionen gelten. Ein falscher Einbauort führt zu Konfigurationsfehlern.
+Viertens, Unterbrechungen der Stromversorgung. Ein Rechner, der eine Unterbrechung über einer bestimmten Zeit erlebt, führt einen Einschalttest durch und ist so lange nicht verfügbar. Das erklärt manche kurzzeitige Ausfallmeldung beim Umschalten von Bodenstrom auf Bordstrom.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch spricht von Millionen Transistoren in Prozessoren. Heute sind es viele Milliarden.
+Zwei. Das Buch sagt, jeder Befehl brauche eine feste Zahl von Taktschritten. Das stimmt nicht. Die Zahl hängt vom Befehl ab.
+Drei. Das Buch legt den Hauptspeicher in die Zentraleinheit. Er ist eine eigene Baugruppe.
+Vier. Das Buch behauptet, tragbare Rechner hätten keine Mikroprozessoren in diesem Sinne, oder stellt sie als Sonderfall dar. Jeder tragbare Rechner hat einen Mikroprozessor.
+Fünf. Das Buch nennt einen eigenen Schritt Sichern im Befehlszyklus. Das Zurückschreiben ist Teil der Ausführung.
+
+Prüfungsfallen
+Falle eins: Subtraktion erfolgt durch Addition des Zweierkomplements.
+Falle zwei: Der Befehlszähler enthält die Adresse des nächsten Befehls, nicht den Befehl selbst.
+Falle drei: Der Stapel arbeitet nach zuletzt hinein, zuerst heraus.
+Falle vier: Eine Schiebung nach links verdoppelt, nach rechts halbiert.
+Falle fünf: Der Überwachungszeitgeber muss regelmäßig von der Software zurückgesetzt werden.
+Falle sechs: Der Takt kommt meist von einem Quarz.
+
+Zusammenfassung
+Eins. Ein Mikroprozessor ist eine Zentraleinheit auf einem Chip, ein Mikrocontroller hat zusätzlich Speicher und Ein und Ausgabe.
+Zwei. Befehle gibt es für Datentransport, Rechnen, Logik und Programmsteuerung.
+Drei. Der Befehlszyklus ist Holen, Entschlüsseln, Ausführen. Unterbrechungen lassen den Prozessor auf Ereignisse reagieren.
+Vier. Das Steuerwerk erzeugt die Steuersignale, festverdrahtet oder mikroprogrammiert.
+Fünf. Der Takt kommt vom Quarz, oft vervielfacht durch eine Phasenregelschleife.
+Sechs. Register sind schnelle Speicher aus Kippgliedern. Das Kennzeichenregister hält Null, Übertrag, Vorzeichen und Überlauf.
+Sieben. Das Rechenwerk addiert, subtrahiert über das Zweierkomplement und führt Logikoperationen aus.
+Acht. Sicherheitssysteme nutzen Überwachungszeitgeber, Befehls und Überwachungskanal und unähnliche Redundanz.
+Prüfen Sie sich selbst. Erklären Sie, was bei einer Unterbrechung passiert. Rechnen Sie neun minus vier mit dem Zweierkomplement in vier Bit. Und erklären Sie, wozu ein Überwachungszeitgeber dient.

@@ -1,0 +1,154 @@
+### 5.5 Logic Circuits
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point five, Logic Circuits.
+The EASA syllabus has two parts here.
+Part a: identification of common logic gate symbols, tables and equivalent circuits. Applications used for aircraft systems, schematic diagrams.
+Part b: interpretation of logic diagrams.
+For the B two licence both parts are level two. So you must recognise every common gate, know its truth table and Boolean expression, know its switch equivalent, and you must be able to follow a combination of gates in an aircraft logic diagram and say what the output does. Maintenance manuals are full of logic diagrams, for example for warnings, for landing gear indication, for takeoff configuration warnings and for system interlocks. Reading them is a core B two skill.
+
+Part one, logic basics
+Logic is the science of reasoning. A statement is either true or false. There is nothing in between. Digital circuits use exactly this two valued logic. True is represented by the binary digit one, false by zero.
+In the circuit, these values are represented by voltage levels called logic levels. The book describes the physical representations: a high voltage, a closed switch, a lit lamp, a conducting transistor for one. A low voltage, an open switch, a dark lamp, a transistor in cut off for zero.
+The complement of a statement is its opposite. If the statement P is "today is payday", then NOT P is "today is not payday". In Boolean algebra, the complement is written with a bar over the letter, and we say "P bar" or "NOT P".
+
+Positive and negative logic
+The relation between voltage and logic value must be defined. This is the logic polarity.
+In positive logic, the one state is the more positive voltage. For example, plus five volts is one, zero volts is zero.
+In negative logic, the one state is the more negative voltage. For example, zero volts is one and plus five volts is zero. Or minus ten volts is one and zero volts is zero. The book makes the point that negative logic also exists when both voltages are positive. What counts is only that the one state is the less positive of the two.
+The manufacturer states which polarity is used. Most circuits today use positive logic. But aircraft discrete signals are often active low, for example a switch that grounds a line when it is closed. You must read the diagram carefully.
+
+Truth tables and Boolean expressions
+A truth table lists all possible combinations of the inputs and the output for each. With two inputs there are four combinations, with three inputs eight, with n inputs two to the power n.
+A Boolean expression describes the gate in algebra. The AND function is written as a dot or simply by writing the letters next to each other, A B. The OR function is written as a plus sign, A plus B. The NOT function is the bar.
+
+Gate symbols
+There are two common styles of symbol. The distinctive shape symbols, from the American standard, are the ones in the book and in most aircraft manuals. Every gate has its own shape. The rectangular symbols, from the international standard I E C, use a rectangle with a sign inside: an ampersand for AND, greater than or equal to one for OR, equals one for exclusive OR, and a one for a buffer. This is a supplement to the book, but you may see these symbols in European documentation.
+A small circle, called a bubble, at an input or output of a symbol means inversion.
+
+Part two, the basic gates
+The AND gate
+The AND gate has an output of one only if all inputs are one. If any input is zero, the output is zero.
+Boolean expression: f equals A B, spoken A AND B.
+The switch equivalent is two switches in series with a lamp. The lamp lights only when both switches are closed.
+The symbol is a D shape: flat on the input side, round on the output side.
+An AND gate can have more than two inputs. The rule stays the same: all inputs one, output one.
+The book describes a timing diagram. At time zero both inputs are low and the output is low. At time one, A goes high, B stays low, and the output stays low. At time two, A goes low and B goes high, and the output is still low. Only when A and B are high at the same time does the output go high.
+A typical aircraft example: a function is permitted only when several conditions are all present. For example, a ground spoiler extension only when the aircraft is on the ground AND the thrust levers are at idle AND the spoilers are armed.
+
+The OR gate
+The OR gate has an output of one if at least one input is one. Only when all inputs are zero is the output zero.
+Boolean expression: f equals A plus B, spoken A OR B.
+The switch equivalent is two switches in parallel. The lamp lights if either or both switches are closed.
+The symbol is a curved shield shape with a pointed output.
+A typical aircraft example: a warning is triggered by any one of several conditions. The takeoff configuration warning sounds if flaps are not in takeoff position, OR the speed brake is not stowed, OR the stabiliser trim is out of the green band, OR the parking brake is set, once the thrust levers are advanced.
+
+The NOT gate or inverter
+The inverter has one input and one output. The output is always the opposite of the input. Input one gives output zero, input zero gives output one.
+Boolean expression: f equals A bar.
+The symbol is a triangle with a bubble at the output.
+Two inverters in series give back the original signal. A NOT NOT A is A.
+
+The NAND gate
+NAND means NOT AND. It is an AND gate followed by an inverter. The output is zero only when all inputs are one. In all other cases the output is one.
+Boolean expression: f equals A B, with one bar over the whole expression. Spoken A AND B, quantity NOT, or NOT open bracket A AND B close bracket.
+The symbol is the AND shape with a bubble at the output.
+The truth table is exactly the opposite of the AND truth table.
+
+The NOR gate
+NOR means NOT OR. It is an OR gate followed by an inverter. The output is one only when all inputs are zero. If any input is one, the output is zero.
+Boolean expression: f equals A plus B, with one bar over the whole expression. Spoken A OR B, quantity NOT.
+The symbol is the OR shape with a bubble at the output.
+
+The exclusive OR gate
+The exclusive OR, X O R, gives one when the inputs are different, and zero when they are the same. It is like OR, but it excludes the case where both inputs are one.
+Boolean expression: f equals A bar B plus A B bar. It is also written with a plus sign inside a circle.
+The symbol is the OR shape with an extra curved line on the input side.
+X O R is used in comparators, because it tells you whether two bits are different, in adders, because it produces the sum bit, and in parity generators and checkers, because a chain of X O R gates gives one when the number of ones is odd.
+
+The exclusive NOR gate
+The exclusive NOR, X N O R, is an X O R with an inverted output. It gives one when the inputs are equal, and zero when they are different. It is therefore an equality detector.
+The symbol is the X O R shape with a bubble at the output.
+
+Universal gates
+NAND and NOR are called universal gates. Any logic function can be built using only NAND gates, or only NOR gates. A NAND with both inputs tied together is an inverter. A NAND followed by a NAND inverter is an AND. This is a supplement, but it is a classic exam question, and it explains why logic families often offer NAND as the basic building block.
+
+Part three, inverted inputs and De Morgan
+The book spends some time on gates with inverters on their inputs. This is where many students get confused, so let us go slowly.
+An AND gate with an inverter on input A. The output is one only when A is zero and B is one. The expression is f equals A bar B.
+An AND gate with inverters on both inputs. The output is one only when A is zero and B is zero, so only when both inputs are zero. Compare this with the NOR gate: NOR is also one only when both inputs are zero. They are identical. An AND gate with inverted inputs is the same as a NOR gate. This AND with inverted inputs is called a negative AND gate.
+An OR gate with inverters on both inputs. The output is one if A is zero or B is zero, so it is zero only when both inputs are one. Compare with the NAND gate: also zero only when both inputs are one. They are identical. An OR gate with inverted inputs, called a negative OR gate, is the same as a NAND gate.
+These two equivalences are De Morgan's theorems. In words: NOT open bracket A AND B close bracket equals NOT A OR NOT B. And NOT open bracket A OR B close bracket equals NOT A AND NOT B. A memory aid: break the bar and change the sign.
+Why does this matter in maintenance? Because a manufacturer may draw the same gate in two ways, depending on which signal state is the active one. A NOR gate drawn as an AND with bubbles at the inputs says: the output is active when both inputs are at their low, active state. That is the same hardware, just a clearer way of showing the intention. When you see bubbles at the inputs of a gate, think: this gate waits for low inputs.
+The book also compares the NAND gate with an AND gate with inverted inputs, and the NOR gate with an OR gate with inverted inputs. These are not equal. NAND gives one when either or both inputs are zero. AND with inverted inputs gives one only when both inputs are zero. Be careful to compare the right pairs.
+A NOR gate with one inverted input, the book's last example: if input B is inverted and the output is inverted, the only time the output is one is when A is zero and B is one.
+
+Part four, practical aspects of gates
+Fan in and fan out
+Fan in is the number of inputs a gate has. Fan out is the number of gate inputs that one output can drive without the voltage levels becoming invalid. A typical standard logic gate has a fan out of about ten. If one signal must drive more inputs, a buffer is used. The book mentions buffers with a fan out of about twenty five to thirty.
+The book's aircraft examples for fan in and fan out are a display that takes many sensor inputs, and a fire warning that drives several alarms. These are good pictures, but strictly speaking fan in and fan out are electrical properties of a single gate, not of a system.
+
+Tri state devices
+A normal gate output is either one or zero. A tri state device has a third state: high impedance. In this state the output is electrically disconnected, as if the wire had been cut. A control input, the enable, decides whether the output is active or disconnected.
+Tri state devices are used where several circuits share one bus. Only the device that is enabled drives the bus. All the others are disconnected. This prevents two outputs from fighting each other on the same line.
+The book calls the tri state device an enhancement of the NOT gate. But the truth table the book gives is not inverting: control on and input one gives output one, control on and input zero gives output zero. That is a tri state buffer. Tri state inverters also exist, but the book's table describes a buffer.
+
+Part five, aircraft applications
+The book gives two aircraft examples. Let us work through them, because this is exactly what interpretation of logic diagrams means.
+
+Engine warning example
+Three sensors watch an engine. The speed sensor outputs one only when speed is below five thousand five hundred revolutions per minute. The pressure sensor outputs one only when pressure is below two hundred and ten P S I. The temperature sensor outputs one only when temperature is below two thousand one hundred degrees Fahrenheit.
+The warning shall come on when the temperature is above two thousand one hundred degrees, AND either the pressure is above two hundred and ten P S I OR the speed is below five thousand five hundred.
+Translate this into logic. Temperature high means the temperature sensor outputs zero, so we need T bar. Pressure high means the pressure sensor outputs zero, so we need P bar. Speed low means the speed sensor outputs one, so we need R as it is.
+So the warning equals T bar AND open bracket P bar OR R close bracket.
+In gates: an inverter on the temperature signal, an inverter on the pressure signal, an OR gate combining P bar and R, and an AND gate combining T bar with the OR output.
+Notice how the sensor definitions force inverters into the circuit. This is very typical in aircraft logic: sensors and switches often give their active signal as a zero.
+The book's short note later says that an AND gate triggers an alarm when speed, pressure and temperature all exceed safe limits. That does not match the example. The example uses AND and OR together, as we just worked out.
+
+Landing gear indication example
+The book describes a landing gear indication with three gear legs, three limit switches, a three input AND gate and a three input NOR gate. Each limit switch gives one when its gear is down and locked.
+The AND gate drives the green light. The green light comes on only when all three gears are down and locked. That is correct and is the logic of a real gear indication.
+The NOR gate drives the red light. The NOR output is one only when all three inputs are zero, so only when all three gears are not down and locked, for example all retracted.
+Now the book's note says that a NOR gate turns on the red warning light when any gear is not locked. That is wrong. A NOR gate needs all inputs to be zero. If one gear is locked and two are not, the NOR output is zero and the red light stays off. To get a red light when any gear is not locked, you need a NAND gate, whose output is one if any input is zero. Real aircraft show a red light for gear in transit or disagreement, so they use this kind of NAND or OR logic, often combined with gear lever position.
+This is a beautiful exam question: what gate gives an output when all inputs are present? AND. What gate gives an output when any input is missing? NAND. What gate gives an output only when all inputs are missing? NOR.
+
+Part six, interpreting combinations of gates
+Real diagrams contain networks of gates. The method is always the same. Start at the inputs. Write down the output expression of each gate in turn. Then feed it into the next gate. At the end you have the expression for the final output. Then you can build a truth table or simply check the specific condition you are interested in.
+The book uses four inputs R, S, T and V.
+Two AND gates, one with R and S, one with T and V, feed a third AND gate. The output is R S T V, all four must be one.
+Change the third gate to an OR. The output is R S plus T V. Spoken: R AND S, OR, T AND V. Either pair being complete is enough.
+Two OR gates, one with R and S, one with T and V, feed a third OR gate. The output is R plus S plus T plus V. Any input is enough.
+Change the third gate to an AND. The output is open bracket R plus S close bracket times open bracket T plus V close bracket. At least one of R and S, AND at least one of T and V. The brackets are essential. Without them, R plus S T plus V would mean something completely different, because AND is evaluated before OR, just like multiplication before addition in normal algebra.
+When the last gate is a NOR, you write all its inputs with plus signs between them and put one bar over the whole expression.
+When the book speaks of the Boeing seven six seven gear warning system, it shows exactly such a network: microswitch inputs from gear, doors and lever, combined in several levels of gates, to drive the warning lights. Taking the diagram apart gate by gate is the only way to understand it.
+
+A practical tip for troubleshooting
+Maintenance manuals often show logic diagrams for warnings with the actual switch and relay states. When a warning does not come on, work backwards from the output. Which gate drives it? Which input of that gate is in the wrong state? Where does that input come from? This backward tracing is level two interpretation in practice.
+
+Errors and weak points in the source book
+One. The book's note says a NOR gate turns on the red light when any gear is not locked. A NOR gives one only when all inputs are zero. For any gear not locked, a NAND is needed. The book's own circuit description is correct, only the note is wrong.
+Two. The book's note says an AND gate triggers an engine alarm when all three parameters exceed limits. The example actually needs inverters, an OR and an AND.
+Three. The book calls the tri state device an enhancement of the NOT gate, but its truth table is that of a non inverting tri state buffer.
+Four. The book's note mixes up negative logic and inverted inputs. Negative logic is a convention about which voltage means one. A gate with inverted inputs is a circuit. They are different things, even though both involve inversion.
+Five. In the AND timing example, the book jumps from time two to time four. This is only a numbering slip.
+Six. The book's figure title speaks of carbonations of gates. It means combinations.
+
+Exam traps
+Trap one: AND, all inputs one. OR, at least one input one. NAND, zero only when all inputs one. NOR, one only when all inputs zero.
+Trap two: X O R gives one when the inputs differ, X N O R when they are equal.
+Trap three: an AND with both inputs inverted is a NOR. An OR with both inputs inverted is a NAND. NAND is not the same as AND with inverted inputs.
+Trap four: a bubble means inversion, at the input or at the output.
+Trap five: a tri state output can be one, zero or disconnected. It is used for shared buses.
+Trap six: in an expression, AND is evaluated before OR, so brackets matter.
+Trap seven: with n inputs, a truth table has two to the power n rows.
+Trap eight: series switches are AND, parallel switches are OR.
+
+Summary
+Let us sum up sub-module five point five.
+One. Logic circuits work with two states, one and zero, defined by positive or negative logic.
+Two. The seven common gates are AND, OR, NOT, NAND, NOR, X O R and X N O R, each with a symbol, a truth table, a Boolean expression and a switch equivalent.
+Three. NAND and NOR are universal gates.
+Four. De Morgan: break the bar and change the sign. AND with inverted inputs equals NOR, OR with inverted inputs equals NAND.
+Five. Fan out limits how many inputs one gate can drive. Tri state devices allow several outputs to share a bus.
+Six. Aircraft sensors often give an active zero, which brings inverters into the logic.
+Seven. To interpret a logic diagram, work gate by gate from the inputs and write down each output expression.
+Eight. For troubleshooting, trace backwards from the wrong output to the input in the wrong state.
+Now test yourself. Which gate lights a lamp only when all three gear legs are locked? Which gate when any leg is not locked? And what is the expression for two OR gates feeding an AND gate? If you answer AND, NAND, and R plus S in brackets times T plus V in brackets, you have mastered this sub-module.

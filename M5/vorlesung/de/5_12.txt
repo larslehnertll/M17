@@ -1,0 +1,95 @@
+### 5.12 Elektrostatisch empfindliche Bauteile
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt zwölf, Elektrostatisch empfindliche Bauteile.
+Der Lehrplan nennt: besondere Handhabung von Bauteilen, die gegen elektrostatische Entladung empfindlich sind. Kenntnis der Gefahren und möglichen Schäden, Schutzvorrichtungen für Bauteile und Personen.
+Für B zwei gilt Stufe zwei.
+
+Teil eins, wie entsteht statische Ladung
+Wenn zwei verschiedene Stoffe sich berühren und wieder trennen, gehen Elektronen von einem zum anderen über. Der eine Stoff ist danach positiv, der andere negativ geladen. Das ist die Reibungselektrizität. Reiben verstärkt den Effekt, weil es viele Berührungen und Trennungen erzeugt.
+Ob ein Stoff Elektronen abgibt oder aufnimmt, zeigt die reibungselektrische Spannungsreihe. Menschenhaut, Wolle und Nylon geben eher Elektronen ab und werden positiv. Kunststoffe wie Polyethylen, Polyvinylchlorid und Teflon nehmen eher Elektronen auf und werden negativ. Je weiter zwei Stoffe in der Reihe auseinander liegen, desto stärker die Aufladung.
+Ein Nichtleiter hält die Ladung fest, weil sie nicht abfließen kann. Ein Leiter, der nicht geerdet ist, kann ebenfalls Ladung speichern. Der Mensch ist ein Leiter, und auf Isolierschuhen ist er nicht geerdet.
+Die Spannungen sind erstaunlich hoch. Wer über einen Teppich geht, kann sich auf fünfzehn bis fünfunddreißigtausend Volt aufladen. Bei Vinylboden einige tausend Volt. Selbst beim Arbeiten am Tisch entstehen einige hundert bis tausend Volt. Bei trockener Luft ist alles viel schlimmer, denn feuchte Luft lässt Ladung über eine dünne Wasserschicht auf den Oberflächen abfließen.
+Eine Entladung spürt der Mensch erst ab etwa dreitausend Volt. Hören kann man sie ab etwa fünftausend Volt, sehen ab etwa achttausend Volt. Das heißt: Die meisten Entladungen, die ein Bauteil zerstören, bemerken Sie gar nicht.
+
+Teil zwei, warum sind Bauteile empfindlich
+Moderne Halbleiter haben extrem feine Strukturen. Ein Feldeffekttransistor in der Technik der komplementären Metalloxid Halbleiter hat eine Isolierschicht unter seinem Steueranschluss, die nur wenige Nanometer dick ist. Schon wenige Volt können diese Schicht durchschlagen. Je kleiner die Strukturen, desto empfindlicher das Bauteil. Hinzu kommt, dass eine Entladung in Nanosekunden einen hohen Strom durch winzige Leiterbahnen treibt und sie schmelzen kann.
+Empfindlich sind vor allem Bauteile mit Metalloxid Halbleiter Technik, also fast alle modernen integrierten Schaltungen, Speicher und Prozessoren, aber auch Hochfrequenztransistoren, Laserdioden, Dünnschichtwiderstände und ganze Baugruppen mit solchen Bauteilen.
+
+Teil drei, Arten der Schädigung
+Es gibt zwei Arten von Schäden.
+Der Totalausfall: Das Bauteil ist sofort zerstört. Es arbeitet nicht mehr, und das fällt bei der nächsten Prüfung auf. Das ist ärgerlich, aber vergleichsweise harmlos, weil man es bemerkt.
+Der verdeckte Schaden: Das Bauteil wird nur geschwächt. Es funktioniert zunächst, besteht vielleicht sogar die Prüfung, fällt aber später im Betrieb aus, nach Tagen, Wochen oder Monaten. Oder es arbeitet zeitweilig falsch. Das ist viel gefährlicher. Der Fehler zeigt sich vielleicht im Flug, und niemand bringt ihn mit der Entladung bei der Montage in Verbindung. Man schätzt, dass der größere Teil aller Entladungsschäden verdeckte Schäden sind.
+
+Teil vier, Empfindlichkeitsklassen
+Bauteile werden nach der Spannung eingestuft, die sie gerade noch aushalten. Das Prüfverfahren dafür ist das Menschkörpermodell. Es bildet einen Menschen als Kondensator mit hundert Pikofarad nach, der sich über einen Widerstand von eins Komma fünf Kiloohm entlädt.
+In der amerikanischen Militärnorm sechzehnhundertsechsundachtzig, in der Fassung A, gab es drei Klassen. Klasse eins umfasst Bauteile, die schon unter tausend Volt geschädigt werden können, also von null bis neunhundertneunundneunzig Volt. Klasse zwei reicht von tausend bis knapp viertausend Volt. Klasse drei von viertausend bis knapp sechzehntausend Volt.
+Spätere Fassungen und die Norm des Industrieverbandes teilen feiner ein, mit Unterklassen ab null Volt. Heute gilt im Industriebereich vor allem die Norm A N S I E S D S zwanzig Punkt zwanzig, die ein vollständiges Schutzprogramm beschreibt.
+Für die Praxis heißt das: Klasse eins beginnt bei null Volt, nicht bei hundert. Es gibt keine sichere Untergrenze. Behandeln Sie jedes gekennzeichnete Bauteil als höchst empfindlich.
+
+Teil fünf, Kennzeichnung
+Geräte und Verpackungen mit empfindlichen Bauteilen tragen ein Warnzeichen. Es zeigt meist eine Hand in einem Dreieck, durchgestrichen, auf gelbem Grund. Ein anderes Zeichen zeigt eine Hand in einem Dreieck mit einem Bogen darüber. Es steht für geschützte Bereiche und Schutzausrüstung. Auf Geräten in Flugzeugen stehen oft zusätzlich Aufkleber mit einem Hinweis auf elektrostatisch empfindliche Bauteile.
+Das Wartungshandbuch enthält in Kapitel zwanzig, den allgemeinen Verfahren, die Vorschriften zum Umgang mit diesen Bauteilen.
+
+Teil sechs, Schutzmaßnahmen
+Das Grundprinzip lautet: Alle Leiter, die das Bauteil berühren, auf dasselbe Potenzial bringen, Ladungen langsam ableiten und Nichtleiter fernhalten.
+Verpackung
+Es gibt drei Arten von Schutzverpackung.
+Antistatische Verpackung, meist rosa Kunststoff, lädt sich selbst kaum auf. Sie schützt aber nicht vor äußeren Feldern oder Entladungen.
+Ableitende Verpackung hat einen Oberflächenwiderstand, der Ladung langsam abfließen lässt.
+Abschirmende Verpackung, meist silbrig grau und durchscheinend, hat eine Metallschicht. Sie bildet einen Faradayschen Käfig und schützt das Bauteil auch vor äußeren Entladungen und Feldern. Für Transport und Lagerung ist sie die richtige Wahl.
+Leitende Schaumstoffe halten die Anschlussbeine von Chips kurzgeschlossen.
+Der Arbeitsplatz
+Ein Schutzarbeitsplatz hat eine ableitende Arbeitsunterlage, die über einen Widerstand geerdet ist, ein Erdungsarmband mit Spiralkabel und einen gemeinsamen Erdungspunkt.
+Das Erdungsarmband
+Das Armband liegt direkt auf der Haut. Im Kabel sitzt ein Widerstand von etwa einem Megaohm. Er leitet Ladung langsam ab und schützt Sie, falls Sie eine spannungsführende Leitung berühren. Das Armband muss täglich, vor Arbeitsbeginn, mit einem Prüfgerät geprüft werden.
+Weitere Maßnahmen
+Ableitende Schuhe oder Fersenbänder mit einem leitenden Boden. Ableitende Kleidung statt Kunstfaser. Luftionisierer, die die Ladung von Nichtleitern neutralisieren, die man nicht erden kann. Eine relative Luftfeuchte von etwa vierzig bis sechzig Prozent. Nichtleiter wie Kunststofftassen, Styropor und Klebeband vom Arbeitsplatz fernhalten.
+
+Teil sieben, das Verfahren am Flugzeug
+Am Flugzeug gibt es keinen Schutzarbeitsplatz. Das Verfahren aus dem Wartungshandbuch sieht typischerweise so aus.
+Erstens, das Flugzeug muss geerdet sein, wie vorgeschrieben.
+Zweitens, Stromversorgung des Gerätes abschalten, wenn verlangt.
+Drittens, Erdungsarmband anlegen und an einen dafür vorgesehenen Erdungspunkt des Flugzeugs anschließen, zum Beispiel eine Erdungsbuchse am Gestell im Avionikraum oder ein blankes Strukturteil.
+Viertens, das Gerät ausbauen, ohne Steckerstifte zu berühren, und sofort Schutzkappen auf die Stecker setzen.
+Fünftens, das Gerät in eine abschirmende Verpackung legen und verschließen, bevor man das Armband ablegt.
+Sechstens, beim Einbau des Ersatzgerätes in umgekehrter Reihenfolge vorgehen. Die Verpackung erst öffnen, wenn das Armband angeschlossen ist.
+Auch ein Gerät in einem Metallgehäuse ist nicht sicher, denn die Stifte der Stecker führen direkt zu den empfindlichen Bauteilen im Inneren. Ein Armband ist also auch dann nötig.
+Leiterplatten werden nur an den Kanten angefasst. Bauteile und Anschlüsse werden nie berührt.
+
+Teil acht, typische Situationen in der Praxis
+Situation eins. Ein Techniker tauscht im Avionikraum einen Rechner. Das Erdungsarmband liegt in der Werkzeugkiste, der Austausch dauert nur zwei Minuten. Der neue Rechner funktioniert beim Test. Ist alles in Ordnung? Nein. Der Rechner kann einen verdeckten Schaden haben, der in einigen Wochen zu einem Ausfall im Flug führt. Niemand wird den Ausfall mit diesem Tausch in Verbindung bringen. Das Armband gehört immer dazu.
+Situation zwei. Ein Ersatzgerät kommt in einer rosa Folie. Ist es geschützt? Es ist gegen eigene Aufladung durch die Verpackung geschützt, aber nicht gegen äußere Entladungen. Für Transport und Lagerung ist eine abschirmende Verpackung vorgeschrieben.
+Situation drei. Ein defektes Gerät wird zur Reparatur geschickt. Muss man da noch auf den Schutz achten? Ja. Sonst entstehen auf dem Transport neue Schäden, die die Fehlersuche in der Werkstatt verfälschen. Defekte Geräte werden genauso verpackt wie neue, und die Stecker bekommen Schutzkappen.
+Situation vier. Im Winter ist die Luft in der Halle sehr trocken. Was ändert sich? Die Aufladung wird stärker. Die Schutzmaßnahmen sind umso wichtiger.
+Situation fünf. Eine Leiterplatte wird in der Werkstatt aus dem Gerät genommen. Wie fasst man sie an? Nur an den Kanten, am geerdeten Schutzarbeitsplatz, mit Armband, und sie wird direkt auf die ableitende Unterlage oder in eine abschirmende Tüte gelegt.
+Situation sechs. Ein Kollege trägt einen Wollpullover und reicht Ihnen ein Gerät. Auch wenn Sie geerdet sind, ist er es nicht. Beim Übergeben kann eine Entladung über das Gerät stattfinden. Deshalb übergibt man empfindliche Teile nur in Schutzverpackung oder beide Personen sind geerdet.
+
+Teil neun, das Schutzprogramm im Betrieb
+Ein Instandhaltungsbetrieb muss den Schutz vor elektrostatischer Entladung organisieren. Dazu gehören Schulung aller Mitarbeiter, die mit empfindlichen Geräten arbeiten, ausgewiesene Schutzbereiche mit Warnschildern, regelmäßige Prüfung von Armbändern, Unterlagen und Erdungspunkten, Dokumentation dieser Prüfungen, und Vorgaben für Wareneingang, Lager und Versand. Die Norm A N S I E S D S zwanzig Punkt zwanzig beschreibt ein solches Programm vollständig.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch gibt an, Klasse eins beginne bei hundert Volt. Nach der Militärnorm beginnt Klasse eins bei null Volt. Es gibt keine sichere Untergrenze.
+Zwei. Das Buch sagt, eine Isolierschicht verhindere Ladung. Isolierstoffe laden sich im Gegenteil besonders leicht auf und halten die Ladung fest.
+Drei. Das Buch erklärt die Empfindlichkeit der Bauteile unzureichend. Die Ursache sind die extrem dünnen Isolierschichten und feinen Strukturen.
+Vier. Das Buch behandelt die statischen Entlader an den Tragflächen im selben Zusammenhang. Die statischen Entlader dienen dazu, Ladung des Flugzeugs im Flug abzugeben und Funkstörungen zu vermindern. Mit dem Schutz von Bauteilen bei der Wartung haben sie nichts zu tun. Wir besprechen sie in Teilmodul fünf Punkt vierzehn.
+Fünf. Das Buch deutet an, bei Geräten mit Metallgehäuse sei kein Armband nötig. Die Steckerstifte führen direkt zu den Bauteilen. Ein Armband ist immer nötig.
+Sechs. Das Buch erklärt den verdeckten Schaden nicht ausreichend, obwohl er die größere Gefahr ist.
+
+Prüfungsfallen
+Falle eins: Wahrnehmbar ist eine Entladung erst ab etwa dreitausend Volt. Bauteile werden schon weit darunter geschädigt.
+Falle zwei: Der Widerstand im Armband hat etwa ein Megaohm und dient auch dem Personenschutz.
+Falle drei: Das Armband wird täglich geprüft.
+Falle vier: Abschirmende Verpackung schützt auch gegen äußere Entladung, antistatische nicht.
+Falle fünf: Verdeckte Schäden sind gefährlicher als Totalausfälle.
+Falle sechs: Trockene Luft erhöht die Gefahr.
+Falle sieben: Die Vorschriften stehen im Wartungshandbuch, Kapitel zwanzig.
+
+Zusammenfassung
+Eins. Statische Ladung entsteht durch Berühren und Trennen verschiedener Stoffe.
+Zwei. Menschen laden sich auf viele tausend Volt auf, spüren Entladungen aber erst ab etwa dreitausend Volt.
+Drei. Moderne Bauteile sind wegen ihrer dünnen Isolierschichten sehr empfindlich.
+Vier. Schäden sind Totalausfälle oder, gefährlicher, verdeckte Schäden.
+Fünf. Bauteile werden in Empfindlichkeitsklassen eingeteilt, Klasse eins beginnt bei null Volt.
+Sechs. Gekennzeichnet wird mit dem gelben Warnzeichen mit Hand.
+Sieben. Schutz bieten Erdungsarmband, ableitende Unterlage, abschirmende Verpackung, Luftfeuchte und Ionisierer.
+Acht. Am Flugzeug gilt das Verfahren aus dem Wartungshandbuch: Armband an, Stecker abdecken, abschirmend verpacken.
+Prüfen Sie sich selbst. Erklären Sie den Unterschied zwischen Totalausfall und verdecktem Schaden. Nennen Sie die drei Verpackungsarten und ihre Wirkung. Und beschreiben Sie den Ausbau eines empfindlichen Gerätes im Avionikraum.

@@ -1,0 +1,253 @@
+### 5.15 Typical Electronic and Digital Aircraft Systems
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point fifteen, Typical Electronic and Digital Aircraft Systems.
+The EASA syllabus lists: general arrangement of typical electronic and digital aircraft systems and associated built in test equipment, B I T E, testing, such as the following. A C A R S, the aircraft communication addressing and reporting system. E C A M. E F I S. E I C A S. Fly by wire. The flight management system. The inertial reference system. G N S S, global navigation satellite systems. T A W S, terrain awareness and warning system. Integrated modular avionics. Cabin systems. And information systems.
+For the B two licence this is level two. This is the widest sub-module of module five. It brings together everything we have learned so far: data buses, computers, displays, software and B I T E, in real aircraft systems. Each of these systems is treated in depth in module thirteen. Here you need the general arrangement: what the system does, its main units, how they are connected, and how it is tested.
+We will start with the maintenance systems and B I T E, because B I T E is the thread that runs through all the others.
+
+Part one, B I T E and the central maintenance system
+Data acquisition in a modern aircraft
+The book describes four electronic systems that acquire aircraft data.
+E C A M or E I C A S monitors operational data and displays warnings and system information to the crew.
+The flight data recording system records the mandatory parameters for accident and incident investigation.
+The central maintenance system monitors the B I T E of all systems and records failures.
+The aircraft condition monitoring system records parameters to monitor engines, aircraft performance and specific problems.
+During normal operation, E C A M or E I C A S shows normal parameters, and the recording systems record continuously. When something goes wrong, E C A M or E I C A S shows the abnormal parameter and the warning, and the maintenance system records the fault that the B I T E has detected.
+All this information can be retrieved through the multipurpose control and display units in the cockpit, the E C A M or E I C A S displays, the cockpit printer, the data loading system, a ground station via A C A R S, and the flight data recorder.
+
+What B I T E does
+Built in test equipment is part of every modern line replaceable unit. The book describes its functions.
+Monitoring: during normal operation, the system is permanently monitored. The computer checks itself internally, checks its inputs and outputs, and checks the data links to other units.
+Fault detection: a failure can be permanent or intermittent.
+Isolation: after detecting a failure, B I T E identifies the probably failed unit, and can record a snapshot of the system conditions at the moment of the failure.
+Memorisation: all information needed for maintenance is stored in non volatile memory, so it survives power off.
+The B I T E information is sent to a central maintenance computer, from which the technician can read it and start tests.
+
+Types of test
+The book divides the tests into four groups.
+The power up test runs when the unit is switched on after a power interruption longer than a certain time, the book says more than two hundred milliseconds. On the ground it is complete. In flight it is shortened to the essential checks, so the system is quickly available again. It tests the microprocessor, the memories, the A R I N C buses, the input and output circuits, and the configuration, for example the pin programming.
+Cyclic tests, also called in operation tests, run continuously in the background without disturbing the system. A typical example is the watchdog, which restarts or disconnects the processor if the software stops working, as we saw in sub-module five point seven.
+The system test is started by the technician, for example after replacing a unit. It is more complete than the power up test and tests the whole system with all its peripherals.
+Specific tests are available for some systems. They generate commands to actuators or valves. They can have major effects on the aircraft, for example moving the slats and flaps or dry cranking an engine. So before a specific test, the safety precautions of the maintenance manual must be followed: personnel clear of the control surfaces, ground equipment removed, and so on.
+
+The central maintenance system
+On Airbus aircraft, the system is called the centralised fault display system, C F D S, on the A three twenty, and central maintenance system, C M S, on later types. Boeing uses the term central maintenance computer system. It consists of one or two central maintenance computers, connected to all system B I T Es by data buses, and to the interfaces: multipurpose control and display units, M C D U, the printer, A C A R S, and the multipurpose disc drive unit or data loader.
+The book says the aircraft systems are divided into three types depending on their B I T E capability and connection. On the A three twenty, type one systems have full dialogue with the maintenance computer over A R I N C four two nine buses in both directions, type two systems can send fault messages and receive limited commands, and type three systems only send a discrete fault signal.
+The maintenance computer collects fault messages from all systems and also stores the E C A M warnings from the flight warning computers. It correlates them, so that one root cause that triggers messages in several systems appears as one fault.
+The most important product is the post flight report, P F R. It lists the faults and warnings of the last flight with their time, flight phase and the suspected unit. It is printed or transmitted by A C A R S, and it is the main tool for line maintenance troubleshooting. The book says this correctly.
+Using the M C D U, the technician can view the current and previous flight reports, the fault history of each system, run system tests, and read unit identification and software part numbers.
+
+Aircraft condition monitoring system
+The aircraft condition monitoring system, A C M S, monitors engines, A P U and aircraft performance and helps with troubleshooting. On Airbus aircraft its computer is the data management unit, D M U, or in a combined form the flight data interface and management unit. It receives the same parameters as the flight data recorder from the flight data interface unit, and many more. It produces reports triggered by events or at fixed times, for example engine take off reports and cruise performance reports, which go to the printer, to memory cards, or by A C A R S to the ground.
+The smart A C M S recorder stores compressed, programmable data. The digital A C M S recorder, D A R, stores selected data on removable media. The quick access recorder, Q A R, stores a copy of the flight data for the operator's flight data monitoring programme. The book mentions optical discs and P C M C I A cards. Modern systems use flash memory cards or wireless transfer.
+The programming of these reports is done with ground support equipment software, while the M C D U offers only limited programming.
+
+Data loading
+As discussed in sub-module five point thirteen, software and databases are loaded with a data loader, from the older multipurpose disc drive unit to modern loaders using U S B media, ethernet or wireless links.
+
+Part two, A C A R S
+A C A R S is the aircraft communication addressing and reporting system. The syllabus calls it A R I N C communication addressing and reporting system, because it was introduced by A R I N C in nineteen seventy eight. The usual name today is aircraft communication addressing and reporting system.
+A C A R S is a digital data link between the aircraft and the ground. It makes the aircraft a mobile terminal of the airline's computer network.
+On the aircraft, the A C A R S function is in a management unit or, on newer Airbus aircraft, in the air traffic services unit. It is connected to the radio systems: usually the third V H F transceiver, the satellite communication system, and H F data link. On the ground at the gate, Gatelink, a wireless network, can be used.
+The service providers, mainly S I T A and A R I N C, today Collins Aerospace, operate the ground networks. They receive the messages at ground stations and route them to the airline.
+Typical messages: automatic out, off, on and in times, position reports, weather requests, load sheets, engine and maintenance reports, post flight reports, fault messages in real time, and free text messages between crew and operations.
+For maintenance, the big advantage is that the maintenance control centre receives fault data while the aircraft is still in the air, so spares, tools, documents and staff can be ready when it lands. This shortens the turnaround time.
+The crew interacts with A C A R S through the M C D U, and messages are printed on the cockpit printer.
+
+Part three, E F I S, E I C A S and E C A M
+We covered these in detail in sub-module five point one. Let us recall the general arrangement.
+E F I S, the electronic flight instrument system, consists of a primary flight display and a navigation display for each pilot, the symbol generators or display management computers, the E F I S control panels, the source selection switches, and light sensors.
+E I C A S, the Boeing system, has two central displays: engine primary parameters and alerts on the upper, secondary parameters and synoptics on the lower. Classic E I C A S has two computers, one active, one in standby, and a maintenance control panel for maintenance pages, which are not available in flight.
+E C A M, the Airbus system, has the engine and warning display and the system display, fed by display management computers, flight warning computers and system data acquisition concentrators, with flight phase, advisory, failure related and manual modes.
+On Airbus aircraft, the electronic instrument system consists of six identical display units with the same part number: four for E F I S and two for E C A M.
+B I T E: display units and computers report to the central maintenance system and can be tested from the M C D U. On E I C A S, the maintenance pages also show the auto events and manual events recorded in flight.
+
+Part four, fly by wire
+Principle
+In a fly by wire system, the pilot's control inputs are converted into electrical signals and processed by computers, which command the actuators of the control surfaces. There is no mechanical connection for normal operation. The actuators are still hydraulic. The computers apply control laws, which define how the aircraft responds to the inputs, and protections, which keep the aircraft within its safe flight envelope.
+Advantages: lower weight than cables and pulleys, consistent handling, envelope protection, automatic trim, load alleviation, and easier integration with the autopilot.
+The book uses the Airbus A three twenty as the example.
+Cockpit controls
+Each pilot has a side stick controller on the side console for pitch and roll. The two side sticks are not mechanically linked, and their signals are sent separately to the computers. If both pilots move their side sticks, the signals are added, and a warning sounds. A priority push button allows one pilot to take control.
+Rudder pedals are mechanically interconnected. A speed brake lever is on the centre pedestal. Pitch trim wheels on each side of the pedestal allow mechanical trimming of the horizontal stabiliser. There is a rudder trim switch, but no aileron trim.
+Computers
+The A three twenty has seven flight control computers.
+Two elevator aileron computers, E L A C. They provide normal elevator and stabiliser control and aileron control.
+Three spoiler elevator computers, S E C. They control the spoilers, and provide standby elevator and stabiliser control.
+Two flight augmentation computers, F A C. They control the rudder electrically, for yaw damping, turn coordination and rudder trim, and compute speeds and the rudder travel limit.
+In addition, two flight control data concentrators, F C D C, collect data from the E L A Cs and S E Cs and send it to the display system and to the maintenance system.
+The E L A C and S E C use different processors and different software, developed by different teams. This dissimilarity protects against a common design error. Each computer has a command channel and a monitor channel.
+Control laws
+Normal law gives full flight envelope protection. Alternate law is entered after certain multiple failures and gives reduced protection. Direct law, after further failures, gives a direct relation between side stick deflection and surface deflection, without protections. In the extreme case, mechanical backup through the trim wheel and rudder pedals allows the aircraft to be kept under control while the system recovers.
+The normal law protections are load factor limitation, pitch attitude protection, high angle of attack protection and high speed protection, plus bank angle protection.
+Surfaces
+In pitch, two elevators and the trimmable horizontal stabiliser. The book gives the elevator deflection as thirty degrees nose up and eleven degrees nose down. For the A three twenty, the published figure is thirty degrees nose up and seventeen degrees nose down. The stabiliser moves thirteen point five degrees nose up and four degrees nose down.
+Normally E L A C two controls the elevators and the stabiliser, using the green and yellow hydraulic actuators for the left and right elevator. If E L A C two fails, E L A C one takes over with the blue actuators. If both E L A Cs fail, S E C one or S E C two takes over.
+Each elevator has two actuators, with three modes: active, damping and centring. Normally one is active and the other damping. If neither is electrically controlled, they go to centring. If neither has hydraulic pressure, they go to damping.
+The stabiliser is driven by a screw jack with two hydraulic motors, controlled by one of three electric motors or mechanically by the trim wheel. The mechanical trim wheel has priority.
+In roll, one aileron and four spoilers on each wing, spoilers two to five. Ailerons deflect up to twenty five degrees and droop five degrees when the flaps are extended. E L A C one normally controls the ailerons, E L A C two is the backup. If both fail, the ailerons go to damping mode.
+The spoilers are controlled by the S E Cs. The book says S E C three controls the number two spoilers, S E C one the number three and four, and S E C two the number five. In fact S E C three also controls spoiler number one, which is used as a ground spoiler. If a S E C fails, its spoilers retract, and the symmetric spoilers on the other wing are inhibited.
+Speed brakes use spoilers two, three and four. The book says that spoiler two can extend up to two hundred degrees. That is obviously a misprint. The correct value is twenty degrees for spoiler two, and forty degrees for spoilers three and four in manual operation. With the autopilot engaged, the limits are lower. Speed brake extension is inhibited in several conditions, such as flaps full, alpha protection, alpha floor, and thrust levers above the maximum continuous thrust position.
+All five spoilers on each wing act as ground spoilers after landing, armed by pulling up the speed brake lever.
+In yaw, one rudder with three hydraulic actuators. Yaw damping and turn coordination are computed by the E L A Cs and executed by the F A Cs through yaw damper servo actuators. The pilot can always control the rudder mechanically with the pedals. Yaw damper movements are not fed back to the pedals.
+B I T E: the flight control computers have extensive B I T E with power up tests and continuous monitoring. After replacement of a computer or actuator, the maintenance manual requires system tests, which may move the control surfaces. So the area around the surfaces must be clear.
+
+Part five, the flight management system
+The flight management system, F M S, is the central navigation and performance computer of a modern aircraft. It consists of one or two flight management computers, F M C, and the control display units, C D U, or on Airbus the multipurpose control and display units, M C D U.
+Functions
+Navigation: the F M S computes the best estimate of the aircraft position by combining the inertial reference systems with radio navigation, D M E and V O R, which it tunes automatically, and with G N S S.
+Flight planning: the crew enters or selects a flight plan, with departure, route, arrival, and approach. The database contains routes, waypoints, navigation aids, airports, runways and terminal procedures. It is updated every twenty eight days according to the A I R A C cycle.
+Performance: using an aerodynamic and engine model and the crew's entries of weight, fuel, wind and cost index, the F M S computes the optimum speeds and altitudes and predicts fuel and time at every waypoint. The crew selects an economic target such as minimum cost, minimum fuel or minimum time.
+Guidance: the F M S sends lateral and vertical steering commands and speed or thrust targets to the autopilot, flight director and autothrottle, so the aircraft can fly the whole route automatically.
+Display: it sends the flight plan and map data to the navigation displays.
+Arrangement
+Two F M Cs usually work in a dual mode, comparing and synchronising their data through a cross talk bus. If one fails, the other continues. Each pilot has a C D U. The book describes one active and one standby on one page and both operating concurrently on another. Both arrangements exist on different aircraft types.
+The book says that the C D U computes and transmits pitch, roll and thrust commands. That is not correct. The C D U is only the keyboard and screen. The computing is done by the F M C.
+The book also says that the F M S automatically avoids restricted or hazardous airspace such as war zones. That is wrong. The F M S follows the route programmed by the crew. Avoiding prohibited or dangerous airspace is the responsibility of the operator, the crew and air traffic control, through the flight planning.
+The book also describes an older performance data computer system, which positioned command bugs on airspeed and E P R indicators. That was the forerunner of the modern F M S.
+B I T E: the F M C reports faults to the maintenance system. The database and software loads are verified with part numbers and the database effective dates shown on the C D U identification page.
+
+Part six, the inertial reference system
+Principle
+An inertial system measures accelerations and rotations of the aircraft with sensors inside the unit, without any external signals. Using Newton's laws, it integrates acceleration once to get velocity and a second time to get distance travelled. Starting from a known initial position, it continuously computes present position, ground speed, track, attitude and heading.
+An inertial navigation system, I N S, computes navigation. An inertial reference system, I R S, mainly provides reference data, attitude, heading, accelerations, rates and velocities, to many other systems, and the navigation is done by the F M S.
+Platform and strapdown
+Older systems used a stabilised platform: the accelerometers were mounted on a platform held level and pointing north by gyroscopes and gimbal motors, whatever the aircraft did.
+Modern systems are strapdown: the gyros and accelerometers are fixed to the unit and the aircraft. Three ring laser gyros measure the rotation rates about the three axes, and three accelerometers measure the accelerations along the axes. A powerful computer uses the rates to calculate the aircraft attitude at every moment and transforms the accelerations into the earth's frame of reference.
+The ring laser gyro
+A ring laser gyro is not a spinning gyroscope. It is a triangular block of glass ceramic with a closed light path and mirrors at the corners. A helium neon gas discharge produces two laser beams travelling in opposite directions around the path. When the gyro rotates about its axis, one beam travels a slightly longer path than the other, so their frequencies differ. The frequency difference is measured and is proportional to the rotation rate. This is called the Sagnac effect. The book calls it a Doppler shift. The effect is related, but the correct name is the Sagnac effect.
+At very low rotation rates, the two beams can lock together. To prevent this lock in, the gyro is mechanically vibrated, which is called dithering.
+Alignment
+Before the I R S can navigate, it must be aligned. The aircraft must be stationary. During alignment the system determines the local vertical, by levelling with the accelerometers, and true north, by gyrocompassing: since the aircraft is stationary, the only rotation the gyros measure is the rotation of the earth, and its direction gives true north. The size of the vertical component of the earth rotation also gives the latitude.
+The crew or technician enters the present position, latitude and longitude, through the F M S C D U or the I R S display unit. The system compares the entered latitude with the latitude it has computed and gives a warning if they disagree. Longitude cannot be determined by the system and must be entered.
+The book says that the alignment is based on latitude, longitude and magnetic heading entered at start up. That is wrong. Heading is not entered for a normal alignment. The system finds true north itself by gyrocompassing. Heading entry is only used in special modes, for example the attitude mode after a loss of alignment in flight.
+A full alignment typically takes about ten minutes, longer at high latitudes. If the aircraft is moved during alignment, the alignment must be restarted.
+Modes are selected with the mode select unit: off, align, navigation, and attitude. If navigation is selected directly, the system aligns first and then changes to navigation automatically.
+Magnetic heading
+The I R S knows true north. To give magnetic heading, it uses a stored table of magnetic variation. The book correctly says this table covers latitudes between seventy three degrees north and sixty degrees south. Outside this area, near the magnetic poles, magnetic heading is unreliable and true heading is used.
+Arrangement
+Typically there are two or three inertial reference units, I R U, in the electronics bay, a mode select unit, and an I R S display unit or the F M S C D U for data entry. On many modern aircraft the I R S is combined with the air data computer as an air data inertial reference unit, A D I R U.
+B I T E: the I R U has fault lights and a test function. Faults are reported to the maintenance system. After replacement, an alignment and a check of the outputs are required.
+
+Part seven, G N S S
+Principle
+A global navigation satellite system, G N S S, uses satellites that transmit precise time signals and their own position. The receiver measures the travel time of the signals from several satellites, which gives the distance to each satellite. The position is where these distances meet.
+The book says that three satellites are enough for an accurate three dimensional position. That is not correct. The receiver's clock is not accurate enough, so its time error is a fourth unknown. With four unknowns, latitude, longitude, altitude and receiver clock error, four satellites are needed for a three dimensional position. Additional satellites improve accuracy and allow integrity monitoring.
+The book also describes this as triangulation. Since distances, not angles, are measured, the correct term is trilateration.
+G P S
+The American global positioning system, G P S, consists of three segments.
+The space segment: a nominal constellation of twenty four satellites, four in each of six orbital planes, at about twenty thousand two hundred kilometres altitude, with an orbit time of about twelve hours. In practice, about thirty satellites are active.
+The control segment: a master control station and monitor stations, which track the satellites, compute their orbits and clock errors, and upload corrections.
+The user segment: the receivers.
+Accuracy and errors
+Error sources are satellite position and clock errors, the ionosphere and troposphere, which delay the signals, multipath reflections from the aircraft structure or the ground, receiver errors, and satellite geometry, expressed as dilution of precision.
+Selective availability, an intentional degradation of the civil signal, was switched off in May two thousand. The book still describes it as limiting civil accuracy to about thirty metres. That is outdated.
+Integrity: R A I M
+For navigation, it is not enough that the position is accurate. The crew must also be warned if it is wrong. Receiver autonomous integrity monitoring, R A I M, uses extra satellites to check the consistency of the measurements and to detect and exclude a faulty satellite. The book writes remote autonomous integrity monitoring. The correct name is receiver autonomous integrity monitoring, because it is done autonomously in the receiver.
+Other systems and augmentation
+GLONASS is the Russian system, with about twenty four satellites at about nineteen thousand one hundred kilometres. Galileo is the European system, a constellation of satellites in medium earth orbit, which has been providing services since two thousand sixteen. China operates BeiDou.
+The book's description of the European system as geostationary satellites relaying signals from ground pseudolites is wrong. It confuses Galileo with the augmentation system.
+Satellite based augmentation systems, S B A S, use ground stations to measure errors and send corrections and integrity information through geostationary satellites. In Europe this is E G N O S, in the United States W A A S. Both are operational and allow approaches with vertical guidance. Ground based augmentation, G B A S, formerly called L A A S in the United States, uses a ground station at the airport and allows precision approaches. The book describes W A A S and L A A S as under development. That is outdated.
+Arrangement in the aircraft: G N S S antennas on top of the fuselage, receivers either as separate units or integrated in multimode receivers together with I L S, and outputs to the F M S and I R S.
+
+Part eight, terrain awareness and warning system
+This system is in the syllabus but not in the source book, so this part is a supplement.
+The terrain awareness and warning system, T A W S, warns the crew of a dangerous proximity to terrain, to prevent controlled flight into terrain. The best known implementation is the enhanced ground proximity warning system, E G P W S.
+The classic ground proximity functions use the radio altimeter, air data, glideslope and configuration, and give aural and visual alerts in modes.
+Mode one, excessive descent rate. Aural sink rate and pull up.
+Mode two, excessive terrain closure rate. Terrain, terrain, pull up.
+Mode three, altitude loss after take off. Don't sink.
+Mode four, unsafe terrain clearance with gear or flaps not in landing configuration. Too low gear, too low flaps, too low terrain.
+Mode five, excessive deviation below the glideslope. Glideslope.
+Mode six, altitude callouts and excessive bank angle.
+Mode seven, windshear.
+The enhanced functions use a worldwide terrain and obstacle database and the aircraft position from the F M S or G N S S. They look ahead of the aircraft and warn of terrain in the flight path, terrain ahead, pull up. The terrain is displayed on the navigation display in colours, green, amber and red according to its height relative to the aircraft. The terrain clearance floor function warns if the aircraft is too low near an airport.
+B I T E: the system has a self test that the crew can start, which plays the aural messages and shows the terrain test pattern. The terrain database must be kept up to date and is loaded like other software.
+
+Part nine, A C A S, collision avoidance
+The book covers A C A S in detail, so we cover it here as part of the typical systems.
+The airborne collision avoidance system, A C A S, is the I C A O term. The equipment is called T C A S, traffic alert and collision avoidance system. It is independent of ground radar. It interrogates the transponders of other aircraft on ten thirty megahertz and receives their replies on ten ninety megahertz. From the reply time it measures the range, with a directional antenna it measures the bearing, and from mode C or mode S replies it gets the altitude of the intruder.
+A C A S one gives only traffic advisories, T As. A C A S two, T C A S two, gives traffic advisories and resolution advisories, R As, vertical manoeuvre commands such as climb or descend. When both aircraft have T C A S two, their manoeuvres are coordinated through the mode S data link, so they do not both climb.
+Traffic advisories come about twenty to forty eight seconds before the closest point of approach, resolution advisories about fifteen to thirty five seconds before, depending on altitude.
+Pilots must respond to an R A within about five seconds, with about a quarter g, and report to air traffic control. R As are inhibited at low height, below about one thousand feet above ground.
+Arrangement: a T C A S computer, a directional antenna on top of the fuselage and a directional or omnidirectional antenna below, mode S transponders, a control panel, and the display of traffic on the navigation display, with resolution advisories also shown on the vertical speed scale or the P F D.
+The book gives the requirement from the year two thousand for aircraft with more than thirty seats or more than fifteen thousand kilograms, with software version seven. Today, European rules require T C A S two with version seven point one for aeroplanes with a maximum take off mass above five thousand seven hundred kilograms or more than nineteen passenger seats.
+
+Part ten, flight recorders
+The book also describes the flight recorders.
+The flight data recorder records the flight parameters for accident investigation, for at least twenty five hours. It receives the data from the flight data acquisition unit in a fixed format, as we saw in sub-module five point nine. It is housed in a crash protected, fire resistant, bright orange container with an underwater locator beacon, and installed in the rear of the aircraft where it is most likely to survive.
+The cockpit voice recorder records the crew's voices, radio communications and cockpit sounds. The book says it records the last two hours. For new large aeroplanes, European rules now require twenty five hours. The book's note says that integrating the C V R with the flight data recorder extends the time to twenty five hours. The longer time is a regulatory requirement, not a result of the integration. Combined voice and data recorders do exist, however.
+The book's description of the recorder types contains an error: it says Type two recorders are required for aircraft under five thousand seven hundred kilograms. According to I C A O, Type one is for aeroplanes above twenty seven thousand kilograms, and Type two for aeroplanes above five thousand seven hundred kilograms up to twenty seven thousand kilograms.
+B I T E: recorders have a self test, and their status is monitored. The recording is checked periodically by reading out the data and checking the parameters, and the underwater locator beacon battery is replaced on schedule.
+
+Part eleven, integrated modular avionics
+In classic avionics, each function has its own computer, its own L R U. A large aircraft has more than a hundred of them, each with its own processor, power supply and spares.
+Integrated modular avionics, I M A, replaces many of these dedicated computers by a few standard computing modules that host several applications as software. The book describes the Airbus A three eighty arrangement.
+Core processing input output modules, C P I O M, are standard processing modules. Each hosts several avionics applications, for example functions of the bleed air, fuel, cabin pressure or landing gear systems. The applications are separated by strict partitioning of time and memory, so that a fault in one application cannot affect another on the same module. This partitioning is defined in the standard A R I N C six five three.
+Input output modules, I O M, provide interfaces for conventional signals such as discretes and A R I N C four two nine.
+Both are line replaceable modules, L R M, and connected by the A F D X network, which we met in sub-module five point four. On the A three eighty this network is called the avionics data communication network, A D C N. It has two redundant networks, A and B, with switches, and every subscriber connects through an A F D X end system. The speed is one hundred megabits per second.
+Common remote data concentrators collect and convert data from conventional units that have no A F D X interface, many of them installed outside the avionics bay.
+Advantages: fewer types of computer, fewer spares, lower weight, and easier changes, since functions can be updated by software. Disadvantages: much more complex certification and configuration management, and a failure of one module can affect several functions, which must be taken into account in the safety assessment.
+The Boeing seven eight seven uses a similar approach with its common core system, and A F D X is also used on the A four hundred M and A three fifty.
+B I T E and maintenance: modules report faults through the network to the central maintenance system. When a module is replaced, the correct software and configuration for each hosted application must be loaded and verified.
+
+Part twelve, cabin systems
+The cabin system gives the cabin crew control over cabin functions and gives passengers their services. On Airbus aircraft the core is the cabin intercommunication data system, C I D S.
+C I D S functions include passenger address, cabin interphone, service interphone, cabin lighting, passenger call, reading lights, signs such as no smoking and fasten seat belt, emergency evacuation signalling, lavatory smoke detection, door and slide status, water and waste indication, and interfaces to the entertainment system, air conditioning and galleys.
+The arrangement: C I D S directors, the central computers, in the avionics bay, data buses running through the cabin, and decoder encoder units in the cabin ceiling, each serving the loudspeakers, lights and call buttons in its area.
+The cabin crew uses the flight attendant panel, on the A three eighty the multipurpose flight attendant panel, a touch screen. The book says the A three eighty can have up to ten such panels on the main and upper decks.
+The cabin layout is stored in a cabin assignment module, a software database. To change the seating layout, the database is changed instead of the wiring. That is a big advantage when operators reconfigure their cabins.
+Communication functions: passenger address, from cockpit or cabin to the passengers. Cabin interphone, between cockpit and cabin crew stations and between cabin stations, with conference calls. Service interphone, for communication on the ground between service jacks around the aircraft, the cockpit and the cabin.
+The book lists further indicating, control and programming functions, from smoke detection and emergency lighting to software loading and loudspeaker level adjustment.
+B I T E: C I D S monitors its own units and connected equipment and reports faults on the flight attendant panel and to the central maintenance system.
+
+Part thirteen, information systems
+Modern aircraft also have information systems for flight operations, maintenance and cabin. The book describes the arrangement of the A three eighty.
+The information systems are divided into two worlds.
+The avionics world contains the certified, safety relevant aircraft systems. It must be protected.
+The open world contains systems for airline operations and passengers, which connect to the outside world, such as the airline's network and the internet.
+Between them, firewalls and secure gateways control the data flow, mostly in one direction, from the avionics world to the open world.
+On the A three eighty, the network server system, N S S, is the hardware platform, with servers and routers, divided into domains: the avionics domain, the flight operations domain and the communication and cabin domain. The onboard information system, O I S, provides applications and electronic documentation to the flight crew, maintenance and cabin crew, hosted in the avionics server function cabinet and the open world server function cabinet.
+Applications include electronic flight bags with charts, manuals and performance calculation, the electronic logbook, the electronic documentation of the maintenance manuals, and wireless links for crew and passengers.
+The book describes the electronic logbook as an application of the electronic flight bag, which it calls a Boeing system, or of AIRMAN, the Airbus maintenance application. To be precise, electronic flight bag is a general term used for all aircraft types, not only Boeing. The e logbook replaces the paper technical log and improves traceability.
+For maintenance, cyber security is an important topic here. Only authorised equipment may be connected to the aircraft networks, and the procedures for the open world and avionics world interfaces must be followed strictly.
+
+Errors and weak points in the source book
+Let us collect the errors for this sub-module.
+One. Elevator deflection on the A three twenty is thirty degrees up and seventeen degrees down, not eleven.
+Two. Spoiler two extends up to twenty degrees as speed brake, not two hundred.
+Three. S E C three controls spoilers one and two, not only two.
+Four. The C D U does not compute commands. The F M C does.
+Five. The F M S does not automatically avoid war zones or restricted airspace.
+Six. I R S alignment does not use an entered magnetic heading. It finds true north by gyrocompassing.
+Seven. The ring laser gyro works by the Sagnac effect.
+Eight. G N S S needs four satellites for a three dimensional position, and the method is trilateration.
+Nine. R A I M means receiver autonomous integrity monitoring.
+Ten. Selective availability was switched off in two thousand, E G N O S and W A A S are operational, and Galileo is a satellite constellation, not geostationary relays of pseudolites.
+Eleven. Type two flight data recorders are for aeroplanes from five thousand seven hundred to twenty seven thousand kilograms.
+Twelve. The twenty five hour C V R requirement is a regulation, not a result of combining with the flight data recorder.
+Thirteen. The T C A S requirement in Europe today is version seven point one for aeroplanes above five thousand seven hundred kilograms or with more than nineteen seats.
+Fourteen. T A W S is in the syllabus but missing from the book.
+
+Exam traps
+Trap one: B I T E tests are power up, cyclic, system and specific tests. Specific tests can move surfaces.
+Trap two: the post flight report is the main troubleshooting document.
+Trap three: A C A R S uses V H F, satellite and H F data link, and Gatelink on the ground.
+Trap four: the A three twenty has two E L A C, three S E C and two F A C.
+Trap five: normal, alternate and direct law, with mechanical backup through the trim wheel and pedals.
+Trap six: the F M S navigation database is updated every twenty eight days.
+Trap seven: the aircraft must not move during I R S alignment.
+Trap eight: four satellites for a three dimensional G N S S fix.
+Trap nine: T C A S interrogates on ten thirty and receives on ten ninety megahertz.
+Trap ten: I M A hosts several applications on one module, separated by partitioning, connected by A F D X.
+
+Summary
+Let us sum up sub-module five point fifteen.
+One. B I T E monitors, detects, isolates and stores faults, and the central maintenance system collects them into the post flight report.
+Two. A C A R S is the digital data link between aircraft and airline, used for operational and maintenance messages.
+Three. E F I S, E I C A S and E C A M present flight, engine and system information on electronic displays.
+Four. Fly by wire uses computers with control laws and protections. The A three twenty has seven dissimilar flight control computers.
+Five. The F M S combines navigation, flight planning, performance and guidance, using a database updated every twenty eight days.
+Six. The I R S uses ring laser gyros and accelerometers in strapdown form and aligns by gyrocompassing on the ground.
+Seven. G N S S needs four satellites, R A I M checks integrity, and S B A S and G B A S improve accuracy. T A W S and T C A S protect against terrain and traffic.
+Eight. Integrated modular avionics, cabin systems and information systems are networked, software based and separated into protected domains.
+Now test yourself. Describe the four types of B I T E test. Explain how an I R S finds true north. And explain why a G N S S receiver needs four satellites. If you can do that, you have mastered this sub-module and the whole of module five.

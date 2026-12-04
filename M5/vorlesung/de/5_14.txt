@@ -1,0 +1,96 @@
+### 5.14 Elektromagnetische Umgebung
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt vierzehn, Elektromagnetische Umgebung.
+Der Lehrplan nennt: Einfluss der folgenden Erscheinungen auf die Instandhaltung elektronischer Systeme: elektromagnetische Verträglichkeit, elektromagnetische Störungen, Felder hoher Strahlungsintensität, Blitzschlag und Blitzschutz.
+Für B zwei gilt Stufe zwei.
+
+Teil eins, Grundbegriffe
+Elektromagnetische Störung bedeutet, dass ein elektrisches Gerät ein anderes durch elektromagnetische Energie unerwünscht beeinflusst. Beispiele sind ein Knacken im Kopfhörer beim Einschalten einer Pumpe oder eine zitternde Kompassanzeige.
+Elektromagnetische Verträglichkeit ist die Fähigkeit eines Gerätes, in seiner elektromagnetischen Umgebung einwandfrei zu arbeiten, ohne selbst unzulässige Störungen zu verursachen. Sie hat also zwei Seiten: die Störaussendung, also wie viel ein Gerät abgibt, und die Störfestigkeit, also wie viel es verträgt.
+Jede Störung braucht drei Dinge: eine Störquelle, einen Kopplungsweg und eine Störsenke, also ein Gerät, das gestört wird. Fehlt eines, gibt es keine Störung. Darauf beruhen alle Schutzmaßnahmen.
+Störquellen
+Störquellen im Flugzeug sind Schaltvorgänge an Relais, Motoren und Magnetventilen, Generatoren und Umrichter, Funksender und Radar, Leuchtstofflampen, Digitalrechner mit schnellen Taktsignalen und tragbare elektronische Geräte der Fluggäste. Von außen kommen Funk und Radarsender am Boden, Blitzschlag und die statische Aufladung des Flugzeugs.
+Kopplungswege
+Leitungsgebundene Störungen laufen über gemeinsame Leitungen, etwa über das Stromnetz oder eine gemeinsame Masseleitung.
+Kapazitive Kopplung entsteht zwischen nah beieinander liegenden Leitungen durch das elektrische Feld. Induktive Kopplung entsteht durch das Magnetfeld einer stromführenden Leitung. Gestrahlte Störungen breiten sich als elektromagnetische Welle aus und werden von Leitungen wie von einer Antenne aufgenommen.
+Prüfnormen
+Bordgeräte werden nach D O hundertsechzig geprüft, europäisch E D vierzehn. Diese Norm enthält Abschnitte zu Störaussendung, Störfestigkeit gegen leitungsgebundene und gestrahlte Störungen, Blitzauswirkungen und Spannungsspitzen. Gestrahlte Prüfungen finden zum Beispiel in einem schalltoten, genauer reflexionsfreien Raum statt.
+
+Teil zwei, statische Aufladung des Flugzeugs
+Im Flug lädt sich das Flugzeug durch Reibung mit Regen, Schnee, Eis und Staub auf. Diese Niederschlagsaufladung kann sehr hohe Spannungen erzeugen. Die Ladung entlädt sich als Koronaentladung an spitzen Stellen. Diese Entladungen erzeugen breitbandiges Rauschen, das vor allem den Kurzwellen und Mittelwellenempfang stört.
+Abhilfe schaffen die statischen Entlader an den Hinterkanten von Tragflächen, Höhen und Seitenleitwerk. Sie haben sehr feine Spitzen und einen hohen Widerstand. Sie geben die Ladung bei niedrigerer Spannung und gleichmäßig ab, und zwar weit weg von den Antennen. Statische Entlader schützen nicht vor Blitzschlag. Sie dienen der Verminderung von Funkstörungen.
+Bei der Instandhaltung prüft man ihre Befestigung, ihre Spitzen und ihren Übergangswiderstand nach Wartungshandbuch. Fehlende oder beschädigte Entlader sind in der Mindestausrüstungsliste geregelt.
+
+Teil drei, Potenzialausgleich
+Alle leitenden Teile des Flugzeugs müssen elektrisch gut miteinander verbunden sein. Das nennt man Potenzialausgleich. Er sorgt dafür, dass zwischen den Teilen keine Spannungen entstehen, dass Blitzströme sicher fließen, dass statische Ladung abfließen kann, dass Rückleiterströme einen sicheren Weg haben und dass Antennen eine gute Masse haben.
+Verbindungen entstehen durch direkten Metallkontakt oder durch Masseband aus geflochtenem Kupfer oder Aluminium über Gelenke, Scharniere und schwingungsgedämpfte Lager.
+Der Übergangswiderstand wird mit einem Milliohmmeter gemessen, nach dem Vierleiterverfahren. Dabei wird der Strom über zwei Leitungen eingespeist und die Spannung über zwei getrennte Leitungen gemessen. So gehen die Widerstände der Messleitungen nicht ins Ergebnis ein. Typische Grenzwerte liegen im Bereich weniger Milliohm. Das Buch nennt null Komma null fünf Ohm. Maßgeblich ist immer der Wert im Wartungshandbuch für die jeweilige Verbindung.
+Für eine gute Verbindung müssen die Kontaktflächen blank sein, Farbe und Oxid entfernt. Nach dem Anziehen wird die Stelle mit Schutzlack versiegelt, damit keine Korrosion entsteht. Bei unterschiedlichen Metallen ist auf Kontaktkorrosion zu achten.
+
+Teil vier, Abschirmung
+Eine Abschirmung ist eine leitende Hülle um eine Leitung oder ein Gerät. Sie hält Felder ab oder hält sie drinnen.
+Gegen elektrische Felder genügt eine geerdete leitende Hülle. Gegen Magnetfelder niedriger Frequenz braucht man magnetisch leitende Werkstoffe oder verdrillte Leitungen. Gegen hochfrequente Felder wirkt eine geschlossene, gut leitende Hülle.
+Entscheidend ist der Abschluss des Schirms. Der Schirm muss rundum, also über dreihundertsechzig Grad, mit dem Steckergehäuse verbunden sein. Ein Schirmzopf, bei dem der Schirm zu einer Litze verdrillt und an einen Anschluss geführt wird, wirkt bei hohen Frequenzen wie eine Antenne und verschlechtert die Schirmwirkung stark. Deshalb verwendet man in Flugzeugen Rundumabschlüsse mit Schirmhülsen und Klemmringen.
+Wird ein Schirm an beiden Enden geerdet, schützt er gut gegen hochfrequente Felder. Bei niedrigen Frequenzen kann er eine Erdschleife bilden. Welche Erdung gilt, steht im Schaltplanhandbuch.
+Bei Gerätegehäusen sorgen leitende Dichtungen dafür, dass Fugen keine Öffnungen für Strahlung bilden. Jede Öffnung ist eine mögliche Lücke. Je höher die Frequenz, desto kleiner darf die Öffnung sein.
+Weitere Maßnahmen
+Filter an den Steckern lassen das Nutzsignal durch und leiten hochfrequente Störungen ab. Leitungen verschiedener Kategorien, zum Beispiel Stromversorgung, empfindliche Signale und Antennenleitungen, werden getrennt verlegt und dürfen nicht im selben Bündel geführt werden. Verdrillte Leitungen heben eingekoppelte Störungen auf.
+Bei der Instandhaltung heißt das: Schirme nach Reparaturen richtig abschließen, Leitungen nicht in fremde Bündel umlegen, Abstände einhalten, Masseband nicht vergessen, Dichtungen ersetzen.
+
+Teil fünf, Felder hoher Strahlungsintensität
+Felder hoher Strahlungsintensität entstehen in der Nähe starker Sender wie Rundfunksender, Radaranlagen, militärischer Sender und Satellitenbodenstationen. Sie betreffen das Flugzeug im Flug und am Boden, besonders im Anflug und Abflug in der Nähe solcher Anlagen.
+Diese Felder können in Leitungen hohe Spannungen und Ströme induzieren und Rechner stören. Das ist besonders bei Flugzeugen aus Verbundwerkstoffen wichtig, weil diese weniger Abschirmung bieten als eine Aluminiumhülle.
+Die Zulassungsvorschrift C S fünfundzwanzig dreizehnhundertsiebzehn verlangt, dass Systeme, deren Ausfall katastrophal wäre, gegen solche Felder geschützt sind. Der Frequenzbereich der Prüfung reicht von zehn Kilohertz bis vierzig Gigahertz.
+Die Instandhaltung ist entscheidend, denn der Schutz besteht aus Schirmen, Masseverbindungen, Filtern und Dichtungen. Wird davon etwas beschädigt oder falsch eingebaut, ist der Schutz weg, ohne dass man es merkt. Das Wartungshandbuch enthält dafür besondere Prüfungen.
+
+Teil sechs, Blitzschlag
+Statistisch wird jedes Verkehrsflugzeug etwa einmal pro Jahr vom Blitz getroffen, meist im Steig oder Sinkflug zwischen etwa zweitausend und vierzehntausend Fuß. Ein Blitz kann Ströme bis über zweihunderttausend Ampere führen, aber nur für Mikrosekunden.
+Ablauf
+Meist löst das Flugzeug den Blitz selbst aus. Der Blitz tritt an einer Stelle ein, zum Beispiel am Bug, und an einer anderen aus, zum Beispiel am Leitwerk. Weil sich das Flugzeug bewegt, wandert der Blitzkanal über die Oberfläche nach hinten. Man spricht vom wandernden Blitzschlag. Dabei entstehen viele kleine Einschlagspuren hintereinander.
+Blitzzonen
+Das Flugzeug wird in Zonen eingeteilt. Zone eins sind Stellen mit hoher Wahrscheinlichkeit für den Ersteinschlag, wie Bug, Flügelspitzen, Triebwerksgondeln und Leitwerksspitzen. Zone zwei sind Stellen, über die der Blitz wandert, also die Flächen dahinter. Zone drei sind die übrigen Flächen, die nur den Strom leiten.
+Direkte und indirekte Wirkungen
+Direkte Wirkungen sind Schäden am Einschlagpunkt: Brandstellen, Löcher, Aufschmelzungen, Schäden an Verbundwerkstoffen, Schäden an Lagern und Gelenken durch Stromdurchgang.
+Indirekte Wirkungen entstehen durch die Felder des Blitzstroms. Sie induzieren Spannungsspitzen in den Leitungen, die Geräte stören oder zerstören können.
+Schutzmaßnahmen
+Die Aluminiumhülle eines Metallflugzeugs leitet den Strom außen herum, wie ein Faradayscher Käfig. Verbundwerkstoffe leiten schlecht. Deshalb werden in ihre Oberfläche feine Metallgitter oder Metallfolien eingebettet. Radarnasen sind aus nichtleitendem Werkstoff, damit das Radar hindurchsehen kann. Sie tragen außen Blitzableiterstreifen, die den Strom zur Struktur führen. Kraftstofftanks sind besonders geschützt: Keine Funken innen, Verbindungselemente mit Dichtkappen, und Tankzugänge sind gut leitend verbunden. Im Inneren schützen Schirme, Filter und Überspannungsschutzbauteile die Geräte.
+Instandhaltung nach Blitzschlag
+Nach einem gemeldeten Blitzschlag wird das Flugzeug nach Wartungshandbuch, Kapitel fünf, besonders geprüft. Man sucht die Ein und Austrittsstellen, prüft Radarnase, Blitzableiterstreifen, statische Entlader, Steuerflächen, Scharniere und Lager, Antennen und Verbundbauteile. Danach prüft man die Funktion der Avionik und der Kompasse. Gefundene Schäden werden nach Strukturreparaturhandbuch beurteilt.
+
+Teil sieben, Störungen erkennen und suchen
+Wie zeigen sich elektromagnetische Störungen in der Praxis? Typische Meldungen der Besatzung sind Rauschen oder Pfeifen im Funk, das sich mit dem Einschalten eines bestimmten Verbrauchers ändert, zitternde Zeiger oder springende Werte auf den Bildschirmen, ein Kompass, der bei eingeschalteter Scheibenheizung abweicht, oder zeitweilige Fehlermeldungen, die nur in bestimmten Flugphasen auftreten.
+Die Fehlersuche folgt dem Grundsatz Quelle, Weg, Senke. Erstens: Wann tritt die Störung auf? Hängt sie mit dem Einschalten eines Gerätes zusammen, mit dem Senden eines Funkgerätes oder mit dem Wetter? Zweitens: Welcher Weg ist möglich? Gemeinsame Masse, gemeinsames Bündel, beschädigter Schirm, fehlendes Masseband? Drittens: Ist die Senke selbst in Ordnung, etwa der Empfänger oder der Rechner?
+Häufige Ursachen sind lockere oder korrodierte Masseverbindungen, gebrochene Schirme an Steckern, nach einer Reparatur falsch abgeschlossene Schirme, Leitungen, die bei einer Änderung in ein falsches Bündel gelegt wurden, fehlende statische Entlader, beschädigte leitende Dichtungen an Gerätegehäusen und nachträglich eingebaute Geräte ohne ausreichende Prüfung.
+Tragbare elektronische Geräte
+Auch Mobiltelefone, Tablets und Rechner der Fluggäste sind mögliche Störquellen. Die Betreiber müssen bewerten, welche Geräte in welchen Flugphasen benutzt werden dürfen. Moderne Flugzeuge sind dafür geprüft, und die Behörden haben die Regeln gelockert. Bei unklaren Störungen, die nur in der Kabine auftreten, sollte man trotzdem an diese Quellen denken.
+Änderungen und Nachrüstungen
+Jede Änderung an der Verkabelung oder jeder Einbau eines zusätzlichen Gerätes kann die elektromagnetische Verträglichkeit verändern. Deshalb verlangt die Zulassung von Änderungen oft eine Prüfung der Verträglichkeit, bei der alle Systeme eingeschaltet und auf gegenseitige Störungen beobachtet werden. Der Techniker setzt die Änderung genau nach Zeichnung um, einschließlich Leitungsführung, Abständen, Schirmen und Masseverbindungen.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch stellt die statischen Entlader als Blitzschutz dar. Sie dienen der Abgabe der Niederschlagsaufladung und der Verminderung von Funkstörungen, nicht dem Blitzschutz.
+Zwei. Das Buch nennt für Felder hoher Strahlungsintensität einen Bereich bis achtzehn Gigahertz. Die Zulassung verlangt Prüfungen bis vierzig Gigahertz.
+Drei. Das Buch sagt, solche Felder kämen nur von Bodenanlagen. Auch Sender anderer Flugzeuge und Schiffe können Quellen sein.
+Vier. Das Buch vermischt den reflexionsfreien Raum und die Prüfzelle für transversale elektromagnetische Wellen. Das sind zwei verschiedene Prüfeinrichtungen.
+Fünf. Das Buch nennt Batterien als Störquelle. Eine Gleichspannungsbatterie selbst ist keine nennenswerte Störquelle. Störungen entstehen durch Schaltvorgänge.
+Sechs. Das Buch sagt, Verbundwerkstoffe würden nur für Verkleidungen verwendet. Moderne Flugzeuge haben Rumpf und Flügel aus Verbundwerkstoff.
+Sieben. Die Zahlen des Buches zu zulässigen Öffnungen in Abschirmungen sind ohne Frequenzbezug nicht brauchbar.
+Acht. Das Buch beschreibt die Bajonettkupplung von Steckern falsch. Für die Prüfung genügt: Schirme rundum am Steckergehäuse abschließen.
+
+Prüfungsfallen
+Falle eins: Elektromagnetische Verträglichkeit umfasst Störaussendung und Störfestigkeit.
+Falle zwei: Jede Störung braucht Quelle, Kopplungsweg und Senke.
+Falle drei: Statische Entlader vermindern Funkstörungen, sie sind kein Blitzschutz.
+Falle vier: Übergangswiderstände misst man im Vierleiterverfahren mit dem Milliohmmeter.
+Falle fünf: Ein Schirmzopf verschlechtert die Schirmwirkung bei hohen Frequenzen.
+Falle sechs: Blitzzone eins ist der Ersteinschlag, Zone zwei der wandernde Blitz.
+Falle sieben: Nach Blitzschlag gilt die Sonderprüfung in Kapitel fünf des Wartungshandbuchs.
+
+Zusammenfassung
+Eins. Elektromagnetische Verträglichkeit heißt: nicht stören und nicht gestört werden.
+Zwei. Störungen werden leitungsgebunden, kapazitiv, induktiv oder gestrahlt übertragen.
+Drei. Statische Entlader geben die Niederschlagsaufladung ab und vermindern Funkstörungen.
+Vier. Potenzialausgleich verbindet alle leitenden Teile. Gemessen wird mit dem Milliohmmeter.
+Fünf. Abschirmung wirkt nur mit Rundumabschluss. Filter, Trennung und Verdrillung ergänzen sie.
+Sechs. Felder hoher Strahlungsintensität reichen von zehn Kilohertz bis vierzig Gigahertz und erfordern intakte Schutzmaßnahmen.
+Sieben. Blitze haben direkte und indirekte Wirkungen. Verbundwerkstoffe brauchen eingebettete Metallgitter.
+Acht. Nach Blitzschlag folgt eine Sonderprüfung nach Wartungshandbuch.
+Prüfen Sie sich selbst. Nennen Sie die drei Bestandteile jeder Störung. Erklären Sie, warum ein Schirmzopf schlecht ist. Und beschreiben Sie die Prüfung nach einem Blitzschlag.

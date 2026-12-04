@@ -1,0 +1,134 @@
+### 5.8 Integrated Circuits
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point eight, Integrated Circuits.
+The EASA syllabus lists: operation and use of encoders and decoders. Function of encoder types. And uses of medium, large and very large scale integration.
+For the B two licence this is level two. The syllabus focus is on encoders, decoders and the levels of integration. The source book also covers adders, flip flops, counters, registers and logic families in this chapter. These are the building blocks inside integrated circuits, and they are often asked in the exam, so we will cover them too.
+
+Part one, what is an integrated circuit?
+An integrated circuit, I C, also called a chip, is a complete electronic circuit made on one small piece of semiconductor, usually silicon. Transistors, diodes, resistors and small capacitors are formed in the silicon and connected by thin metal tracks on its surface.
+How is it made? Pure silicon is grown as a large single crystal. It is sliced into thin wafers and polished. Then the circuit is built up layer by layer by photolithography: the wafer is coated with a light sensitive material, exposed through a mask, developed, and then etched, doped or coated with metal. This is repeated many times. One wafer carries hundreds of identical chips. After testing, the wafer is cut into individual chips, called dies. Each die is mounted in a package of plastic or ceramic and connected to the package pins by very fine gold or aluminium wires.
+Advantages of integrated circuits are enormous: very small size and weight, low power consumption, high speed because the distances are tiny, low cost in large quantities, and high reliability, because there are far fewer soldered joints.
+
+Packages
+The book shows the classic packages. The dual in line package, D I P, has two rows of pins for through hole mounting. A fourteen pin D I P is about three quarters of an inch long and a quarter of an inch wide. The flat pack has leads coming out flat from the sides and was popular in military and aerospace equipment. Older circuits were also built in round metal transistor outline cans, T O cans.
+Today most I Cs are surface mounted devices, soldered directly onto the surface of the board without holes, and large processors come in ball grid arrays with hundreds of solder balls underneath. This is a supplement to the book. For you as a technician it means: modern avionics boards are not repaired at component level on the line. They are returned to the shop.
+
+Part two, levels of integration
+The syllabus asks for the uses of medium, large and very large scale integration. The levels are defined by the number of logic gates or transistors on one chip. The usual definitions by gates are these.
+Small scale integration, S S I: up to about ten or twelve gates per chip. Examples: a package with four two input NAND gates, or with six inverters, or two flip flops. Used for simple logic, glue logic between larger chips, and interface circuits.
+Medium scale integration, M S I: about twelve to one hundred gates. Examples: decoders, encoders, multiplexers, counters, registers, adders, comparators. These are complete functional blocks. Used to build the functions we discuss in this sub-module, for example a B C D to seven segment decoder for a display, or a four bit counter.
+Large scale integration, L S I: about one hundred to ten thousand gates. Examples: early eight bit microprocessors, memory chips of a few kilobits, U A R Ts for serial communication, and A R I N C four two nine bus interface chips.
+Very large scale integration, V L S I: more than ten thousand gates, today billions of transistors. Examples: modern microprocessors, large memories, graphics processors, and complete systems on a chip.
+The book gives the levels in transistors: a few, hundreds, thousands, millions to billions. Do not worry about the exact boundaries; different books use slightly different figures. What matters is the order: S S I, M S I, L S I, V L S I, and typical examples for each.
+The trend towards higher integration is described by Moore's law. Gordon Moore observed in nineteen sixty five that the number of components on a chip doubled roughly every year. In nineteen seventy five he corrected this to roughly every two years, and that is the figure usually quoted. The book only says every year, which was the original observation but not the long term trend.
+The book does not mention them, but application specific integrated circuits are common in avionics. An A S I C is a chip designed for one specific job. And field programmable gate arrays, F P G As, contain thousands of logic blocks that can be configured by the user. Both are V L S I devices. In aircraft, programmable logic devices are certified under the hardware design assurance standard D O two five four, the counterpart of D O one seven eight for software. This is a supplement.
+
+Part three, logic families
+A logic family is a group of logic circuits built with the same technology, so that their voltage levels and currents match and they can be connected directly. The book lists four.
+R T L, resistor transistor logic: inputs through resistors to a transistor. The oldest family, now obsolete.
+D T L, diode transistor logic: inputs through diodes, a transistor at the output. Also obsolete.
+T T L, transistor transistor logic: multi emitter transistors at the inputs and a transistor output stage. It works with a five volt supply. Logic zero is below about zero point eight volts, logic one above about two volts. T T L was the standard for many years, the famous seventy four series, and was widely used in military and avionics equipment.
+C M O S, complementary metal oxide semiconductor: uses pairs of complementary field effect transistors, one N channel and one P channel. In a steady state, one of them is always off, so almost no current flows. C M O S has extremely low static power consumption and works over a wide supply range, the classic four thousand series from three to eighteen volts. Power consumption rises with switching frequency. Today practically all V L S I chips, including processors and memories, are C M O S.
+A family not in the book is E C L, emitter coupled logic, which is very fast but uses much power.
+The book's note says that C M O S is more resilient and resistant to voltage fluctuations than T T L. That needs a correction. C M O S tolerates a wider range of supply voltage, yes. But its very thin gate oxide makes it extremely sensitive to electrostatic discharge. C M O S devices are among the most electrostatic sensitive components. We will come back to this in sub-module five point twelve.
+
+Part four, adders
+Adders are circuits that add binary numbers. They are the heart of the A L U.
+The quarter adder adds two bits and gives only the sum bit, without carry. Its truth table is the exclusive OR truth table: zero plus zero is zero, zero plus one is one, one plus zero is one, one plus one is zero, the carry being lost. So an X O R gate is a quarter adder. It can also be built from two AND gates with inverted inputs and an OR gate.
+The half adder adds two bits and gives a sum and a carry. The sum comes from an X O R gate, the carry from an AND gate. One plus one gives sum zero, carry one, which is binary one zero, two. The half adder cannot accept a carry from a previous stage.
+The full adder adds three bits: the two input bits and the carry from the previous stage. It gives a sum and a carry out. It is built from two half adders and an OR gate. The first half adder adds the two input bits. The second half adder adds the carry in to that sum. The OR gate combines the two carry outputs into the final carry out.
+To add two eight bit numbers, eight full adders are connected in a chain, each carry out feeding the next carry in. This is called a ripple carry adder. It is simple, but the carry must ripple through all stages, which takes time. Faster adders use carry look ahead logic.
+
+Part five, flip flops, counters and registers
+The flip flop
+A flip flop is a bistable circuit. It has two stable states and stays in one of them until it is told to change. It therefore stores one bit. It is the basic memory element of digital electronics.
+The R S flip flop, reset set, can be built from two cross coupled NOR gates or two cross coupled NAND gates. It has two inputs, set and reset, and two outputs, Q and Q bar, which are always opposite.
+With NOR gates and active high inputs: set to one makes Q one. Reset to one makes Q zero. Both inputs zero: the flip flop keeps its state, this is the memory function. Both inputs one at the same time is not allowed, because both outputs would go to zero and the final state would be unpredictable when the inputs are released.
+This is enough for the book, but you should also know the other types. This is a supplement.
+The clocked R S flip flop only reacts to set and reset when a clock pulse is present.
+The D flip flop, data or delay, has one data input. At the clock edge, Q takes the value of D and holds it until the next clock edge. It is the standard storage element for registers.
+The J K flip flop is like an R S flip flop, but when both inputs are one, the output toggles, it changes to the opposite state at each clock pulse. There is no forbidden state.
+The T flip flop, toggle, changes state at every clock pulse. It divides the clock frequency by two.
+
+Clocks
+Every sequential circuit needs a clock. The book mentions that simple clocks are free running multivibrators, which switch continuously between two states, and that high speed equipment uses crystal controlled oscillators because of their stability.
+
+Counters
+A counter is a chain of flip flops that counts clock pulses. Each toggle flip flop divides the frequency by two. Four flip flops in a chain count from zero to fifteen and then start again. They also divide the input frequency by sixteen.
+A ripple counter, or asynchronous counter, has the output of each flip flop driving the clock of the next. It is simple, but the stages switch one after another, so there are short false states.
+A synchronous counter has all flip flops clocked at the same time. It is faster and cleaner.
+Counters can count up or down, and can be made to count to any number, for example a decade counter counts from zero to nine. Uses: counting events, dividing frequencies, generating time delays, and addressing memory.
+
+Registers
+A register is a group of flip flops that stores a word. An eight bit register has eight flip flops.
+A shift register moves its content one position on each clock pulse. Serial in, parallel out shift registers convert serial data into parallel data, for example in a data bus receiver. Parallel in, serial out shift registers do the opposite, for example in a data bus transmitter. The book's example is an eight bit serial in parallel out shift register in a fourteen pin package.
+
+Part six, decoders
+Now we come to the main topic of the syllabus.
+A decoder detects a particular combination of input bits, a code, and indicates its presence with a specific output level. It converts coded information into a form where each output represents one code.
+A decoder with n inputs can have up to two to the power n outputs. A two to four decoder has two inputs and four outputs. A three to eight decoder has three inputs and eight outputs. For each input combination, exactly one output is active.
+The book's text says a decoder can have from one to twenty n d output lines. That is a printing error. It should be two to the power n.
+
+The basic binary decoder
+The simplest decoder detects one single code with an AND gate. To detect the code one zero zero one, the four bits are connected to a four input AND gate, but the two middle bits pass through inverters first. When the code one zero zero one is present, all four AND inputs are high and the output is high. For any other code, at least one input is low and the output is low.
+A full decoder contains one such gate for every possible code.
+Uses: address decoding in computers. The upper bits of the address bus go to a decoder, and each decoder output selects one memory chip or one input and output device. Only the selected chip responds.
+
+The B C D to decimal decoder
+The B C D to decimal decoder has four inputs, the B C D code with weights eight, four, two, one, and ten outputs, one for each decimal digit from zero to nine. It is also called a four line to ten line decoder. The six input codes from ten to fifteen are invalid in B C D, and no output is active for them. Other four to ten line decoders exist, for example for the excess three code.
+
+The B C D to seven segment decoder and driver
+A seven segment display has seven bars, called a to g. Segment a is at the top, b at the top right, c at the bottom right, d at the bottom, e at the bottom left, f at the top left, and g in the middle. Often there is an eighth segment for the decimal point.
+The B C D to seven segment decoder takes a four bit B C D code and switches on the right combination of segments. The word driver means that its outputs can provide enough current to drive the L E D segments directly.
+For the digit one, segments b and c are lit, the two right hand bars. For the digit two, segments a, b, g, e and d. For eight, all seven segments.
+The book says that for the digit one, segments b and e are energised. That is wrong. Segment e is at the bottom left. The digit one uses the two right hand segments, b and c. The book's example for the digit two is correct.
+Seven segment displays come as common cathode, where all L E D cathodes are connected to ground and a segment lights when its anode is driven high, and common anode, where all anodes are connected to the supply and a segment lights when its cathode is pulled low. The decoder must match the display type.
+
+Part seven, encoders
+An encoder does the opposite of a decoder. It has many inputs, of which normally one is active, and produces a code at its outputs that identifies which input is active.
+A decimal to B C D encoder has ten inputs, one for each digit, and four outputs with the B C D code.
+An octal to binary encoder has eight inputs and three outputs.
+
+The priority encoder
+A simple encoder gives wrong results if two inputs are active at the same time. A priority encoder solves this. If several inputs are active, it encodes only the one with the highest priority, usually the highest number.
+The book's example is a keyboard encoder with the seventy four one four seven priority encoder. Each key on the keypad has a pull up resistor that holds the input high. Pressing a key grounds the input, so the inputs are active low. The encoder converts the pressed key into the B C D code. The zero key needs no input, because when no key is pressed, the output is zero anyway. The B C D code is then stored in a register until the whole number has been entered. This is exactly the principle of a control display unit keypad or a radio frequency selector.
+
+Function of encoder types
+The syllabus asks for the function of encoder types. Besides the logic encoders we just discussed, there are encoders that convert a mechanical position into a digital code. This is a supplement to the book, but very relevant in aircraft.
+A shaft encoder, or rotary encoder, converts an angle into a digital value. In an absolute optical encoder, a disc with several concentric tracks of transparent and opaque sectors turns between light sources and photo detectors. Each angular position produces a unique code.
+These encoders often use the Gray code instead of normal binary. In the Gray code, only one bit changes between neighbouring positions. In normal binary, going from seven to eight changes all four bits, zero one one one to one zero zero zero. If the bits do not change at exactly the same moment, false values appear briefly. With Gray code, this cannot happen.
+An incremental encoder produces only a series of pulses as it turns. A counter counts the pulses to find the position. Two tracks shifted by a quarter period show the direction.
+In aircraft, the classic example is the altitude encoder, or encoding altimeter, which provides the pressure altitude to the transponder for mode C. It uses a special Gray type code called the Gillham code. Encoders are also found in control knobs on flight deck panels, in position sensors of flight control actuators, and in throttle position sensors.
+
+Comparators
+The book also mentions comparators in this chapter. An analogue comparator compares two voltages and gives a high or low output depending on which is larger. It is used in A D Cs and in voltage monitoring. A digital magnitude comparator compares two binary numbers and indicates whether A is greater than, equal to, or less than B. Both are M S I functions.
+
+Errors and weak points in the source book
+One. The book says that for the digit one segments b and e are energised. Correct is b and c.
+Two. The book says a decoder can have from one to twenty n d outputs. Correct is up to two to the power n outputs.
+Three. The book says Moore's law predicts a doubling every year. Moore's revised figure from nineteen seventy five is about every two years.
+Four. The book's note says integrated circuits combine hardware with software elements. An integrated circuit is hardware. A programmable chip contains memory in which software or firmware is stored, but the I C itself is not software.
+Five. The book says C M O S is more resilient than T T L. It tolerates a wider supply range, but it is very sensitive to electrostatic discharge.
+Six. The book's chip size of two to five millimetres square is outdated. Large modern processors have dies of several hundred square millimetres.
+Seven. The book does not explain encoder types for position measurement or the Gray code, which are relevant to the syllabus item function of encoder types.
+
+Exam traps
+Trap one: a decoder has n inputs and up to two to the power n outputs. An encoder does the opposite.
+Trap two: B C D to decimal is a four line to ten line decoder.
+Trap three: digit one on a seven segment display uses segments b and c.
+Trap four: a priority encoder encodes the highest priority active input.
+Trap five: half adder, X O R for sum and AND for carry. Full adder, two half adders and an OR gate.
+Trap six: the R S flip flop must not have set and reset active at the same time.
+Trap seven: S S I is gates, M S I is functional blocks such as decoders and counters, L S I is early processors and memories, V L S I is modern processors.
+Trap eight: in the Gray code only one bit changes between neighbouring values.
+
+Summary
+Let us sum up sub-module five point eight.
+One. An integrated circuit is a complete circuit on one silicon chip, made by photolithography.
+Two. Levels of integration: S S I, M S I, L S I and V L S I, with typical examples from simple gates to complete processors.
+Three. T T L and C M O S are the main logic families. C M O S dominates today and is very sensitive to static.
+Four. Adders, flip flops, counters and registers are the building blocks inside processors.
+Five. A decoder recognises a code and activates one output. Examples are address decoders, B C D to decimal and B C D to seven segment decoders.
+Six. An encoder converts one active input into a code. The priority encoder handles several active inputs.
+Seven. Position encoders convert angles into codes, often in Gray code, such as the altitude encoder for the transponder.
+Eight. The digit one uses segments b and c, not b and e as in the book.
+Now test yourself. How many outputs can a decoder with four inputs have? Which segments show the digit seven? You should say a, b and c. And explain the difference between an encoder and a priority encoder. If you can do that, you have mastered this sub-module.

@@ -1,0 +1,176 @@
+### 5.15 Typische elektronische und digitale Flugzeugsysteme
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt fünfzehn, Typische elektronische und digitale Flugzeugsysteme.
+Der Lehrplan nennt: allgemeine Anordnung typischer elektronischer und digitaler Flugzeugsysteme und der zugehörigen eingebauten Prüfeinrichtung, sowie deren Prüfung. Genannt werden das Datenfunksystem A C A R S, E C A M, E F I S, E I C A S, die elektrische Flugsteuerung, das Flugmanagementsystem, das Trägheitsreferenzsystem, die Satellitennavigation, das Geländewarnsystem, die integrierte modulare Avionik, Kabinensysteme und Informationssysteme.
+Für B zwei gilt Stufe zwei. Dies ist das breiteste Teilmodul. Es führt alles zusammen, was wir gelernt haben: Datenbusse, Rechner, Anzeigen, Software und eingebaute Prüfeinrichtung, und zwar in echten Flugzeugsystemen. Vertieft wird jedes dieser Systeme in Modul dreizehn. Hier brauchen Sie die allgemeine Anordnung: Was macht das System, welche Hauptgeräte hat es, wie sind sie verbunden, und wie wird es geprüft.
+Wir beginnen mit der Wartungstechnik und der eingebauten Prüfeinrichtung, denn sie zieht sich durch alle anderen Systeme.
+
+Teil eins, eingebaute Prüfeinrichtung und zentrales Wartungssystem
+Datenerfassung im modernen Flugzeug
+Das Buch nennt vier elektronische Systeme, die Flugzeugdaten erfassen.
+E C A M oder E I C A S überwacht Betriebsdaten und zeigt der Besatzung Warnungen und Systeminformationen.
+Das Flugdatenaufzeichnungssystem zeichnet die vorgeschriebenen Parameter für die Unfalluntersuchung auf.
+Das zentrale Wartungssystem überwacht die Prüfeinrichtungen aller Systeme und speichert Ausfälle.
+Das Flugzeugzustandsüberwachungssystem zeichnet Werte zur Überwachung von Triebwerken und Flugleistung auf.
+Alle diese Informationen kann man über die Mehrzweck Steuer und Anzeigeeinheiten im Cockpit, die Bildschirme, den Cockpitdrucker, das Datenladesystem, die Bodenstation über Datenfunk und den Flugdatenschreiber abrufen.
+Was die eingebaute Prüfeinrichtung tut
+Jedes moderne austauschbare Gerät hat eine eingebaute Prüfeinrichtung. Ihre Aufgaben sind:
+Überwachen: Im Betrieb wird das System ständig überwacht. Der Rechner prüft sich selbst, seine Ein und Ausgänge und die Datenverbindungen zu anderen Geräten.
+Erkennen: Ein Ausfall kann dauerhaft oder zeitweilig sein.
+Eingrenzen: Nach einem Ausfall bestimmt die Prüfeinrichtung das wahrscheinlich defekte Gerät und kann eine Momentaufnahme der Bedingungen speichern.
+Speichern: Alle Wartungsinformationen werden in einem nicht flüchtigen Speicher abgelegt und überstehen das Abschalten.
+Die Meldungen gehen an den zentralen Wartungsrechner, wo der Techniker sie lesen und Prüfungen starten kann.
+Prüfarten
+Der Einschalttest läuft, wenn das Gerät nach einer Stromunterbrechung von mehr als einer bestimmten Zeit eingeschaltet wird. Das Buch nennt mehr als zweihundert Millisekunden. Am Boden ist er vollständig, im Flug wird er auf das Wesentliche verkürzt, damit das System schnell wieder verfügbar ist. Er prüft Prozessor, Speicher, Datenbusse, Ein und Ausgangsschaltungen und die Konfiguration, etwa die Steckerbrücken.
+Die zyklischen Tests laufen ständig im Hintergrund, ohne das System zu stören. Ein Beispiel ist der Überwachungszeitgeber.
+Der Systemtest wird vom Techniker gestartet, zum Beispiel nach einem Gerätetausch. Er ist umfassender als der Einschalttest und prüft das ganze System mit seinen Randgeräten.
+Spezielle Tests gibt es für einige Systeme. Sie geben Befehle an Stellantriebe oder Ventile, bewegen zum Beispiel Vorflügel und Landeklappen oder drehen ein Triebwerk ohne Zündung durch. Vorher müssen die Sicherheitsmaßnahmen des Wartungshandbuchs eingehalten werden: Personen weg von den Steuerflächen, Bodengeräte entfernt.
+Das zentrale Wartungssystem
+Beim A dreihundertzwanzig heißt es zentrales Fehleranzeigesystem, bei späteren Airbus Mustern zentrales Wartungssystem. Boeing spricht vom zentralen Wartungsrechnersystem. Es besteht aus einem oder zwei Wartungsrechnern, die über Datenbusse mit den Prüfeinrichtungen aller Systeme und mit den Schnittstellen verbunden sind: den Mehrzweck Steuer und Anzeigeeinheiten, dem Drucker, dem Datenfunk und dem Datenladegerät.
+Das Buch teilt die Systeme beim A dreihundertzwanzig nach ihrer Prüffähigkeit in drei Typen ein. Systeme vom Typ eins führen über A R I N C vier zwei neun Busse in beiden Richtungen einen vollen Dialog mit dem Wartungsrechner. Systeme vom Typ zwei senden Fehlermeldungen und empfangen eingeschränkte Befehle. Systeme vom Typ drei senden nur ein einfaches Fehlersignal.
+Der Wartungsrechner sammelt die Fehlermeldungen aller Systeme und die Warnungen der Flugwarnrechner. Er ordnet sie einander zu, so dass eine Grundursache, die in mehreren Systemen Meldungen auslöst, als ein Fehler erscheint.
+Das wichtigste Ergebnis ist der Bericht nach dem Flug. Er listet die Fehler und Warnungen des letzten Fluges mit Uhrzeit, Flugphase und dem verdächtigen Gerät. Er wird gedruckt oder per Datenfunk gesendet und ist das Hauptwerkzeug der Fehlersuche in der Linienwartung.
+Über die Mehrzweck Steuer und Anzeigeeinheit kann der Techniker aktuelle und frühere Berichte, die Fehlergeschichte jedes Systems, Systemtests sowie Geräte und Softwareteilenummern abrufen.
+Flugzeugzustandsüberwachung
+Das Flugzeugzustandsüberwachungssystem überwacht Triebwerke, Hilfsturbine und Flugleistung. Sein Rechner bei Airbus heißt Datenverwaltungseinheit. Er bekommt dieselben Werte wie der Flugdatenschreiber und viele mehr. Er erzeugt ereignis oder zeitgesteuerte Berichte, zum Beispiel Triebwerksberichte beim Start und Leistungsberichte im Reiseflug, die gedruckt, gespeichert oder per Datenfunk gesendet werden. Der Schnellzugriffsschreiber speichert eine Kopie der Flugdaten für das Flugdatenüberwachungsprogramm des Betreibers. Früher nutzte man dafür optische Platten und Steckkarten, heute Speicherkarten oder drahtlose Übertragung.
+Datenladen
+Software und Datenbanken werden mit einem Datenladegerät geladen, wie in Teilmodul fünf Punkt dreizehn besprochen.
+
+Teil zwei, A C A R S
+Das Adressier und Meldesystem für die Kommunikation von Flugzeugen, abgekürzt A C A R S, ist ein digitaler Datenfunk zwischen Flugzeug und Boden. Es überträgt kurze Textnachrichten über Ultrakurzwellen, Kurzwellen oder Satellit.
+Das Kernstück an Bord ist die Verwaltungseinheit, die Nachrichten erstellt, über das Funkgerät sendet und empfangene Nachrichten an die Besatzung oder die Systeme weitergibt. Bedient wird sie über die Mehrzweck Steuer und Anzeigeeinheit, ausgegeben wird auf Bildschirm oder Drucker.
+Anwendungen sind die automatischen Meldungen von Abflug, Abheben, Landung und Ankunft, Wetterberichte, Flugpläne, Ladepläne, Triebwerksberichte, der Bericht nach dem Flug und Fehlermeldungen, damit die Wartung schon vor der Landung Ersatzteile bereitstellen kann. Auch die Datenfunkverbindung zwischen Pilot und Flugsicherung kann darüber laufen.
+
+Teil drei, E F I S, E I C A S und E C A M
+Diese Systeme haben wir in Teilmodul fünf Punkt eins ausführlich behandelt. Kurz zur Wiederholung.
+Das elektronische Fluginstrumentensystem besteht aus Hauptfluganzeige und Navigationsanzeige für jeden Piloten, Anzeigerechnern, Bedientafeln und Quellenwahlschaltern.
+E I C A S zeigt bei Boeing Triebwerksdaten und Besatzungswarnungen mit den Stufen A, B und C und bietet Wartungsseiten.
+E C A M zeigt bei Airbus Triebwerks und Warnanzeige oben und Systemanzeige unten, mit Flugwarnrechnern, Datenkonzentratoren und Anzeigesteuerrechnern.
+Die eingebaute Prüfung dieser Systeme umfasst Einschalttests, ständige Überwachung der Eingänge, Testbilder und Systemtests über den Wartungsrechner.
+
+Teil vier, die elektrische Flugsteuerung
+Prinzip
+Bei der elektrischen Flugsteuerung werden die Steuereingaben des Piloten in elektrische Signale umgewandelt und von Rechnern verarbeitet. Die Rechner steuern die Stellantriebe der Ruder. Im Normalbetrieb gibt es keine mechanische Verbindung. Die Stellantriebe sind weiterhin hydraulisch. Die Rechner wenden Steuergesetze an, die festlegen, wie das Flugzeug auf Eingaben reagiert, und Schutzfunktionen, die es im sicheren Flugbereich halten.
+Vorteile: geringeres Gewicht als Seile und Rollen, gleichbleibende Steuereigenschaften, Flugbereichsschutz, selbsttätige Trimmung, Lastminderung und einfache Einbindung des Autopiloten.
+Cockpit
+Jeder Pilot hat einen Seitensteuerknüppel an der Seitenkonsole für Längs und Querneigung. Die beiden Knüppel sind nicht mechanisch verbunden. Bewegen beide Piloten ihren Knüppel, werden die Signale addiert, und eine Warnung ertönt. Eine Vorrangtaste erlaubt einem Piloten, die Steuerung zu übernehmen.
+Die Seitenruderpedale sind mechanisch verbunden. Am Mittelsockel gibt es den Störklappenhebel und auf beiden Seiten die Trimmräder für die mechanische Höhenflossentrimmung. Es gibt einen Seitenrudertrimmschalter, aber keine Quertrimmung.
+Rechner beim A dreihundertzwanzig
+Der A dreihundertzwanzig hat sieben Flugsteuerrechner.
+Zwei Höhenruder und Querruderrechner. Sie steuern normalerweise Höhenruder, Höhenflosse und Querruder.
+Drei Störklappen und Höhenruderrechner. Sie steuern die Störklappen und übernehmen ersatzweise Höhenruder und Höhenflosse.
+Zwei Flugverbesserungsrechner. Sie steuern das Seitenruder elektrisch für Gierdämpfung, Kurvenkoordinierung und Seitenrudertrimmung und berechnen Geschwindigkeiten und die Seitenruderausschlagbegrenzung.
+Dazu kommen zwei Datenkonzentratoren der Flugsteuerung, die Daten an Anzeigen und Wartungssystem weitergeben.
+Die Höhenruder und Querruderrechner und die Störklappen und Höhenruderrechner haben verschiedene Prozessoren und verschiedene Software von verschiedenen Teams. Diese Unähnlichkeit schützt vor gemeinsamen Konstruktionsfehlern. Jeder Rechner hat einen Befehls und einen Überwachungskanal.
+Steuergesetze
+Das Normalgesetz bietet vollen Flugbereichsschutz: Lastvielfachenbegrenzung, Längsneigungsschutz, Schutz gegen zu hohen Anstellwinkel, Schutz gegen zu hohe Geschwindigkeit und Querneigungsschutz.
+Das Ersatzgesetz gilt nach bestimmten Mehrfachausfällen und bietet eingeschränkten Schutz.
+Das Direktgesetz gilt nach weiteren Ausfällen. Knüppelausschlag und Ruderausschlag hängen direkt zusammen, ohne Schutzfunktionen.
+Im äußersten Fall erlaubt die mechanische Rückfallebene über Trimmrad und Seitenruderpedale, das Flugzeug zu beherrschen, bis sich das System erholt.
+Steuerflächen
+Längsneigung: zwei Höhenruder und die verstellbare Höhenflosse. Die Höhenruder schlagen dreißig Grad nach oben und siebzehn Grad nach unten aus. Die Höhenflosse bewegt sich dreizehn Komma fünf Grad Bug hoch und vier Grad Bug tief.
+Jedes Höhenruder hat zwei Stellantriebe mit drei Betriebsarten: aktiv, dämpfend und zentrierend. Normalerweise ist einer aktiv und der andere dämpft.
+Die Höhenflosse wird von einer Spindel mit zwei Hydraulikmotoren angetrieben, gesteuert über einen von drei Elektromotoren oder mechanisch über das Trimmrad. Das Trimmrad hat Vorrang.
+Querneigung: ein Querruder und vier Störklappen je Flügel, die Störklappen zwei bis fünf. Die Querruder schlagen bis fünfundzwanzig Grad aus. Fallen beide Höhenruder und Querruderrechner aus, gehen die Querruder in die dämpfende Betriebsart.
+Die Störklappen werden von den drei Störklappen und Höhenruderrechnern gesteuert. Rechner drei steuert die Störklappen eins und zwei, Rechner eins die Störklappen drei und vier, Rechner zwei die Störklappe fünf. Fällt ein Rechner aus, fahren seine Störklappen ein, und die symmetrischen auf dem anderen Flügel werden gesperrt.
+Als Luftbremse dienen die Störklappen zwei, drei und vier. Störklappe zwei fährt bis zwanzig Grad aus, drei und vier bis vierzig Grad. Das Ausfahren wird in mehreren Fällen gesperrt, zum Beispiel bei voll ausgefahrenen Klappen oder aktivem Anstellwinkelschutz.
+Nach der Landung wirken alle fünf Störklappen je Flügel als Bodenstörklappen.
+Gieren: ein Seitenruder mit drei Hydraulikstellantrieben. Der Pilot kann das Seitenruder immer mechanisch über die Pedale steuern.
+Prüfung: Die Flugsteuerrechner haben umfangreiche Einschalttests und ständige Überwachung. Nach einem Geräte oder Stellantriebstausch verlangt das Wartungshandbuch Systemtests, die Steuerflächen bewegen können. Der Bereich um die Flächen muss frei sein.
+
+Teil fünf, das Flugmanagementsystem
+Das Flugmanagementsystem besteht aus dem Flugmanagementrechner und der Mehrzweck Steuer und Anzeigeeinheit, meist doppelt. Die Steuer und Anzeigeeinheit ist nur die Eingabe und Anzeige. Gerechnet wird im Flugmanagementrechner.
+Seine Aufgaben sind Navigation, also die beste Position aus Trägheitsreferenz, Satellitennavigation und Funkfeuern, dann die Flugplanung mit Strecke, Verfahren und Höhenprofil, die Leistungsberechnung mit optimaler Geschwindigkeit, Höhe und Kraftstoffverbrauch, die Führung, bei der Sollwerte an Autopilot und Schubautomatik gehen, und die Anzeige auf der Navigationsanzeige.
+Der Flugmanagementrechner hat eine Navigationsdatenbank, die alle achtundzwanzig Tage erneuert wird, und eine Leistungsdatenbank. Er weicht keinen Sperrgebieten oder Kriegsgebieten selbsttätig aus. Die Strecke legt die Besatzung fest.
+Die Prüfeinrichtung überwacht Datenbank, Eingänge und Abgleich zwischen beiden Rechnern.
+
+Teil sechs, das Trägheitsreferenzsystem
+Prinzip
+Das Trägheitsreferenzsystem misst Drehungen und Beschleunigungen des Flugzeugs und berechnet daraus Fluglage, Kurs, Geschwindigkeit und Position, ohne äußere Signale. Moderne Systeme sind fest mit dem Flugzeug verbunden, sie haben keine kardanisch aufgehängte Plattform mehr.
+Jede Einheit enthält drei Laserkreisel und drei Beschleunigungsmesser, je einen für jede Achse.
+Der Laserkreisel
+Ein Laserkreisel hat einen dreieckigen Glaskörper mit Spiegeln. Zwei Laserstrahlen laufen gegenläufig um. Dreht sich der Kreisel, wird der Weg für einen Strahl länger und für den anderen kürzer. Das ergibt einen Frequenzunterschied, der zur Drehrate proportional ist. Das ist der Sagnac Effekt, kein Dopplereffekt.
+Bei sehr kleinen Drehraten koppeln die beiden Strahlen und zeigen keinen Unterschied mehr. Diese Verriegelung wird durch eine kleine mechanische Zitterbewegung des Kreisels verhindert.
+Ausrichtung
+Vor dem Flug muss das System ausgerichtet werden. Das Flugzeug darf dabei nicht bewegt werden. Die Kreisel messen die Erddrehung und finden so die Richtung nach geographisch Nord. Das nennt man Kreiselkompassverfahren. Die Beschleunigungsmesser finden die Senkrechte über die Schwerkraft. Die Besatzung gibt nur die Position ein, keinen Steuerkurs. Die Ausrichtung dauert etwa zehn Minuten, in hohen Breiten länger.
+Für den mißweisenden Kurs hat das System eine gespeicherte Tabelle der Missweisung. Sie deckt etwa den Bereich zwischen dreiundsiebzig Grad Nord und sechzig Grad Süd ab. Außerhalb arbeitet man mit rechtweisendem Kurs.
+Die Trägheitsreferenzeinheiten liefern ihre Daten über Datenbusse an Anzeigen, Flugsteuerung, Flugmanagement, Wetterradar und viele weitere Systeme. Oft sind sie mit dem Luftwerterechner zur Luftwert und Trägheitsreferenzeinheit vereint.
+
+Teil sieben, Satellitennavigation
+Das globale Satellitennavigationssystem umfasst das amerikanische G P S, das russische GLONASS, das europäische Galileo und das chinesische BeiDou.
+Prinzip: Jeder Satellit sendet seine Bahndaten und eine genaue Uhrzeit. Der Empfänger misst die Laufzeit zu jedem Satelliten und berechnet daraus die Entfernung. Da die Uhr des Empfängers nicht genau ist, braucht man für eine dreidimensionale Position und die Zeit vier Satelliten. Das Verfahren heißt Trilateration, also Ortung über Entfernungen.
+Fehlerquellen sind Bahn und Uhrenfehler der Satelliten, die Ionosphäre und Troposphäre, Reflexionen an Struktur und Boden, Empfängerfehler und die Satellitengeometrie.
+Die künstliche Verschlechterung des G P S Signals wurde im Jahr zweitausend abgeschaltet.
+Integrität: Die selbsttätige Integritätsüberwachung im Empfänger, abgekürzt R A I M, prüft mit einem überzähligen Satelliten, ob die Messungen zusammenpassen. Das R steht für Empfänger.
+Ergänzungssysteme: Satellitengestützte Ergänzungssysteme wie E G N O S in Europa und W A A S in Amerika senden Korrekturen und Integritätsdaten über geostationäre Satelliten. Sie sind in Betrieb und erlauben Anflüge mit senkrechter Führung. Bodengestützte Ergänzungssysteme an Flughäfen erlauben Präzisionsanflüge.
+
+Teil acht, das Geländewarnsystem
+Das Geländewarn und Hinweissystem, abgekürzt T A W S, warnt vor gefährlicher Bodenannäherung. Das Buch behandelt es nicht, obwohl es im Lehrplan steht.
+Das Grundsystem, die Bodenannäherungswarnung, hat sieben Betriebsarten.
+Betriebsart eins: zu hohe Sinkrate.
+Betriebsart zwei: zu hohe Annäherungsgeschwindigkeit an das Gelände.
+Betriebsart drei: Höhenverlust nach dem Start oder Durchstarten.
+Betriebsart vier: zu geringer Bodenabstand ohne Landekonfiguration.
+Betriebsart fünf: zu große Abweichung unter den Gleitweg.
+Betriebsart sechs: Ansagen von Höhen und Querneigung.
+Betriebsart sieben: Scherwind.
+Die erweiterten Funktionen nutzen eine Geländedatenbank und die Position, um das Gelände voraus zu erkennen und auf der Navigationsanzeige farbig darzustellen. Dazu kommt eine Warnung vor zu flachem Anflug in Pistennähe. Bei Gefahr ertönen Sprachwarnungen.
+Die Prüfung erfolgt über einen Selbsttest, der Leuchten und Sprachausgabe prüft. Die Geländedatenbank muss aktuell gehalten werden.
+
+Teil neun, das Kollisionswarnsystem
+Das bordseitige Kollisionswarnsystem fragt die Transponder anderer Flugzeuge auf zehnhundertdreißig Megahertz ab und empfängt die Antworten auf zehnhundertneunzig Megahertz. Aus Laufzeit, Richtung und Höhe berechnet es den Verkehr.
+Es gibt Verkehrshinweise, etwa zwanzig bis achtundvierzig Sekunden vor der möglichen Annäherung, und Ausweichempfehlungen, etwa fünfzehn bis fünfunddreißig Sekunden davor. Die Ausweichempfehlungen sind senkrecht, also steigen oder sinken, und werden mit dem anderen Flugzeug abgestimmt.
+In Europa ist heute die Fassung sieben Komma eins vorgeschrieben, für Flugzeuge über fünftausendsiebenhundert Kilogramm oder mit mehr als neunzehn Sitzen.
+
+Teil zehn, Flugschreiber
+Der Flugdatenschreiber zeichnet die vorgeschriebenen Flugparameter auf, der Cockpit Tonaufzeichner die Gespräche und Geräusche im Cockpit. Beide sind heute Halbleiterspeicher in einem stoß und feuerfesten Gehäuse mit Unterwasserortungssender. Die Daten kommen über die Flugdatenerfassungseinheit.
+Nach den Vorschriften der Internationalen Zivilluftfahrtorganisation zeichnen Flugdatenschreiber vom Typ eins die meisten Parameter auf und sind für große Flugzeuge vorgeschrieben. Flugdatenschreiber vom Typ zwei sind für Flugzeuge zwischen fünftausendsiebenhundert und siebenundzwanzigtausend Kilogramm vorgesehen. Für neue große Flugzeuge muss der Cockpit Tonaufzeichner fünfundzwanzig Stunden aufzeichnen. Das ist eine Vorschrift.
+
+Teil elf, integrierte modulare Avionik
+Bei klassischer Avionik hat jede Funktion ihren eigenen Rechner. Bei der integrierten modularen Avionik teilen sich viele Funktionen gemeinsame Rechnermodule. Das spart Gewicht, Platz und Ersatzteile.
+Beim A dreihundertachtzig gibt es zentrale Rechnermodule für Ein und Ausgabe, die Rechner Ein und Ausgabemodule, dazu reine Ein und Ausgabemodule. Sie sind über das A F D X Netzwerk verbunden. Bei der Boeing sieben acht sieben heißt der gemeinsame Rechnerschrank gemeinsames Kernsystem.
+Die Software der verschiedenen Funktionen läuft in streng getrennten Bereichen nach A R I N C sechs fünf drei. Jede Funktion hat ihren eigenen Speicherbereich und ihre eigenen Zeitabschnitte, so dass ein Fehler in einer Funktion keine andere stören kann.
+Für die Instandhaltung heißt das: Ein Modul kann mehrere Funktionen tragen. Nach dem Tausch muss die richtige Software geladen werden.
+
+Teil zwölf, Kabinensysteme
+Das Kabinenintercom und Datensystem bei Airbus steuert Durchsagen, Kabinenbeleuchtung, Rufsysteme, Hinweisschilder, Wassermengenanzeigen und Toilettensysteme. Die Flugbegleiter bedienen es über die Bedientafel für Flugbegleiter, einen Berührungsbildschirm. Die Daten laufen über Busse zu Dekodiereinheiten in der Kabine.
+Dazu kommen Bordunterhaltung, Kabinenvernetzung, Internetverbindung und Mobilfunk an Bord.
+
+Teil dreizehn, Informationssysteme
+Moderne Flugzeuge haben Bordinformationssysteme, die elektronische Handbücher, Karten, Leistungsberechnungen und Wartungsinformationen bereitstellen. Man trennt streng die Bereiche: den Avionikbereich mit sicherheitskritischen Systemen, den Bereich der Betriebsinformationen und den offenen Bereich für Kabine und Fluggäste. Zwischen ihnen gibt es Schutzeinrichtungen gegen unerlaubten Zugriff. Elektronische Flugtaschen, also Tablets der Piloten, gehören zum Informationsbereich.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch nennt für das Höhenruder des A dreihundertzwanzig elf Grad nach unten. Richtig sind siebzehn Grad nach unten und dreißig Grad nach oben.
+Zwei. Das Buch sagt, Störklappe zwei fahre bis zweihundert Grad aus. Richtig sind zwanzig Grad.
+Drei. Das Buch sagt, Störklappenrechner drei steuere nur Störklappe zwei. Er steuert die Störklappen eins und zwei.
+Vier. Das Buch sagt, die Steuer und Anzeigeeinheit berechne Befehle. Gerechnet wird im Flugmanagementrechner.
+Fünf. Das Buch sagt, das Flugmanagementsystem weiche Kriegsgebieten aus. Das tut es nicht selbsttätig.
+Sechs. Das Buch sagt, bei der Ausrichtung des Trägheitsreferenzsystems werde ein mißweisender Kurs eingegeben. Das System findet Nord selbst durch das Kreiselkompassverfahren.
+Sieben. Das Buch erklärt den Laserkreisel mit dem Dopplereffekt. Richtig ist der Sagnac Effekt.
+Acht. Das Buch nennt zu wenige Satelliten und das falsche Verfahren. Richtig sind vier Satelliten und Trilateration.
+Neun. Das Buch deutet R A I M als Fernüberwachung. Richtig ist Empfänger.
+Zehn. Die Aussagen des Buches zur künstlichen Verschlechterung, zu Galileo, W A A S und E G N O S sind veraltet.
+Elf. Typ zwei Flugdatenschreiber gelten für Flugzeuge zwischen fünftausendsiebenhundert und siebenundzwanzigtausend Kilogramm.
+Zwölf. Die fünfundzwanzig Stunden des Cockpit Tonaufzeichners sind eine Vorschrift, keine Folge der Kombination mit dem Flugdatenschreiber.
+Dreizehn. Die Vorschrift zum Kollisionswarnsystem im Buch ist veraltet. Heute gilt Fassung sieben Komma eins.
+Vierzehn. Das Geländewarnsystem steht im Lehrplan, fehlt aber im Buch.
+
+Prüfungsfallen
+Falle eins: Der Bericht nach dem Flug ist das Hauptwerkzeug der Linienwartung.
+Falle zwei: Spezielle Tests können Flächen und Triebwerke bewegen. Sicherheitsmaßnahmen beachten.
+Falle drei: Der A dreihundertzwanzig hat zwei Höhenruder und Querruderrechner, drei Störklappen und Höhenruderrechner und zwei Flugverbesserungsrechner.
+Falle vier: Normalgesetz, Ersatzgesetz, Direktgesetz, dann mechanische Rückfallebene.
+Falle fünf: Laserkreisel arbeiten mit dem Sagnac Effekt und brauchen eine Zitterbewegung gegen Verriegelung.
+Falle sechs: Für eine dreidimensionale Position braucht man vier Satelliten.
+Falle sieben: Das Kollisionswarnsystem fragt auf zehnhundertdreißig ab und empfängt auf zehnhundertneunzig Megahertz.
+Falle acht: Ausweichempfehlungen sind immer senkrecht.
+
+Zusammenfassung
+Eins. Die eingebaute Prüfeinrichtung überwacht, erkennt, grenzt ein und speichert. Es gibt Einschalttest, zyklische Tests, Systemtest und spezielle Tests.
+Zwei. Das zentrale Wartungssystem sammelt alle Fehler und erstellt den Bericht nach dem Flug.
+Drei. Der Datenfunk verbindet Flugzeug und Boden für Betrieb und Wartung.
+Vier. Die elektrische Flugsteuerung nutzt mehrere unähnliche Rechner, Steuergesetze und Schutzfunktionen.
+Fünf. Das Flugmanagementsystem navigiert, plant, rechnet Leistung und führt.
+Sechs. Das Trägheitsreferenzsystem nutzt Laserkreisel und richtet sich selbst nach Nord aus.
+Sieben. Satellitennavigation braucht vier Satelliten. Integrität kommt aus dem Empfänger und den Ergänzungssystemen.
+Acht. Geländewarnsystem, Kollisionswarnsystem, Flugschreiber, integrierte modulare Avionik, Kabinen und Informationssysteme vervollständigen das Bild.
+Prüfen Sie sich selbst. Nennen Sie die vier Prüfarten der eingebauten Prüfeinrichtung. Nennen Sie die Flugsteuerrechner des A dreihundertzwanzig und ihre Aufgaben. Erklären Sie, wie sich ein Trägheitsreferenzsystem nach Nord ausrichtet. Und nennen Sie die sieben Betriebsarten der Bodenannäherungswarnung.

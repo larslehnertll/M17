@@ -1,0 +1,82 @@
+### 5.9 Mehrfachnutzung von Leitungen
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt neun, Mehrfachnutzung von Leitungen.
+Der Lehrplan nennt: Arbeitsweise, Anwendung und Erkennen von Multiplexern und Demultiplexern in Logikschaltplänen. Ein Multiplexer ist ein Datenwähler, ein Demultiplexer ein Datenverteiler. Ich verwende die deutschen Begriffe Datenwähler und Datenverteiler.
+Diesen Punkt gibt es nur für B zwei, mit Stufe zwei.
+
+Teil eins, die Grundidee
+Wenn viele Signale über einen Weg übertragen werden sollen, kann man nicht jedem eine eigene Leitung geben. Das wäre zu schwer und zu teuer. Stattdessen teilen sich die Signale die Leitung. Das nennt man Mehrfachnutzung oder Bündelung.
+Vorweg drei Begriffe zur Übertragungsrichtung.
+Einfachbetrieb heißt, die Übertragung geht nur in eine Richtung. Beispiele sind Rundfunk und A R I N C vier zwei neun. Einfachbetrieb ist in Flugzeugen sehr häufig, nicht selten.
+Wechselbetrieb heißt, beide Richtungen sind möglich, aber nur abwechselnd. Beispiel ist der Sprechfunk: Drücken zum Sprechen, loslassen zum Hören.
+Gegenbetrieb heißt, beide Richtungen gleichzeitig, wie beim Telefon oder bei A F D X.
+
+Teil zwei, Frequenzmultiplex und Zeitmultiplex
+Beim Frequenzmultiplex bekommt jedes Signal einen eigenen Frequenzbereich. Alle Signale werden gleichzeitig übertragen, aber auf verschiedenen Trägerfrequenzen. Am Ende trennen Filter die Signale wieder. Beispiele sind Rundfunk und Kabelfernsehen. Auch auf Glasfasern nutzt man das Prinzip mit verschiedenen Lichtwellenlängen.
+Beim Zeitmultiplex bekommt jedes Signal einen eigenen Zeitabschnitt. Die Signale werden nacheinander übertragen, schnell im Wechsel. Ein Umschalter am Anfang und ein gleichlaufender Umschalter am Ende sorgen dafür, dass jedes Signal am richtigen Ziel ankommt. Damit das klappt, müssen Sender und Empfänger synchron laufen.
+In digitalen Systemen ist das Zeitmultiplex die Regel. Ein Datenbus wie A R I N C vier zwei neun ist eine Form von Zeitmultiplex: Viele verschiedene Werte werden nacheinander als einzelne Worte übertragen, und die Kennung sagt, welcher Wert gerade kommt.
+
+Teil drei, der Datenwähler
+Ein Datenwähler hat mehrere Dateneingänge, einen Ausgang und Auswahleingänge. Die Auswahleingänge bestimmen, welcher Dateneingang zum Ausgang durchgeschaltet wird. Man kann ihn sich wie einen Drehschalter vorstellen, der elektronisch gestellt wird.
+Mit n Auswahleingängen kann man zwei hoch n Dateneingänge wählen. Ein Datenwähler von vier auf eins braucht zwei Auswahleingänge, einer von acht auf eins drei, einer von sechzehn auf eins vier.
+Der Aufbau
+Ein Datenwähler von vier auf eins besteht aus vier Und Gattern, einem Oder Gatter und zwei Umkehrern. Jedes Und Gatter hat drei Eingänge: einen Dateneingang und eine bestimmte Kombination der Auswahlsignale, direkt oder umgekehrt. Das erste Und Gatter bekommt nicht S eins und nicht S null, das zweite nicht S eins und S null, das dritte S eins und nicht S null, das vierte S eins und S null. Für jede Auswahlkombination ist also genau ein Und Gatter offen. Das Oder Gatter fasst die vier Ausgänge zusammen.
+Sie sehen: Der vordere Teil mit den Umkehrern und den Auswahlanschlüssen ist ein Decodierer. Ein Datenwähler ist also ein Decodierer, dessen Ausgänge die Dateneingänge freigeben, dahinter ein Oder.
+Freigabeeingang
+Viele Datenwähler haben zusätzlich einen Freigabeeingang. Ist er nicht aktiv, ist der Ausgang unabhängig von allen anderen Eingängen null oder hochohmig. Damit kann man mehrere Datenwähler zu größeren zusammenschalten.
+Das Schaltzeichen
+In Logikschaltplänen ist der Datenwähler oft als Trapez gezeichnet. Die breite Seite hat die vielen Eingänge, die schmale Seite den Ausgang. Die Auswahleingänge kommen von oben oder unten an. Die europäische Norm nutzt ein Rechteck mit der Beschriftung M U X.
+Parallel seriell Wandlung
+Ein Datenwähler kann parallele Daten in serielle umsetzen. Man legt die Bits eines Wortes an die Eingänge und zählt die Auswahleingänge mit einem Zähler durch. Am Ausgang erscheinen die Bits nacheinander.
+Analoge Datenwähler
+Es gibt auch analoge Datenwähler. Sie schalten analoge Spannungen mit Feldeffekttransistoren durch. So kann ein einziger Analog Digital Wandler viele analoge Fühler nacheinander messen. Genau so arbeitet die Datenerfassung in vielen Avionikrechnern.
+
+Teil vier, der Datenverteiler
+Der Datenverteiler macht das Gegenteil. Er hat einen Dateneingang, mehrere Ausgänge und Auswahleingänge. Die Auswahleingänge bestimmen, auf welchen Ausgang das Eingangssignal geschaltet wird.
+Ein Datenverteiler von eins auf vier besteht aus vier Und Gattern. Jedes Und Gatter bekommt das Eingangssignal und eine Kombination der Auswahlsignale.
+Ein Datenverteiler ist im Grunde ein Decodierer mit Freigabeeingang. Nimmt man den Freigabeeingang eines Decodierers als Dateneingang, erhält man einen Datenverteiler. Deshalb werden in Datenblättern oft dieselben Bausteine als Decodierer und Datenverteiler bezeichnet.
+Datenwähler und Datenverteiler zusammen
+Mit einem Datenwähler am Anfang einer Leitung und einem Datenverteiler am Ende, mit gleichlaufenden Auswahlsignalen, kann man viele Signale über eine einzige Leitung übertragen. Das ist Zeitmultiplex in seiner einfachsten Form.
+
+Teil fünf, Anwendungen im Flugzeug
+Flugdatenerfassung. Die Flugdatenerfassungseinheit sammelt hunderte von Signalen: analog, diskret und digital. Sie fragt sie über Datenwähler nacheinander ab, wandelt sie und setzt sie in einen festen Datenrahmen nach A R I N C sieben eins sieben. Jeder Parameter hat seinen festen Platz im Rahmen, der jede Sekunde wiederholt wird. Dieser Datenstrom geht zum Flugdatenschreiber.
+Bordunterhaltung. In der Kabine übertragen Unterhaltungssysteme viele Ton und Bildkanäle über gemeinsame Leitungen zu den Sitzen. Ältere Systeme nutzten Zeitmultiplex über Koaxialleitungen, heutige nutzen Ethernet.
+Kabinendatensystem. Das Kabinenintercom und Datensystem bei Airbus überträgt Durchsagen, Lichtsteuerung, Rufsignale und Anzeigen über gemeinsame Datenbusse zu den Dekodiereinheiten in der Kabine.
+Rechner intern. In jedem Rechner wählen Datenwähler, welcher Wert auf einen internen Bus kommt, und Decodierer wählen, welcher Baustein angesprochen wird.
+
+Teil sechs, Rechenbeispiele und Schaltplanlesen
+Beispiel eins. Ein Datenwähler von acht auf eins hat die Auswahleingänge S zwei, S eins und S null. Es liegt die Kombination eins null eins an. Welcher Eingang ist durchgeschaltet? Eins null eins ist dual fünf, also Eingang fünf, wenn die Eingänge von null bis sieben gezählt werden.
+Beispiel zwei. Ein Datenverteiler von eins auf vier hat die Auswahl eins eins und am Dateneingang eine Eins. Welcher Ausgang ist eins? Ausgang drei. Alle anderen Ausgänge sind null.
+Beispiel drei. Wie viele Datenwähler von vier auf eins braucht man, um einen Datenwähler von sechzehn auf eins zu bauen? Man nimmt vier Datenwähler von vier auf eins für die sechzehn Eingänge, und einen fünften, der zwischen deren vier Ausgängen wählt. Zusammen fünf Bausteine. Die unteren beiden Auswahlbits gehen an die ersten vier, die oberen beiden an den fünften.
+Schaltpläne lesen
+In den Schaltplänen der Wartungsunterlagen sind Datenwähler oft nicht als Gatter, sondern als Kasten oder Trapez gezeichnet. Achten Sie auf folgende Punkte. Wo sind die Dateneingänge, meist nummeriert von null an? Wo sind die Auswahleingänge, oft mit S oder A bezeichnet? Gibt es einen Freigabeeingang, oft mit einem Strich über dem Namen oder einem Kreis, was bedeutet, dass er bei null aktiv ist? Und wo geht der Ausgang hin?
+Ein Kreis an einem Eingang oder Ausgang bedeutet immer eine Umkehrung. Ein Freigabeeingang mit Kreis gibt den Baustein frei, wenn er auf null liegt.
+
+Teil sieben, Fehlersuche
+Wenn ein Datenwähler in einem Gerät defekt ist, zeigen sich typische Fehlerbilder. Ein Auswahleingang hängt fest, dann werden immer nur die Hälfte der Eingänge erreicht, und bestimmte Werte erscheinen doppelt, während andere fehlen. Ein Freigabeeingang hängt, dann fallen alle Werte des Bausteins gleichzeitig aus.
+Bei der Flugdatenerfassung zeigt sich das als Gruppe von Parametern, die alle zur selben Zeit unsinnige Werte haben. Wenn viele Parameter, die nichts miteinander zu tun haben, gleichzeitig ausfallen, liegt die Ursache oft in einer gemeinsamen Baugruppe wie einem Datenwähler oder Wandler, nicht in den einzelnen Fühlern. Dieses Denken in gemeinsamen Ursachen ist ein Kern der Fehlersuche.
+Bei Zeitmultiplexübertragungen ist außerdem die Synchronisierung wichtig. Verliert der Empfänger den Gleichlauf, landen alle Werte im falschen Kanal. Deshalb enthält jeder Datenrahmen ein festes Synchronisierungswort, an dem sich der Empfänger ausrichtet. Beim Flugdatenschreiber steht es am Anfang jedes Teilrahmens.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch sagt, Einfachbetrieb werde selten genutzt. In Flugzeugen ist das Gegenteil richtig. A R I N C vier zwei neun, der verbreitetste Datenbus, arbeitet im Einfachbetrieb.
+Zwei. Das Buch zeigt den inneren Aufbau des Datenwählers aus Gattern nicht. Der Lehrplan verlangt aber das Erkennen in Logikschaltplänen. Diese Vorlesung ergänzt ihn.
+Drei. Das Buch spricht von Beschriftungen des Adressbusses, wo die Auswahleingänge gemeint sind. Auswahleingänge können von einem Adressbus kommen, sind aber nicht dasselbe.
+Vier. Das Beispiel zur Bordunterhaltung im Buch ist veraltet. Heutige Systeme nutzen Ethernet und drahtlose Netze.
+
+Prüfungsfallen
+Falle eins: Mit n Auswahleingängen wählt man zwischen zwei hoch n Eingängen.
+Falle zwei: Datenwähler heißt viele hinein, einer heraus. Datenverteiler heißt einer hinein, viele heraus.
+Falle drei: Ein Datenverteiler ist ein Decodierer mit Freigabeeingang als Dateneingang.
+Falle vier: Das Schaltzeichen ist oft ein Trapez.
+Falle fünf: Zeitmultiplex braucht gleichlaufende Auswahl an beiden Enden.
+Falle sechs: Wechselbetrieb ist abwechselnd in beide Richtungen, Gegenbetrieb gleichzeitig.
+
+Zusammenfassung
+Eins. Mehrfachnutzung erlaubt vielen Signalen, sich eine Leitung zu teilen.
+Zwei. Einfach, Wechsel und Gegenbetrieb beschreiben die Übertragungsrichtung.
+Drei. Frequenzmultiplex teilt nach Frequenz, Zeitmultiplex nach Zeit.
+Vier. Ein Datenwähler schaltet einen von zwei hoch n Eingängen auf den Ausgang. Er besteht aus Und Gattern, einem Oder Gatter und einem Auswahldecodierer.
+Fünf. Ein Datenverteiler schaltet einen Eingang auf einen von mehreren Ausgängen und entspricht einem Decodierer mit Freigabe.
+Sechs. Analoge Datenwähler erlauben einem Wandler, viele Fühler zu messen.
+Sieben. Anwendungen sind Flugdatenerfassung, Bordunterhaltung, Kabinendatensystem und rechnerinterne Busse.
+Acht. Das Buch irrt beim Einfachbetrieb und lässt den Gatteraufbau weg.
+Prüfen Sie sich selbst. Wie viele Auswahleingänge braucht ein Datenwähler mit sechzehn Eingängen? Beschreiben Sie den Aufbau eines Datenwählers von vier auf eins. Und erklären Sie, wie die Flugdatenerfassungseinheit Datenwähler nutzt. Die erste Antwort lautet vier.

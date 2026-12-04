@@ -1,0 +1,112 @@
+### 5.10 Lichtwellenleiter
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt zehn, Lichtwellenleiter.
+Der Lehrplan nennt: Vorteile und Nachteile der Datenübertragung mit Lichtwellenleitern gegenüber elektrischen Leitungen, Lichtwellenleiterdatenbus, Begriffe der Lichtwellenleitertechnik, Abschlüsse, Koppler, Abschlusselemente der Lichtwellenleiter und Anwendungen in Flugzeugsystemen.
+Für B zwei gilt Stufe zwei.
+
+Teil eins, Vorteile und Nachteile
+Ein Lichtwellenleiter überträgt Daten als Lichtimpulse durch eine Faser aus Glas oder Kunststoff.
+Die Vorteile sind folgende.
+Erstens, sehr hohe Bandbreite. Eine Faser kann viele Gigabit pro Sekunde übertragen.
+Zweitens, Unempfindlichkeit gegen elektromagnetische Störungen. Licht wird von Magnetfeldern, Funkwellen und Blitzströmen nicht beeinflusst. Das ist in Flugzeugen mit Verbundwerkstoffen und starken Störfeldern ein großer Vorteil.
+Drittens, die Faser strahlt selbst nichts ab. Man kann sie nicht abhören, ohne sie zu beschädigen, und sie stört keine anderen Systeme.
+Viertens, keine Erdschleifen, keine Funken, kein Kurzschluss. Die Faser ist ein Isolator. Sie ist deshalb auch in Kraftstoffbereichen sicher.
+Fünftens, geringes Gewicht und kleiner Durchmesser.
+Sechstens, geringe Dämpfung, also große Reichweite ohne Verstärker.
+Die Nachteile sind folgende.
+Erstens, die Faser ist mechanisch empfindlicher. Sie darf nicht zu stark gebogen, gequetscht oder gezogen werden.
+Zweitens, Verbindungen und Spleiße sind aufwendig und erfordern Sonderwerkzeug und Schulung.
+Drittens, Steckverbinder müssen sehr sauber sein. Ein Staubkorn kann die Verbindung unterbrechen.
+Viertens, die Prüfung erfordert eigene Messgeräte.
+Fünftens, man braucht Sender und Empfänger, die elektrische Signale in Licht und zurück wandeln.
+Sechstens, ein Lichtwellenleiter überträgt keine Energie zur Versorgung von Geräten.
+
+Teil zwei, das Prinzip der Totalreflexion
+Eine Glasfaser besteht aus einem Kern und einem Mantel. Der Kern hat eine etwas höhere Brechzahl als der Mantel. Darüber liegen eine Schutzbeschichtung und eine Hülle.
+Licht, das aus einem Stoff mit höherer Brechzahl auf einen Stoff mit niedrigerer Brechzahl trifft, wird vom Lot weg gebrochen. Ab einem bestimmten Einfallswinkel, dem Grenzwinkel, tritt es gar nicht mehr aus, sondern wird vollständig zurückgespiegelt. Das ist die Totalreflexion. Das Licht läuft so im Zickzack durch den Kern, auch um Kurven, solange diese nicht zu eng sind.
+Der Grenzwinkel betrifft also den Übergang vom Kern zum Mantel. Davon zu unterscheiden ist der Akzeptanzwinkel an der Stirnfläche der Faser. Nur Licht, das innerhalb eines bestimmten Kegels in die Faser eintritt, trifft später unter mehr als dem Grenzwinkel auf den Mantel und wird geführt. Den Sinus des halben Öffnungswinkels dieses Kegels nennt man numerische Apertur. Eine große numerische Apertur heißt, die Faser nimmt viel Licht auf.
+
+Teil drei, Fasertypen
+Die Stufenindexfaser für mehrere Moden hat einen dicken Kern, zum Beispiel fünfzig bis über hundert Mikrometer, mit überall gleicher Brechzahl. Am Übergang zum Mantel springt die Brechzahl. Viele Lichtwege, sogenannte Moden, laufen gleichzeitig. Wege mit steilerem Zickzack sind länger als der gerade Weg. Ein kurzer Lichtimpuls kommt deshalb verbreitert an. Das begrenzt die Bandbreite.
+Die Gradientenindexfaser für mehrere Moden hat einen Kern, dessen Brechzahl von der Mitte nach außen allmählich abnimmt. Licht außen läuft schneller als in der Mitte. Die längeren Wege werden so ausgeglichen, und die Impulse bleiben schärfer. Sie bietet höhere Bandbreite.
+Die Einmodenfaser hat einen sehr dünnen Kern von etwa acht bis zehn Mikrometern. Nur ein einziger Lichtweg ist möglich. Sie hat die höchste Bandbreite und die größte Reichweite, braucht aber genaue Steckverbinder und Laser als Lichtquelle. Sie ist das Rückgrat der Telekommunikation.
+In Flugzeugen werden vor allem Mehrmodenfasern eingesetzt, weil sie robuster und leichter zu verbinden sind. Die Strecken sind kurz.
+Kunststofffasern sind billig und robust, haben aber hohe Dämpfung. Man findet sie in Kabinensystemen.
+
+Teil vier, Dämpfung und Dispersion
+Dämpfung
+Dämpfung ist der Verlust an Lichtleistung entlang der Faser. Man gibt sie in Dezibel pro Kilometer an. Ursachen sind:
+Absorption: Das Glas und seine Verunreinigungen, vor allem Wasser, schlucken Licht.
+Streuung: Kleinste Dichteschwankungen im Glas streuen das Licht. Diese Streuung heißt Rayleigh Streuung. Sie ist bei kurzen Wellenlängen stärker.
+Biegeverluste: Bei Mikrobiegungen entstehen winzige Knicke, etwa durch Druck auf die Faser. Bei Makrobiegungen ist der Biegeradius zu klein, und Licht trifft unter weniger als dem Grenzwinkel auf den Mantel und tritt aus.
+Verluste an Verbindungen und Spleißen.
+Es gibt drei Wellenlängenbereiche mit geringer Dämpfung, sogenannte Fenster: achthundertfünfzig, dreizehnhundert und fünfzehnhundertfünfzig Nanometer. Alle liegen im unsichtbaren Infrarot.
+Dispersion
+Dispersion ist die Verbreiterung der Lichtimpulse. Die Modendispersion entsteht bei Mehrmodenfasern durch die verschiedenen Lichtwege. Die chromatische Dispersion entsteht, weil verschiedene Wellenlängen unterschiedlich schnell laufen. Dispersion begrenzt die Datenrate.
+
+Teil fünf, Sender und Empfänger
+Als Lichtquelle dienen Leuchtdioden oder Laserdioden. Leuchtdioden sind billig, robust und langlebig, haben aber ein breites Spektrum und geringe Leistung. Man nutzt sie mit Mehrmodenfasern bei kürzeren Strecken. Laserdioden haben ein schmales Spektrum, hohe Leistung und schnelle Schaltzeiten. Sie sind teurer und temperaturempfindlicher.
+Als Empfänger dienen Fotodioden. Die P I N Fotodiode hat eine undotierte Schicht zwischen den dotierten Bereichen. Sie ist schnell und einfach. Die Lawinenfotodiode verstärkt den Fotostrom intern und ist empfindlicher, braucht aber eine hohe Betriebsspannung.
+
+Teil sechs, Kabel, Verbindungen und Koppler
+Kabel
+Ein Lichtwellenleiterkabel enthält eine oder mehrere Fasern, umgeben von Schutzschichten, Zugentlastungsfasern und einem Außenmantel. Für Flugzeuge gibt es besonders robuste Kabel, die eng gepuffert sind. Bandkabel mit vielen nebeneinander liegenden Fasern sind für Flugzeuge wenig geeignet.
+Spleiße
+Ein Spleiß ist eine dauerhafte Verbindung. Beim Schmelzspleiß werden die Faserenden in einem Lichtbogen verschmolzen. Er hat die geringsten Verluste. Beim mechanischen Spleiß werden die Enden in einer Hülse mit Gel ausgerichtet und festgeklemmt. Er ist schneller, hat aber höhere Verluste.
+Steckverbinder
+Ein Steckverbinder ist eine lösbare Verbindung. Beim Stoßverbinder stoßen die polierten Faserenden in einer Präzisionshülse genau aufeinander. Beim Strahlaufweitungsverbinder weitet eine Linse den Lichtstrahl auf und eine zweite bündelt ihn wieder. Dieser ist unempfindlicher gegen Schmutz und Versatz.
+Verluste an Verbindungen entstehen durch seitlichen Versatz, Winkelfehler, Abstand der Stirnflächen, schmutzige oder beschädigte Flächen und verschiedene Kerndurchmesser.
+Koppler
+Ein Koppler teilt Licht auf mehrere Fasern auf oder führt es zusammen. Es gibt Y Koppler mit einem Eingang und zwei Ausgängen, X Koppler mit zwei Ein und zwei Ausgängen, Baumkoppler und Sternkoppler. Ein Sternkoppler verteilt das Licht jedes Eingangs auf alle Ausgänge. Damit kann man einen Datenbus mit vielen Teilnehmern bauen. Passive Koppler verteilen das Licht ohne Verstärkung, aktive Koppler wandeln es in elektrische Signale, verstärken und senden neu.
+Lichtwellenleiterdatenbus
+Die amerikanische Militärnorm siebzehn dreiundsiebzig ist die Lichtwellenleiterfassung des Busses fünfzehn dreiundfünfzig, mit Bussteuergerät und Endgeräten. Für die zivile Luftfahrt beschreibt A R I N C sechs drei sechs ein Lichtwellenleiternetz.
+
+Teil sieben, Anwendungen und Instandhaltung
+Anwendungen in Flugzeugen sind Bordunterhaltungsnetze, Kabinennetze, Verbindungen zwischen Avionikrechnern, Bildübertragung und Messsysteme. Auch das Netzwerk mancher moderner Muster nutzt Lichtwellenleiter für längere Strecken.
+Sicherheit: Schauen Sie nie in eine Faser oder einen Steckverbinder, solange ein Sender aktiv sein könnte. Das Infrarotlicht ist unsichtbar und kann das Auge schädigen. Faserreste sind sehr feine Glassplitter. Sammeln Sie sie in einem eigenen Behälter.
+Reinigung: Stecker vor dem Stecken immer reinigen und mit einem Mikroskop prüfen. Schutzkappen stets aufsetzen.
+Prüfung: Mit einer Lichtquelle und einem Leistungsmesser misst man die Dämpfung einer Strecke. Mit einem optischen Rückstreumessgerät schickt man Lichtimpulse in die Faser und wertet das zurückgestreute Licht über der Zeit aus. So findet man Brüche, schlechte Spleiße und Biegungen und ihre Entfernung.
+Biegeradius: Halten Sie den minimalen Biegeradius aus dem Wartungshandbuch ein, auch beim Verlegen und Befestigen.
+
+Teil acht, ein Rechenbeispiel zur Dämpfungsbilanz
+Bei jeder Lichtwellenleiterstrecke rechnet man eine Dämpfungsbilanz. Der Sender liefert eine bestimmte Leistung, der Empfänger braucht eine bestimmte Mindestleistung. Dazwischen dürfen die Verluste nicht größer sein als der Unterschied, abzüglich einer Sicherheitsreserve.
+Beispiel: Der Sender liefert minus zehn Dezibel Milliwatt, der Empfänger braucht mindestens minus dreißig Dezibel Milliwatt. Der verfügbare Spielraum ist also zwanzig Dezibel. Die Strecke hat fünfzig Meter Faser mit drei Dezibel pro Kilometer, das sind null Komma eins fünf Dezibel. Dazu vier Steckverbindungen mit je null Komma fünf bis ein Dezibel, im ungünstigsten Fall vier Dezibel, und ein Koppler mit sieben Dezibel. Zusammen etwa elf Komma zwei Dezibel. Es bleibt eine Reserve von knapp neun Dezibel. Die Strecke funktioniert.
+Sie sehen an diesem Beispiel: Im Flugzeug ist die Faser selbst praktisch verlustfrei. Die Verluste entstehen an Steckern, Spleißen und Kopplern. Deshalb ist die Pflege der Stecker so wichtig. Ein verschmutzter Stecker kann allein mehrere Dezibel kosten.
+Dezibel
+Zur Erinnerung: Drei Dezibel bedeuten die Hälfte der Leistung, zehn Dezibel ein Zehntel, zwanzig Dezibel ein Hundertstel. Dezibel addieren sich entlang einer Strecke einfach.
+
+Teil neun, Arbeiten an Lichtwellenleitern
+Die Wartungshandbücher und Standardpraktiken für Leitungen enthalten eigene Kapitel für Lichtwellenleiter. Typische Arbeitsschritte sind:
+Kabel nur mit dem vorgeschriebenen Biegeradius verlegen, meist ein Vielfaches des Kabeldurchmessers, und nicht zu fest anbinden.
+Kabel nicht knicken, nicht quetschen und nicht über scharfe Kanten führen.
+Vor dem Stecken die Stirnflächen mit fusselfreien Tüchern und zugelassenem Reinigungsmittel reinigen und mit dem Faserprüfmikroskop prüfen, natürlich nur bei abgeschaltetem Sender.
+Abgenommene Stecker sofort mit Schutzkappen verschließen.
+Reparaturen nur mit dem zugelassenen Werkzeugsatz und nach Schulung durchführen, und nach der Reparatur die Dämpfung messen und dokumentieren.
+Bei einem Fehler zuerst die Stecker reinigen und erneut messen. Ein großer Teil aller Störungen an Lichtwellenleiterstrecken ist schlicht Schmutz.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch verwechselt den Eintrittswinkel an der Stirnfläche mit dem Grenzwinkel der Totalreflexion. Der Grenzwinkel gilt am Übergang Kern zu Mantel, der Akzeptanzwinkel an der Stirnfläche.
+Zwei. Das Buch erklärt Makrobiegungen unzureichend. Bei zu engem Biegeradius trifft das Licht unter weniger als dem Grenzwinkel auf den Mantel und tritt aus.
+Drei. Das Buch nennt die Einmodenfaser als Faser für Flugsteuerungen. In Flugzeugen werden überwiegend Mehrmodenfasern eingesetzt, und die Flugsteuerung arbeitet in heutigen Verkehrsflugzeugen elektrisch, nicht optisch.
+Vier. Das Buch behauptet, bei Lichtwellenleitern gebe es keine zeitweiligen Fehler. Verschmutzte Stecker, lockere Verbindungen und Biegungen können sehr wohl zeitweilige Fehler verursachen.
+Fünf. Das Buch spricht von vier Brechzahlprofilen. Üblich sind Stufenindex und Gradientenindex, jeweils als Mehrmoden oder Einmodenfaser.
+Sechs. Das Buch begründet die hohe Bandbreite allein mit der hohen Frequenz des Lichts. Entscheidend sind auch geringe Dämpfung und Dispersion.
+
+Prüfungsfallen
+Falle eins: Der Kern hat eine höhere Brechzahl als der Mantel.
+Falle zwei: Die Einmodenfaser hat den dünnsten Kern und die höchste Bandbreite.
+Falle drei: Die Gradientenindexfaser verringert die Modendispersion.
+Falle vier: Die Fenster liegen bei achthundertfünfzig, dreizehnhundert und fünfzehnhundertfünfzig Nanometern.
+Falle fünf: Ein Schmelzspleiß hat geringere Verluste als ein mechanischer Spleiß.
+Falle sechs: Ein optisches Rückstreumessgerät zeigt Ort und Art von Fehlern.
+Falle sieben: Nie in eine aktive Faser schauen.
+
+Zusammenfassung
+Eins. Lichtwellenleiter sind störsicher, leicht, abhörsicher und haben hohe Bandbreite.
+Zwei. Nachteile sind mechanische Empfindlichkeit, aufwendige Verbindungen und Sauberkeitsanforderungen.
+Drei. Das Licht wird durch Totalreflexion im Kern geführt.
+Vier. Es gibt Stufenindex, Gradientenindex und Einmodenfasern.
+Fünf. Dämpfung entsteht durch Absorption, Streuung, Biegungen und Verbindungen. Dispersion verbreitert die Impulse.
+Sechs. Sender sind Leuchtdioden oder Laser, Empfänger sind P I N oder Lawinenfotodioden.
+Sieben. Spleiße, Steckverbinder und Koppler verbinden und verteilen das Licht.
+Acht. Instandhaltung heißt Augenschutz, Sauberkeit, Biegeradius und Messung.
+Prüfen Sie sich selbst. Erklären Sie die Totalreflexion. Nennen Sie drei Ursachen der Dämpfung. Und erklären Sie, was ein optisches Rückstreumessgerät anzeigt.

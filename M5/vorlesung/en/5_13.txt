@@ -1,0 +1,111 @@
+### 5.13 Software Management Control
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point thirteen, Software Management Control.
+The EASA syllabus lists: awareness of restrictions, airworthiness requirements, and possible catastrophic effects of unapproved changes to software programmes.
+For the B two licence this is level two. The key words are restrictions, airworthiness requirements and catastrophic effects. This sub-module is not about writing software. It is about understanding why aircraft software is controlled so strictly, how it is certified, and what you as a technician may and may not do with it.
+
+Part one, why software needs special control
+In a modern aircraft, software controls the engines, the flight controls, the brakes, the navigation, the displays, the warnings, the fuel system, the cabin pressure and much more. A transport aircraft today contains many millions of lines of code.
+Software is different from hardware in several ways.
+Software does not wear out. It does not fatigue, corrode or crack. If it fails, it is because of an error in its design that was there from the beginning, waiting for the right combination of inputs.
+Software errors are systematic. If there is an error, the same error is present in every copy of the software in every aircraft. Redundancy with identical software does not help, because all channels fail in the same way at the same moment.
+Software cannot be tested completely. A program with many inputs and internal states has more possible combinations than could ever be tested. So you cannot prove that software is correct by testing alone. You must also control the way it is developed.
+A small change can have large effects. Changing one number or one line can affect functions that seem completely unrelated.
+Software is invisible. You cannot look at a unit and see which software is inside. Two units with the same hardware part number can behave differently if they carry different software.
+For all these reasons, aircraft software is treated as part of the type design of the aircraft. It must be developed and certified according to strict standards, and every change must be approved like any other modification.
+
+Part two, the certification standard
+D O one seven eight and E D twelve
+The standard for airborne software is the document D O one seven eight, published by R T C A in the United States, and its identical European version E D twelve, published by EUROCAE. Its title is Software Considerations in Airborne Systems and Equipment Certification.
+The version D O one seven eight B, E D twelve B, was published in nineteen ninety two and was the standard for about twenty years. In two thousand eleven and two thousand twelve it was replaced by D O one seven eight C, E D twelve C. The new version adds four supplements: tool qualification, D O three three zero, model based development and verification, D O three three one, object oriented technology, D O three three two, and formal methods, D O three three three.
+E A S A recognises D O one seven eight C as an acceptable means of compliance through the acceptable means of compliance A M C twenty dash one one five, currently revision D. The F A A recognises it through its advisory circular. So D O one seven eight C is the worldwide standard.
+D O one seven eight does not tell you how to write software. It defines objectives that must be met and evidence that must be produced for each stage of the software life cycle: planning, requirements, design, coding, integration, verification, configuration management, quality assurance and certification liaison.
+For complex electronic hardware, such as programmable logic devices and custom chips, there is a separate standard, D O two five four, E D eighty. The book's note says that software follows the same certification process as hardware. That is a simplification. Software and hardware are both part of the certified system, but they follow different guidance documents.
+The source book refers repeatedly to the Civil Aviation Authority, C A A, as the approving authority. That reflects the British origin of the text. In the E A S A system, the type design including software is approved by E A S A, and design organisations hold E A S A design organisation approvals under Part twenty one. The book also writes E D one two eight in a heading and in one place D O one seven eight C together with E D twelve B. Correct pairs are D O one seven eight B with E D twelve B, and D O one seven eight C with E D twelve C.
+
+Software levels
+The safety assessment of the aircraft system determines how severe the effect of a software failure could be. According to that, each software item gets a software level, also called design assurance level, D A L. There are five levels.
+Level A, catastrophic. A failure could prevent continued safe flight and landing, with multiple fatalities and usually loss of the aircraft.
+Level B, hazardous or severe major. A failure would largely reduce safety margins or functional capabilities, cause physical distress or excessive workload so that the crew cannot be relied on to perform their tasks accurately, or cause serious or fatal injuries to a small number of occupants.
+Level C, major. A failure would significantly reduce safety margins or functional capabilities, significantly increase crew workload, or cause discomfort and possibly injuries to occupants.
+Level D, minor. A failure would slightly reduce safety margins, slightly increase crew workload, or cause some inconvenience to occupants, for example a routine flight plan change.
+Level E, no effect. A failure has no effect on safety or on the crew's workload.
+The higher the level, the more objectives must be met, and the more of them must be satisfied with independence, meaning that the verification is done by someone other than the developer. Level A requires about seventy objectives, Level D only about twenty five, and Level E none.
+Typical examples: flight control computers and the full authority digital engine control are Level A. Cabin entertainment is Level E.
+The book contains an inconsistency here. In one place it correctly says that F A D E C software is Level A. In a later note it gives a F A D E C miscalculation as an example of a Level B failure. Engine control software is normally Level A, because a wrong output could cause loss of thrust on several engines.
+
+Configuration management and documentation
+A core part of D O one seven eight is software configuration management. Every software item has a unique identification, its part number. Every version, every change, every problem report and every test result is recorded and traceable. You must always be able to say exactly which software is in which unit, and exactly which source code, tools and tests belong to it.
+The main certification documents are the plan for software aspects of certification, P S A C, at the start, and the software accomplishment summary, S A S, at the end. The book describes the accomplishment summary as the primary document for the certifying authority, typically about ten pages, prepared by the equipment manufacturer, and possibly supplemented by the aircraft installer. The software configuration index lists the exact configuration of the software and its environment.
+
+Part three, changes after certification
+The book describes post certification modifications. A change to approved software is a design change, just like a change to hardware. It must be developed under the same configuration management plan, verified, and approved. The authority requires that changes, including those proposed by aircraft operators, are supported by the design organisation responsible for the equipment. For software whose failure could be major, hazardous or catastrophic, operators rely on the aircraft or equipment manufacturer, because they do not have the design data and capabilities to change it.
+Operators must also have procedures to report software problems to the responsible design organisation. If a technician or a crew finds unexpected software behaviour, it must be reported, not worked around.
+
+Part four, software in maintenance
+Now the practical side for the B two technician.
+Types of software in the aircraft
+Field loadable software is software that can be loaded into a unit while it is installed in the aircraft, using a data loader, without removing the unit or opening it. Most modern avionics units have field loadable software.
+Shop loadable software can only be loaded in the workshop.
+User modifiable software is software that the operator is allowed to change within defined limits without a new certification of the unit, for example airline specific settings in a data management unit, or some report formats in the condition monitoring system. The limits are defined by the manufacturer.
+Databases are data loaded into a unit and used by its software. The best known is the navigation database of the flight management computer, which is updated every twenty eight days according to the A I R A C cycle. Others are terrain databases, magnetic variation tables, and airport databases. Database updates are also controlled and recorded.
+Option selectable software contains several options, and the active option is selected by pin programming in the aircraft connector or by a configuration setting.
+
+Loading software
+Software is loaded with a data loader. Older aircraft have a portable or installed airborne data loader using floppy discs or other media, following A R I N C six one five. Newer aircraft use A R I N C six one five A data loaders over ethernet, U S B media, or loading over the aircraft network from an onboard server. The book mentions the multipurpose disc drive unit and modern aircraft data loaders with U S B sticks, and wireless loading.
+A correct software loading always follows the same principles.
+One. Authorisation. You load software only when an approved document requires it: the aircraft maintenance manual, a service bulletin, an airworthiness directive, or an engineering order of the operator. You need to know exactly which part number must be loaded into which unit.
+Two. Approved source. The software must come from an approved source, with its part number and integrity check value, usually a cyclic redundancy check or a checksum, documented. Media must be protected from damage and from unauthorised changes. Do not use media of unknown origin.
+Three. Correct procedure. Follow the loading procedure step by step: aircraft configuration, power supply, which loader, which unit, which order.
+Four. Verification. After loading, check the installed software part number on the unit or on the maintenance display, and compare it with the required configuration. Check that the loader reported a successful load, and that the integrity check passed. Run the built in test or the functional test required by the manual.
+Five. Compatibility. Check that the new software is compatible with the hardware part number of the unit and with the software in the other units it communicates with. Many systems require that all units of a system carry the same software version, or a specific combination of versions.
+Six. Records. Record the loading in the aircraft documentation and the configuration records, and issue the certificate of release to service.
+Never mix up software versions, never load a version that is not approved for that aircraft, and never interrupt a loading procedure. An interrupted load can leave a unit with corrupted or incomplete software.
+
+Part five, the catastrophic effects of unapproved changes
+The syllabus speaks of possible catastrophic effects. Here are real examples. They are not in the source book, but they show why the rules exist.
+The Airbus A four hundred M accident at Seville in two thousand fifteen. During the final assembly, software was installed in the engine control units. In the process, torque calibration parameter files for three of the four engines were accidentally erased. Without these parameters, the engine control could not work correctly. Shortly after take off, three engines reduced to idle power and could not be recovered. The aircraft crashed and four crew members died. This was not a programming error. It was an error in the software installation process. That is exactly the area where technicians work.
+The Ariane five launcher in nineteen ninety six. Software from the Ariane four rocket was reused without checking that it was valid for the new rocket. A number became larger than the software could handle, and the conversion overflowed. Both inertial reference systems, running identical software, shut down. The rocket was destroyed. This shows that identical redundant software gives no protection against a software error.
+The Qantas flight seventy two in two thousand eight, an Airbus A three thirty. One air data inertial reference unit sent wrong data spikes, and the flight control computers' software did not reject them correctly. The aircraft made two sudden nose down movements, and many occupants were injured.
+The Boeing seven three seven MAX accidents in two thousand eighteen and two thousand nineteen. A flight control function, the manoeuvring characteristics augmentation system, relied on a single angle of attack sensor and could repeatedly command nose down trim. The design and its safety assessment were inadequate. Three hundred and forty six people died.
+The lessons: software failures can be catastrophic. They affect all aircraft with the same software. They can be caused by design errors, by wrong assumptions, or by errors during loading and installation. And they can be very hard to detect before they happen.
+For maintenance this means: any change that is not approved, even a small one that seems harmless, such as loading a newer version that was not yet approved, loading software into a unit of a different hardware standard, changing a configuration parameter, or skipping the verification step, can invalidate the certification and create a hazard that nobody has assessed.
+
+Part six, restrictions for the technician
+Let us summarise the restrictions.
+You may only load software that is approved for the specific aircraft and unit, by an approved document.
+You may only use approved loading equipment and procedures.
+You must verify the loaded software part number and integrity.
+You may not modify software or databases, except user modifiable software within the limits defined by the manufacturer and under the operator's procedures.
+You must record every software change.
+You must report software anomalies to the operator and through them to the design organisation.
+You must protect software media and loaders against damage, unauthorised use and malicious software. With network loading and wireless links, cyber security has become an airworthiness topic. Unauthorised connections to aircraft networks are forbidden.
+
+Errors and weak points in the source book
+One. The book refers to the Civil Aviation Authority as the approving authority. In the E A S A system, E A S A approves type designs including software.
+Two. The book mainly refers to D O one seven eight B. The current standard is D O one seven eight C, E D twelve C, recognised by E A S A through A M C twenty dash one one five D.
+Three. The book writes E D one two eight in a heading, and in one place pairs D O one seven eight C with E D twelve B. Correct are E D twelve B with D O one seven eight B, and E D twelve C with D O one seven eight C.
+Four. The book gives F A D E C as Level A in one place and as an example of a Level B failure in another. F A D E C software is normally Level A.
+Five. The book says software follows exactly the same certification process as hardware. Software follows D O one seven eight, complex hardware follows D O two five four.
+Six. The book gives no practical guidance on loading and verifying software, and no examples of the catastrophic effects that the syllabus asks about.
+
+Exam traps
+Trap one: software does not wear out. Software failures are design errors present in every copy.
+Trap two: Level A is catastrophic, Level E no effect. Five levels, A to E.
+Trap three: D O one seven eight and E D twelve are the same document from R T C A and EUROCAE.
+Trap four: after loading, always verify the part number and the integrity check.
+Trap five: software is part of the type design, so changes need approval like a modification.
+Trap six: field loadable software can be loaded on the aircraft without removing the unit.
+Trap seven: the navigation database is updated every twenty eight days.
+Trap eight: identical redundant software does not protect against a software error.
+
+Summary
+Let us sum up sub-module five point thirteen.
+One. Software errors are systematic design errors, they do not come from wear, and they cannot be excluded by testing alone.
+Two. Airborne software is certified to D O one seven eight C, E D twelve C, recognised by E A S A.
+Three. The safety assessment assigns software levels from A, catastrophic, to E, no effect. Higher levels require more objectives and more independence.
+Four. Configuration management makes every software version identifiable and traceable by part number.
+Five. Changes after certification are design changes and need the design organisation and approval.
+Six. Technicians load only approved software by approved procedures, verify part number and integrity, check compatibility and record everything.
+Seven. Unapproved changes can have catastrophic effects, as the A four hundred M accident caused by erased engine parameters shows.
+Eight. Software anomalies must be reported, and aircraft networks must be protected against unauthorised access.
+Now test yourself. Name the five software levels and their failure conditions. Describe the steps of a correct software loading. And explain why redundancy with identical software does not protect against software errors. If you can do that, you have mastered this sub-module.

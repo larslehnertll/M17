@@ -1,0 +1,128 @@
+### 5.2 Numbering Systems
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point two, Numbering Systems.
+The EASA syllabus lists: numbering systems, binary, octal and hexadecimal. And demonstration of conversions between the decimal and binary, octal and hexadecimal systems and vice versa.
+For the B two licence this is level two. Level two means a general knowledge of the theoretical and practical aspects and the ability to apply that knowledge. For this sub-module that means one thing above all: you must be able to convert numbers by hand, quickly and without errors. The exam always contains conversion questions. So in this lecture we will practise. Have a piece of paper ready if you are not driving, and if you are driving, do the small ones in your head.
+
+Why do computers not use decimal?
+A digital circuit knows only two states. A transistor conducts or it does not. A switch is closed or open. A voltage is high or low. A magnetic area is magnetised one way or the other. Two states fit perfectly to a number system with only two digits, zero and one. That is the binary system. Every computer operation is ultimately a pattern of zeros and ones.
+Binary numbers, however, become long very quickly and are hard for humans to read. The decimal number two hundred and fifty five is eight ones in binary. That is why octal and hexadecimal are used. They are not used by the computer itself. They are a shorthand for humans to write binary numbers in a compact form. One octal digit stands for exactly three binary digits. One hexadecimal digit stands for exactly four binary digits.
+
+Basic terms
+Every number system is described by three things.
+The unit is a single object, one apple, one day.
+The number is the symbol that represents a quantity. In decimal we use the Arabic numerals zero to nine.
+The base, also called the radix, is the number of different symbols the system uses. Decimal has base ten, binary base two, octal base eight, and hexadecimal base sixteen.
+Because the same digits can mean different values in different systems, we write the base as a small subscript after the number. One one in decimal is eleven. One one in binary is three. In speech we say: one one, base two.
+
+Positional notation
+All four systems are positional systems. The value of a digit depends on its position. In decimal, the position on the far right is the units, ten to the power zero. The next is tens, ten to the power one. Then hundreds, ten to the power two, and so on. The number three hundred and forty seven means three times one hundred, plus four times ten, plus seven times one.
+Exactly the same applies to every other base. In binary the positions are one, two, four, eight, sixteen, thirty two, sixty four, one hundred and twenty eight and so on, the powers of two. In octal they are one, eight, sixty four, five hundred and twelve, the powers of eight. In hexadecimal they are one, sixteen, two hundred and fifty six, four thousand and ninety six, the powers of sixteen.
+The digit on the far right is the least significant digit, L S D. In binary, least significant bit, L S B. The digit on the far left is the most significant digit, M S D, or most significant bit, M S B.
+Learn the powers of two up to at least two to the power sixteen. One, two, four, eight, sixteen, thirty two, sixty four, one hundred and twenty eight, two hundred and fifty six, five hundred and twelve, one thousand and twenty four, two thousand and forty eight, four thousand and ninety six, eight thousand one hundred and ninety two, sixteen thousand three hundred and eighty four, thirty two thousand seven hundred and sixty eight, sixty five thousand five hundred and thirty six. These numbers appear everywhere in digital technology.
+
+The binary system
+Binary uses only zero and one. Each binary digit is called a bit. Counting in binary: zero, one, one zero, one one, one zero zero, one zero one, one one zero, one one one, one zero zero zero. That is zero to eight.
+With n bits you can represent two to the power n different values. With four bits sixteen values, zero to fifteen. With eight bits two hundred and fifty six values, zero to two hundred and fifty five.
+
+The octal system
+Octal uses the digits zero to seven. There is no eight and no nine. After seven comes one zero, which is eight. Because eight is two to the power three, one octal digit corresponds to exactly three bits. Zero is zero zero zero, seven is one one one.
+
+The hexadecimal system
+Hexadecimal uses sixteen symbols. Zero to nine, and then the letters A to F. A is ten, B is eleven, C is twelve, D is thirteen, E is fourteen, and F is fifteen. After F comes one zero, which is sixteen. Because sixteen is two to the power four, one hexadecimal digit corresponds to exactly four bits. Zero is zero zero zero zero, F is one one one one.
+Learn the table of the sixteen hex digits and their four bit patterns by heart. For example: five is zero one zero one. A is one zero one zero. C is one one zero zero. F is one one one one. This table is the key to all fast conversions.
+
+Conversion one: decimal to binary
+The method is repeated division by the new base, here two. You divide, write down the remainder, divide the quotient again, and continue until the quotient is zero. Then you read the remainders from the last to the first. The first remainder is the least significant bit, the last remainder is the most significant bit.
+Example: decimal twenty three.
+Twenty three divided by two is eleven, remainder one.
+Eleven divided by two is five, remainder one.
+Five divided by two is two, remainder one.
+Two divided by two is one, remainder zero.
+One divided by two is zero, remainder one.
+Read from the bottom up: one zero one one one. So twenty three is one zero one one one in binary.
+Check: sixteen plus four plus two plus one is twenty three. Correct.
+Second example: one hundred and five. One hundred and five divided by two is fifty two remainder one. Fifty two gives twenty six remainder zero. Twenty six gives thirteen remainder zero. Thirteen gives six remainder one. Six gives three remainder zero. Three gives one remainder one. One gives zero remainder one. Bottom up: one one zero one zero zero one. Check: sixty four plus thirty two plus eight plus one is one hundred and five.
+There is a faster method for small numbers: subtract the largest power of two that fits. One hundred and five minus sixty four leaves forty one. Minus thirty two leaves nine. Sixteen does not fit, so zero. Minus eight leaves one. Four does not fit, two does not fit. Minus one leaves zero. Positions sixty four, thirty two, eight and one have a one: one one zero one zero zero one. Use whichever method you prefer.
+
+Conversion two: decimal to octal and to hexadecimal
+Same method, but divide by eight or by sixteen.
+Decimal fifteen to octal: fifteen divided by eight is one, remainder seven. One divided by eight is zero, remainder one. Result: one seven, base eight.
+Decimal two hundred and sixty four to octal: two hundred and sixty four divided by eight is thirty three, remainder zero. Thirty three divided by eight is four, remainder one. Four divided by eight is zero, remainder four. Result: four one zero, base eight. Check: four times sixty four is two hundred and fifty six, plus one times eight is two hundred and sixty four.
+Decimal sixty three to hexadecimal: sixty three divided by sixteen is three, remainder fifteen, which is F. Three divided by sixteen is zero, remainder three. Result: three F, base sixteen.
+Decimal one hundred and seventy four to hexadecimal: one hundred and seventy four divided by sixteen is ten, remainder fourteen, which is E. Ten divided by sixteen is zero, remainder ten, which is A. Result: A E, base sixteen. Check: ten times sixteen is one hundred and sixty, plus fourteen is one hundred and seventy four.
+A typical mistake: writing the remainder ten or fourteen as two digits. In hexadecimal every remainder from ten to fifteen must be written as one letter.
+
+Conversion three: binary to octal and to hexadecimal
+This is the shortcut that makes octal and hex so useful. You do not go through decimal.
+For octal, divide the binary number into groups of three bits, starting from the right, at the binary point. If the leftmost group has fewer than three bits, fill it with leading zeros. Then write each group as one octal digit. This grouping is called binary coded octal.
+Example: one zero one one one one one. Groups from the right: one one one, zero one one, and one, which becomes zero zero one. So: one, three, seven. Result: one three seven, base eight.
+For hexadecimal, divide into groups of four bits from the right. This is called binary coded hexadecimal.
+Same example: one zero one one one one one. Groups from the right: one one one one, and one zero one, which becomes zero one zero one. So: five and F. Result: five F, base sixteen. Check: five times sixteen is eighty, plus fifteen is ninety five. And the binary number: sixty four plus sixteen plus eight plus four plus two plus one is also ninety five.
+Another example: one one one zero one zero zero one one. Groups of four from the right: zero zero one one is three, one one zero one is D, and the single one at the left is one. Result: one D three, base sixteen. Groups of three from the right: zero one one is three, zero one zero is two, one one one is seven. Result: seven two three, base eight.
+The rule to remember: always group from the binary point, so from the right for whole numbers. If you group from the left, you get a wrong result.
+
+Conversion four: octal and hexadecimal to binary
+Just reverse the process. Write each octal digit as three bits, each hex digit as four bits.
+Octal five six seven: five is one zero one, six is one one zero, seven is one one one. Result: one zero one one one zero one one one.
+Hex A B: A is one zero one zero, B is one zero one one. Result: one zero one zero one zero one one.
+Conversion between octal and hex goes in two steps through binary. Octal to binary, then regroup in fours. Or hex to binary, then regroup in threes. Example: octal seven two three is binary one one one zero one zero zero one one, regrouped in fours that is one D three hex.
+
+Conversion five: any base to decimal
+Use positional notation. Multiply each digit by the value of its position and add everything up.
+Binary to decimal: one zero one one zero one. Positions from the right: one, two, four, eight, sixteen, thirty two. The ones are at thirty two, eight, four and one. Sum: forty five.
+Octal to decimal: seven four three. Seven times sixty four is four hundred and forty eight. Four times eight is thirty two. Three times one is three. Sum: four hundred and eighty three.
+Hex to decimal: two C. Two times sixteen is thirty two. C is twelve, times one is twelve. Sum: forty four.
+Hex E zero: fourteen times sixteen is two hundred and twenty four, plus zero. Result: two hundred and twenty four.
+Notice how quickly the positions grow in hexadecimal. Four hex digits already reach sixty five thousand five hundred and thirty five. That is why memory addresses are always written in hex.
+
+Binary fractions
+The syllabus does not require fractions in depth, but it is good to know the principle. To the right of the binary point, the positions are one half, one quarter, one eighth and so on. So one zero point one is two plus one half, two point five. To convert a decimal fraction to binary you multiply by two repeatedly and take the integer part each time.
+
+Binary coded decimal
+Binary coded decimal, B C D, is not a number system with its own base. It is a code. Each decimal digit is written separately as a four bit binary group, using the weights eight, four, two, one. That is why it is also called the eight four two one code.
+Example: decimal two hundred and sixty four. Two is zero zero one zero. Six is zero one one zero. Four is zero one zero zero. B C D: zero zero one zero, zero one one zero, zero one zero zero.
+Compare with pure binary. Two hundred and sixty four in pure binary is one zero zero zero zero one zero zero zero, nine bits. In B C D it needs twelve bits. B C D wastes some bits, because of the sixteen possible four bit patterns only ten are used. The patterns one zero one zero to one one one one, that is ten to fifteen, are invalid in B C D.
+Why use it at all? Because it converts very easily to and from decimal digits for displays and for decimal input from keypads. In aviation, many A R I N C four two nine data words use B C D format, for example for frequencies sent from a radio control panel to a receiver, and for numeric displays. Seven segment displays are driven by B C D decoders, which we cover in sub-module five point eight.
+To convert B C D back to decimal, take each group of four bits and write the decimal digit.
+
+Negative numbers and two's complement
+The book mentions briefly that computers store signed numbers in two's complement form. This is a supplement to the book, but it helps understanding.
+In two's complement, the most significant bit is the sign bit. Zero means positive, one means negative. To form the negative of a number, you invert all bits, which gives the one's complement, and then add one.
+Example with eight bits: plus five is zero zero zero zero zero one zero one. Invert: one one one one one zero one zero. Add one: one one one one one zero one one. That is minus five.
+The advantage is that the computer can subtract by adding the two's complement. One adder circuit does both. With eight bits, two's complement covers minus one hundred and twenty eight to plus one hundred and twenty seven.
+
+Where you meet these systems in practice
+Hexadecimal appears in maintenance on fault codes, memory addresses, software part number checksums and data bus monitoring tools.
+Octal appears in the A R I N C four two nine label, which is always written as a three digit octal number, for example label two zero six for computed airspeed. We will see that in sub-module five point four.
+B C D appears in A R I N C four two nine data words and in displays.
+Binary is everywhere underneath.
+
+Errors and weak points in the source book
+The text of this chapter has several printing and typing errors, mostly because subscripts were lost.
+One. In the decimal to octal example, the book writes fifteen base ten equals one seven base ten. Correct is one seven base eight.
+Two. In the decimal to hex example, the book writes sixty three base ten equals three F base ten. Correct is three F base sixteen. A number containing the letter F can never be base ten.
+Three. In the B C D section, the book says that the B C D format of decimal two hundred and sixty four is written one zero one zero. That makes no sense. The correct B C D is zero zero one zero, zero one one zero, zero one zero zero.
+Four. The book writes sixteen equals two four, and eight equals two three. The exponents have been lost. Correct is two to the power four and two to the power three.
+Five. In the method for decimal to binary, the book says: continue dividing until the quotient is smaller than the divisor, then do one more division. That works, but it is easier to remember: divide until the quotient is zero.
+Six. The book's short note says: group the binary digits starting from the right. That is correct for whole numbers. The longer text says: start at the radix point and move either right or left. That is also correct, but read it carefully: to the left of the point for the whole number part, to the right of the point for a fraction. Never start at the far left end of a whole number.
+
+Exam traps
+Trap one: one octal digit equals three bits, one hex digit equals four bits. Never mix them.
+Trap two: group bits from the right, from the binary point.
+Trap three: octal has no digits eight and nine. A number like one eight nine cannot be octal.
+Trap four: in hex the remainders ten to fifteen are single letters A to F.
+Trap five: B C D is a code, not a base. Each decimal digit gets four bits. Patterns above nine are invalid.
+Trap six: with n bits you have two to the power n values, but the highest value is two to the power n minus one. Eight bits: two hundred and fifty six values, highest value two hundred and fifty five.
+Trap seven: in decimal to binary by division, the first remainder is the least significant bit.
+
+Summary
+Let us sum up sub-module five point two.
+One. Computers work in binary because their circuits have two states.
+Two. Octal and hexadecimal are shorthand for binary: three bits per octal digit, four bits per hex digit.
+Three. Decimal to another base: divide repeatedly by the base and read the remainders from bottom to top.
+Four. Any base to decimal: multiply each digit by its positional value and add.
+Five. Binary to octal or hex: group in threes or fours from the right. The reverse: expand each digit into three or four bits.
+Six. Octal to hex and back goes through binary.
+Seven. B C D codes each decimal digit in four bits and is used in A R I N C four two nine words and displays.
+Eight. Two's complement represents negative numbers: invert and add one.
+Now test yourself. Convert decimal forty two to binary, octal and hex. You should get one zero one zero one zero, five two, and two A. Then convert hex F F to decimal. You should get two hundred and fifty five. And write decimal nine seven in B C D. You should get one zero zero one, zero one one one. If all three are right, you have mastered this sub-module.

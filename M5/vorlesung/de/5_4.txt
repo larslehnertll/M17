@@ -1,0 +1,101 @@
+### 5.4 Datenbusse
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt vier, Datenbusse.
+Der Lehrplan nennt: Arbeitsweise von Datenbussen in Flugzeugsystemen, einschließlich Kenntnis der A R I N C Spezifikationen und anderer Spezifikationen. Dazu Flugzeugnetzwerke und Ethernet.
+Für die Kategorie B zwei gilt Stufe zwei. Sie müssen den Aufbau der Busse beschreiben, ihre Kenndaten nennen und das Datenwort von A R I N C vier zwei neun verstehen können.
+
+Teil eins, warum Datenbusse
+In einem analogen Flugzeug hatte jedes Signal seine eigene Leitung. Ein Kreiselsignal für drei Anzeigen brauchte drei Leitungsbündel. Ein großes Flugzeug hatte hunderte Kilometer Kabel. Das ist schwer, teuer, fehleranfällig und schwer zu ändern.
+Ein Datenbus ist eine gemeinsame Leitung, über die viele Signale nacheinander in digitaler Form übertragen werden. Ein Sender schickt Datenworte, viele Empfänger hören mit. Das spart Gewicht und Leitungen, und neue Daten lassen sich oft durch Softwareänderung hinzufügen.
+Ein paar Grundbegriffe. Seriell bedeutet, die Bits werden nacheinander über eine Leitung geschickt. Parallel bedeutet, alle Bits eines Wortes gleichzeitig über mehrere Leitungen. In Flugzeugen ist die serielle Übertragung üblich, weil sie weniger Leitungen braucht. Die Übertragungsrate gibt man in Bit pro Sekunde an.
+Ein Protokoll ist das Regelwerk der Übertragung: Spannungspegel, Wortaufbau, Zeitverhalten und Zugriffsrechte. Die Firma A R I N C, ursprünglich eine Gesellschaft der Fluggesellschaften für Funk und Datentechnik, gibt dafür Normen heraus. Sie werden in der Luftfahrt weltweit verwendet.
+
+Teil zwei, A R I N C vier zwei neun
+A R I N C vier zwei neun ist der verbreitetste Datenbus der zivilen Luftfahrt. Er wurde Ende der siebziger Jahre eingeführt und ist bis heute in fast jedem Verkehrsflugzeug zu finden.
+Aufbau
+Jeder A R I N C vier zwei neun Bus besteht aus einem verdrillten, abgeschirmten Leitungspaar. Er ist einseitig gerichtet. Es gibt genau einen Sender und bis zu zwanzig Empfänger. Will ein Empfänger antworten, braucht er einen eigenen Bus in Gegenrichtung. Ein Rechner hat deshalb oft viele Eingangs und Ausgangsbusse.
+Die Abschirmung wird an beiden Enden und an allen Unterbrechungsstellen geerdet.
+Signal
+Die Übertragung erfolgt bipolar mit Rückkehr zu null. Jedes Bit dauert eine Bitzeit. Eine logische Eins ist ein positiver Impuls von etwa plus zehn Volt, eine logische Null ein negativer Impuls von etwa minus zehn Volt, jeweils zwischen den beiden Leitungen gemessen. In der zweiten Hälfte jeder Bitzeit kehrt die Spannung auf null zurück.
+Diese Rückkehr zu null macht das Signal selbsttaktend. Der Empfänger erkennt an jedem Impuls ein neues Bit, er braucht keine eigene Taktleitung.
+Zwischen den Worten liegt eine Pause von mindestens vier Bitzeiten auf null Volt. An dieser Pause erkennt der Empfänger den Wortanfang.
+Geschwindigkeiten
+Es gibt zwei Geschwindigkeiten. Die hohe Rate beträgt hundert Kilobit pro Sekunde. Die niedrige Rate liegt zwischen zwölf und vierzehn Komma fünf Kilobit pro Sekunde. Auf einem Bus darf nur eine Rate verwendet werden.
+Das Datenwort
+Ein A R I N C vier zwei neun Wort hat zweiunddreißig Bit.
+Die Bits eins bis acht sind die Kennung. Es gibt an, welcher Wert im Wort steht, zum Beispiel Höhe, Geschwindigkeit oder Kurs. Die Kennung wird als Oktalzahl geschrieben, zum Beispiel zwei null drei für die barometrische Höhe. Eine Besonderheit: Die Kennung wird mit dem höchstwertigen Bit zuerst gesendet, der Rest des Wortes mit dem niedrigstwertigen Bit zuerst.
+Die Bits neun und zehn sind die Quellen und Zielkennung. Sie zeigen an, von welchem von mehreren gleichen Geräten das Wort stammt oder für welchen Empfänger es bestimmt ist, etwa linkes, mittleres oder rechtes System.
+Die Bits elf bis neunundzwanzig sind die Daten. Je nach Format sind das Binärdaten im Zweierkomplement, B C D Daten oder einzelne Schaltzustände.
+Die Bits dreißig und einunddreißig sind die Zustandsmatrix. Sie zeigen an, ob die Daten gültig sind. Beim Binärformat bedeutet eins eins normaler Betrieb, null null Ausfallwarnung, null eins keine berechneten Daten und eins null Funktionsprüfung. Beim B C D Format zeigen diese Bits das Vorzeichen oder die Richtung an, etwa plus, minus, Nord, Süd, Ost oder West.
+Bit zweiunddreißig ist das Paritätsbit. A R I N C vier zwei neun nutzt ungerade Parität. Das Paritätsbit wird so gesetzt, dass die Gesamtzahl der Einsen im Wort ungerade ist. Der Empfänger zählt die Einsen. Ist die Zahl gerade, ist ein Bit verfälscht, und das Wort wird verworfen.
+Prüfung und Instandhaltung
+Mit einem Busanalysator kann der Techniker die Worte auf einem A R I N C vier zwei neun Bus mitlesen. Mit einem Oszilloskop sieht man die drei Pegel plus zehn, null und minus zehn Volt. Typische Fehler sind vertauschte Adern des Paares, beschädigte Abschirmung, Kurzschlüsse und zu viele Empfänger.
+
+Teil drei, A R I N C sechs zwei neun
+A R I N C sechs zwei neun wurde für die Boeing sieben sieben sieben entwickelt. Er ist ein zweiseitig gerichteter Bus mit vielen Teilnehmern.
+Aufbau
+Ein einziges verdrilltes Leitungspaar läuft durch das Flugzeug. Die Enden sind mit Abschlusswiderständen von etwa hundertdreißig Ohm abgeschlossen. Die Teilnehmer, bis zu hundertzwanzig, sind über Stromkoppler angeschlossen. Der Koppler wird über die Leitung geklemmt, ohne sie aufzutrennen. Er koppelt das Signal induktiv. Die Leitung muss also nicht geschnitten werden, und ein defekter Teilnehmer kann den Bus nicht kurzschließen. Zwischen Koppler und Gerät sitzt ein Stichleitungskabel.
+Die Übertragungsrate beträgt zwei Megabit pro Sekunde.
+Zugriffsverfahren
+Weil viele Sender dieselbe Leitung nutzen, braucht man Regeln, wer wann senden darf. A R I N C sechs zwei neun nutzt dafür drei Zeitgeber in jedem Teilnehmer.
+Der Sendeintervall Zeitgeber gibt an, wie oft ein Teilnehmer höchstens senden darf. Er ist für jeden Teilnehmer gleich.
+Der Synchronlücken Zeitgeber startet, wenn der Bus ruhig wird. Er ist für alle gleich und länger als jede Pause zwischen den Sendungen.
+Der Endlücken Zeitgeber ist für jeden Teilnehmer verschieden. Er bestimmt die Reihenfolge. Wer die kürzeste Endlücke hat, sendet zuerst.
+So sendet jeder Teilnehmer nacheinander, ohne Zusammenstöße und ohne zentrale Steuerung.
+Ein Datenwort in A R I N C sechs zwei neun hat zwanzig Bit: einen Synchronisierungsteil, sechzehn Datenbits und ein Paritätsbit.
+
+Teil vier, M I L S T D fünfzehn dreiundfünfzig
+Die amerikanische Militärnorm fünfzehn dreiundfünfzig, in der Fassung B, ist ein zweiseitig gerichteter Bus mit einem Megabit pro Sekunde. Ein Bussteuergerät bestimmt den gesamten Verkehr. Es fragt bis zu einunddreißig Endgeräte nacheinander ab, sie antworten nur auf Aufforderung. Es gibt auch Mithörgeräte. Der Bus ist in der Regel doppelt ausgeführt. Man findet ihn in militärischen Flugzeugen und Hubschraubern. Für den zivilen Techniker reicht es, das Prinzip zu kennen.
+
+Teil fünf, weitere A R I N C Normen
+A R I N C sechs eins fünf und sechs eins fünf A regeln das Laden von Software und Datenbanken in die Bordrechner. Sechs eins fünf A nutzt dafür Ethernet.
+A R I N C sieben null acht beschreibt das Wetterradar und seinen Datenbus zur Anzeige.
+A R I N C sieben eins sieben beschreibt das Format der Flugdatenerfassung für den Flugdatenschreiber.
+A R I N C acht zwei fünf beschreibt eine Anpassung des Fahrzeugbusses mit mehreren Teilnehmern, abgekürzt C A N, an die Luftfahrt. Er wird zum Beispiel für Kabinensysteme, Triebwerke und Stellantriebe genutzt.
+Daneben gibt es die serielle Schnittstellennorm R S vier zwei zwei und R S vier acht fünf für einfache Verbindungen.
+
+Teil sechs, Ethernet und Flugzeugnetzwerke
+Ethernet ist die bekannte Netzwerktechnik aus Büro und Heim. Ursprünglich teilten sich alle Teilnehmer eine Leitung, und bei gleichzeitigem Senden gab es Zusammenstöße, die durch Warten und Wiederholen gelöst wurden. Das ist für Flugzeuge ungeeignet, weil man nie garantieren kann, wann eine Nachricht ankommt.
+Moderne Ethernet Netzwerke sind vermittelt und vollduplex. Jedes Gerät hat eine eigene Leitung zu einem Netzwerkverteiler, und es kann gleichzeitig senden und empfangen. Zusammenstöße gibt es nicht mehr.
+A F D X
+Für den Airbus A dreihundertachtzig entwickelte Airbus das vollduplex vermittelte Avionik Ethernet, abgekürzt A F D X. Es ist als A R I N C sechs sechs vier Teil sieben genormt. Es wird auch in A dreihundertfünfzig, Boeing sieben acht sieben, unter anderem Namen, und vielen weiteren Mustern genutzt.
+Die Kennzeichen sind folgende.
+Es arbeitet mit hundert Megabit pro Sekunde über verdrillte Kupferleitungen.
+Es ist vermittelt und vollduplex. Netzwerkverteiler leiten die Daten weiter.
+Es nutzt virtuelle Verbindungen. Jede virtuelle Verbindung ist ein fester, einseitig gerichteter logischer Kanal von einem Sender zu einem oder mehreren Empfängern. Für jede ist eine Bandbreite festgelegt.
+Die Bandbreite wird über den Mindestabstand zwischen zwei Sendungen begrenzt, den sogenannten Bandbreitenzuteilungsabstand. Er liegt zwischen einer und hundertachtundzwanzig Millisekunden. Dadurch ist garantiert, dass jede Nachricht innerhalb einer bekannten Zeit ankommt. Man nennt das deterministisch.
+Es gibt zwei unabhängige Netze, A und B. Jede Nachricht wird über beide geschickt. Der Empfänger nimmt die erste gültige Kopie und verwirft die zweite. Fällt ein Netz aus, läuft der Betrieb weiter.
+Die Netzwerkverteiler prüfen außerdem, ob ein Sender sich an seine Bandbreite hält, und sperren Datenverkehr, der nicht erlaubt ist.
+
+Teil sieben, Vergleich
+A R I N C vier zwei neun: einseitig, ein Sender, bis zu zwanzig Empfänger, hundert oder zwölf bis vierzehn Komma fünf Kilobit.
+A R I N C sechs zwei neun: zweiseitig, bis zu hundertzwanzig Teilnehmer, zwei Megabit, Stromkoppler, Zugriff über Zeitgeber.
+M I L S T D fünfzehn dreiundfünfzig: zweiseitig, ein Megabit, Bussteuergerät und einunddreißig Endgeräte.
+A F D X: vermittelt, vollduplex, hundert Megabit, virtuelle Verbindungen, doppeltes Netz.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch schreibt, A R I N C vier zwei neun nutze zwei verdrillte Leitungspaare. Ein Bus ist ein einziges verdrilltes, abgeschirmtes Paar. Zwei Paare braucht man nur, wenn man zwei Richtungen will, und das sind dann zwei Busse.
+Zwei. Das Buch sagt, die Pause zwischen den Worten mache das Signal selbsttaktend. Selbsttaktend ist das Signal durch die Rückkehr zu null in jedem Bit. Die Pause dient zur Erkennung des Wortanfangs.
+Drei. Das Buch nennt für A R I N C sechs zwei neun einmal hunderteinunddreißig und einmal hundertzwanzig Teilnehmer. Die übliche Angabe ist hundertzwanzig.
+Vier. Das Buch spricht an einer Stelle von Synchronisierung, wo eigentlich der Empfänger gemeint ist. Das ist eine Verwechslung zweier ähnlich klingender englischer Wörter.
+Fünf. Das Buch widerspricht sich, ob das Buskabel von A R I N C sechs zwei neun abgeschirmt ist. Halten Sie sich an das Wartungshandbuch des Musters.
+Sechs. Das Buch schreibt, Ethernet sei von zwei auf hundert Megabit gewachsen. Das klassische Ethernet hatte zehn Megabit. Heute sind hundert Megabit, ein Gigabit und mehr üblich.
+
+Prüfungsfallen
+Falle eins: A R I N C vier zwei neun ist einseitig gerichtet, ein Sender, höchstens zwanzig Empfänger.
+Falle zwei: Die Kennung ist oktal und steht in den Bits eins bis acht.
+Falle drei: Parität ist ungerade und steht in Bit zweiunddreißig.
+Falle vier: Zustandsmatrix eins eins beim Binärformat heißt normaler Betrieb.
+Falle fünf: Selbsttaktend durch Rückkehr zu null, Wortanfang durch die Pause von vier Bit.
+Falle sechs: A R I N C sechs zwei neun nutzt Stromkoppler, die Leitung wird nicht aufgetrennt.
+Falle sieben: A F D X garantiert die Laufzeit durch virtuelle Verbindungen mit festgelegter Bandbreite und ist doppelt ausgeführt.
+
+Zusammenfassung
+Eins. Datenbusse sparen Leitungen und Gewicht und erlauben einfache Erweiterungen.
+Zwei. A R I N C vier zwei neun: ein abgeschirmtes Paar, bipolar mit Rückkehr zu null, plus minus zehn Volt, hundert oder zwölf bis vierzehn Komma fünf Kilobit.
+Drei. Das Wort hat zweiunddreißig Bit: Kennung, Quellen und Zielkennung, Daten, Zustandsmatrix und Parität.
+Vier. A R I N C sechs zwei neun: zwei Megabit, bis zu hundertzwanzig Teilnehmer, Stromkoppler und drei Zeitgeber.
+Fünf. Die Militärnorm fünfzehn dreiundfünfzig arbeitet mit Bussteuergerät und einunddreißig Endgeräten.
+Sechs. A F D X ist vermitteltes, vollduplex Ethernet mit hundert Megabit, virtuellen Verbindungen und zwei Netzen.
+Sieben. Weitere Normen regeln Datenladen, Wetterradar, Flugdatenerfassung und den Fahrzeugbus.
+Acht. Das Buch irrt bei der Zahl der Leitungspaare und bei der Ursache der Selbsttaktung.
+Prüfen Sie sich selbst. Beschreiben Sie den Aufbau eines A R I N C vier zwei neun Wortes. Erklären Sie, wie A R I N C sechs zwei neun Zusammenstöße vermeidet. Und erklären Sie, warum A F D X für Flugzeuge geeignet ist und gewöhnliches Ethernet nicht.

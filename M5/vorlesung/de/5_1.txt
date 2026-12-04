@@ -1,0 +1,189 @@
+### 5.1 Elektronische Instrumentensysteme
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt eins, Elektronische Instrumentensysteme.
+Der Lehrplan der E A S A nennt hier einen Punkt: typische Systemanordnungen und die Cockpitanordnung elektronischer Instrumentensysteme.
+Für die Lizenz der Kategorie B zwei gilt Stufe drei. Stufe drei ist die höchste Stufe im Lehrplan nach Teil sechsundsechzig. Sie verlangt ein vertieftes Wissen über die theoretischen und praktischen Zusammenhänge. Sie müssen die einzelnen Wissensbausteine logisch verknüpfen und anwenden können, und Sie müssen Ergebnisse aus verschiedenen Quellen deuten und daraus die richtigen Maßnahmen ableiten. Einfach gesagt: Es reicht nicht zu wissen, was die Hauptfluganzeige zeigt. Sie müssen verstehen, wie das Anzeigesystem aufgebaut ist, woher die Daten kommen, was bei einem Ausfall passiert und was der Techniker dann tut.
+Diese Vorlesung ist deshalb lang. Wir gehen vom klassischen Instrumentenbrett zum modernen Bildschirmcockpit, dann zur Denkweise von Boeing und von Airbus, dann zum Aufbau hinter den Bildschirmen, zur Umschaltlogik, zu Farben und Warnstufen und schließlich zur Instandhaltung.
+
+Teil eins, vom klassischen Instrumentenbrett zum Bildschirmcockpit
+Das Grund T
+Frühe Verkehrsflugzeuge hatten mechanische und elektromechanische Instrumente. Die Fluginstrumente waren im klassischen Grund T angeordnet. In der Mitte der oberen Reihe sitzt der Fluglageanzeiger, auch künstlicher Horizont genannt. Links davon der Fahrtmesser. Rechts davon der Höhenmesser. Unter dem Fluglageanzeiger sitzt die Kursanzeige, zuerst der Kurskreisel, später der Horizontal Situationsanzeiger, den man auf Deutsch auch Kurslageanzeiger nennt. Variometer und Wendezeiger sitzen neben diesem T.
+Der Grund für das T ist der Blickablauf. Der Fluglageanzeiger ist das Hauptinstrument. Der Blick des Piloten geht vom Fluglageanzeiger zur Geschwindigkeit, zur Höhe, zum Kurs und wieder zurück. Eine feste Anordnung sorgt dafür, dass jeder Pilot in jedem Flugzeug dieselbe Information an derselben Stelle findet. Merken Sie sich das, denn die moderne Hauptfluganzeige folgt genau diesem T, nur auf einem einzigen Bildschirm.
+Ein großes klassisches Flugzeug wie die Boeing sieben vier sieben der ersten Generation hatte weit über hundert einzelne Instrumente, Leuchten und Anzeigen. Allein die Triebwerksinstrumente füllten das Mittelbrett, und ein Flugingenieur überwachte an einem eigenen Brett Kraftstoff, Hydraulik, Elektrik und Druckkabine.
+
+Fluglageanzeiger mit Kommandobalken und Kurslageanzeiger
+Der erste Schritt war der Fluglageanzeiger mit Flugregleranzeige und der Kurslageanzeiger. Der eine vereinte den künstlichen Horizont mit den Kommandobalken des Flugreglers, so dass der Pilot Fluglage und Steuerbefehle in einem Instrument sah. Der andere vereinte die Kursrose mit Kursablage, Gleitwegablage und Entfernungsanzeige.
+Das waren noch elektromechanische Geräte mit Drehmeldern, Stellmotoren und vielen beweglichen Teilen. Sie waren teuer, schwer und wartungsintensiv.
+
+Die elektronischen Fassungen
+Als Kathodenstrahlröhren in passender Größe und mit ausreichender Zuverlässigkeit verfügbar wurden, ersetzte man die mechanischen Geräte durch elektronische Fassungen: den elektronischen Fluglageanzeiger und den elektronischen Kurslageanzeiger. Das geschah Anfang der achtziger Jahre. Die Boeing sieben sechs sieben und sieben fünf sieben, in Dienst gestellt neunzehnhundertzweiundachtzig und dreiundachtzig, und der Airbus A dreihundertzehn ab neunzehnhundertdreiundachtzig waren die ersten Verkehrsflugzeuge mit elektronischem Fluginstrumentensystem.
+Jetzt ein wichtiger Punkt. Das Buch behauptet, das Bildschirmcockpit sei Ende der achtziger Jahre mit frühen Röhrenanzeigen in der M D achtzig Reihe eingeführt worden. Das stimmt nicht. Das Bildschirmcockpit begann rund fünf Jahre früher, mit der Boeing sieben sechs sieben und sieben fünf sieben und dem Airbus A dreihundertzehn. Die M D achtzig hatte überwiegend herkömmliche Instrumente, erst die spätere M D achtundachtzig bot eine Bildschirmausstattung als Option an. Merken Sie sich die sieben sechs sieben und den A dreihundertzehn als Pioniere.
+In diesen ersten Bildschirmcockpits waren Fahrtmesser und Höhenmesser oft noch eigene elektromechanische Instrumente, angesteuert vom Luftwerterechner und im Grund T um die beiden Bildschirme herum angeordnet. Das Buch erwähnt das ebenfalls.
+
+Das vollständige Bildschirmcockpit
+Ein vollständiges elektronisches Fluginstrumentensystem, abgekürzt E F I S, umfasst für jeden Piloten eine Hauptfluganzeige und eine Navigationsanzeige, dazu in der Mitte zwei Bildschirme für Triebwerke und Flugzeugsysteme. Also typischerweise sechs Bildschirme. Beim Airbus A dreihundertzwanzig sind alle sechs Anzeigeeinheiten baugleich und tragen dieselbe Teilenummer. Vier dienen dem Fluginstrumentensystem, also zwei Hauptfluganzeigen und zwei Navigationsanzeigen, und zwei der Triebwerks und Systemanzeige, die Airbus E C A M nennt.
+Die Hauptfluganzeige ist aus dem elektronischen Fluglageanzeiger hervorgegangen. Sie zeigt jetzt zusätzlich Geschwindigkeit, Höhe und Steiggeschwindigkeit. Die Navigationsanzeige ist aus dem elektronischen Kurslageanzeiger hervorgegangen.
+Das Bildschirmcockpit zusammen mit der automatischen Systemüberwachung machte den Flugingenieur überflüssig. Seine Überwachungsaufgaben übernehmen heute Rechner, die hunderte von Werten beobachten und der Besatzung nur das zeigen, was sie gerade braucht.
+
+Teil zwei, was die Anzeigen zeigen
+Die Hauptfluganzeige
+Die Hauptfluganzeige ist das Grund T auf einem Bildschirm. In der Mitte die Fluglagekugel, oben blauer Himmel, unten brauner Boden, mit Längsneigungsskala, Querneigungsskala und Flugzeugsymbol. Darüber liegen die Kommandobalken des Flugreglers oder der Flugbahnvektor.
+Links das Geschwindigkeitsband. Es zeigt die aktuelle Geschwindigkeit, den Trendpfeil, die gewählte Geschwindigkeit und die Geschwindigkeitsgrenzen. Bei Airbus sieht man den rot schwarzen Balken für die Höchstgeschwindigkeit und das gelb rote Band für die Schutzfunktionen bei niedriger Geschwindigkeit. Bei Boeing sieht man die Bänder für minimale und maximale Manövriergeschwindigkeit.
+Rechts das Höhenband mit aktueller Höhe, gewählter Höhe, darunter die Höhenmessereinstellung, und daneben die Skala der Steig und Sinkgeschwindigkeit.
+Unten die Kurs oder Steuerkursskala.
+Oben die Betriebsartenanzeige des Flugreglers. Sie zeigt, welche Schubregelungsart, welche Höhenführungsart und welche Seitenführungsart aktiv ist und welche Autopiloten und Flugregler eingeschaltet sind.
+Dazu zeigt die Hauptfluganzeige die Ablageskalen für Landekurs und Gleitweg, die Radiohöhe, die Entscheidungshöhe oder Mindestsinkflughöhe und die Anzeige der Einflugzeichen.
+Das Buch macht einen sinnvollen Hinweis: Manche Informationen, etwa die Ablage vom Instrumentenlandesystem, erscheinen sowohl auf der Hauptfluganzeige als auch auf der Navigationsanzeige. Das ist gewollt. Es schafft Redundanz, und der Pilot sieht die Information, wohin er auch schaut.
+
+Die Navigationsanzeige
+Die Navigationsanzeige zeigt die Position des Flugzeugs im Verhältnis zur Strecke, zu den Funknavigationsanlagen und zur Umgebung. Sie hat mehrere Betriebsarten.
+Bei Boeing heißen sie Anflug, Drehfunkfeuer, Karte und Plan. Anflug und Drehfunkfeuer zeigen eine Kompassrose mit Kursablage wie ein alter Kurslageanzeiger. Die Kartendarstellung zeigt die Flugplanstrecke aus dem Flugmanagementrechner auf einer mitlaufenden Karte, das Flugzeugsymbol steht fest, die Karte bewegt sich darunter. Die Plandarstellung zeigt eine feststehende, nach geographisch Nord ausgerichtete Karte zum Überprüfen der Strecke.
+Bei Airbus gibt es die Rosendarstellungen für Instrumentenlandesystem, Drehfunkfeuer und Navigation, die Bogendarstellung und die Plandarstellung. Die Bogendarstellung ist die normale, nach vorn gerichtete Kartenansicht.
+Zusätzlich kann die Navigationsanzeige Wetterradarechos einblenden, das Gelände aus dem erweiterten Bodenannäherungswarnsystem, den Verkehr aus dem Kollisionswarnsystem und Scherwindwarnungen aus der vorausschauenden Scherwinderkennung des Wetterradars. Das Buch beschreibt die vorausschauende Scherwinderkennung als Warnung vor Turbulenz. Das ist ungenau. Die Funktion erkennt Scherwind vor dem Flugzeug, indem sie die Dopplerverschiebung der Echos von Regentropfen und Teilchen misst. Eine Turbulenzwarnung ist das nicht.
+Die Navigationsanzeige zeigt auch Grundgeschwindigkeit, wahre Fluggeschwindigkeit, Wind, Entfernung und Zeit zum nächsten Wegpunkt sowie die Quelle der Navigationsdaten.
+
+Farben
+Farben sind keine Dekoration. Sie tragen Bedeutung, und in der Prüfung müssen Sie die üblichen Regeln kennen.
+Rot bedeutet Warnung. Ein Zustand, der sofortiges Handeln verlangt. Außerdem Grenzwerte, die nicht überschritten werden dürfen.
+Gelb, genauer Bernsteingelb, bedeutet Vorsicht. Ein Zustand, der Aufmerksamkeit und eventuell Handeln verlangt. Bei Boeing sind Ausfallflaggen meist gelb.
+Grün bedeutet Normalbetrieb, eingeschaltete Betriebsarten und gültige Daten.
+Weiß dient für Skalen, Überschriften, aktuelle Werte und Hinweise.
+Türkis, ein helles Blau, steht für gewählte Werte und für Handlungen, die die Besatzung ausführen soll. Bei Airbus erscheinen die auszuführenden Maßnahmen in Türkis.
+Magenta steht bei Boeing für den aktiven Flugplan und Sollwerte aus dem Flugmanagementrechner. Bei Airbus steht Magenta für Beschränkungen und besondere Meldungen.
+Der Hintergrund ist schwarz, auf der Fluglageanzeige ist der Himmel blau und der Boden braun.
+Das Buch spricht an einer Stelle von sechs Farben und wenige Seiten später von sieben. Beides findet man in der Literatur, je nachdem, ob man Schwarz mitzählt. Lernen Sie nicht die Zahl, sondern die Bedeutung jeder Farbe.
+
+Teil drei, die Boeing Denkweise: E F I S und E I C A S
+Bei Boeing heißt die Triebwerks und Systemanzeige E I C A S, das Triebwerksanzeige und Besatzungswarnsystem. Es wird auch von Embraer, Bombardier und anderen Herstellern verwendet.
+E I C A S hat zwei Anzeigeeinheiten, meist übereinander in der Mitte des Instrumentenbretts.
+Die obere Anzeige zeigt die primären Triebwerkswerte, zum Beispiel Triebwerksdruckverhältnis oder Niederdruckdrehzahl, und die Abgastemperatur. Außerdem die Warnmeldungen für die Besatzung.
+Die untere Anzeige zeigt die sekundären Triebwerkswerte, etwa Hochdruckdrehzahl, Kraftstoffdurchfluss, Öldruck, Öltemperatur, Ölmenge und Vibration. Je nach Muster zeigt sie auch Systemübersichtsbilder für Kraftstoff, Hydraulik, Elektrik, Türen und Steuerflächen sowie die Zustandsseite.
+Das klassische E I C A S, wie bei der sieben fünf sieben und sieben sechs sieben, hat zwei Rechner, links und rechts. Einer arbeitet, der andere steht bereit und übernimmt automatisch oder auf Anwahl, wenn der aktive ausfällt.
+
+Die Betriebsarten des E I C A S
+Das klassische E I C A S hat drei Betriebsarten.
+Die Betriebsart Flugbetrieb wird im Flug genutzt. Sie zeigt die Triebwerksdaten und alle Meldungen. Oft ist die untere Anzeige im Flug dunkel, um Überladung zu vermeiden, und kann von der Besatzung zugeschaltet werden.
+Die Betriebsart Zustand zeigt die Daten, die man braucht, um über die Freigabe zum Flug zu entscheiden, bezogen auf die Mindestausrüstungsliste. Sie zeigt die Stellung der Steuerflächen, ausgewählte Systemwerte und Zustandsmeldungen auf der unteren Anzeige. Man nutzt sie am Boden vor dem Flug oder vor dem Abschalten.
+Die Betriebsart Instandhaltung bietet dem Techniker mehrere Seiten mit Daten für Fehlersuche und Prüfung. Diese Seiten erscheinen auf der unteren Anzeige und sind im Flug nicht verfügbar. Das Buch nennt fünf Instandhaltungsformate für das klassische System.
+
+Die Warnstufen des E I C A S
+E I C A S überwacht mehrere hundert Eingänge. Das Buch spricht von über vierhundert Sensoren. Die Meldungen werden nach Dringlichkeit geordnet.
+Stufe A ist eine Warnung. Sie verlangt sofortiges Handeln. Die Meldung ist rot, die rote Hauptwarnleuchte geht an, und es ertönt ein Warnton, etwa die Feuerglocke oder eine Sirene.
+Stufe B ist ein Vorsichtshinweis. Sie verlangt sofortige Aufmerksamkeit und späteres Handeln. Die Meldung ist gelb, die gelbe Hauptvorsichtsleuchte geht an, und es ertönt ein Signalton.
+Stufe C ist ein Hinweis. Sie verlangt nur Kenntnisnahme. Die Meldung ist gelb, aber ohne Hauptleuchte und ohne Ton. Damit man sie vom Vorsichtshinweis unterscheiden kann, ist sie um eine Stelle nach rechts eingerückt.
+Bei neueren Boeing Mustern gibt es zusätzlich weiße Erinnerungsmeldungen für gewählte Zustände, zum Beispiel eine gesetzte Parkbremse.
+Neben den Anzeigen gibt es einen Löschschalter, der Vorsichtshinweise und Hinweise vom Bildschirm nimmt, und einen Rückrufschalter, der sie zurückholt. Warnungen lassen sich nicht löschen. Wenn ein Fehler verschwindet, verschwindet auch die Meldung, und die darunter stehenden rücken nach.
+
+Die Instandhaltungsbedientafel
+Beim klassischen E I C A S gibt es eine Bedientafel für den Techniker. Damit wählt er die Instandhaltungsseiten an und kann gespeicherte Ereignisse abrufen. Im Flug erkannte Ausfälle werden automatisch als selbsttätiges Ereignis gespeichert. Besatzung oder Techniker können außerdem ein manuelles Ereignis auslösen, das eine Momentaufnahme der Werte in diesem Augenblick speichert. Beides lässt sich über den Ereignisschalter anzeigen.
+Bei modernen Boeing Mustern wie der sieben sieben sieben und sieben acht sieben sind diese Funktionen in den zentralen Wartungsrechner gewandert und werden über die Mehrzweckanzeige oder ein Wartungsterminal aufgerufen.
+
+Teil vier, die Airbus Denkweise: E F I S und E C A M
+Bei Airbus heißt das entsprechende System E C A M, die elektronische zentrale Flugzeugüberwachung. Die Denkweise unterscheidet sich von E I C A S. E C A M sagt der Besatzung, was ausgefallen ist und was zu tun ist, in Form einer Prüfliste, zusammen mit Schaubildern des betroffenen Systems.
+Beim A dreihundertzehn, dem ersten Muster mit E C A M, waren die Triebwerksinstrumente noch herkömmlich, und die beiden E C A M Bildschirme zeigten nur Systeminformationen. Ab dem A dreihundertzwanzig wanderten die primären Triebwerkswerte auf den oberen E C A M Bildschirm.
+Beim A dreihundertzwanzig ist die obere Anzeige die Triebwerks und Warnanzeige. Sie zeigt die primären Triebwerkswerte, die Kraftstoffmenge an Bord, die Stellung von Landeklappen und Vorflügeln sowie die Warnungen und Vorsichtshinweise mit den zu ergreifenden Maßnahmen. Die untere Anzeige ist die Systemanzeige. Sie zeigt Systemschaubilder für Hydraulik, Elektrik, Kraftstoff, Zapfluft, Klimaanlage, Türen, Räder und Steuerflächen sowie die Zustandsseite.
+
+Die E C A M Rechner
+Beim A dreihundertzwanzig werden E C A M und E F I S von mehreren Rechnern versorgt.
+Zwei Flugwarnrechner erzeugen die Warnungen und Vorsichtshinweise, die akustischen Signale und die Prüflisten. Sie bekommen die wichtigsten Signale direkt von den Gebern, den Rest über die Systemdatenerfassungskonzentratoren.
+Zwei Systemdatenerfassungskonzentratoren sammeln die Daten der Flugzeugsysteme und schicken sie an die Anzeigesteuerrechner und an die Flugwarnrechner.
+Drei Anzeigesteuerrechner erzeugen die Bilder für alle sechs Anzeigeeinheiten. Rechner eins versorgt normalerweise Hauptflug und Navigationsanzeige des Kapitäns und die obere E C A M Anzeige. Rechner zwei versorgt die Seite des Ersten Offiziers und die untere E C A M Anzeige. Rechner drei ist Reserve und kann per Schalter jeden der beiden ersetzen.
+Das Buch beschreibt E I C A S und E C A M gleichermaßen als zwei Anzeigen, eine Bedientafel und zwei Rechner, einer aktiv, einer in Bereitschaft. Für das klassische E I C A S stimmt das. Für E C A M ist es vereinfacht. Der echte Airbus Aufbau verteilt die Arbeit auf Flugwarnrechner, Datenkonzentratoren und Anzeigesteuerrechner.
+
+Die Betriebsarten des E C A M
+E C A M hat vier Betriebsarten.
+Die flugphasenbezogene Betriebsart ist die normale, selbsttätige Betriebsart. Die untere Anzeige zeigt die Seite, die zur aktuellen Flugphase passt. Vor dem Flug zum Beispiel die Türseite, beim Triebwerksanlassen die Triebwerksseite, nach der Landung die Radseite.
+Die Hinweisbetriebsart wird ausgelöst, wenn ein Wert aus seinem Normalbereich wandert, bevor ein Ausfall entsteht. Die betroffene Systemseite erscheint, und der Wert blinkt.
+Die ausfallbezogene Betriebsart hat Vorrang vor allen anderen, auch vor der Handanwahl. Die Warnung erscheint auf der oberen Anzeige mit den Maßnahmen in Türkis, und die betroffene Systemseite erscheint selbsttätig unten.
+Die Handbetriebsart erlaubt es der Besatzung, jede Systemseite mit Drucktasten an der E C A M Bedientafel anzuwählen.
+Weitere Merkmale: Der Ausfall eines Systems, der andere Systeme beeinträchtigt, wird mit einem Kasten um den Namen des betroffenen Systems gezeigt. Der Name eines primären Ausfalls ist unterstrichen. Wenn die Besatzung die Maßnahmen erledigt hat, drückt sie die Löschtaste. Sind alle Ausfälle abgearbeitet, erscheint die Zustandsseite. Sie gibt eine Betriebsübersicht: ausgefallene Systeme, Einschränkungen, Verfahren für Anflug und Landung und die verbleibende Landefähigkeit.
+Das Buch sagt, die Zustandsmeldungen erscheinen auf der linken Einheit, und beschreibt zugleich die Einheiten als übereinander angeordnet. Beim A dreihundertzehn standen die beiden E C A M Bildschirme nebeneinander, mit den Warnungen links. Beim A dreihundertzwanzig und allen späteren Mustern stehen sie übereinander, und die Zustandsseite erscheint auf der unteren Systemanzeige.
+
+Die Warnstufen bei Airbus
+Airbus zählt die Stufen umgekehrt wie Boeing.
+Stufe drei ist eine Warnung. Rot, Hauptwarnleuchte, ein sich ständig wiederholender Gong oder ein besonderer Ton wie die Feuerglocke.
+Stufe zwei ist ein Vorsichtshinweis. Gelb, Hauptvorsichtsleuchte, ein einzelner Gong.
+Stufe eins ist ein Hinweis, der nur Beobachtung verlangt. Gelb, keine Hauptleuchte, kein Ton.
+Merken Sie sich: Bei Boeing ist Stufe A die dringendste, bei Airbus Stufe drei. Beide nutzen Rot für Warnungen und Gelb für Vorsichtshinweise.
+
+Teil fünf, der Aufbau hinter den Bildschirmen
+Symbolgeneratoren und Anzeigerechner
+Eine Anzeigeeinheit entscheidet nicht selbst, was sie zeigt. Sie zeigt, was ein Rechner ihr vorgibt. In frühen Systemen hieß dieser Rechner Symbolgenerator. Er bekam analoge, diskrete und digitale Signale aus den Flugzeugsystemen, verknüpfte sie, erzeugte die Symbole und schickte die Bildsignale an die Anzeigeeinheiten. Außerdem überwachte er das System und regelte Stromversorgung und Helligkeit.
+Bei der sieben fünf sieben und sieben sechs sieben gab es drei Symbolgeneratoren: links, Mitte und rechts. Der mittlere war Reserve. Fiel der linke oder rechte aus, schaltete ein Schalter am Instrumentenbrett die Anzeige auf den mittleren um. Die Umschaltung erfolgte über Relais, versorgt aus dem Gleichstromnetz.
+In späteren Systemen heißt diese Funktion Anzeigesteuerrechner, wie bei Airbus, oder Anzeigeelektronikeinheit, wie bei der Boeing sieben drei sieben der neuen Generation. In den neuesten Flugzeugen enthält die Anzeigeeinheit selbst den Grafikrechner, und die Daten kommen über ein Netzwerk aus der integrierten modularen Avionik.
+
+Im Inneren der Anzeigeeinheit
+Eine klassische Anzeigeeinheit enthält mehrere Steckkarten. Ein Netzteil, das die Bordspannung in die benötigten Spannungen umwandelt und überwacht. Eine Bild und Überwachungskarte mit Prozessor, den Bildverstärkern für Rot, Grün und Blau und einer Überwachungslogik. Eine Verbindungskarte mit digitalen Leitungsempfängern, die die Daten der Symbolgeneratoren aufnimmt. Und zu Röhrenzeiten die Hochspannungsversorgung und die Ablenkschaltungen.
+Frühe Röhrenanzeigen nutzten zwei Zeichenverfahren. Beim Vektorschreiben wird der Elektronenstrahl direkt entlang der Linien jedes Symbols geführt, wie ein Stift. Das ergibt sehr scharfe, helle Symbole. Beim Rasterverfahren läuft der Strahl Zeile für Zeile über den ganzen Bildschirm, wie beim Fernseher, und füllt große Flächen wie Himmel und Boden. Viele Röhren nutzten beides: Raster für den Hintergrund, Vektorschrift für die Symbole.
+Moderne Anzeigen sind Flüssigkristallanzeigen mit Dünnschichttransistormatrix und Leuchtdiodenhintergrundbeleuchtung. Die Anzeigetechniken behandeln wir in Teilmodul fünf Punkt elf.
+
+Die Eingänge des Anzeigesystems
+Das Anzeigesystem steht am Ende einer langen Kette. Fluglage und Kurs kommen vom Trägheitsreferenzsystem. Geschwindigkeit, Höhe und Steiggeschwindigkeit kommen vom Luftwerterechner oder von der kombinierten Luftwert und Trägheitsreferenzeinheit. Navigationsdaten und Flugplan kommen vom Flugmanagementrechner. Funkdaten kommen von den Empfängern für Instrumentenlandesystem, Drehfunkfeuer, Entfernungsmessgerät und Funkhöhenmesser. Betriebsarten kommen von den Flugsteuerrechnern und der Schubautomatik. Triebwerksdaten kommen von den Triebwerksreglern. Das Wetter kommt vom Wetterradar, der Verkehr vom Kollisionswarnsystem, das Gelände vom Bodenannäherungswarnrechner.
+All das wird über Datenbusse übertragen, bei älteren Mustern vor allem A R I N C vier zwei neun, bei neueren A R I N C sechs zwei neun oder das vermittelte Netzwerk A F D X. Das behandeln wir in Teilmodul fünf Punkt vier.
+Für Sie als Techniker heißt das: Eine falsche oder fehlende Anzeige ist oft kein Fehler der Anzeige. Ursache kann ein ausgefallener Geber sein, ein ausgefallener Rechner, ein unterbrochener Datenbus oder eine falsch gewählte Quelle. Stufe drei bedeutet, dass Sie dieser Kette logisch folgen können.
+
+Bedientafeln
+Jeder Pilot hat eine Bedientafel für das Fluginstrumentensystem. Dort stellt er den Höhenmesserbezugsdruck ein, die Mindesthöhen, Betriebsart und Maßstab der Navigationsanzeige und die Kartenoptionen wie Wegpunkte, Flugplätze, Funkfeuer, Wetterradar und Gelände. Bei Airbus sind diese Tafeln Teil der Flugregler Bedieneinheit am Blendschutz.
+Dazu kommen Quellenwahlschalter. Mit ihnen wählt die Besatzung, welcher Luftwerterechner, welche Trägheitsreferenzeinheit, welcher Flugmanagementrechner oder welcher Anzeigerechner jede Seite versorgt. Bei Airbus sitzen sie auf der Umschalttafel, mit Wahlschaltern für Fluglage und Kurs, Luftwerte, Anzeigesteuerrechner sowie die Übertragung von E C A M auf die Navigationsanzeige.
+Ein Lichtsensor im Cockpit, eine Fotodiode, misst das Umgebungslicht und regelt die Helligkeit der Anzeigen selbsttätig. Zusätzlich haben die Piloten Helligkeitsregler von Hand.
+
+Umschaltung und Neukonfiguration
+Bildschirmcockpits sind so ausgelegt, dass kein Einzelfehler die Besatzung ohne wesentliche Informationen lässt. Dafür gibt es selbsttätige und manuelle Umschaltungen.
+Beim A dreihundertzwanzig wandert bei Ausfall einer Hauptfluganzeige das Bild selbsttätig auf die Navigationsanzeige dieser Seite. Der Pilot kann die beiden Bilder auch mit einer Taste tauschen.
+Fällt die obere E C A M Anzeige aus, wandert die Triebwerks und Warnseite selbsttätig nach unten. Fallen beide E C A M Anzeigen aus, kann die Besatzung die Triebwerks und Warnseite mit dem entsprechenden Wahlschalter auf eine Navigationsanzeige legen.
+Fällt ein Anzeigesteuerrechner aus, zeigen die betroffenen Bildschirme eine Ausfallmeldung, und die Besatzung wählt Rechner drei.
+Bei Boeing gibt es ähnliche Umschalter, etwa um die Hauptfluganzeige oder die Triebwerksanzeige auf einen anderen Bildschirm zu legen oder eine andere Anzeigequelle zu wählen.
+
+Bereitschaftsinstrumente
+Trotz aller Redundanz verlangen die Vorschriften unabhängige Bereitschaftsinstrumente. In älteren Flugzeugen waren das ein Bereitschaftsfluglageanzeiger, ein Bereitschaftshöhenmesser und ein Bereitschaftsfahrtmesser, mechanisch oder elektromechanisch. Heute haben die meisten Flugzeuge ein integriertes Bereitschaftsinstrument, das Fluglage, Geschwindigkeit, Höhe und Kurs auf einem kleinen Bildschirm zeigt. Es hat eigene Drucksensoren und Trägheitssensoren und wird aus der Notstromschiene oder einer Batterie versorgt, damit es auch nach Totalausfall des Hauptanzeigesystems verfügbar bleibt.
+Das Buch sagt, beim A dreihundertfünfzig machten die großen Bildschirme getrennte herkömmliche Luftwertinstrumente für jeden Piloten überflüssig. Das stimmt in dem Sinne, dass neben den Hauptfluganzeigen keine mechanischen Instrumente mehr sitzen. Ein Bereitschaftsinstrument gibt es aber nach wie vor.
+
+Typische Cockpitanordnungen
+Sehen wir uns Beispiele an, denn der Lehrplan fragt nach typischen Anordnungen.
+Die Airbus A dreihundertzwanzig Familie hat sechs baugleiche Anzeigeeinheiten: Hauptflug und Navigationsanzeige für jeden Piloten und die beiden E C A M Bildschirme in der Mitte übereinander. Darunter am Mittelsockel die E C A M Bedientafel und die Mehrzweck Steuer und Anzeigeeinheiten.
+Die Boeing sieben drei sieben der neuen Generation hat ebenfalls sechs Anzeigeeinheiten: außen die Hauptfluganzeige, innen die Navigationsanzeige, in der Mitte oben die Triebwerksanzeige und unten eine Mehrzweckanzeige.
+Die Boeing sieben sieben sieben hat sechs flache Flüssigkristallanzeigen von acht mal acht Zoll. Das Buch nennt das richtig.
+Der Airbus A dreihundertachtzig hat acht große Bildschirme: Hauptflug und Navigationsanzeige für jeden Piloten, die Triebwerks und Warnanzeige, die Systemanzeige und zwei Bildschirme des Bordinformationssystems an den Seitenkonsolen.
+Die Boeing sieben acht sieben hat fünf große Bildschirme von fünfzehn Zoll und zwei Blickfelddarstellungen vor den Piloten. Der Airbus A dreihundertfünfzig hat sechs große, untereinander austauschbare Bildschirme.
+Der Trend ist klar: weniger, größere, austauschbare Bildschirme, deren Inhalt per Software frei zugeordnet werden kann.
+
+Teil sechs, Instandhaltung
+Für den Techniker der Kategorie B zwei ist das elektronische Instrumentensystem tägliche Arbeit. Die wichtigsten Punkte:
+Erstens, Austauschbarkeit. Bei vielen Mustern haben alle Anzeigeeinheiten dieselbe Teilenummer. Ein klassischer Kniff bei der Fehlersuche ist das Tauschen zweier Anzeigeeinheiten, sofern das Wartungshandbuch es erlaubt. Wandert der Fehler mit dem Gerät, ist das Gerät defekt. Bleibt der Fehler an seinem Platz, liegt die Ursache in der Verkabelung, im Rechner oder in der Quelle. Folgen Sie immer dem Wartungshandbuch und dokumentieren Sie den Tausch.
+Zweitens, die eingebaute Prüfeinrichtung. Anzeigeeinheiten und Anzeigerechner haben eine eingebaute Selbstprüfung. Nach dem Austausch starten Sie den Systemtest vom Wartungsrechner oder von der Instandhaltungstafel aus und prüfen das Testbild auf dem Bildschirm.
+Drittens, Kühlung. Anzeigeeinheiten und Rechner erzeugen Wärme. Die meisten werden von der Avionikbelüftung gekühlt, die Luft durch die Geräte bläst oder saugt. Ein verstopfter Filter oder ein ausgefallenes Gebläse führt zu Überhitzungswarnungen, dunklen Bildschirmen oder verkürzter Lebensdauer. Achten Sie darauf, dass die Lüftungsöffnungen frei sind.
+Viertens, Empfindlichkeit gegen elektrostatische Entladung. Anzeigeeinheiten und Rechnerkarten enthalten empfindliche Bauteile. Verwenden Sie ein Erdungsarmband und leitfähige Verpackung, wie wir in Teilmodul fünf Punkt zwölf besprechen.
+Fünftens, Software. Anzeigerechner werden mit Software geladen. Nach dem Laden muss die Softwareteilenummer mit der zugelassenen Konfiguration verglichen werden. Das behandelt Teilmodul fünf Punkt dreizehn.
+Sechstens, Deutung. Stufe drei heißt deuten. Erscheint eine Ausfallflagge auf der Hauptfluganzeige, fragen Sie: Welche Daten fehlen, welche Quelle liefert sie, zeigt die andere Seite dasselbe, und was passiert, wenn ich die Ersatzquelle wähle? Dieses logische Vorgehen erwarten Prüfung und Beruf.
+
+Fehler und Schwachstellen im Buch
+Sammeln wir die Stellen, an denen das Buch falsch oder unklar ist.
+Eins. Das Buch sagt, das Bildschirmcockpit sei Ende der achtziger Jahre mit Röhrenanzeigen in der M D achtzig eingeführt worden. Tatsächlich waren die ersten Bildschirmcockpits in der Boeing sieben sechs sieben und sieben fünf sieben ab neunzehnhundertzweiundachtzig und im Airbus A dreihundertzehn ab neunzehnhundertdreiundachtzig.
+Zwei. Das Buch beschreibt die vorausschauende Scherwinderkennung als Turbulenzwarnung. Sie erkennt Scherwind, nicht Turbulenz.
+Drei. Das Buch sagt, E I C A S und E C A M bestünden beide aus zwei Anzeigen, einer Bedientafel und zwei Rechnern, einer davon in Bereitschaft. Das passt zum klassischen E I C A S. E C A M nutzt Flugwarnrechner, Systemdatenerfassungskonzentratoren und Anzeigesteuerrechner.
+Vier. Das Buch legt die E C A M Zustandsmeldungen auf die linke Einheit und beschreibt die Einheiten zugleich als übereinander. Nebeneinander war der A dreihundertzehn. Ab dem A dreihundertzwanzig erscheint die Zustandsseite auf der unteren Systemanzeige.
+Fünf. Das Buch spricht einmal von sechs und einmal von sieben Farben. Lernen Sie die Bedeutung der Farben, nicht die Anzahl.
+Sechs. Das Buch erweckt den Eindruck, der A dreihundertfünfzig brauche keine eigenen Luftwertinstrumente mehr. Ein integriertes Bereitschaftsinstrument ist weiterhin vorhanden.
+
+Prüfungsfallen
+Falle eins: Die Hauptfluganzeige stammt vom elektronischen Fluglageanzeiger ab, die Navigationsanzeige vom elektronischen Kurslageanzeiger. Nicht verwechseln.
+Falle zwei: Bei E I C A S zeigt die obere Anzeige die primären Triebwerkswerte und die Meldungen, die untere die sekundären Werte und die Systemschaubilder.
+Falle drei: Bei Boeing ist Stufe A die dringendste, bei Airbus Stufe drei.
+Falle vier: Ein E I C A S Hinweis ist gelb wie ein Vorsichtshinweis, aber eingerückt, ohne Hauptvorsichtsleuchte und ohne Ton.
+Falle fünf: Warnungen lassen sich mit dem Löschschalter nicht entfernen, Vorsichtshinweise und Hinweise schon.
+Falle sechs: Die ausfallbezogene Betriebsart des E C A M hat Vorrang vor der Handanwahl.
+Falle sieben: Die Instandhaltungsseiten des E I C A S sind im Flug nicht verfügbar.
+Falle acht: In der Plandarstellung ist die Karte nach geographisch Nord ausgerichtet und bewegt sich nicht mit dem Flugzeug.
+Falle neun: Der Lichtsensor ist eine Fotodiode und regelt die Helligkeit selbsttätig.
+Falle zehn: Eine fehlende Anzeige ist nicht automatisch ein Fehler der Anzeige. Folgen Sie der Datenkette.
+
+Zusammenfassung
+Fassen wir Teilmodul fünf Punkt eins zusammen.
+Eins. Das Grund T des klassischen Instrumentenbretts lebt in der Hauptfluganzeige weiter: Fluglage in der Mitte, Geschwindigkeit links, Höhe rechts, Kurs unten.
+Zwei. Die ersten Bildschirmcockpits hatten die Boeing sieben sechs sieben und sieben fünf sieben und der Airbus A dreihundertzehn, Anfang der achtziger Jahre.
+Drei. Ein vollständiges Fluginstrumentensystem hat für jeden Piloten eine Hauptflug und eine Navigationsanzeige, dazu zwei Bildschirme in der Mitte für Triebwerke und Systeme.
+Vier. Boeing nutzt E I C A S mit den Stufen Warnung, Vorsichtshinweis und Hinweis und den Betriebsarten Flugbetrieb, Zustand und Instandhaltung.
+Fünf. Airbus nutzt E C A M mit Flugwarnrechnern, Datenkonzentratoren und Anzeigesteuerrechnern und den Betriebsarten flugphasenbezogen, Hinweis, ausfallbezogen und Hand.
+Sechs. Farben haben feste Bedeutungen: Rot Warnung, Gelb Vorsicht, Grün normal, Türkis gewählte Werte und Maßnahmen, Magenta Flugmanagementdaten.
+Sieben. Umschaltlogik und Quellenwahl sorgen dafür, dass kein Einzelfehler wesentliche Informationen nimmt, und ein unabhängiges Bereitschaftsinstrument bleibt.
+Acht. Für die Instandhaltung: Tauschprüfung, eingebaute Selbstprüfung, Kühlung, Schutz vor elektrostatischer Entladung und Kontrolle der Softwarekonfiguration.
+Prüfen Sie sich jetzt selbst. Beschreiben Sie den Aufbau einer Hauptfluganzeige. Erklären Sie die drei Warnstufen des E I C A S und wie die Besatzung einen Vorsichtshinweis von einem Hinweis unterscheidet. Und erklären Sie, was beim A dreihundertzwanzig passiert, wenn die obere E C A M Anzeige ausfällt. Wenn Sie das können, beherrschen Sie dieses Teilmodul.

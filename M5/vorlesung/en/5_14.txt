@@ -1,0 +1,131 @@
+### 5.14 Electromagnetic Environment
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point fourteen, Electromagnetic Environment.
+The EASA syllabus lists: influence of the following phenomena on maintenance practices for electronic systems. E M C, electromagnetic compatibility. E M I, electromagnetic interference. H I R F, high intensity radiated field. And lightning and lightning protection.
+For the B two licence this is level two. Look carefully at the wording: influence on maintenance practices. The syllabus does not want you to design shielding. It wants you to understand the phenomena well enough to know why bonding straps, shields, gaskets, filters and wire separation exist, and why you must restore them exactly as designed after every maintenance task.
+
+Part one, the electromagnetic environment
+Every electric circuit is surrounded by fields. A voltage between two conductors creates an electric field. A current in a conductor creates a magnetic field. When voltages and currents change, these fields change, and at higher frequencies part of the energy leaves the circuit as electromagnetic radiation.
+The aircraft lives in an environment full of such energy. From outside come radio and television transmitters, radars on the ground, on ships and on other aircraft, lightning, and atmospheric noise. From inside come the aircraft's own radios and radars, generators, motors, switching power supplies, ignition systems, fluorescent lights, and the digital electronics themselves. And passengers bring their own portable electronic devices.
+The book gives historic examples where passenger electronics were suspected of causing navigation errors, such as a portable television that disturbed an Omega navigation receiver, and a laptop that caused interference during take off and landing.
+Modern aircraft are especially exposed for three reasons. First, more and more functions depend on electronics, including flight controls and engine control. Second, digital electronics work with low voltages and high speeds, so a small disturbance can flip a bit. Third, composite structures shield much less than aluminium.
+
+Definitions
+Electromagnetic interference, E M I, is any electromagnetic disturbance that degrades the performance of equipment. The book also uses radio frequency interference, R F I, for interference in the radio frequency range.
+Electromagnetic compatibility, E M C, is the ability of equipment to work correctly in its electromagnetic environment without itself causing unacceptable interference to anything else in that environment. So E M C has two sides.
+Emission: how much interference a unit produces. It must stay below specified limits.
+Susceptibility, or immunity: how much interference a unit can tolerate without malfunction. It must be above specified levels.
+E M C is achieved when every unit's emissions are below every other unit's susceptibility, with a safety margin.
+High intensity radiated field, H I R F, is the strong electromagnetic field from powerful external transmitters, which the aircraft flies through.
+Lightning is the most powerful electromagnetic event the aircraft meets, with both direct physical damage and indirect electrical effects.
+
+Conducted and radiated
+Interference travels in two ways.
+Conducted interference travels along wires: power supply lines, signal lines, and the ground and structure return paths.
+Radiated interference travels through space as electromagnetic waves, and is picked up by wires and circuits that act as antennas.
+Between these, there is also coupling at short range. Capacitive coupling, through the electric field between neighbouring wires. Inductive coupling, through the magnetic field of a current in a neighbouring wire. And common impedance coupling, when two circuits share a ground or return path.
+Equipment is tested for all of these. The common standard for avionics equipment testing is R T C A D O one sixty, E U R O C A E E D fourteen, Environmental Conditions and Test Procedures for Airborne Equipment. Conducted emissions are measured on the cables, radiated emissions in a shielded room with an antenna, often in an anechoic chamber whose walls absorb radio waves. Susceptibility is tested by injecting interference into the cables and by exposing the unit to strong fields. The book says L R Us are tested in an anechoic chamber using a transverse electromagnetic cell. These are actually two different test methods. A T E M cell is a closed box shaped transmission line that produces a uniform field for small items. An anechoic chamber is a room. This is a supplement for understanding.
+
+Part two, sources and effects of E M I
+Internal sources: the book names motors, generators, ignition systems, anti collision lights, and the A C power supply. Add to this switching power supplies, relays and solenoids switching inductive loads, fluorescent lamps, transmitters such as H F, V H F, satellite communication and weather radar, and digital circuits with fast clock edges.
+The book lists dirty components that emit strong fields, such as alternators, transformers and batteries, and clean components that are sensitive, such as avionics computers and navigation receivers. The principle of keeping dirty and clean apart is correct. A battery itself is not a strong source of interference, because it delivers direct current. The strong sources are those with rapidly changing currents.
+External sources: radio, television and radar transmitters, which lead us to H I R F. Atmospheric noise and lightning. And precipitation static.
+Precipitation static
+When the aircraft flies through rain, snow, ice crystals or dust, particles hitting the surface transfer charge to it. Friction with the air also charges the aircraft. The aircraft can charge up to very high voltages. The charge tries to leave the aircraft at sharp points and edges, as corona discharge. At night, you can sometimes see this as a blue glow on the windshield, the wing tips or the nose, called St Elmo's fire. Corona discharge produces broadband radio noise, which disturbs especially the low frequency, medium frequency, H F and V H F radios and the A D F. This is precipitation static, or P static.
+Static dischargers
+Static dischargers, also called static wicks, are installed on the trailing edges of the wings, the horizontal stabiliser and the fin, and sometimes on other extremities. They provide a controlled path for the charge to leave the aircraft at many sharp points with high resistance, so that the discharge is gentle and occurs away from the antennas, at a frequency and level that does not disturb the radios.
+Static dischargers are maintenance items. They must be complete, undamaged, and correctly bonded to the structure. Missing or broken dischargers can cause radio noise. Their bonding resistance is checked with a meter according to the maintenance manual.
+The book says that static wicks dissipate electromagnetic energy from lightning strikes. That is wrong. Static wicks are not designed for lightning. A lightning strike would destroy them. Their job is to discharge precipitation static. Lightning protection is a separate topic, which we will cover shortly.
+Effects of E M I
+E M I can show itself as audio noise in the radios and interphone, as spoking or snow on older C R T displays, as flickering or wrong indications, as erroneous data on data buses, as false warnings, as computer resets, and in the worst case as wrong commands to actuators. Many intermittent avionics faults that are hard to find are caused by interference, often after maintenance, when a shield, a bond or a filter was not restored correctly.
+
+Part three, protection measures
+Bonding
+Bonding means connecting all metal parts of the aircraft, the equipment cases, the mounting trays, the cable shields and the structure, with low resistance connections, so that they all have the same electrical potential. Bonding has several purposes.
+It provides a low resistance return path for electrical current.
+It provides a path for lightning current through the structure without sparking at joints.
+It prevents static charges from building up on isolated parts.
+It makes the structure and the equipment cases into an effective electromagnetic shield, and allows interference picked up on shields and filters to be diverted to ground.
+And it ensures that the antennas have a proper ground plane.
+Bonding is done by direct metal to metal contact at joints and mountings, and by bonding straps or jumpers across movable parts such as control surfaces, landing gear and engine mounts, and across shock mounts of equipment.
+The book says that all bonding connections must be clean and tight and that the resistance must not exceed zero point zero five ohms. That is a classic general value. Aircraft manuals often specify much lower values for particular connections, sometimes a few milliohms for equipment and lightning paths. Always use the value in the maintenance manual for that connection.
+Maintenance practice for bonding: remove paint, anodising and corrosion from the contact area before installing a bonding connection, use the specified hardware and washers, tighten to the specified torque, apply the specified corrosion protection afterwards, and measure the resistance with a low resistance ohmmeter, a milliohmmeter, using the four wire method. Never paint over a bonding surface before installation. Replace damaged or frayed bonding straps.
+
+Screening and shielding
+Screening, or shielding, encloses circuits or wires in a conductive layer that keeps fields out and in. The book describes the measures.
+Sensitive areas inside L R Us are enclosed in metal compartments bonded to the chassis. The whole L R U case forms a Faraday cage. Any opening in the case reduces its effectiveness, and the larger the opening compared to the wavelength, the more energy gets in. Ventilation holes are therefore made small or covered with mesh. For maintenance this means: every cover must be refitted with all its screws. A missing screw leaves a slot that can act as an antenna at high frequencies.
+Wires are shielded with braided or foil shields. Twisting signal wires as pairs cancels induced voltages, because each twist reverses the loop. Double shielded cables give better protection.
+The book mentions that for some sensitive circuits the shield is grounded at one end only, to avoid ground loops, which are circulating currents through the shield and the structure that create hum in audio circuits. That is correct for low frequency circuits. For high frequency and H I R F protection, shields must be grounded at both ends, and often at many points, with very short connections. The manufacturer decides which method is used for each cable, and you must restore it exactly.
+The shield termination is critical. A pigtail termination, where the shield braid is twisted into a wire and connected to a pin or a lug, has inductance and becomes ineffective at high frequencies. A three hundred and sixty degree termination, where the shield is clamped all around in a conductive connector backshell, keeps the shield closed up to very high frequencies. The book describes this in detail. Full backshells are heavier and more expensive and need care in maintenance, but they are necessary for H I R F protection.
+Connectors: E M C connectors have conductive shells and backshells, and some have built in filters or transient suppression diodes in each pin. The book mentions the M I L C three eight nine nine nine connector family. The book's statement that these connectors use a breech lock coupling applies only to one series of this family. Most common series use a threaded or bayonet coupling.
+E M C gaskets close the gaps between metal parts, such as covers and doors, in a conductive way. Types are knitted wire mesh gaskets, oriented wire mesh in silicone rubber, and conductive elastomers filled with silver, nickel or carbon particles. Conductive adhesives, greases and coatings complete the toolkit. For maintenance: inspect gaskets for damage, compression set and corrosion, replace them when the panel is opened if the manual requires it, and keep contact surfaces clean and unpainted. Displays can also have conductive transparent coatings or fine mesh in the glass.
+
+Filtering
+Every wire entering a shielded box can bring interference in or carry interference out. Filters on power and signal lines block it. The book describes the common method: small capacitors from each line to the case, which short high frequencies to ground, forming low pass filters. Better filters combine capacitors and inductors. The book correctly notes a limitation: the leads of a capacitor have inductance, so above a certain frequency the capacitor no longer works. That is why modern filters use feed through capacitors or surface mount capacitors with very short connections.
+
+Separation and routing
+Wires are grouped and routed according to their sensitivity and their interference potential. Power wires, especially A C and switching loads, are kept apart from sensitive signal and audio wires. Redundant systems are routed separately so that one damage or one interference event cannot affect both. The wiring manual specifies separation distances and routing categories.
+For maintenance: when you repair or replace wiring, use exactly the specified wire type, including shielded or twisted types, and restore the original routing, clamping and separation. Do not move wires into another bundle, do not add unshielded splices in shielded cables, and do not shorten or lengthen twisted pairs without restoring the twist. When you install new equipment through a modification, the E M C aspects have been assessed. Do not change the installation.
+
+Part four, high intensity radiated fields
+H I R F is the field from powerful transmitters: broadcast stations, radars at airports and military sites, ship radars, and radars on other aircraft. Near such a transmitter, the field strength can reach hundreds or even thousands of volts per metre.
+The H I R F frequency range considered for certification is ten kilohertz to forty gigahertz. The book says ten kilohertz to eighteen gigahertz and that the upper forty gigahertz limit was omitted. That was true for early guidance. Today's E A S A certification specification C S twenty five point one three one seven and the related acceptable means of compliance cover ten kilohertz to forty gigahertz.
+The book also says in one place that H I R F means interference from a ground based source, and elsewhere correctly that it comes from ground based, shipborne or airborne transmitters. The second statement is correct.
+H I R F differs from internal E M I and from E S D in that it comes from outside the aircraft and is a uniform wave field. It enters the aircraft through windows, doors, gaps, composite panels and antennas, induces currents in the wiring, and reaches the equipment through the cables and through apertures in the cases.
+Since the nineteen eighties, systems whose failure would be catastrophic, such as fly by wire flight controls and full authority engine controls, must be shown to work in a defined H I R F environment. Equipment is tested at high field strengths, and the aircraft installation is assessed or tested.
+The book discusses design points that are useful to understand. Low frequency H I R F, below about four hundred megahertz, mainly couples into the long aircraft cables, which act as antennas. Higher frequencies leak through small openings in equipment cases. Multilayer circuit boards with internal ground planes improved immunity a great deal compared with old double sided boards. Capacitor filters lose effectiveness at high frequencies. And pigtail shield terminations fail above a few hundred megahertz. The book's numbers for the shielding of holes are not consistent with each other, so do not learn them. The principle is: the bigger the opening relative to the wavelength, the more energy passes through.
+Maintenance influence: H I R F protection depends on the integrity of every shield, bond, backshell, gasket and filter. These are part of the certified design. A single missing bonding strap or a pigtail where a three hundred and sixty degree termination should be can remove the protection, without any immediate visible fault. Some manufacturers specify H I R F critical items and periodic inspections of them.
+
+Part five, lightning and lightning protection
+Lightning
+Lightning is a huge electrical discharge between clouds, within a cloud, or between cloud and ground, with potential differences of many millions of volts. The book says up to one hundred million volts. Peak currents are typically about twenty to thirty thousand amperes, and can exceed two hundred thousand amperes. The current rises within microseconds. Statistically, a commercial aircraft is struck about once a year. Most strikes happen in climb and descent, between about five and fifteen thousand feet, and the aircraft often triggers the strike itself.
+Attachment and zones
+Lightning attaches to the aircraft at one extremity, the nose, a wing tip, an engine nacelle or the fin tip, and leaves at another. As the aircraft moves forward, the channel stays in place in the air for a short time, so the attachment point sweeps back along the surface. This is called swept stroke.
+The aircraft surface is divided into lightning zones. Zone one is where the first attachment is likely, such as nose, wing tips and nacelles. Zone two is where the swept stroke is likely to reattach, behind zone one. Zone three is the rest of the surface, which carries the lightning current but is unlikely to have attachment. Each zone has letters A and B for the likelihood of the channel hanging on. The protection required depends on the zone.
+Direct effects
+Direct effects are the physical damage at the attachment points and along the current path: burn marks and pits, holes in thin skin, melted metal, damaged rivets and fasteners, delamination and burn through in composite panels, damage to radomes, antennas, lights and static wicks, and sparks at poorly bonded joints, which are especially dangerous in fuel tanks.
+Indirect effects
+Indirect effects are the electrical transients induced in the aircraft wiring by the lightning current flowing through the structure and by its strong, rapidly changing magnetic field. These transients can upset or damage avionics, even if the wiring is not hit directly. The book speaks of an electromagnetic pulse from lightning. In composite structures, which conduct less and shield less, the induced voltages are much higher.
+Lightning protection
+Protection measures include the following.
+A conductive outer skin and good bonding of all structural parts, so the current flows on the outside of the aircraft without sparking.
+On composite parts, an expanded metal foil or wire mesh, usually copper or aluminium, embedded in the outer layer, or conductive coatings, to carry the current. The book describes this. The Boeing seven eight seven and Airbus A three fifty with composite fuselages and wings have extensive lightning protection layers.
+Lightning diverter strips on radomes, which guide the current around the radome to the metal structure, without blocking the radar beam.
+Fuel tank protection: fasteners and joints designed to prevent sparks, sealants, and bonding of all pipes and components inside the tanks.
+Shielded and properly terminated cables, transient suppression devices at equipment inputs, and equipment tested to withstand the induced transients defined in D O one sixty.
+The book says that aircraft are equipped with lightning detection systems. Some aircraft have a dedicated lightning detector, but most rely on the weather radar to avoid thunderstorms.
+Maintenance after a lightning strike
+A lightning strike, reported by the crew or found during inspection, requires an unscheduled inspection according to the maintenance manual, in chapter five, unscheduled maintenance checks. The inspection looks for entry and exit points, follows the likely current path, checks radome, diverter strips, antennas, static dischargers, lights, flight control surfaces and their bonding straps, hinges and bearings, which can be welded or pitted by current, and checks composite parts for burns and delamination. On some aircraft, the compass system and avionics must also be checked, because the strong current can magnetise steel parts.
+After repair of composite parts, the lightning protection layer must be restored, and its continuity verified with an ohmmeter, as the book mentions.
+
+Errors and weak points in the source book
+One. The book says static wicks dissipate the energy of lightning strikes. Static wicks are for precipitation static. They are not lightning protection.
+Two. The book gives the H I R F range as ten kilohertz to eighteen gigahertz. Current certification covers ten kilohertz to forty gigahertz.
+Three. The book says once that H I R F comes from ground based sources only. It comes from ground, ship and airborne transmitters.
+Four. The book describes E M C testing in an anechoic chamber using a T E M cell. These are two different test methods.
+Five. The book lists batteries among the strong interference sources. Sources with fast changing currents, such as motors, generators and switching circuits, are the main ones.
+Six. The book says composite materials are mainly used in control surfaces and fairings. Modern aircraft have composite fuselages and wings.
+Seven. The book's numbers for shielding by holes are inconsistent. Learn the principle, not the numbers.
+Eight. The book applies the breech lock coupling to all M I L C three eight nine nine nine connectors. It applies to only one series.
+
+Exam traps
+Trap one: E M C means both low emission and sufficient immunity.
+Trap two: interference is conducted along wires or radiated through space.
+Trap three: static wicks reduce radio noise from precipitation static. They are not lightning protection.
+Trap four: the general bonding value in the book is zero point zero five ohms, but the manual's specific value applies.
+Trap five: a three hundred and sixty degree shield termination works at high frequencies, a pigtail does not.
+Trap six: H I R F covers ten kilohertz to forty gigahertz in current certification.
+Trap seven: direct lightning effects are physical damage, indirect effects are induced transients.
+Trap eight: composite structures need metal mesh or foil for lightning protection.
+Trap nine: after a lightning strike, an unscheduled inspection according to chapter five is required.
+
+Summary
+Let us sum up sub-module five point fourteen.
+One. The aircraft is exposed to internal and external electromagnetic energy, and modern digital and composite aircraft are especially sensitive.
+Two. E M C means the equipment neither emits too much interference nor is too susceptible to it.
+Three. Interference is conducted or radiated, and couples by capacitive, inductive and common impedance paths.
+Four. Precipitation static causes radio noise and is controlled by static dischargers.
+Five. Bonding, shielding with correct terminations, gaskets, filters and wire separation are the protection measures, and maintenance must restore them exactly.
+Six. H I R F from powerful transmitters is covered from ten kilohertz to forty gigahertz, and critical systems must be protected.
+Seven. Lightning has direct physical effects and indirect induced effects. Protection includes bonding, metal mesh in composites, diverter strips and transient protection.
+Eight. A lightning strike requires an unscheduled inspection of the current path, the surfaces and the systems.
+Now test yourself. Explain the difference between E M I and E M C. Name five maintenance actions that protect the E M C of an installation. And explain why static dischargers are not lightning protection. If you can do that, you have mastered this sub-module.

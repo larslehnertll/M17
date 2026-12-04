@@ -1,0 +1,136 @@
+### 5.3 Data Conversion
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point three, Data Conversion.
+The EASA syllabus lists: analogue data and digital data. Operation and application of analogue to digital and digital to analogue converters, inputs and outputs, and limitations of various types.
+For the B two licence this is level two. You need a general understanding of how the converters work, what their important characteristics are, and where they are used in the aircraft. You should be able to calculate resolution and accuracy, and you should know the main converter types.
+
+Part one, analogue and digital data
+The real world is analogue. Temperature, pressure, the position of a control surface, the speed of an engine shaft, the sound of a voice. All these quantities vary continuously. Between any two values there is an infinite number of intermediate values.
+An analogue signal represents such a quantity by a voltage or current that varies in the same continuous way. A thermocouple produces a voltage that rises smoothly with temperature. A potentiometer on a flap gives a voltage proportional to flap position. A synchro gives a set of alternating voltages whose ratio represents an angle.
+A digital signal represents the quantity by a number, written as a pattern of bits. It changes in steps. Between two neighbouring numbers there is nothing. The number of steps depends on the number of bits.
+A digital computer can only work with numbers. So whenever an analogue sensor is connected to a digital computer, an analogue to digital converter, A D C, is needed. And whenever a digital computer has to drive an analogue device, such as an analogue indicator, a servo motor or a loudspeaker, a digital to analogue converter, D A C, is needed.
+
+Analogue computers and digital computers
+Early aircraft such as the Boeing seven two seven used analogue computers. An analogue computer solves a problem by building an electrical model of it. Amplifiers, resistors, capacitors, synchros and servo motors add, multiply and integrate voltages. An air data computer of that era used bellows, gears, cams and synchros to compute altitude and airspeed.
+The disadvantage: the function is fixed in the hardware. To change the calculation, you must redesign the circuit. Analogue computers also drift with temperature and age and need regular calibration.
+A digital computer processes information in discrete steps according to a program stored in memory. To change the function, you change the program. One type of computer can be used in different applications and aircraft types by loading different software. Digital systems are lighter, smaller, faster, more accurate, and more reliable. They also reduce crew workload, because they can monitor and automate many tasks.
+
+Types of aircraft computers
+The source book classifies aircraft computers by their job. This classification is not a formal standard, but it is a useful way to think.
+Interactive computers exchange data with the crew. The flight management computer is the example. The crew enters data on the control display unit and the computer displays results and optimised flight profiles.
+Reference computers produce reference data for other systems. The inertial reference system is the example. It supplies attitude, heading, acceleration and position to the autopilot, the displays, the flight controls and many others.
+Storage computers record data for later use. The book names the electronic engine control monitor, which stores engine fault data for maintenance.
+Controlling computers control a system automatically. The flap slat electronics unit is the example. It controls and monitors flap and slat movement and protects against asymmetry and overspeed.
+Informational computers collect and present information to crew and maintenance. E I C A S is the example.
+Most real computers combine several of these roles. The flight management computer is interactive, but it also controls the autopilot, provides reference data and stores data.
+
+Digital system inputs and outputs
+A digital computer in the aircraft receives three kinds of input.
+Analogue inputs are continuously varying voltages from sensors, for example a flap position transmitter or a temperature probe. They go through an A D C.
+Digital inputs are data words from other computers, sent over a data bus such as A R I N C four two nine. They arrive as a series of high and low pulses. They go through a bus receiver, which converts the bus voltage levels into the logic levels of the computer.
+Discrete inputs are single on or off signals, for example from the air ground switch, a door switch, or a fire detector. A discrete is usually either ground or open, or twenty eight volts or open. An interface circuit converts it into the logic levels of the computer, typically plus five volts for logic one and zero volts for logic zero, or the reverse.
+Outputs are the same three kinds. Analogue outputs go through a D A C to drive analogue indicators or servos. Digital outputs go as data words on a bus. Discrete outputs switch a warning light, a relay or a valve. The book gives an example from a fire warning system: a high level discrete output switches on the fire light, while the fire bell circuit is activated by a low level output. So a discrete can be active high or active low. You must read the wiring diagram to know which.
+
+Part two, the characteristics of converters
+Before we look at how converters work, let us define the important characteristics. These are the typical exam questions.
+
+Resolution
+Resolution is the smallest change in the analogue value that the converter can distinguish. It depends on the number of bits. An n bit converter divides the full range into two to the power n steps.
+A four bit converter has sixteen steps. An eight bit converter has two hundred and fifty six steps. A twelve bit converter has four thousand and ninety six steps. A sixteen bit converter has sixty five thousand five hundred and thirty six steps.
+To find the size of one step, divide the full scale range by the number of steps. This step is called one least significant bit, L S B, or one quantisation level.
+Example: a twelve bit converter with a range of zero to ten volts. Ten volts divided by four thousand and ninety six is about two point four four millivolts. So the resolution is about two point four millivolts.
+Same converter with a range of zero to one hundred millivolts: one hundred millivolts divided by four thousand and ninety six is about zero point zero two four millivolts, or twenty four microvolts.
+Resolution is often also given as a percentage. One step out of four thousand and ninety six is about zero point zero two four percent. One step out of two hundred and fifty six is about zero point four percent.
+Narrowing the input range improves the resolution in volts. But there is a practical limit: if one step becomes smaller than the electrical noise in the system, the last bits just flicker randomly. There is no point in resolving signals below the noise level.
+
+Quantisation error
+Because the A D C can only output whole steps, there is always a small difference between the true analogue value and the digital value. This is the quantisation error. At best it is plus or minus half a step, half an L S B. More bits mean smaller steps and therefore smaller quantisation error.
+Example from the book: a four bit converter divides a five volt range into sixteen steps. One step is about zero point three one volts. Half a step is about zero point one six volts, which is about three point one percent of full scale. That is why a four bit converter is described as having an accuracy of about plus or minus three percent. An eight bit converter gets half a step of about zero point two percent. This is the value the book gives for an eight bit converter.
+
+Accuracy
+Accuracy is the comparison of the actual output with the expected output. It includes quantisation error, but also offset errors, gain errors and non linearity of the circuit. It is usually expressed as a percentage of full scale.
+Example from the book: a converter with a full scale output of ten volts and an accuracy of plus or minus zero point one percent. The maximum error is ten volts times zero point zero zero one, which is ten millivolts.
+Important: resolution and accuracy are not the same thing. A sixteen bit converter has very fine resolution. But if its reference voltage is wrong by one percent, its accuracy is only one percent. Fine resolution does not guarantee accuracy.
+
+Sampling rate
+An A D C does not measure continuously. It takes samples at regular intervals, controlled by a clock. The number of samples per second is the sampling rate.
+A rule that is not in the book, but very useful, is the sampling theorem, also called the Nyquist criterion. The sampling rate must be at least twice the highest frequency in the signal. If you sample too slowly, fast changes are lost, and worse, they can appear as false low frequency signals. This effect is called aliasing. That is why A D Cs have a low pass filter in front of them, the anti aliasing filter.
+
+Conversion time and latency
+Conversion time is how long the converter needs to produce one result. Latency is the delay from the moment of sampling until the digital value is available. The book correctly notes that latency is not the same as sampling rate. A converter can take many samples per second and still deliver each result with some delay. In a flight control loop, latency matters, because delay in a control loop can cause instability.
+
+Part three, digital to analogue converters
+We look at the D A C first, because many A D Cs contain a D A C.
+A D A C receives a binary number and produces a voltage or current proportional to it. If one L S B equals ten millivolts, then the number one hundred produces one volt.
+The output of a D A C is not smooth. It is a staircase, one step for each new value. A reconstruction filter, which is a low pass filter, smooths the steps into a continuous waveform. This is how an aircraft audio system or an in flight entertainment system turns digital audio back into sound.
+
+The binary weighted resistor D A C
+This type is a supplement to the book, but it is the classic exam example. Each bit controls a switch that connects a resistor to a summing amplifier. The resistor for the most significant bit has the lowest value, for example R. The next bit has two R, the next four R, the next eight R, and so on. So each bit contributes a current that is half of the bit before. The summing amplifier adds the currents and produces the output voltage.
+The problem: for many bits you need a very wide range of precise resistor values. For a twelve bit converter the largest resistor is two thousand and forty eight times the smallest. That is difficult to manufacture accurately.
+
+The R two R ladder D A C
+The solution is the R two R ladder. It uses only two resistor values, R and two R, arranged in a ladder network. Each bit switches its two R resistor between the reference voltage and ground. The ladder automatically divides the current by two at each stage. Because only two values are needed, it is easy to make precise resistors on a chip. This is the most common D A C structure.
+
+Part four, analogue to digital converters
+An A D C must find the binary number that best represents the input voltage. There are several methods. They differ in speed, accuracy, cost and complexity.
+
+The counter or ramp converter
+This is the simplest type, and it is what the book describes under the name integrating converter. A counter counts clock pulses from zero upward. The counter output drives a D A C, which produces a rising staircase or ramp voltage. A comparator compares this ramp with the input voltage. As soon as the ramp reaches the input voltage, the comparator switches and stops the counter. The count is now the digital value of the input.
+Advantage: simple. Disadvantage: slow, and the conversion time depends on the input. A large input takes many clock pulses. For a twelve bit converter, up to four thousand and ninety six pulses.
+A variation is the tracking converter. Its counter counts up or down and follows the input continuously. It is fast once it has locked on, but slow after a sudden large change.
+
+The successive approximation converter
+This is the most common type in aircraft computers. It works like a game of guessing a number with yes and no answers.
+First it sets the most significant bit and asks the comparator: is the input larger than half of full scale? If yes, the bit stays set. If no, it is cleared. Then it sets the next bit and asks again. And so on, bit by bit, down to the least significant bit.
+A twelve bit successive approximation converter needs exactly twelve steps, no matter what the input is. That makes it much faster than the counter type, with a fixed conversion time and good accuracy.
+
+The flash or parallel converter
+The flash converter uses one comparator for every possible step. A three bit flash converter needs seven comparators, an eight bit one needs two hundred and fifty five. All comparators work at the same time, and an encoder turns their outputs into a binary number. It is the fastest type, because the conversion happens in one step. But it needs many components and much power. It is used where very high speed is needed, for example in radar and video systems.
+
+The dual slope integrating converter
+A true integrating converter, which is a supplement to the book, works differently. An integrator, a capacitor with an operational amplifier, is charged by the input voltage for a fixed time. Then it is discharged by a known reference voltage, and the time to discharge is counted. The count is proportional to the input. Because it integrates the input over time, noise and interference average out. It is very accurate and very resistant to noise, but slow. It is used in digital multimeters and in measuring instruments.
+The book describes the integrating converter with a ramp and a counter that stops when the ramp equals the input. That description mixes two types. The rising ramp and counter belong to the counter converter. The true integrating converter charges and discharges a capacitor. Remember the key words: successive approximation is fast and common, flash is fastest, dual slope integrating is most accurate and noise resistant, counter ramp is simplest and slowest.
+
+Part five, aircraft applications and special converters
+Analogue inputs to an aircraft computer come from many sensors. Thermocouples for exhaust gas temperature, resistance temperature probes for oil and air temperature, pressure transducers, potentiometers and linear variable differential transformers for positions, and tachometer generators or magnetic pick ups for speeds.
+Many angular positions in aircraft are transmitted by synchros and resolvers. To bring them into a digital computer, a special converter is used, the synchro to digital converter, or resolver to digital converter. And in the other direction, a digital to synchro converter can drive a synchro based indicator from a digital computer. This is a supplement to the book, but you will meet these converters in many avionics units.
+D A Cs drive analogue indicators, provide signals to servo valves and torque motors, and reproduce audio in communication and entertainment systems.
+The book points out that every conversion introduces errors and noise, and that these accumulate if a signal is converted several times. A digital audio signal that is converted to analogue and back again several times loses quality each time. Modern systems therefore keep signals digital as long as possible and convert only at the very end.
+
+Limitations of various types
+Let us collect the limitations, because the syllabus asks for them explicitly.
+Resolution is limited by the number of bits.
+Accuracy is limited by quantisation error, by the accuracy of the reference voltage, by offset, gain and non linearity errors, and by temperature drift.
+Speed is limited by the conversion method. Counter types are slow. Successive approximation is medium. Flash is fast. Dual slope is slow.
+The sampling rate limits the highest frequency that can be captured. Without a filter, aliasing occurs.
+Noise sets a lower limit to what can usefully be resolved.
+Latency adds delay in control loops.
+And finally, cost and complexity rise with bits and speed.
+
+Errors and weak points in the source book
+One. The book says a twelve bit converter on a zero to ten volt range has a resolution of zero point two five millivolts, and on a zero to one hundred millivolt range zero point zero zero two five millivolts. Both values are wrong by a factor of about ten. Correct is about two point four four millivolts and about zero point zero two four millivolts, because the range is divided by four thousand and ninety six.
+Two. The book describes an integrating A D C as a direct comparison converter with a ramp and a counter. That is a mix up. The ramp with counter is the counter or staircase converter. A true integrating converter charges and discharges a capacitor and measures the time.
+Three. The book claims that early air traffic control radios had background static because of low resolution A D Cs. That is not right. Early radios were completely analogue and had no A D C at all. Their noise came from the radio channel and the analogue circuits.
+Four. The book suggests that D A Cs directly control aircraft control surfaces. In reality the D A C provides a small control signal to a servo valve or actuator control electronics. The power comes from hydraulics or electric motors.
+Five. The book mixes the terms accuracy and resolution in its notes. Keep them apart: resolution is the step size, accuracy is how close the result is to the truth.
+
+Exam traps
+Trap one: number of steps equals two to the power n. Resolution equals full scale divided by two to the power n.
+Trap two: quantisation error is plus or minus half an L S B.
+Trap three: more bits mean better resolution, but not automatically better accuracy.
+Trap four: successive approximation needs n steps for n bits, independent of the input value.
+Trap five: the flash converter is the fastest and needs two to the power n minus one comparators.
+Trap six: the dual slope integrating converter is slow but very accurate and suppresses noise.
+Trap seven: a discrete input is a single on or off signal, a digital input is a data word on a bus.
+Trap eight: the reconstruction filter smooths the staircase output of a D A C.
+
+Summary
+Let us sum up sub-module five point three.
+One. The real world is analogue, computers are digital, so A D Cs and D A Cs are needed at the interfaces.
+Two. A digital computer receives analogue, digital and discrete inputs and produces the same three types of output.
+Three. Resolution depends on the number of bits: full scale divided by two to the power n.
+Four. Accuracy includes quantisation error of half an L S B plus circuit errors.
+Five. The sampling rate must be at least twice the highest signal frequency, otherwise aliasing occurs.
+Six. D A Cs are usually built as R two R ladders and need a reconstruction filter.
+Seven. A D C types: counter ramp simple and slow, successive approximation common and fixed time, flash fastest, dual slope most accurate.
+Eight. Synchro to digital converters link classic angular transmitters to digital computers.
+Now test yourself. Calculate the resolution of an eight bit converter on a zero to five volt range. You should get about nineteen point five millivolts. Explain how a successive approximation converter works. And name three limitations of converters. If you can do that, you have mastered this sub-module.

@@ -1,0 +1,106 @@
+### 5.8 Integrierte Schaltungen
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt acht, Integrierte Schaltungen.
+Der Lehrplan nennt: Arbeitsweise und Anwendung von Codierern und Decodierern, Funktion der Codiererarten, Anwendungen der mittleren, großen und sehr großen Integration.
+Diesen Punkt gibt es nur für B zwei, mit Stufe zwei.
+
+Teil eins, was ist eine integrierte Schaltung
+Eine integrierte Schaltung ist eine vollständige elektronische Schaltung auf einem einzigen Plättchen aus Halbleitermaterial, meist Silizium. Transistoren, Dioden, Widerstände und Verbindungen werden gemeinsam in wenigen Herstellungsschritten erzeugt.
+Die Herstellung beginnt mit einer dünnen Siliziumscheibe. In vielen Schritten werden darauf Schichten aufgebracht, mit Licht durch Masken belichtet, geätzt und mit Fremdatomen dotiert. So entstehen auf einer Scheibe hunderte gleiche Schaltungen. Die Scheibe wird zersägt, die einzelnen Plättchen werden geprüft, in ein Gehäuse gesetzt und mit feinen Drähten mit den Anschlüssen verbunden.
+Gehäuse gibt es in vielen Bauformen. Das klassische Gehäuse hat zwei Reihen von Anschlussbeinen für die Durchsteckmontage. Moderne Gehäuse sind für die Oberflächenmontage gemacht, mit Anschlüssen an den Seiten oder mit Lotkugeln unter dem Gehäuse. Kennzeichnung: Eine Kerbe oder ein Punkt markiert Anschluss eins. Von oben gesehen wird gegen den Uhrzeigersinn gezählt.
+Integrierte Schaltungen enthalten keine Software. Sie sind Hardware. Ein Speicherchip kann Software enthalten, und ein Prozessor kann sie ausführen, aber das ist etwas anderes.
+
+Teil zwei, Integrationsgrade
+Man ordnet integrierte Schaltungen nach der Zahl der Gatter.
+Kleine Integration: bis etwa zehn Gatter. Beispiele sind einzelne Gatterbausteine mit vier Nicht Und Gattern oder sechs Umkehrern.
+Mittlere Integration: etwa zehn bis hundert Gatter. Beispiele sind Zähler, Decodierer, Multiplexer, Addierer und Register.
+Große Integration: etwa hundert bis zehntausend Gatter. Beispiele sind frühe Mikroprozessoren und Speicherchips.
+Sehr große Integration: über zehntausend Gatter. Beispiele sind moderne Prozessoren, große Speicher und Grafikchips.
+Gordon Moore sagte voraus, dass sich die Zahl der Transistoren auf einem Chip regelmäßig verdoppelt. Seit neunzehnhundertfünfundsiebzig gilt eine Verdopplung etwa alle zwei Jahre. Diese Regel heißt Mooresches Gesetz.
+Kundenspezifische und programmierbare Schaltungen
+Eine anwendungsspezifische integrierte Schaltung wird für eine bestimmte Aufgabe entworfen. Sie ist in großer Stückzahl billig und sparsam, aber die Entwicklung ist teuer und Änderungen sind nicht möglich.
+Ein feldprogrammierbares Gatterfeld enthält viele frei verschaltbare Logikblöcke. Die Schaltung wird durch Laden einer Konfiguration festgelegt. In der Avionik sind solche Bausteine sehr verbreitet.
+Für komplexe Hardware dieser Art gilt in der Luftfahrt die Richtlinie D O zweihundertvierundfünfzig. Sie regelt den Entwicklungsnachweis ähnlich wie die Softwarerichtlinie, die wir in Teilmodul fünf Punkt dreizehn besprechen.
+
+Teil drei, Logikfamilien
+Die Transistor Transistor Logik arbeitet mit bipolaren Transistoren und fünf Volt. Sie ist robust und schnell, braucht aber viel Strom.
+Die Logik mit komplementären Metalloxid Halbleitern nutzt Feldeffekttransistoren. Sie braucht im Ruhezustand fast keinen Strom und kann mit vielen Versorgungsspannungen arbeiten. Sie ist heute die vorherrschende Technik. Ihr Nachteil: Die sehr dünnen Isolierschichten der Feldeffekttransistoren sind extrem empfindlich gegen elektrostatische Entladung.
+Die emittergekoppelte Logik ist sehr schnell, braucht aber viel Strom und wird nur in Sonderfällen eingesetzt.
+
+Teil vier, Schaltungen mittlerer Integration
+Addierer
+Ein Halbaddierer addiert zwei Bit. Er hat zwei Ausgänge, die Summe und den Übertrag. Die Summe ist ein Exklusiv Oder der Eingänge, der Übertrag ein Und.
+Ein Volladdierer addiert zwei Bit und einen Übertrag aus der vorigen Stelle. Er besteht aus zwei Halbaddierern und einem Oder Gatter. Mehrere Volladdierer hintereinander ergeben ein Addierwerk für mehrstellige Zahlen.
+Kippglieder
+Ein Kippglied ist ein Speicher für ein Bit. Es hat zwei stabile Zustände und bleibt in seinem Zustand, bis es umgeschaltet wird.
+Das Setz Rücksetz Kippglied hat einen Setzeingang und einen Rücksetzeingang. Setzen ergibt eins, Rücksetzen null. Beide gleichzeitig ist ein verbotener Zustand.
+Das Datenkippglied übernimmt bei der Taktflanke den Wert am Dateneingang. Es ist der Grundbaustein von Registern.
+Das J K Kippglied hat zwei Eingänge. Es verhält sich wie das Setz Rücksetz Kippglied, aber der Zustand mit beiden Eingängen eins ist erlaubt. Dann kippt der Ausgang bei jedem Takt in den anderen Zustand.
+Das Kippglied mit Umschalteingang, auch T Kippglied genannt, kippt bei jedem Takt um, wenn sein Eingang eins ist. Es teilt die Taktfrequenz durch zwei.
+Zähler und Register
+Mehrere Kippglieder hintereinander ergeben einen Zähler. Jedes Kippglied teilt durch zwei. Vier Kippglieder zählen von null bis fünfzehn. Beim asynchronen Zähler treibt jedes Kippglied das nächste. Beim synchronen Zähler bekommen alle gleichzeitig den Takt.
+Mehrere Datenkippglieder nebeneinander ergeben ein Register. Mehrere hintereinander mit gemeinsamem Takt ergeben ein Schieberegister.
+
+Teil fünf, Decodierer
+Ein Decodierer setzt einen Code in eine Auswahl von Ausgängen um. Ein Decodierer mit n Eingängen hat bis zu zwei hoch n Ausgänge. Für jede Eingangskombination wird genau ein Ausgang aktiv.
+Beispiel: Ein Decodierer von zwei auf vier. Bei Eingang null null ist Ausgang null aktiv, bei null eins Ausgang eins, bei eins null Ausgang zwei, bei eins eins Ausgang drei. Aufgebaut ist er aus Umkehrern und vier Und Gattern.
+Ein Decodierer von drei auf acht hat acht Ausgänge, einer von vier auf sechzehn hat sechzehn.
+Ein Sonderfall ist der B C D Dezimal Decodierer von vier auf zehn. Er hat vier Eingänge, nutzt aber nur zehn der sechzehn möglichen Kombinationen.
+Decodierer werden zur Adressauswahl genutzt. Die oberen Adressbits wählen über einen Decodierer den Speicherchip aus, der angesprochen wird.
+Siebensegmentdecodierer
+Eine Siebensegmentanzeige hat sieben Leuchtbalken, bezeichnet mit a bis g. Segment a ist oben, b oben rechts, c unten rechts, d unten, e unten links, f oben links und g in der Mitte. Ein Siebensegmentdecodierer wandelt eine B C D Ziffer in die passenden Segmente um.
+Die Ziffer eins besteht aus den Segmenten b und c, also den beiden rechten Balken. Die Ziffer acht nutzt alle sieben Segmente. Die Ziffer null alle außer g.
+
+Teil sechs, Codierer
+Ein Codierer macht das Gegenteil. Er setzt einen aktiven Eingang in einen Code um. Ein Codierer von acht auf drei hat acht Eingänge und gibt die Nummer des aktiven Eingangs als dreistellige Dualzahl aus. Ein Dezimal B C D Codierer setzt eine gedrückte Taste von null bis neun in einen B C D Code um.
+Ein Problem entsteht, wenn mehrere Eingänge gleichzeitig aktiv sind. Ein einfacher Codierer gibt dann Unsinn aus. Ein Prioritätscodierer gibt die Nummer des höchsten aktiven Eingangs aus. Ein bekanntes Beispiel ist der Baustein vierundsiebzig hundertsiebenundvierzig, ein Prioritätscodierer von zehn auf vier. Prioritätscodierer werden auch zur Bewertung von Unterbrechungsanforderungen benutzt.
+Weg und Winkelcodierer
+Der Lehrplan spricht von der Funktion der Codiererarten. Dazu gehören auch Codierer, die eine mechanische Stellung in einen digitalen Wert umsetzen.
+Ein Drehgeber gibt Impulse aus, wenn eine Welle gedreht wird. Ein Zähler zählt die Impulse. Mit zwei versetzten Spuren erkennt man auch die Richtung. Drehgeber findet man in Bedienknöpfen im Cockpit, etwa für Kurs und Höhenwahl.
+Ein Absolutwertgeber gibt für jede Stellung einen eindeutigen Code aus, auch nach dem Einschalten. Er hat eine Codescheibe mit mehreren Spuren, die optisch oder über Kontakte abgetastet werden.
+Bei solchen Codescheiben nutzt man den Gray Code. Bei ihm ändert sich von einer Stellung zur nächsten immer nur ein Bit. Bei einem normalen Dualcode würden sich beim Übergang von sieben auf acht vier Bit gleichzeitig ändern, und kleine Ungenauigkeiten würden für einen Moment völlig falsche Werte liefern. Beim Gray Code kann der Fehler höchstens eine Stufe betragen.
+Ein Luftfahrtbeispiel ist der Höhencodierer für den Transponder. Er verwendet einen besonderen Gray Code, den Gillham Code, und gibt die Druckhöhe in Stufen von hundert Fuß an den Transponder weiter.
+
+Teil sieben, Vergleicher
+Ein digitaler Vergleicher vergleicht zwei Dualzahlen und gibt aus, ob A gleich B, A größer als B oder A kleiner als B ist. Die Gleichheit prüft man mit Exklusiv Nicht Oder Gattern für jedes Bitpaar und einem Und Gatter über alle Ergebnisse.
+
+Teil acht, integrierte Schaltungen in der Praxis
+Wo begegnen Ihnen diese Bausteine im Flugzeug?
+In jedem Avionikrechner sitzen Prozessoren, Speicher und programmierbare Logikbausteine sehr großer Integration. Daneben finden Sie auf den Baugruppen noch heute Bausteine mittlerer Integration: Pufferbausteine für Busse, Decodierer zur Adressauswahl, Leitungstreiber und Leitungsempfänger für A R I N C vier zwei neun und Schieberegister.
+In Bedientafeln und Funkbediengeräten finden Sie Drehgeber, Codierer für Tasten und Treiber für Ziffernanzeigen.
+Im Höhenmesser oder Luftwerterechner sitzt der Höhencodierer, der dem Transponder die Druckhöhe liefert.
+Austausch und Reparatur
+Auf Linienwartungsebene werden integrierte Schaltungen nicht einzeln getauscht. Das ganze Gerät wird gewechselt und in der Werkstatt repariert. Dort gilt: Bauteile nur mit Erdungsarmband handhaben, Ersatzteile nur aus zugelassenen Quellen beziehen und auf gefälschte Bauteile achten. Gefälschte Chips sind ein ernstes Problem in der Luftfahrt. Sie sehen aus wie das Original, halten aber Temperatur oder Lebensdauer nicht aus.
+Veralterung
+Integrierte Schaltungen werden oft nach wenigen Jahren nicht mehr hergestellt. Ein Flugzeug fliegt aber dreißig Jahre. Hersteller von Avionik müssen deshalb Bauteilvorräte anlegen oder Geräte neu konstruieren. Eine neue Konstruktion bedeutet neue Teilenummern, neue Prüfungen und manchmal neue Software. Deshalb finden Sie im Teilekatalog oft mehrere austauschbare Fassungen eines Gerätes mit Hinweisen zur Austauschbarkeit.
+
+Ein Beispiel zum Decodierer
+Ein Rechner hat sechzehn Adressleitungen und vier Speicherchips mit je sechzehn Kibibyte. Die zwei höchsten Adressleitungen gehen auf einen Decodierer von zwei auf vier. Jeder Ausgang des Decodierers gibt einen Speicherchip frei. Die restlichen vierzehn Adressleitungen gehen an alle Chips gemeinsam und wählen die Zelle innerhalb des Chips. Liegen die beiden oberen Leitungen auf null null, ist Chip eins aktiv, bei null eins Chip zwei, und so weiter. So entsteht aus vier kleinen Speichern ein zusammenhängender Speicher von vierundsechzig Kibibyte. Genau diese Anwendung meint der Lehrplan, wenn er nach Decodierern fragt.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch zeigt die Ziffer eins der Siebensegmentanzeige mit den Segmenten b und e. Richtig sind b und c, die beiden rechten Segmente.
+Zwei. Im Buch steht bei der Zahl der Decodiererausgänge ein Ausdruck, der wie zwanzig gelesen werden kann. Gemeint ist zwei hoch n.
+Drei. Das Buch gibt das Mooresche Gesetz mit einer Verdopplung jedes Jahr an. Das war Moores erste Aussage von neunzehnhundertfünfundsechzig. Seit neunzehnhundertfünfundsiebzig gilt etwa alle zwei Jahre.
+Vier. Das Buch erweckt den Eindruck, integrierte Schaltungen enthielten Software. Sie sind Hardware. Software steht in Speicherbausteinen.
+Fünf. Das Buch nennt die Logik mit komplementären Metalloxid Halbleitern widerstandsfähig. Gegen elektrostatische Entladung ist sie im Gegenteil besonders empfindlich.
+Sechs. Die Angaben zur Chipgröße im Buch sind veraltet.
+Sieben. Das Buch erklärt die Codiererarten kaum, obwohl der Lehrplan es verlangt. Diese Vorlesung ergänzt Drehgeber, Absolutwertgeber, Gray Code und Höhencodierer.
+
+Prüfungsfallen
+Falle eins: Ein Decodierer mit n Eingängen hat bis zu zwei hoch n Ausgänge.
+Falle zwei: Der B C D Dezimal Decodierer hat vier Eingänge und zehn Ausgänge.
+Falle drei: Die Ziffer eins in der Siebensegmentanzeige sind die Segmente b und c.
+Falle vier: Der Prioritätscodierer gibt den höchsten aktiven Eingang aus.
+Falle fünf: Beim Gray Code ändert sich je Schritt nur ein Bit.
+Falle sechs: Mittlere Integration heißt etwa zehn bis hundert Gatter.
+Falle sieben: Die Logik mit komplementären Metalloxid Halbleitern ist sehr empfindlich gegen elektrostatische Entladung.
+
+Zusammenfassung
+Eins. Eine integrierte Schaltung ist eine ganze Schaltung auf einem Siliziumplättchen.
+Zwei. Integrationsgrade: klein, mittel, groß und sehr groß, nach der Zahl der Gatter.
+Drei. Nach dem Mooreschen Gesetz verdoppelt sich die Transistorzahl etwa alle zwei Jahre.
+Vier. Addierer, Kippglieder, Zähler und Register sind typische Bausteine mittlerer Integration.
+Fünf. Decodierer setzen einen Code in einen aktiven Ausgang um, Codierer einen aktiven Eingang in einen Code.
+Sechs. Prioritätscodierer werten den höchsten Eingang aus.
+Sieben. Weg und Winkelcodierer nutzen oft den Gray Code. Der Höhencodierer nutzt den Gillham Code.
+Acht. Das Buch hat Fehler bei der Siebensegmentanzeige, beim Mooreschen Gesetz und zur Empfindlichkeit gegen elektrostatische Entladung.
+Prüfen Sie sich selbst. Wie viele Ausgänge hat ein Decodierer mit drei Eingängen? Welche Segmente leuchten bei der Ziffer sieben? Und warum verwendet man auf Codescheiben den Gray Code? Bei der Ziffer sieben leuchten die Segmente a, b und c.

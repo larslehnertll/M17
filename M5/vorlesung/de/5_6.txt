@@ -1,0 +1,115 @@
+### 5.6 Grundaufbau des Rechners
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt sechs, Grundaufbau des Rechners.
+Der Lehrplan hat zwei Teile. Teil a: Rechnerbegriffe wie Bit, Byte, Software, Hardware, Zentraleinheit, integrierte Schaltung sowie die verschiedenen Speicherarten wie Schreib Lese Speicher, Festwertspeicher und programmierbarer Festwertspeicher. Dazu die Rechnertechnik, wie sie in Flugzeugsystemen angewendet wird. Für B zwei kommt mehr dazu: Arbeitsweise, Aufbau und Schnittstellen der Hauptbaugruppen eines Mikrocomputers einschließlich der Bussysteme, die Informationen in Befehlsworten mit einer oder mehreren Adressen, Speicherbegriffe, die Arbeitsweise typischer Speicherbausteine sowie Arbeitsweise, Vor und Nachteile der verschiedenen Datenspeichersysteme.
+Teil b: Rechnertechnik in Flugzeugsystemen.
+Für B zwei gilt in beiden Teilen Stufe zwei.
+
+Teil eins, Grundbegriffe
+Hardware, Software, Firmware
+Hardware ist alles, was man anfassen kann: Gehäuse, Platinen, Chips, Stecker, Bildschirm, Tastatur.
+Software ist die Gesamtheit der Programme und Daten. Sie sagt der Hardware, was sie tun soll. Ohne Software ist ein Rechner nutzlos.
+Firmware ist Software, die fest in einem Festwertspeicher der Hardware sitzt, zum Beispiel das Startprogramm eines Rechners oder das Programm einer Anzeigeeinheit. Sie liegt also zwischen Hardware und Software.
+Bit, Halbbyte, Byte, Wort
+Ein Bit ist die kleinste Informationseinheit, null oder eins.
+Vier Bit sind ein Halbbyte. Ein Halbbyte entspricht genau einer Sechzehnerziffer.
+Acht Bit sind ein Byte. Ein Byte kann zweihundertsechsundfünfzig Werte annehmen und zum Beispiel ein Schriftzeichen darstellen.
+Ein Wort ist die Datenmenge, die ein Prozessor in einem Schritt verarbeitet. Die Wortlänge hängt vom Prozessor ab. Frühe Mikroprozessoren hatten acht Bit, später sechzehn und zweiunddreißig, heutige Rechner meist vierundsechzig Bit. Wortlänge ist also keine feste Größe.
+Vorsätze
+Bei Speichergrößen gibt es zwei Zählweisen. Nach der internationalen Normung bedeutet Kilo genau tausend, Mega eine Million, Giga eine Milliarde. In der Rechnertechnik wurde lange mit Zweierpotenzen gerechnet. Ein Kilobyte waren tausendvierundzwanzig Byte, also zwei hoch zehn. Um Verwechslungen zu vermeiden, gibt es heute eigene Vorsätze für Zweierpotenzen, Kibi, Mebi und Gibi. Ein Kibibyte sind tausendvierundzwanzig Byte. In der Prüfung sollten Sie beide Bedeutungen kennen.
+
+Teil zwei, der Aufbau eines Mikrocomputers
+Ein Mikrocomputer hat vier Hauptbaugruppen: die Zentraleinheit, den Hauptspeicher, die Ein und Ausgabebausteine und das Bussystem, das sie verbindet. Dazu kommen Taktgeber und Stromversorgung.
+Die Zentraleinheit
+Die Zentraleinheit, also der Prozessor, führt die Befehle aus. Sie enthält das Rechenwerk, das Steuerwerk und die Register. Das Rechenwerk führt Rechen und Logikoperationen aus. Das Steuerwerk holt die Befehle, entschlüsselt sie und steuert den Ablauf. Die Register sind kleine, sehr schnelle Speicherplätze im Prozessor.
+Wichtige Register sind der Befehlszähler, der die Adresse des nächsten Befehls enthält, das Befehlsregister, das den aktuellen Befehl hält, der Akkumulator, der Rechenergebnisse aufnimmt, das Zustandsregister mit den Kennzeichenbits wie Null, Übertrag und Vorzeichen, und der Stapelzeiger, der auf den Stapelspeicher zeigt.
+Wichtig: Der Hauptspeicher gehört nicht zur Zentraleinheit. Er ist eine eigene Baugruppe, die über die Busse angeschlossen ist.
+Der Hauptspeicher
+Der Hauptspeicher enthält die Programme und Daten, mit denen der Prozessor gerade arbeitet. Jede Speicherzelle hat eine Adresse.
+Die Ein und Ausgabe
+Die Ein und Ausgabebausteine verbinden den Rechner mit der Außenwelt: mit Fühlern über Analog Digital Wandler, mit anderen Rechnern über Datenbusse, mit Anzeigen und Stellgliedern über Digital Analog Wandler und Treiber.
+Die drei Busse
+Innerhalb des Rechners gibt es drei Busse.
+Der Adressbus führt die Adresse vom Prozessor zu Speicher und Ein und Ausgabe. Er ist einseitig gerichtet. Mit n Adressleitungen kann man zwei hoch n Speicherzellen ansprechen. Sechzehn Leitungen ergeben fünfundsechzigtausendfünfhundertsechsunddreißig Adressen, also vierundsechzig Kibibyte. Zwanzig Leitungen ergeben ein Mebibyte, zweiunddreißig Leitungen vier Gibibyte.
+Der Datenbus überträgt die Daten. Er ist zweiseitig gerichtet, denn der Prozessor liest und schreibt. Seine Breite entspricht meist der Wortlänge.
+Der Steuerbus führt die Steuersignale wie Lesen, Schreiben, Taktsignal, Unterbrechungsanforderung und Rücksetzen.
+Die Breite dieser Busse ist keine feste Zahl. Ein alter Achtbitrechner hatte typischerweise sechzehn Adressleitungen und acht Datenleitungen. Heutige Rechner haben viel breitere Busse.
+
+Teil drei, der Befehlsablauf
+Ein Rechner arbeitet in einem ständigen Kreislauf aus Holen, Entschlüsseln und Ausführen.
+Holen: Der Befehlszähler legt seine Adresse auf den Adressbus, der Speicher liefert den Befehl über den Datenbus ins Befehlsregister, und der Befehlszähler wird erhöht.
+Entschlüsseln: Das Steuerwerk erkennt, welcher Befehl es ist und welche Daten er braucht.
+Ausführen: Das Rechenwerk führt die Operation aus, und das Ergebnis wird in ein Register oder in den Speicher geschrieben.
+Dann beginnt der Kreislauf von vorn. Ein Sprungbefehl lädt eine neue Adresse in den Befehlszähler, und das Programm läuft an anderer Stelle weiter.
+
+Teil vier, Befehlsworte
+Ein Befehlswort besteht aus dem Operationscode und einem oder mehreren Adressteilen. Der Operationscode sagt, was zu tun ist, zum Beispiel addieren, laden, speichern oder springen. Die Adressteile sagen, womit.
+Man unterscheidet nach der Zahl der Adressen.
+Ein Befehl mit drei Adressen enthält zwei Quelladressen und eine Zieladresse. Zum Beispiel: Addiere den Inhalt von A und B und lege das Ergebnis in C ab. Das ist bequem, aber das Befehlswort wird lang.
+Ein Befehl mit zwei Adressen enthält zwei Adressen, wobei eine zugleich Quelle und Ziel ist. Addiere B zu A, Ergebnis in A.
+Ein Befehl mit einer Adresse enthält nur eine Adresse. Der zweite Wert steht im Akkumulator, und das Ergebnis landet wieder dort. Addiere den Inhalt von A zum Akkumulator.
+Ein Befehl ohne Adresse arbeitet mit dem Stapelspeicher. Die Werte liegen oben auf dem Stapel, und das Ergebnis wird wieder oben abgelegt.
+Je weniger Adressen, desto kürzer der Befehl, aber desto mehr Befehle braucht man für dieselbe Aufgabe.
+Adressierungsarten
+Die Adresse im Befehl kann verschieden gedeutet werden. Bei der unmittelbaren Adressierung steht der Wert selbst im Befehl. Bei der direkten Adressierung steht die Adresse des Wertes im Befehl. Bei der indirekten Adressierung steht dort die Adresse einer Speicherzelle, in der die eigentliche Adresse liegt. Bei der Registeradressierung steht der Wert in einem Register. Bei der indizierten Adressierung wird ein Indexregister zur Adresse addiert, was die Arbeit mit Tabellen erleichtert.
+
+Teil fünf, Speicherbegriffe
+Kapazität ist die Zahl der Bits oder Byte, die ein Speicher fassen kann.
+Zugriffszeit ist die Zeit zwischen dem Anlegen der Adresse und dem Bereitstehen der Daten.
+Flüchtig heißt, der Inhalt geht beim Abschalten der Spannung verloren. Nicht flüchtig heißt, er bleibt erhalten.
+Wahlfreier Zugriff heißt, jede Zelle ist gleich schnell erreichbar. Sequentieller Zugriff heißt, man muss der Reihe nach bis zur gewünschten Stelle gehen, wie beim Magnetband.
+Statisch und dynamisch, dazu gleich mehr.
+
+Teil sechs, Speicherbausteine
+Schreib Lese Speicher
+Der Schreib Lese Speicher mit wahlfreiem Zugriff ist der Arbeitsspeicher. Er ist flüchtig.
+Der statische Schreib Lese Speicher speichert jedes Bit in einem Kippglied aus mehreren Transistoren. Er braucht keine Auffrischung, ist sehr schnell, aber teuer und braucht viel Platz. Man nutzt ihn für Zwischenspeicher.
+Der dynamische Schreib Lese Speicher speichert jedes Bit als Ladung in einem winzigen Kondensator mit einem Transistor. Die Ladung fließt ab, deshalb muss der Inhalt alle paar Millisekunden aufgefrischt werden. Er ist dicht, billig und wird als Hauptspeicher verwendet.
+Festwertspeicher
+Der Festwertspeicher wird bei der Herstellung mit einer Maske beschrieben und kann nicht geändert werden. Er ist nicht flüchtig.
+Der programmierbare Festwertspeicher kann vom Anwender einmal beschrieben werden, indem winzige Sicherungen durchgebrannt werden.
+Der löschbare programmierbare Festwertspeicher kann mit ultraviolettem Licht durch ein Quarzfenster im Gehäuse gelöscht und neu beschrieben werden. Dazu muss er ausgebaut werden.
+Der elektrisch löschbare programmierbare Festwertspeicher kann elektrisch, im eingebauten Zustand, Byte für Byte gelöscht und neu beschrieben werden. Die Zahl der Schreibvorgänge ist begrenzt.
+Der Blitzspeicher ist eine Weiterentwicklung. Er wird blockweise gelöscht und ist sehr dicht. Er ist heute der Standard für Programme in Avionikrechnern, weil die Software an Bord neu geladen werden kann.
+
+Teil sieben, Datenspeichersysteme
+Neben dem Hauptspeicher braucht man Massenspeicher.
+Das Magnetband speichert große Datenmengen billig, aber nur mit sequentiellem Zugriff. Um eine Stelle zu finden, muss man spulen. Es war lange in Flugdatenschreibern üblich und ist mechanisch empfindlich.
+Die Diskette ist eine biegsame Magnetscheibe mit wahlfreiem Zugriff, aber kleiner Kapazität. Sie wurde früher zum Laden von Software in Flugzeugen genutzt.
+Die Festplatte hat mehrere starre Magnetscheiben, die sich schnell drehen, und Schreib Leseköpfe, die auf einem Luftpolster über der Oberfläche schweben. Die Daten liegen in Spuren und Sektoren. Sie ist groß und schnell, aber empfindlich gegen Stöße und Vibration.
+Optische Speicher wie Compact Disc und Digital Versatile Disc werden mit einem Laser gelesen. Sie sind robust gegen Magnetfelder, aber mechanisch.
+Halbleiterspeicher wie Speicherkarten, Speichersticks und Halbleiterfestplatten haben keine beweglichen Teile. Sie sind schnell, stoßfest und leicht. Deshalb haben sie in Flugzeugen alle anderen verdrängt, auch in den modernen Flugdatenschreibern.
+
+Teil acht, Rechnertechnik im Flugzeug
+Avionikrechner unterscheiden sich von Bürorechnern. Sie müssen Temperaturen von minus fünfundfünfzig bis über siebzig Grad, Vibration, Druckänderungen, Feuchtigkeit und elektromagnetische Störungen aushalten. Sie sind nach der Umweltprüfnorm D O hundertsechzig geprüft.
+Sie sind meist als austauschbare Baueinheiten in genormten Gehäusen aufgebaut, nach A R I N C sechs null null mit Gehäusegrößen in Einheiten. Sie werden im Avionikraum in Gestelle geschoben und durch die Avionikbelüftung gekühlt.
+Sie arbeiten in Echtzeit. Das Ergebnis muss nicht nur richtig sein, sondern auch rechtzeitig.
+Sie sind auf Sicherheit ausgelegt: doppelt oder dreifach vorhanden, mit Überwachung, eingebauter Prüfeinrichtung und Überwachungszeitgeber.
+Beispiele sind der Luftwerterechner, der Flugmanagementrechner, die Flugsteuerrechner, die Triebwerksregler, die Anzeigerechner und der zentrale Wartungsrechner. In neuen Flugzeugen teilen sich viele Funktionen gemeinsame Rechnerbaugruppen der integrierten modularen Avionik.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch definiert ein Kilobyte nur als tausend Byte. In der Rechnertechnik war lange tausendvierundzwanzig üblich. Heute gibt es dafür das Kibibyte. Kennen Sie beide.
+Zwei. Das Buch stellt sechzehn Adressleitungen und acht Datenleitungen als allgemeine Tatsache dar. Das galt für alte Achtbitrechner, nicht allgemein.
+Drei. Das Buch sagt, die Zentraleinheit enthalte den Hauptspeicher. Der Hauptspeicher ist eine eigene Baugruppe außerhalb der Zentraleinheit.
+Vier. Das Buch behauptet, auf ein Magnetband könne man an beliebiger Stelle zugreifen. Ein Band hat sequentiellen Zugriff.
+Fünf. Das Buch nennt für Festplatten tausend Spuren als feste Zahl. Moderne Festplatten haben hunderttausende Spuren je Oberfläche.
+Sechs. Die Wortlängen im Buch sind veraltet. Heute sind zweiunddreißig und vierundsechzig Bit üblich.
+Sieben. Das Buch erklärt Befehlsworte mit einer und mehreren Adressen nicht, obwohl der Lehrplan für B zwei sie verlangt. Diese Vorlesung ergänzt sie.
+
+Prüfungsfallen
+Falle eins: Der Adressbus ist einseitig, der Datenbus zweiseitig.
+Falle zwei: n Adressleitungen ergeben zwei hoch n Adressen.
+Falle drei: Statischer Speicher braucht keine Auffrischung, dynamischer schon.
+Falle vier: Schreib Lese Speicher ist flüchtig, Festwertspeicher nicht.
+Falle fünf: Der löschbare Festwertspeicher wird mit ultraviolettem Licht gelöscht, der elektrisch löschbare und der Blitzspeicher elektrisch.
+Falle sechs: Ein Befehl mit einer Adresse nutzt den Akkumulator.
+
+Zusammenfassung
+Eins. Hardware ist anfassbar, Software sind Programme, Firmware ist Software im Festwertspeicher.
+Zwei. Ein Halbbyte hat vier Bit, ein Byte acht. Die Wortlänge hängt vom Prozessor ab.
+Drei. Ein Mikrocomputer besteht aus Zentraleinheit, Hauptspeicher, Ein und Ausgabe und Bussen.
+Vier. Adressbus, Datenbus und Steuerbus verbinden die Baugruppen.
+Fünf. Der Prozessor arbeitet im Kreislauf aus Holen, Entschlüsseln und Ausführen.
+Sechs. Befehlsworte haben einen Operationscode und null bis drei Adressen.
+Sieben. Speicher gibt es flüchtig und nicht flüchtig, statisch und dynamisch, mit wahlfreiem und sequentiellem Zugriff.
+Acht. Avionikrechner sind robust, echtzeitfähig, redundant und überwacht.
+Prüfen Sie sich selbst. Wie viele Adressen hat ein Bus mit vierundzwanzig Leitungen? Erklären Sie den Unterschied zwischen statischem und dynamischem Speicher. Und erklären Sie den Ablauf eines Befehls mit einer Adresse. Die Antwort zur ersten Frage: zwei hoch vierundzwanzig, rund sechzehn Komma acht Millionen.

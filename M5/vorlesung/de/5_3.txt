@@ -1,0 +1,91 @@
+### 5.3 Datenumwandlung
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt drei, Datenumwandlung.
+Der Lehrplan nennt: analoge Daten und digitale Daten. Arbeitsweise und Anwendung von Analog Digital Wandlern und Digital Analog Wandlern, deren Eingänge und Ausgänge sowie die Grenzen der verschiedenen Bauarten.
+Für die Kategorie B zwei gilt Stufe zwei. Sie müssen also das Prinzip der Wandler verstehen, die Bauarten beschreiben und einfache Rechnungen zur Auflösung durchführen können.
+
+Teil eins, analog und digital
+Ein analoges Signal ist stetig. Es kann innerhalb seines Bereichs jeden beliebigen Wert annehmen, und es ändert sich ohne Sprünge. Die Spannung eines Temperaturfühlers, der Ausgang eines Drehmelders, der Druck in einer Hydraulikleitung, die Stimme im Mikrofon. Die Natur ist analog.
+Ein digitales Signal ist gestuft. Es kann nur eine endliche Zahl von Werten annehmen, und es wird nur zu bestimmten Zeitpunkten abgefragt. Ein Digitalrechner kennt nur Zahlen.
+Damit ein Rechner mit der analogen Welt arbeiten kann, braucht er an der Eingangsseite einen Analog Digital Wandler und an der Ausgangsseite einen Digital Analog Wandler. Ein typisches Beispiel ist ein Triebwerksregler. Er liest analoge Fühler für Temperatur, Druck und Stellung, wandelt sie in Zahlen, rechnet und gibt über einen Digital Analog Wandler einen Strom an ein Stellventil aus.
+Die Vorteile digitaler Daten sind groß. Digitale Daten sind unempfindlich gegen Rauschen, solange man null und eins noch unterscheiden kann. Sie lassen sich verlustfrei speichern, kopieren und über weite Strecken übertragen. Viele Signale können sich eine Leitung teilen. Und man kann Prüfbits anhängen, um Übertragungsfehler zu erkennen.
+Der Preis ist, dass bei der Wandlung Information verloren geht. Zwischen zwei Stufen gibt es keinen Wert, und zwischen zwei Abtastungen weiß der Rechner nicht, was passiert.
+
+Teil zwei, die Kenngrößen eines Wandlers
+Auflösung
+Die Auflösung gibt an, wie fein ein Wandler unterscheiden kann. Ein Wandler mit n Bit kennt zwei hoch n Stufen. Ein Wandler mit acht Bit hat zweihundertsechsundfünfzig Stufen, einer mit zehn Bit tausendvierundzwanzig, einer mit zwölf Bit viertausendsechsundneunzig, einer mit sechzehn Bit fünfundsechzigtausendfünfhundertsechsunddreißig.
+Die kleinste Spannungsstufe, das niedrigstwertige Bit, ist der Messbereich geteilt durch die Zahl der Stufen. Genau genommen teilt man durch zwei hoch n minus eins, aber in der Prüfung reicht meist die einfache Form.
+Beispiel: Ein Wandler mit zwölf Bit und einem Messbereich von null bis zehn Volt. Zehn Volt geteilt durch viertausendsechsundneunzig ergibt etwa zwei Komma vier vier Millivolt. Ein Wandler mit zwölf Bit und einem Messbereich von null bis hundert Millivolt hat eine Stufe von etwa null Komma null zwei vier Millivolt, also rund vierundzwanzig Mikrovolt.
+Je mehr Bit, desto feiner die Auflösung. Jedes zusätzliche Bit halbiert die Stufe.
+Quantisierungsfehler
+Weil der Wandler nur Stufen kennt, wird jeder Eingangswert auf die nächste Stufe gerundet. Der Unterschied zwischen dem wahren Wert und der Stufe heißt Quantisierungsfehler. Er beträgt höchstens eine halbe Stufe. Man kann ihn nur durch mehr Bit verkleinern.
+Genauigkeit
+Auflösung ist nicht dasselbe wie Genauigkeit. Ein Wandler kann sehr fein auflösen und trotzdem falsch messen, zum Beispiel wegen eines Nullpunktfehlers, eines Verstärkungsfehlers, einer Nichtlinearität oder Temperaturdrift. Genauigkeit beschreibt, wie nah das Ergebnis am wahren Wert liegt. Auflösung beschreibt, wie fein die Stufen sind.
+Abtastrate
+Die Abtastrate gibt an, wie oft pro Sekunde der Wandler einen Wert erfasst. Hier gilt das Abtasttheorem nach Nyquist und Shannon: Die Abtastrate muss mehr als doppelt so hoch sein wie die höchste Frequenz im Signal. Sonst entstehen Scheinfrequenzen, die im Signal gar nicht vorhanden sind. Man nennt das Rückfaltung. Deshalb steht vor einem Analog Digital Wandler meist ein Tiefpassfilter, der zu hohe Frequenzen abschneidet.
+Ein Beispiel aus dem Alltag: In Filmen scheinen sich Speichenräder manchmal rückwärts zu drehen. Die Kamera tastet zu langsam ab, und das Auge sieht eine falsche, langsame Drehung.
+Umsetzzeit
+Die Umsetzzeit ist die Zeit, die der Wandler für eine Wandlung braucht. Sie begrenzt die höchste Abtastrate. Eine lange Umsetzzeit bedeutet außerdem eine Verzögerung zwischen Ereignis und Rechnerwert. In einem Regelkreis wie der elektrischen Flugsteuerung ist diese Verzögerung wichtig.
+
+Teil drei, Digital Analog Wandler
+Der Digital Analog Wandler macht aus einer Zahl eine Spannung oder einen Strom. Jedes Bit trägt mit seinem Stellenwert zur Ausgangsgröße bei. Das höchstwertige Bit trägt die Hälfte des Bereichs bei, das nächste ein Viertel, dann ein Achtel und so weiter.
+Der Wandler mit gewichteten Widerständen
+Die einfachste Schaltung ist ein Summierverstärker, ein Operationsverstärker mit mehreren Eingangswiderständen. Jedes Bit schaltet eine Bezugsspannung über einen Widerstand auf den Eingang. Der Widerstand für das höchstwertige Bit ist der kleinste, R. Das nächste Bit bekommt zwei R, dann vier R, acht R und so weiter. Der Strom jedes Zweiges ist also nach Zweierpotenzen gewichtet, und der Verstärker summiert die Ströme zu einer Spannung.
+Der Nachteil: Bei vielen Bit braucht man sehr unterschiedliche Widerstände. Bei zwölf Bit ist der größte zweitausendachtundvierzig mal so groß wie der kleinste. Solche Widerstände mit der nötigen Genauigkeit und gleichem Temperaturverhalten herzustellen, ist schwer.
+Das R zwei R Leiternetzwerk
+Deshalb nutzt man fast immer das Leiternetzwerk mit nur zwei Widerstandswerten, R und zwei R. Durch die Leiterstruktur halbiert sich der Strom an jedem Knoten. Man braucht nur zwei Werte, die sich auf einem Chip sehr genau gleich herstellen lassen. Das ist die Standardschaltung.
+Ausgang und Halteglied
+Der Ausgang eines Digital Analog Wandlers ist eine Treppe. Bei jedem neuen Wert springt die Spannung auf die nächste Stufe und bleibt dort, bis der nächste Wert kommt. Ein nachgeschalteter Tiefpassfilter glättet die Treppe.
+In Flugzeugen steuern Digital Analog Wandler Anzeigen, Stellventile, Servoverstärker und Tonausgänge an. Sie bewegen keine Ruder direkt. Zwischen Wandler und Ruder sitzt immer ein Servoverstärker und ein Stellantrieb, meist hydraulisch.
+
+Teil vier, Analog Digital Wandler
+Der Analog Digital Wandler macht aus einer Spannung eine Zahl. Vor ihm sitzt in der Regel eine Abtast und Halteschaltung. Sie friert die Eingangsspannung für die Dauer der Wandlung ein, damit sich der Wert während der Wandlung nicht ändert.
+Es gibt mehrere Bauarten. Alle nutzen einen Vergleicher, auch Komparator genannt. Er vergleicht zwei Spannungen und gibt eine logische Eins aus, wenn die eine größer ist als die andere.
+Der Zählwandler
+Der Zählwandler, auch Rampenwandler genannt, hat einen Zähler, einen Digital Analog Wandler und einen Vergleicher. Der Zähler beginnt bei null und zählt mit dem Takt hoch. Der Digital Analog Wandler macht aus dem Zählerstand eine steigende Treppenspannung. Sobald diese Spannung die Eingangsspannung erreicht, schaltet der Vergleicher um und stoppt den Zähler. Der Zählerstand ist das Ergebnis.
+Vorteil: einfach. Nachteil: langsam, und die Umsetzzeit hängt von der Größe des Eingangssignals ab. Ein Wandler mit zwölf Bit braucht im schlechtesten Fall viertausendsechsundneunzig Takte.
+Eine Abwandlung ist der Nachlaufwandler. Sein Zähler zählt je nach Vergleicher hoch oder herunter und folgt so dem Eingangssignal. Bei langsamen Änderungen ist er schnell.
+Der Wandler mit schrittweiser Annäherung
+Der Wandler mit schrittweiser Annäherung ist die häufigste Bauart. Statt einer Zählung macht er eine Suche wie beim Zahlenraten. Er setzt zuerst nur das höchstwertige Bit, also die Hälfte des Bereichs, und fragt den Vergleicher: Ist die Eingangsspannung größer? Wenn ja, bleibt das Bit gesetzt, wenn nein, wird es gelöscht. Dann setzt er das nächste Bit und fragt wieder. Nach n Schritten steht das Ergebnis fest.
+Ein Wandler mit zwölf Bit braucht also immer genau zwölf Schritte, egal wie groß die Spannung ist. Das ist ein guter Kompromiss aus Geschwindigkeit, Genauigkeit und Aufwand.
+Der Parallelwandler
+Der Parallelwandler, auch Blitzwandler genannt, hat für jede Stufe einen eigenen Vergleicher. Eine Widerstandskette erzeugt alle Vergleichsspannungen gleichzeitig. Alle Vergleicher entscheiden gleichzeitig, und ein Prioritätscodierer macht daraus die Dualzahl. Die Wandlung dauert nur einen Schritt.
+Er ist der schnellste Wandler. Der Nachteil: Ein Wandler mit n Bit braucht zwei hoch n minus eins Vergleicher. Bei acht Bit sind das zweihundertfünfundfünfzig. Deshalb gibt es Parallelwandler nur mit wenigen Bit, zum Beispiel für Radar und Videosignale.
+Der Doppelrampenwandler
+Der Doppelrampenwandler ist ein integrierender Wandler. In der ersten Phase lädt die Eingangsspannung einen Kondensator in einem Integrierer für eine feste Zeit auf. In der zweiten Phase wird der Kondensator mit einer festen Bezugsspannung entgegengesetzter Polarität wieder entladen, und ein Zähler misst die Zeit bis zur Entladung. Diese Zeit ist proportional zur Eingangsspannung.
+Vorteile: Er ist sehr genau, und weil er über eine Zeit mittelt, unterdrückt er Störungen. Wählt man die Integrationszeit passend zur Netzfrequenz, fallen deren Störungen fast ganz heraus. Nachteil: Er ist langsam. Man findet ihn in Digitalmultimetern und in Messgeräten.
+Weitere Bauarten
+Der Sigma Delta Wandler tastet sehr schnell mit nur einem Bit ab und filtert digital. Er erreicht hohe Auflösung und wird in Tonanwendungen und in vielen modernen Messschaltungen genutzt. Der Spannungs Frequenz Wandler macht aus einer Spannung eine Frequenz, die ein Zähler auswertet.
+Drehmelder Digital Wandler
+Eine Besonderheit der Luftfahrt sind Drehmelder und Resolver. Sie liefern Winkelinformationen, etwa von Kreiseln, Stellantrieben und Gebern, als Wechselspannungen, deren Amplitudenverhältnis vom Winkel abhängt. Ein Drehmelder Digital Wandler wandelt diese Signale direkt in einen digitalen Winkel. Er arbeitet meist als Nachlaufwandler.
+
+Teil fünf, Anwendungen im Flugzeug
+Analog Digital Wandler sitzen in fast jedem Avionikrechner. Der Luftwerterechner wandelt die Signale der Druckaufnehmer. Der Triebwerksregler wandelt Temperaturen, Drücke und Stellungen. Die Flugdatenerfassungseinheit wandelt hunderte von analogen Signalen für den Flugdatenschreiber. Die Audiosysteme wandeln Sprache für digitale Kabinen und Sprechfunkanlagen.
+Digital Analog Wandler steuern elektromechanische Anzeigen, Servoverstärker und Stellventile an und erzeugen Töne und Sprachwarnungen.
+Ein Hinweis zur Instandhaltung: Ein falscher Wert auf einer Anzeige kann seine Ursache im Wandler haben, zum Beispiel ein festhängendes Bit. Hängt das höchstwertige Bit, ist der Fehler riesig. Hängt das niedrigstwertige, ist er kaum sichtbar. Viele Rechner prüfen ihre Wandler in der eingebauten Selbstprüfung mit bekannten Bezugsspannungen.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch rechnet für einen Wandler mit zwölf Bit über null bis zehn Volt eine Auflösung von null Komma zwei fünf Millivolt aus. Richtig sind etwa zwei Komma vier vier Millivolt. Zehn Volt geteilt durch viertausendsechsundneunzig. Bei einem Bereich von hundert Millivolt wären es etwa null Komma null zwei vier Millivolt.
+Zwei. Das Buch nennt einen Wandler integrierend, beschreibt aber in Wirklichkeit einen Zähl oder Rampenwandler mit Zähler, Digital Analog Wandler und Vergleicher. Ein echter integrierender Wandler, wie der Doppelrampenwandler, arbeitet mit einem Integrierer und einem Kondensator.
+Drei. Das Buch erweckt den Eindruck, das Rauschen alter Flugfunkgeräte sei auf Analog Digital Wandler zurückzuführen. Der klassische Flugfunk ist analoger Amplitudenmodulationsfunk ohne Wandler im Signalweg. Das Rauschen kommt von atmosphärischen Störungen und vom Empfänger selbst.
+Vier. Das Buch schreibt, Digital Analog Wandler würden Ruder bewegen. Ein Wandler liefert nur ein schwaches Signal. Ruder werden von Servoverstärkern und hydraulischen oder elektrischen Stellantrieben bewegt.
+
+Prüfungsfallen
+Falle eins: Mit n Bit gibt es zwei hoch n Stufen. Jedes zusätzliche Bit halbiert die Stufe.
+Falle zwei: Auflösung ist nicht Genauigkeit.
+Falle drei: Die Abtastrate muss mehr als doppelt so hoch sein wie die höchste Signalfrequenz.
+Falle vier: Der Parallelwandler ist der schnellste, braucht aber zwei hoch n minus eins Vergleicher.
+Falle fünf: Der Wandler mit schrittweiser Annäherung braucht genau n Schritte, unabhängig von der Eingangsspannung.
+Falle sechs: Der Zählwandler braucht im schlechtesten Fall zwei hoch n Takte, und seine Umsetzzeit hängt von der Eingangsspannung ab.
+Falle sieben: Das R zwei R Netzwerk braucht nur zwei Widerstandswerte.
+Falle acht: Der Doppelrampenwandler ist langsam, aber genau und störsicher.
+
+Zusammenfassung
+Eins. Analoge Signale sind stetig, digitale sind gestuft und abgetastet.
+Zwei. Ein Wandler mit n Bit hat zwei hoch n Stufen. Die Stufe ist Bereich geteilt durch Stufenzahl.
+Drei. Der Quantisierungsfehler beträgt höchstens eine halbe Stufe.
+Vier. Nach dem Abtasttheorem muss mit mehr als der doppelten höchsten Signalfrequenz abgetastet werden.
+Fünf. Digital Analog Wandler arbeiten mit gewichteten Widerständen oder dem R zwei R Netzwerk.
+Sechs. Analog Digital Wandler gibt es als Zähl, Nachlauf, schrittweise Annäherung, Parallel und Doppelrampenwandler.
+Sieben. Geschwindigkeit, Genauigkeit und Aufwand sind die Grenzen, zwischen denen man wählt.
+Acht. Das Buch hat eine falsche Auflösungsrechnung und verwechselt Zählwandler und integrierenden Wandler.
+Prüfen Sie sich selbst. Berechnen Sie die Stufe eines Wandlers mit zehn Bit über null bis fünf Volt. Erklären Sie, wie ein Wandler mit schrittweiser Annäherung arbeitet. Und nennen Sie den schnellsten und den störsichersten Wandler. Die Stufe liegt bei knapp fünf Millivolt.

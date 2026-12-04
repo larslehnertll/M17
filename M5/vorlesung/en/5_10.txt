@@ -1,0 +1,177 @@
+### 5.10 Fibre Optics
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point ten, Fibre Optics.
+The EASA syllabus lists: advantages and disadvantages of fibre optic data transmission over electrical wire propagation. Fibre optic data bus. Fibre optic related terms. Terminations. Couplers, control terminals, remote terminals. And application of fibre optics in aircraft systems.
+For the B two licence this is level two. You must understand the principle of light guidance in a fibre, the types of fibre, the losses, the components of a fibre optic link, and you must know the practical side: connectors, splices, couplers, handling and testing.
+
+Part one, what is fibre optics?
+Fibre optics is the transmission of information as light through thin fibres of glass or plastic. A fibre optic data link has three main parts.
+The transmitter converts the electrical signal into light. It contains an interface circuit, a drive circuit, and a light source, a light emitting diode or a laser diode. The drive circuit varies the current through the source, so the light intensity follows the signal. This is called intensity modulation.
+The optical fibre carries the light to the receiver. On the way, the signal is weakened and distorted by attenuation and dispersion.
+The receiver converts the light back into an electrical signal. It contains a photo detector, usually a P I N photodiode or an avalanche photodiode, a low noise amplifier, and signal conditioning circuits that reshape the signal.
+In addition, passive components such as connectors, splices and couplers join fibres and distribute the light.
+
+A short history
+The book gives the history. The invention of the laser around nineteen sixty sparked interest in optical communication. Glass fibres were preferred because of their low losses, but at first the losses were huge, about one thousand decibels per kilometre. In nineteen seventy the first fibre with less than twenty decibels per kilometre was produced, by removing impurities from the glass. Today's best fibres have losses of about zero point two decibels per kilometre. L E Ds and long life laser diodes in the early nineteen seventies completed the technology.
+
+Part two, advantages and disadvantages
+This is the first syllabus item, and a sure exam question.
+Advantages of fibre optics over copper wire.
+Very high bandwidth. Light has a frequency of hundreds of terahertz. A fibre can carry far more information than any copper cable.
+Low attenuation. Signals can travel long distances without amplification.
+Immunity to electromagnetic interference and radio frequency interference. Light in a glass fibre is not affected by electric or magnetic fields, by lightning induced currents, or by high intensity radiated fields. This is a big advantage in aircraft, especially in composite aircraft with less natural shielding.
+No crosstalk. Light in one fibre does not leak into the neighbouring fibre.
+No emissions. The fibre does not radiate any electromagnetic energy, so it cannot interfere with other equipment, and it is very difficult to tap. This is the signal security advantage.
+Electrical isolation. Glass is an insulator. There are no ground loops, no short circuits, and no sparks if a fibre breaks. That makes fibres attractive near fuel tanks.
+Small size and low weight. A fibre cable is much thinner and lighter than a copper cable with the same capacity. In aircraft, weight saving is always important.
+Resistance to corrosion and many chemicals.
+Overall system economy, because fewer cables and repeaters are needed.
+Disadvantages.
+Fibres are fragile. Glass can break if bent too sharply, crushed or pulled. Every fibre cable has a minimum bend radius that must be respected.
+Termination and repair need special tools, materials and training. Splicing and connector installation are more difficult than crimping a copper contact.
+Connectors must be absolutely clean. A speck of dust on a fibre end face, which has a core diameter of only a few micrometres, can block a large part of the light.
+Conversion is needed at both ends, electrical to optical and back, which adds electronics, cost and points of failure.
+A fibre cannot carry electrical power to the equipment.
+Laser light can damage the eyes. Never look into the end of a fibre or a connector when the system may be active.
+Test equipment is more specialised and expensive.
+
+Part three, how light is guided
+Refraction and the index of refraction
+Light travels at about three hundred thousand kilometres per second in vacuum. In glass it is slower. The index of refraction, n, is the ratio of the speed of light in vacuum to the speed in the material. Air has an index of about one point zero, glass about one point five. So light in glass travels at about two hundred thousand kilometres per second.
+When light passes from one material into another at an angle, it changes direction. This is refraction. When light goes from a material with a high index into one with a lower index, from glass into air for example, it is bent away from the perpendicular, the normal.
+Total internal reflection
+If you increase the angle of incidence, at a certain angle the refracted ray runs exactly along the boundary. This angle is the critical angle. For any larger angle of incidence, no light leaves the glass. All of it is reflected back. This is total internal reflection, and it is the principle of the optical fibre.
+Note: the angle of incidence is measured from the normal, the line perpendicular to the boundary. A ray travelling almost parallel to the fibre axis hits the core cladding boundary at a large angle of incidence, larger than the critical angle, and is reflected.
+
+The structure of a fibre
+A fibre has three layers.
+The core is the central part, where the light travels. It has the higher refractive index, n one.
+The cladding surrounds the core. It has a slightly lower refractive index, n two. The boundary between core and cladding is where total internal reflection takes place. The cladding also protects the core surface from contamination and scratches, which would scatter light, and adds strength.
+The coating or buffer is a plastic layer around the cladding. It protects the fibre from mechanical damage and moisture and reduces microbending losses.
+A typical glass fibre has a cladding diameter of one hundred and twenty five micrometres. That is about the thickness of a human hair.
+
+Acceptance angle and numerical aperture
+Light must enter the fibre end within a certain cone to be guided. The half angle of this cone is the acceptance angle. Light that enters at a larger angle hits the core cladding boundary below the critical angle, passes into the cladding and is lost.
+The numerical aperture, N A, is the sine of the acceptance angle. It depends only on the indices of core and cladding. A larger N A means a wider acceptance cone, which makes it easier to couple light into the fibre, but also means more modes and more dispersion. Typical multimode fibres have an N A of about zero point two to zero point three.
+The book's text says that a ray must enter the fibre at an angle greater than the critical angle. That is confusing. Correctly: at the core cladding boundary the ray must meet the boundary at an angle greater than the critical angle. At the fibre end face, the ray must enter within the acceptance angle. Both statements describe the same condition from two different viewpoints.
+
+Bound and unbound rays
+The book uses the terms bound and unbound rays. Bound rays meet the core cladding boundary above the critical angle and stay in the core. Unbound rays are refracted into the cladding and are lost. Imperfections at the boundary can also turn bound rays into unbound rays.
+The book also mentions ray theory and mode theory. Ray theory treats light as rays that reflect and refract. Mode theory treats light as electromagnetic waves, which can only travel in certain patterns, called modes. For small fibres, only mode theory gives the right answer.
+
+Part four, fibre types
+Multimode step index fibre
+The core has a uniform index, which steps down at the cladding. The core is large, typically fifty to one hundred micrometres or more, so many modes, many ray paths, can travel. A ray going straight along the axis travels a shorter path than a ray zigzagging at a steep angle. So the different modes arrive at different times. A short light pulse spreads out on its way. This is modal dispersion. It limits the bandwidth and the distance. But step index multimode fibres are cheap, easy to connect, and can be used with L E Ds.
+Multimode graded index fibre
+The index of the core is highest at the centre and decreases gradually towards the cladding. Light travelling near the outside of the core goes faster, because the index there is lower. So the longer zigzag paths are compensated by higher speed, and all modes arrive at almost the same time. Modal dispersion is greatly reduced. Typical core sizes are fifty and sixty two point five micrometres.
+Single mode fibre
+The core is very small, about eight to ten micrometres, so small that only one mode can travel. There is no modal dispersion at all. Single mode fibres have the lowest loss and the highest bandwidth, and are used for long distance telecommunications. But the tiny core requires a laser source and very precise connectors.
+Single mode fibres are normally step index. The book lists four index profiles, including a single mode graded index fibre. In practice, the three common types are multimode step index, multimode graded index and single mode step index.
+Plastic and plastic clad fibres
+Besides all glass fibres there are plastic clad silica fibres, with a glass core and plastic cladding, and all plastic fibres. They are cheaper and more robust, but have higher losses, so they are used for short distances, typically with visible red light.
+Which fibres are used in aircraft? Aircraft distances are short, a few tens of metres. So multimode fibres are usually sufficient, and they are easier to terminate and more tolerant of dirt and misalignment. The book says single mode fibre is used in critical flight control systems. That should be treated with caution. Optical flight control, called fly by light, has been tested, but most production aircraft today still use electrical flight control signals, and the fibres that are installed are mostly multimode.
+
+Part five, attenuation and dispersion
+Attenuation
+Attenuation is the loss of optical power along the fibre. It is measured in decibels per kilometre. Remember that three decibels means half the power, and ten decibels means one tenth.
+The causes are these.
+Absorption. The glass itself and impurities in it, especially water, in the form of hydroxyl ions, and metal ions, absorb light and turn it into heat. The book also mentions hydrogen diffusing into the glass.
+Scattering. Tiny variations in the density of the glass, frozen in during manufacture, scatter light in all directions. This is called Rayleigh scattering. It decreases strongly with longer wavelength. That is why fibres are operated in the infrared.
+Bending losses. There are two kinds.
+Microbends are tiny, microscopic bends of the fibre axis, caused by uneven coating, cabling stress, or pressure on the cable. They let light leak out of the core.
+Macrobends are bends of the whole fibre that you can see. As long as the bend radius is large enough, the loss is negligible. If the bend is too tight, the light on the outside of the bend meets the boundary below the critical angle and escapes. The book's text says macrobends cause significant loss. That is only true if the bend radius is smaller than the allowed minimum. That is why installation instructions always specify a minimum bend radius.
+Connection losses at connectors, splices and couplers add to the fibre loss.
+The low loss wavelength windows are around eight hundred and fifty nanometres, thirteen hundred nanometres and fifteen hundred and fifty nanometres, all in the near infrared. Plastic fibres use visible red light around six hundred and fifty nanometres. The book explains this choice with a confusing discussion of low frequencies. The real reason is simply that the glass has its lowest losses at these wavelengths.
+Dispersion
+Dispersion is the spreading of a light pulse as it travels. If pulses spread too much, they overlap and the receiver cannot distinguish them. So dispersion limits the bandwidth.
+Modal dispersion is caused by different path lengths of the modes in a multimode fibre, as we discussed.
+Chromatic dispersion is caused by the fact that different wavelengths travel at slightly different speeds. Since every light source emits a range of wavelengths, the pulse spreads. An L E D has a broad spectrum, a laser a very narrow one, so lasers cause much less chromatic dispersion.
+
+Part six, light sources and detectors
+Light emitting diodes produce incoherent light by spontaneous emission when current flows through the junction. They are cheap, robust, long lived, and have a broad spectrum and a wide beam. They are used with multimode fibres for short distances and moderate speeds.
+Laser diodes produce coherent light by stimulated emission in an optical cavity formed by two mirror surfaces. One mirror is partly transparent and lets the light out into the fibre. Laser light is narrow in spectrum and in beam, very powerful and very fast. Lasers are needed for single mode fibres and high speeds. They are more expensive and more sensitive to temperature.
+The book also mentions super luminescent diodes, which lie between L E D and laser.
+Detectors: the P I N photodiode has an intrinsic layer between the P and N layers. Light creates electron hole pairs, producing a current proportional to the light power. It is fast and simple. The avalanche photodiode multiplies the current internally by avalanche effect, so it is more sensitive, but needs a high bias voltage and is more temperature sensitive.
+Responsivity is the ratio of output current to input optical power. Receiver sensitivity is the minimum optical power that gives the required performance, for example a certain bit error rate. Noise from the source, the fibre and the receiver sets the lower limit.
+
+Part seven, cables, terminations and couplers
+Cables
+A fibre optic cable protects the fibres. It contains the buffered fibres, strength members, and an outer jacket.
+Strength members carry the pulling forces so the glass does not. In commercial cables they may be steel, aramid yarn, or glass reinforced plastic. In aircraft, the book says, only non metallic strength members are used, typically aramid yarn.
+Aircraft cable jackets must have low smoke, low toxicity, low halogen content, flame retardance, fluid resistance, abrasion resistance and stable properties over temperature.
+Cable designs: the O F C C cable, optical fibre cable component, has individual tight buffered fibres each with its own aramid and jacket, bundled together. It is robust and easy to terminate fibre by fibre, typically up to about twelve fibres. Stranded cables put more fibres in the same diameter. Ribbon cables have the highest fibre count, but poor bend performance and difficult handling, and are not recommended for aircraft.
+
+Terminations: splices and connectors
+Fibres are joined in three ways.
+A splice is a permanent joint. In a fusion splice, the two fibre ends are aligned and melted together with an electric arc. It has the lowest loss, typically below zero point one decibel. In a mechanical splice, the ends are aligned in a precision sleeve or groove and held with adhesive or a clamp, often with index matching gel. It is easier but has higher loss. Mechanical splices can in principle be removed, but are intended to be permanent.
+A connector is a removable joint, like a plug and socket. The fibre is glued into a precision ferrule, and the end face is polished. Two ferrules are aligned in a sleeve inside an adapter. The basic arrangement is plug, adapter, plug.
+The book distinguishes two connector principles. Butt jointed connectors bring the polished fibre ends into close contact, for example the cylindrical ferrule connector and the biconical connector. Expanded beam connectors use small lenses to widen the light beam and refocus it on the other side. They are less sensitive to dirt and misalignment, and are popular in military and aerospace connectors.
+Multi fibre connectors join several fibres at once, for example the array connector for ribbon cables.
+Connection losses
+Losses at a joint come from several causes.
+Intrinsic causes, from the fibres themselves: different core diameters, different numerical apertures, different index profiles. For example, light going from a larger core into a smaller core is partly lost.
+Extrinsic causes, from the joint: lateral misalignment, where the fibre axes are offset sideways. Angular misalignment, where the axes meet at an angle. Longitudinal misalignment or end separation, a gap between the end faces. And poor end preparation: the end face must be flat, smooth, clean and perpendicular to the axis.
+Reflection losses at glass air boundaries in the gap, called Fresnel reflection, also occur.
+This is why fibre end preparation is so important. The coating is removed with special strippers, the fibre is cleaved or polished, and the end face is inspected with a fibre microscope. And before every connection, the end faces are cleaned with approved cleaning materials and inspected again.
+
+Couplers
+A coupler distributes light among several fibres or combines light from several fibres. A passive coupler does this optically, without electronics. An active coupler converts the light into an electrical signal, processes or amplifies it, and sends it out again through new light sources.
+The basic coupler has N input ports and M output ports.
+An optical splitter divides the light from one fibre into two. It is also called a Y coupler. Normally the power is split equally, so each output gets half, which is three decibels less.
+An optical combiner combines the light from two fibres into one.
+An X coupler, or two by two coupler, combines and divides the light of two inputs onto two outputs.
+A tree coupler splits one input into many outputs, or combines many inputs into one.
+A star coupler distributes the light from every input to every output. If one terminal transmits, all others receive. This is the heart of a passive fibre optic bus.
+A common way to make a coupler is the fused biconical taper: two fibres are twisted together, heated and stretched until their cores come close enough for light to cross over.
+Remember: every split divides the power. A one to sixteen star coupler gives each output only one sixteenth of the power, which is a loss of about twelve decibels, plus the excess loss of the coupler. This limits the number of terminals on a passive optical bus.
+
+Part eight, the fibre optic data bus
+A fibre optic data bus connects several terminals by fibre, usually in a star topology with a star coupler at the centre, or as a ring of point to point links.
+The syllabus mentions control terminals and remote terminals. These terms come from the command and response bus architecture that we met with M I L standard one five five three. The control terminal, or bus controller, manages the traffic: it sends commands to the remote terminals and tells them when to transmit. The remote terminals answer only when addressed. The fibre optic version of one five five three is M I L standard seventeen seventy three. It uses the same protocol, but with optical transmitters, receivers and a star coupler instead of transformer coupled copper stubs. This is a supplement to the book.
+In civil aviation, the book mentions A R I N C six three six, a fibre optic bus at one hundred megabits per second with one or two fibres per bus for primary and secondary channels. It was derived from the F D D I network standard. Today, many fibre links in aircraft carry ethernet, for example parts of the A F D X network and the cabin entertainment network.
+
+Part nine, applications in aircraft and maintenance
+Applications in aircraft include the following.
+In flight entertainment and cabin networks. The book describes the fourth generation cabin distribution system, with active fibre optic switches under the floor and fibre cables to each seat group. The huge bandwidth needed for video on demand makes fibre the natural choice.
+Avionics networks on aircraft such as the A three eighty and the Boeing seven eight seven, where some links of the data network use fibres.
+Sensors: fibre optic gyros in inertial systems, which use the Sagnac effect in a long coil of fibre, and fibre optic sensors for temperature, pressure and fuel quantity, which have no electrical parts in the fuel tank.
+Research into fly by light flight controls, where the immunity to electromagnetic interference would be a big advantage.
+Maintenance and safety
+Never look into a fibre end or connector. Laser light, especially in the infrared, is invisible and can damage the retina.
+Keep dust caps on all unconnected connectors.
+Clean and inspect end faces before every mating.
+Respect the minimum bend radius, do not crush the cable with clamps, and do not pull on the fibre.
+Collect fibre offcuts. Glass splinters are sharp, can enter the skin and are hard to see.
+Testing: the optical power meter with a calibrated light source measures the loss of a link, the insertion loss. The optical time domain reflectometer, O T D R, sends short pulses into the fibre and measures the light reflected back from every point. From the time and strength of the reflections, it shows where connectors, splices, bends and breaks are, and how much loss each causes. A visual fault locator injects bright red light, which shines out at breaks and tight bends.
+The book says that fibre optic breaks do not cause intermittent faults, which makes fibre reliable. A clean break is indeed a hard fault. But a cracked fibre, a dirty connector or a loose connector under vibration can certainly cause intermittent faults. Do not rely on that statement.
+
+Errors and weak points in the source book
+One. The book says a ray must enter the fibre at an angle greater than the critical angle. Correct: it must meet the core cladding boundary above the critical angle, which means it must enter the end face within the acceptance angle.
+Two. The book says macrobends cause significant loss in general. Only bends tighter than the minimum bend radius do.
+Three. The book says single mode fibre is used in critical flight control systems. Production aircraft mainly use multimode fibre, and optical flight control is not standard.
+Four. The book says fibre breaks do not cause intermittent failures. Cracks and dirty or loose connectors can.
+Five. The book lists single mode graded index as a fourth common fibre type. In practice there are three common types.
+Six. The book explains the choice of infrared wavelengths with a confusing argument about lower frequencies. The reason is simply the low loss windows of glass.
+Seven. The syllabus terms control terminal and remote terminal are not explained in the book.
+
+Exam traps
+Trap one: the core has a higher refractive index than the cladding. Otherwise there is no total internal reflection.
+Trap two: total internal reflection occurs above the critical angle, measured from the normal.
+Trap three: numerical aperture is the sine of the acceptance angle.
+Trap four: graded index reduces modal dispersion. Single mode eliminates it.
+Trap five: single mode core about eight to ten micrometres, multimode fifty to one hundred micrometres.
+Trap six: L E D, incoherent, cheap, multimode. Laser, coherent, fast, single mode.
+Trap seven: fusion splice has the lowest loss. Connectors are removable.
+Trap eight: a passive coupler does not convert light to electricity, an active coupler does.
+Trap nine: the O T D R locates breaks and losses along the fibre.
+
+Summary
+Let us sum up sub-module five point ten.
+One. Fibre optics transmits data as light: transmitter, fibre, receiver.
+Two. Advantages are bandwidth, low loss, immunity to interference, no emissions, isolation, low weight. Disadvantages are fragility, difficult termination, cleanliness, conversion electronics and eye hazard.
+Three. Light is guided by total internal reflection at the boundary between the higher index core and the lower index cladding.
+Four. Fibre types are multimode step index, multimode graded index and single mode.
+Five. Attenuation comes from absorption, scattering and bending. Dispersion spreads the pulses and limits bandwidth.
+Six. Joints are made by fusion splices, mechanical splices and connectors, and their losses come from misalignment and poor end preparation.
+Seven. Couplers split and combine light. A star coupler forms the centre of a passive fibre bus with control and remote terminals.
+Eight. In aircraft, fibre is used in cabin networks, avionics networks and sensors, and handling requires care for the eyes, the bend radius and cleanliness.
+Now test yourself. Name five advantages and three disadvantages of fibre optics. Explain why a graded index fibre has less dispersion than a step index fibre. And describe what an O T D R shows. If you can do that, you have mastered this sub-module.

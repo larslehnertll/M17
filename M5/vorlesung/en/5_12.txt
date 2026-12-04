@@ -1,0 +1,114 @@
+### 5.12 Electrostatic Sensitive Devices
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point twelve, Electrostatic Sensitive Devices.
+The EASA syllabus lists: special handling of components sensitive to electrostatic discharges. Awareness of risks and possible damage. And component and personnel anti static protection devices.
+For the B two licence this is level two. This sub-module is very practical. Every time you remove an avionics unit, open a panel, or touch a connector, you deal with electrostatic sensitive devices. The exam asks about voltages, damage types, labels, packaging, wrist straps and work stations.
+
+Part one, what is electrostatic discharge?
+Static electricity is an imbalance of electric charge on a surface. It is created mainly when two materials touch and then separate, or rub against each other. Electrons move from one material to the other. One becomes positively charged, the other negatively charged. This is called triboelectric charging. The amount of charge depends on the materials, the speed of separation, the pressure and above all the humidity. In dry air, charges cannot leak away, so they build up to very high voltages. That is why you get more shocks in winter, in air conditioned buildings, and in aircraft cabins and flight decks, where the air is very dry.
+Insulating materials such as plastics, synthetic textiles, polystyrene foam and ordinary plastic bags charge up very easily and hold their charge, because the charge cannot flow away. A person walking on a carpet or getting up from a chair also becomes charged. The human body acts like a capacitor of about one hundred to two hundred picofarads.
+When a charged object comes close to a conductor at a different potential, the charge suddenly flows across the gap. This is electrostatic discharge, E S D. The book compares it with a small lightning strike, and that is a good picture. The discharge lasts only nanoseconds, but the current can reach several amperes.
+
+Typical voltages
+The book shows a table of typical static voltages. The values vary a lot between sources, but the order of magnitude is what matters.
+Walking across a carpet can generate up to about thirty five thousand volts in dry air and about one and a half thousand volts in humid air.
+Walking on a vinyl floor, up to about twelve thousand volts in dry air.
+A worker sitting at a bench, about six thousand volts.
+Picking up a common plastic bag from a bench, up to about twenty thousand volts.
+Sitting down on a chair with foam padding, up to about eighteen thousand volts.
+Now the important comparison. A human being feels a discharge only above about three thousand volts. You see a spark only above about five thousand volts. But many electronic components can be damaged by a few hundred volts, and some by less than one hundred volts. So you can destroy a component without feeling, seeing or hearing anything.
+
+Part two, why are electronic components sensitive?
+Modern microelectronic devices have extremely small structures. In a metal oxide semiconductor transistor, the gate is separated from the channel by an oxide layer only a few nanometres thick. A voltage of a few tens of volts can puncture this layer. Junctions in bipolar transistors and diodes can be overheated locally by the discharge current. Thin metal tracks and bond wires can melt.
+The book says that the low voltage and current requirements of microelectronic devices make them vulnerable. The real reason is that their physical structures are tiny, so the energy of a discharge is concentrated in a very small volume.
+The most sensitive devices are M O S F E Ts, C M O S integrated circuits, microprocessors and memories, thin film resistors, laser diodes, microwave devices, and precision analogue circuits. As integration increases and structures shrink, sensitivity tends to increase.
+
+Types of damage
+This is a key exam topic.
+Catastrophic failure: the device is destroyed immediately. An oxide layer is punctured, a junction is shorted, or a track is melted. The device no longer works, and the fault is found during the functional test. This is the less dangerous case, because it is detected.
+Latent damage, also called parametric damage or the walking wounded: the device is damaged but still works. Its characteristics have changed slightly, for example higher leakage current, or the oxide has been weakened. The device passes all tests and is installed in the aircraft. But it fails later, after hours, weeks or months, under stress, heat or vibration. Latent damage is the more dangerous case. It reduces reliability, causes intermittent faults and unexplained removals, and the cause can almost never be traced.
+The book mentions that E S D damage such as oxide ruptures and burnout can be seen under an electron microscope. That shows how small the damage can be.
+The book also says that E S D is a significant risk to aircraft L R Us and often leads to circuit board replacements during fault diagnosis. That is the cost side: damaged boards, repeated removals, and units returned with no fault found.
+
+Part three, classification of sensitivity
+The book refers to the American military standard M I L standard one six eight six, which classifies devices by the voltage that can damage them in a standard human body model test.
+The book gives Class one as one hundred to one thousand volts and Class two as one thousand and one to four thousand volts. These are close to the values of the older revision A of the standard, where Class one was zero to one thousand volts, Class two one thousand and one to four thousand volts, and Class three four thousand and one to fifteen thousand nine hundred and ninety nine volts. In revision C, the boundaries were changed to Class one up to one thousand nine hundred and ninety nine volts, Class two from two thousand to three thousand nine hundred and ninety nine volts, and Class three from four thousand to fifteen thousand nine hundred and ninety nine volts.
+Two points are important. First, the book's lower limit of one hundred volts for Class one is misleading, because many modern devices are damaged below one hundred volts. Class one starts at zero. Second, today the industry uses the international standard A N S I E S D S twenty point twenty and the component classification of the J E D E C and E S D Association human body model standard, with more classes, starting below one hundred and twenty five volts. In the exam, give the values from the course material, but understand the principle: the lower the class number, the more sensitive the device.
+The human body model simulates a charged person touching the device: a hundred picofarad capacitor discharged through one and a half kilo ohms. There are also the machine model and the charged device model, where the device itself is charged and discharges when it touches a grounded surface.
+
+Part four, identification
+The first precaution is that everyone knows which parts are sensitive. Electrostatic sensitive devices, boards and units are marked with special labels.
+The common symbol is a yellow triangle or a yellow label with a black hand crossed by a line, often with the text attention, observe precautions for handling electrostatic sensitive devices. Another symbol shows the hand inside a semicircle, the protected area symbol, which marks items or areas that provide E S D protection.
+Labels are placed on packaging, on boards, and on the cases of units. For units with exposed connector pins that lead directly to sensitive components, labels are placed near the connectors as a warning not to touch the pins. The book describes this.
+In the aircraft maintenance manual, units containing E S D sensitive components are identified, and the procedures are found in the standard practices chapter, A T A chapter twenty. The book correctly points to A T A twenty. The details vary between manufacturers, so always follow the manual for the aircraft you work on.
+
+Part five, packaging
+E S D sensitive items must be transported and stored in protective packaging. There are three kinds of material.
+Antistatic or low charging material does not generate significant static charge when rubbed. The typical pink or blue polyethylene bags and foams are antistatic. But they do not protect against an external field or a discharge.
+Static dissipative material allows charge to flow away slowly. It is used for work surfaces and some containers.
+Conductive and shielding material conducts charge and forms a Faraday cage around the contents. A static shielding bag has a thin metal layer, usually aluminium, that conducts charges around the outside of the bag, so that no current and no field reach the contents.
+The book describes the E S D bag as having three layers: an outer conductive layer, a middle insulating layer and an inner antistatic layer. That is one possible design. Many common shielding bags have the metal layer inside the wall, between an inner antistatic polyethylene layer and an outer dissipative coating. The principle is the same: an inner layer that does not charge the component when it slides in and out, and a conductive layer that forms a shield. The book's note that the middle insulating layer prevents charge buildup is not correct. An insulator does not prevent charge buildup. Its purpose is to separate the shield from the component.
+Further precautions in packaging, as the book describes. The leads and pins of components are shorted together with conductive foam, wire or spring clips, so that no voltage can develop between them. Edge connectors of boards are protected with conductive shunts. Connectors of units are closed with conductive protective caps. The book says only black connector caps should be used, because they contain carbon, and coloured plastic caps generate static. As a rule, use the caps specified by the manufacturer. Black caps are usually conductive. Ordinary coloured plastic caps can charge up and should not be used on E S D sensitive units.
+Boxes of complete units may have covers made of conductive material or treated with a conductive coating. The book mentions that the treatment date is marked, because such coatings wear off with time.
+Bags are closed by folding and taping, or with a zip lock, and labelled.
+
+Part six, the protected work station
+When an E S D sensitive item is taken out of its packaging, it must be handled in an E S D protected area. In the workshop this is a static safe work station. Its elements are the following.
+A static dissipative work surface, connected to ground through a resistor.
+A wrist strap worn by the operator. It is a conductive band in contact with the skin, connected by a coiled cord to the common ground point. The cord contains a resistor of usually one megohm. This resistor limits the current that could flow through the person if they touched a live voltage, and it lets charges drain away slowly instead of in a sudden discharge.
+Conductive or dissipative floor mats and heel straps or E S D footwear, especially where people move around.
+A grounded, dissipative chair.
+An ionizer, which blows a stream of positive and negative ions over the work area. The ions neutralise charges on insulating objects that cannot be grounded, such as plastic parts. The book mentions this.
+Only E S D safe tools, such as grounded soldering irons and antistatic brushes.
+No ordinary plastics, polystyrene cups, normal sticky tape or paper documents on the work surface. The book notes that documents are kept in antistatic envelopes.
+Controlled humidity, ideally above about forty percent, because humid air reduces charging.
+Wrist straps and footwear must be tested regularly, usually at the start of every shift, with a tester that checks the resistance to ground through the body. The book's figure shows a wrist strap and footwear tester.
+
+Part seven, handling on the aircraft
+On the aircraft there is often no fixed work station. The book describes the procedure for handling outside special handling areas. In general terms:
+Before removing a unit, switch off and isolate the power to it, according to the manual.
+Put on a wrist strap and connect it to a designated ground point on the aircraft structure or equipment rack. Many electronics racks have ground jacks for wrist straps.
+Before touching the unit, touch the unit's case or the rack to equalise potentials.
+Do not touch connector pins, board edge contacts or components. Handle boards by their edges and units by their handles.
+Immediately fit the conductive connector caps to the removed unit and to the aircraft connectors.
+Place the unit or board directly into a conductive or shielding bag or container, close it, and label it. The book mentions bags closed with zips or cotton twine.
+For boxes with a metal case, the book says that the component grounding may be relied on instead of a wrist strap unless specified otherwise. That is true for the closed metal case itself, but as soon as connector pins are exposed or the unit is opened, a wrist strap is required. When in doubt, wear the strap.
+Install the replacement unit in the reverse order: remove caps only at the last moment, and connect without touching the pins.
+Never carry an unprotected board across the hangar, never put it on a seat cushion or a plastic surface, and never hand it to another person who is not also grounded.
+
+Part eight, aircraft static and bonding
+Do not confuse E S D handling with the static electricity that an aircraft builds up in flight. The book's note on static dischargers, the static wicks on the trailing edges, belongs to the topic of electromagnetic environment, sub-module five point fourteen. Static wicks discharge the aircraft to the atmosphere in flight to reduce radio interference. They have nothing to do with handling components.
+The book also mentions bonding of electrostatic components with a contact resistance not exceeding zero point zero five ohms on equipment with circuits above fifty volts. Bonding values for equipment are given in the aircraft manuals, and we will discuss bonding in sub-module five point fourteen.
+
+Why it matters
+The book makes a good point at the end. Digital systems bring high mean time between failures, lower maintenance costs, improved performance and reduced weight. But these advantages are lost if technicians damage the electronics during maintenance. Careless handling leads to unexplained failures, no fault found removals, and repeated defects. Good E S D practice is a direct contribution to reliability and safety.
+
+Errors and weak points in the source book
+One. The book gives E S D Class one as one hundred to one thousand volts. Class one starts at zero volts, and many devices are damaged below one hundred volts. The values also differ between the revisions of the standard.
+Two. The book describes the middle insulating layer of an E S D bag as preventing charge buildup. An insulator does not prevent charge buildup. The shielding effect comes from the conductive layer.
+Three. The book says the low voltage and current requirements of devices make them sensitive. The real cause is the very small physical structures, such as thin gate oxides.
+Four. The book puts a note about static wicks into the E S D chapter. Static wicks deal with aircraft static in flight and belong to the electromagnetic environment topic.
+Five. The book says that metal encased components can rely on component grounding instead of wrist straps. Once pins are exposed or the unit is opened, a wrist strap is needed.
+Six. The book does not explain latent damage clearly, although it is the most important type of damage.
+
+Exam traps
+Trap one: you feel a discharge only above about three thousand volts, but components can be damaged by less than one hundred volts.
+Trap two: latent damage is more dangerous than catastrophic damage, because it passes the test and fails later.
+Trap three: the wrist strap contains a resistor of about one megohm for personal safety.
+Trap four: wrist straps are tested daily or before each use.
+Trap five: antistatic means low charging. Shielding means a conductive Faraday cage. Only shielding protects against external fields and discharges.
+Trap six: ordinary plastic bags and polystyrene must never be used for E S D sensitive items.
+Trap seven: low humidity increases static charging.
+Trap eight: E S D procedures are found in A T A chapter twenty, standard practices.
+Trap nine: C M O S and M O S devices are among the most sensitive.
+
+Summary
+Let us sum up sub-module five point twelve.
+One. Static charge is created by contact and separation of materials, and builds up most in dry air.
+Two. People can carry tens of thousands of volts without noticing, while devices can be damaged by a few tens of volts.
+Three. Damage is catastrophic, immediately detected, or latent, hidden and causing later failures.
+Four. Sensitivity is classified by damage voltage. Lower class numbers mean more sensitive devices.
+Five. E S D sensitive items are identified by yellow labels with the crossed hand symbol.
+Six. Packaging uses antistatic, dissipative and conductive shielding materials, conductive foam and conductive caps.
+Seven. A protected work station has a grounded dissipative surface, wrist straps with a one megohm resistor, floor mats, ionizers and controlled humidity.
+Eight. On the aircraft: power off, wrist strap to ground, no touching of pins, caps on, straight into the shielding bag.
+Now test yourself. Explain the difference between catastrophic and latent damage. Name five elements of an E S D protected work station. And describe step by step how you remove an E S D sensitive unit from the aircraft. If you can do that, you have mastered this sub-module.

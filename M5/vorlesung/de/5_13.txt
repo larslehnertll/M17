@@ -1,0 +1,100 @@
+### 5.13 Lenkung und Überwachung der Software
+Modul fünf, Digitaltechnik und elektronische Instrumentensysteme. Teilmodul fünf Punkt dreizehn, Lenkung und Überwachung der Software.
+Der Lehrplan nennt: Kenntnis der Einschränkungen, der Lufttüchtigkeitsanforderungen und der möglichen katastrophalen Auswirkungen nicht genehmigter Änderungen an Softwareprogrammen.
+Für B zwei gilt Stufe zwei.
+
+Teil eins, warum Software besonders ist
+In einem modernen Flugzeug steckt Software überall: in der Flugsteuerung, den Triebwerksreglern, der Navigation, den Anzeigen, den Bremsen, der Kabine. Ein Verkehrsflugzeug enthält viele Millionen Programmzeilen.
+Software unterscheidet sich grundlegend von Hardware. Sie verschleißt nicht, sie ermüdet nicht, und sie altert nicht. Ein Softwarefehler ist immer ein Konstruktionsfehler. Er ist vom ersten Tag an vorhanden und wartet auf die Bedingung, unter der er wirksam wird. Diese Bedingung kann sehr selten sein.
+Außerdem ist Software nicht sichtbar. Man kann einem Rechner nicht ansehen, welche Software darin läuft. Zwei äußerlich gleiche Geräte können sich völlig verschieden verhalten.
+Und man kann Software nicht vollständig prüfen. Die Zahl der möglichen Zustände und Eingangskombinationen ist so groß, dass nicht jede getestet werden kann. Deshalb muss die Sicherheit durch einen streng geregelten Entwicklungsprozess hergestellt werden.
+Eine kleine Änderung kann große Folgen haben. Ein vertauschtes Vorzeichen, ein falscher Grenzwert oder ein gelöschter Parameter kann ein Flugzeug zum Absturz bringen.
+
+Teil zwei, die Lufttüchtigkeitsanforderungen
+Die Grundlage für die Zulassung von Bordsoftware ist das Dokument D O hundertachtundsiebzig C der amerikanischen Normungsstelle für Funktechnik in der Luftfahrt. Die europäische Fassung heißt E D zwölf C der europäischen Organisation für Ausrüstung der Zivilluftfahrt. Beide sind inhaltlich gleich und wurden zweitausendelf und zweitausendzwölf herausgegeben. Sie ersetzen die Vorgänger D O hundertachtundsiebzig B und E D zwölf B von neunzehnhundertzweiundneunzig.
+Dazu gibt es Ergänzungen: für Werkzeuge zur Softwareentwicklung, für modellbasierte Entwicklung, für objektorientierte Techniken und für formale Methoden. Sie tragen die Nummern D O dreihundertdreißig bis dreihundertdreiunddreißig.
+Die E A S A erkennt diese Dokumente über ihr annehmbares Nachweisverfahren A M C zwanzig hundertfünfzehn an, in der aktuellen Fassung D. In den Vereinigten Staaten tut das die Luftfahrtbehörde mit einem Rundschreiben.
+Für komplexe Hardware wie programmierbare Logikbausteine gilt das Gegenstück D O zweihundertvierundfünfzig, europäisch E D achtzig.
+
+Teil drei, Software Sicherheitsstufen
+Nicht jede Software ist gleich wichtig. Deshalb wird jede Software einer Sicherheitsstufe zugeordnet, je nachdem, was ein Fehler im schlimmsten Fall bewirken kann. Diese Stufen heißen Entwicklungssicherheitsstufen, abgekürzt D A L, und reichen von A bis E.
+Stufe A: Ein Fehler kann einen katastrophalen Ausfall verursachen, also den Verlust des Flugzeugs. Beispiele sind Flugsteuerrechner und vollautoritative Triebwerksregler.
+Stufe B: gefährlicher Ausfall, also schwere Verletzungen, stark verringerte Sicherheitsabstände oder Überlastung der Besatzung.
+Stufe C: bedeutender Ausfall, also merklich verringerte Sicherheit und erhöhte Arbeitsbelastung.
+Stufe D: geringfügiger Ausfall, also leichte Unannehmlichkeiten.
+Stufe E: keine Auswirkung auf die Sicherheit, zum Beispiel Teile der Bordunterhaltung.
+Je höher die Stufe, desto strenger die Anforderungen. Für Stufe A muss zum Beispiel nachgewiesen werden, dass jede Bedingung in jeder Entscheidung des Programms getestet wurde und unabhängig das Ergebnis beeinflusst.
+Ein vollautoritativer digitaler Triebwerksregler ist normalerweise Stufe A, weil sein Ausfall das Triebwerk direkt betrifft.
+
+Teil vier, Konfigurationsmanagement
+Damit jederzeit klar ist, welche Software wo eingebaut ist, verlangt die Richtlinie ein strenges Konfigurationsmanagement. Jede Softwarefassung hat eine eigene Teilenummer. Jede Änderung wird dokumentiert, geprüft und genehmigt. Für jedes Gerät ist festgelegt, welche Kombination von Hardware und Softwareteilenummern zugelassen ist.
+Zu Beginn eines Projektes erstellt der Hersteller einen Plan für die Softwareaspekte der Zulassung. Am Ende fasst er im Bericht über die Softwareleistungen zusammen, was gemacht wurde. Beide Dokumente werden der Behörde vorgelegt.
+Für den Techniker heißt das: Nach jedem Geräte oder Softwaretausch muss die eingebaute Softwareteilenummer mit den zugelassenen Unterlagen übereinstimmen, zum Beispiel dem Teilekatalog, dem Wartungshandbuch oder einer technischen Mitteilung. Stimmt sie nicht, ist das Flugzeug nicht lufttüchtig.
+
+Teil fünf, Änderungen nach der Zulassung
+Software wird auch nach der Zulassung geändert, um Fehler zu beheben oder Funktionen hinzuzufügen. Jede solche Änderung muss genehmigt sein, entweder als kleine oder große Änderung nach Teil einundzwanzig, und sie wird über eine technische Mitteilung des Herstellers oder eine Lufttüchtigkeitsanweisung eingeführt.
+
+Teil sechs, Arten von Software im Flugzeug
+Feldladbare Software kann im eingebauten Zustand am Flugzeug geladen werden, ohne das Gerät in die Werkstatt zu schicken. Das geschieht über ein Datenladegerät nach A R I N C sechs eins fünf, über ein tragbares Ladegerät oder über das Bordnetzwerk.
+Vom Betreiber änderbare Software kann der Betreiber im festgelegten Rahmen selbst anpassen, ohne die Zulassung zu berühren. Beispiele sind Datenerfassungsprogramme des Flugzeugzustandsüberwachungssystems oder Meldungsformate des Datenfunks. Der Hersteller legt fest, was geändert werden darf.
+Datenbanken sind besondere Software. Die Navigationsdatenbank des Flugmanagementrechners wird alle achtundzwanzig Tage nach dem internationalen A I R A C Zyklus erneuert. Eine abgelaufene Datenbank darf nur unter Einschränkungen genutzt werden. Auch Geländedatenbanken des Bodenannäherungswarnsystems und Leistungsdatenbanken gehören dazu.
+Auswahlsoftware enthält mehrere Funktionen, von denen per Steckerbrücke oder Einstellung eine gewählt wird, zum Beispiel für verschiedene Triebwerksvarianten. Auch diese Wahl ist Teil der Konfiguration.
+
+Teil sieben, Grundsätze beim Softwareladen
+Erstens: Nur zugelassene Software laden, die in den gültigen Unterlagen genannt ist.
+Zweitens: Die Herkunft und Unversehrtheit des Datenträgers oder der Datei prüfen, zum Beispiel über eine Prüfsumme.
+Drittens: Das Verfahren aus dem Wartungshandbuch genau einhalten, einschließlich Stromversorgung und Kühlung.
+Viertens: Nach dem Laden die Teilenummer am Gerät oder über den Wartungsrechner prüfen.
+Fünftens: Die vorgeschriebenen Funktionsprüfungen durchführen.
+Sechstens: Alles dokumentieren, mit Teilenummern vor und nach dem Laden, und die Freigabe erteilen.
+Wichtig ist auch die Kompatibilität. Manche Rechner müssen untereinander dieselbe Softwarefassung haben. Eine Mischung kann unzulässig sein.
+
+Teil acht, Beispiele für katastrophale Folgen
+Erstens, der Airbus A vierhundert M in Sevilla im Mai zweitausendfünfzehn. Bei der Endmontage wurden beim Laden der Triebwerkssoftware versehentlich Kalibrierparameter für die Drehmomentmessung von drei Triebwerken gelöscht. Im Erstflug dieses Flugzeugs reduzierten die Triebwerksregler die Leistung von drei Triebwerken. Das Flugzeug stürzte ab, vier Besatzungsmitglieder starben. Ein Ladefehler, kein Programmierfehler.
+Zweitens, die Ariane fünf im Jahr neunzehnhundertsechsundneunzig. Software aus der Ariane vier wurde übernommen. Ein Wert für die waagerechte Geschwindigkeit war bei der neuen Rakete größer und lief bei der Umwandlung über. Beide Trägheitsplattformen fielen aus demselben Grund aus, und die Rakete zerstörte sich vierzig Sekunden nach dem Start.
+Drittens, Qantas Flug zweiundsiebzig im Jahr zweitausendacht. Eine Luftwert und Trägheitsreferenzeinheit lieferte zeitweise fehlerhafte Anstellwinkelwerte. Die Flugsteuerungssoftware wertete sie in einer seltenen Kombination aus und senkte die Flugzeugnase zweimal stark ab. Passagiere wurden verletzt.
+Viertens, die Boeing sieben drei sieben M A X in den Jahren zweitausendachtzehn und zweitausendneunzehn. Ein Programm zur Verbesserung der Steuereigenschaften nutzte nur einen Anstellwinkelgeber. Ein fehlerhafter Geber löste wiederholt Trimmbefehle nach unten aus. Zwei Flugzeuge stürzten ab.
+Diese Beispiele zeigen: Software, Daten und Konfiguration sind sicherheitskritisch.
+
+Teil neun, Einschränkungen und Datensicherheit
+Ein Techniker darf Software nicht verändern, sondern nur zugelassene Software nach Verfahren laden. Er darf kein ungeprüftes Speichermedium anschließen. Und er muss sicherstellen, dass Ladegeräte und Datenträger vor Schadsoftware geschützt sind. Moderne Flugzeuge sind vernetzt. Die Trennung zwischen dem Avionikbereich und dem offenen Bereich mit Kabine und Bodenverbindung ist eine Sicherheitsmaßnahme gegen Angriffe. Die E A S A verlangt inzwischen auch für Betriebe ein Management der Informationssicherheit.
+
+Teil zehn, ein Ladevorgang Schritt für Schritt
+Sehen wir uns an, wie ein Softwareladen in der Linienwartung typischerweise abläuft.
+Auslöser ist eine technische Mitteilung des Herstellers, die eine neue Softwarefassung für einen Rechner einführt. Die Ingenieurabteilung des Betreibers bewertet sie und gibt einen Arbeitsauftrag heraus, mit der genauen Softwareteilenummer und dem zugehörigen Datenträger oder der Datei.
+Der Techniker holt den Datenträger aus dem kontrollierten Softwarelager. Er prüft die Teilenummer auf dem Etikett gegen den Arbeitsauftrag. Bei elektronischer Übertragung prüft er die Prüfsumme oder die digitale Signatur.
+Am Flugzeug wird die Stromversorgung hergestellt und die Avionikbelüftung eingeschaltet. Das Wartungshandbuch nennt die Sicherungsautomaten, die eingeschaltet sein müssen, und die Bedingungen, zum Beispiel Flugzeug am Boden, Parkbremse gesetzt.
+Über die Mehrzweck Steuer und Anzeigeeinheit oder das Wartungsterminal wählt der Techniker das Datenladesystem und den Zielrechner. Er startet das Laden. Der Vorgang kann einige Minuten dauern. In dieser Zeit darf die Stromversorgung nicht unterbrochen werden. Eine Unterbrechung kann den Rechner in einem unbrauchbaren Zustand hinterlassen.
+Nach dem Laden startet der Rechner neu. Der Techniker liest über den Wartungsrechner die Softwareteilenummer aus und vergleicht sie mit dem Arbeitsauftrag. Dann führt er den vorgeschriebenen Systemtest durch.
+Zum Schluss werden die Teilenummern vor und nach dem Laden im Arbeitsauftrag und in den Konfigurationsunterlagen des Flugzeugs eingetragen, und das Flugzeug wird freigegeben.
+Was ist, wenn die Teilenummer nicht stimmt? Dann ist das Flugzeug nicht freigabefähig. Der Ladevorgang muss wiederholt oder die Ursache geklärt werden. Auf keinen Fall darf man eine nicht passende Software einfach im Flugzeug lassen.
+
+Teil elf, Datenbankpflege
+Die Navigationsdatenbank wird alle achtundzwanzig Tage erneuert. Meist werden zwei Datenbanken geladen, die aktuelle und die nächste. Am Stichtag wechselt die Besatzung auf die neue. Der Techniker muss sicherstellen, dass beide Rechner dieselbe Datenbank haben, denn eine unterschiedliche Datenbank in den beiden Flugmanagementrechnern führt zu Abweichungsmeldungen.
+
+Fehler und Schwachstellen im Buch
+Eins. Das Buch nennt die britische Luftfahrtbehörde als zuständige Stelle. Für die Mitgliedstaaten ist die E A S A zuständig.
+Zwei. Das Buch bezieht sich auf D O hundertachtundsiebzig B. Gültig ist D O hundertachtundsiebzig C, europäisch E D zwölf C.
+Drei. Das Buch nennt ein Dokument E D hundertachtundzwanzig und vermischt E D zwölf B mit D O hundertachtundsiebzig C. Richtig ist: D O hundertachtundsiebzig C entspricht E D zwölf C.
+Vier. Das Buch nennt den Triebwerksregler einmal als Stufe A und einmal als Stufe B. Ein vollautoritativer Triebwerksregler ist normalerweise Stufe A.
+Fünf. Das Buch sagt, Software werde nach demselben Verfahren zugelassen wie Hardware. Software hat ein eigenes Verfahren, weil sie nicht verschleißt und nicht vollständig geprüft werden kann.
+Sechs. Das Buch hat kaum praktische Inhalte zum Softwareladen. Diese Vorlesung ergänzt sie.
+
+Prüfungsfallen
+Falle eins: Software verschleißt nicht. Jeder Softwarefehler ist ein Konstruktionsfehler.
+Falle zwei: Stufe A ist die höchste Stufe, katastrophal.
+Falle drei: D O hundertachtundsiebzig C entspricht E D zwölf C.
+Falle vier: Navigationsdatenbanken haben einen Zyklus von achtundzwanzig Tagen.
+Falle fünf: Nach dem Laden immer die Teilenummer prüfen und dokumentieren.
+Falle sechs: Auch Datenfehler, nicht nur Programmfehler, können katastrophal sein, wie in Sevilla.
+
+Zusammenfassung
+Eins. Software verschleißt nicht, ist unsichtbar und kann nicht vollständig geprüft werden.
+Zwei. Die Zulassung erfolgt nach D O hundertachtundsiebzig C oder E D zwölf C, anerkannt durch die E A S A.
+Drei. Die Sicherheitsstufen reichen von A, katastrophal, bis E, keine Auswirkung.
+Vier. Konfigurationsmanagement stellt sicher, dass nur zugelassene Software eingebaut ist.
+Fünf. Es gibt feldladbare, vom Betreiber änderbare Software, Datenbanken und Auswahlsoftware.
+Sechs. Beim Laden gilt: zugelassen, geprüft, nach Verfahren, Teilenummer prüfen, testen, dokumentieren.
+Sieben. Beispiele wie Sevilla zeigen die katastrophalen Folgen von Fehlern.
+Acht. Techniker dürfen Software nicht ändern und müssen auf Datensicherheit achten.
+Prüfen Sie sich selbst. Erklären Sie, warum Software anders zugelassen wird als Hardware. Nennen Sie die fünf Sicherheitsstufen. Und beschreiben Sie die Schritte beim Laden einer Software am Flugzeug.

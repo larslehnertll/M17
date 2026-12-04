@@ -1,0 +1,174 @@
+### 5.4 Data Buses
+Module five, Digital Techniques and Electronic Instrument Systems. Sub-module five point four, Data Buses.
+The EASA syllabus lists: operation of data buses in aircraft systems, including knowledge of A R I N C and other specifications. And aircraft network and ethernet.
+For the B two licence this is level two. You need to understand how the main aircraft data buses work, how a data word is built, what the electrical characteristics are, and how the buses are wired and connected. For the B two technician this is daily work: almost every avionics fault investigation involves a data bus.
+
+Part one, what is a data bus?
+A data bus is a path that carries data between electronic units. You can think of it as a highway for information. Inside a computer, the internal bus connects the processor, the memory and the input and output circuits. In the aircraft, the data bus connects the computers with each other, for example the air data computer with the flight management computer, the autopilot and the displays.
+Why data buses? Before digital avionics, every signal needed its own wires. An airspeed signal to five instruments meant five sets of wires. As the amount of information grew, the wiring grew enormously in weight, cost and number of connectors. A data bus carries many different parameters, one after another, on the same pair of wires. That saves weight and simplifies the installation.
+
+Serial and parallel
+A parallel bus has one wire for each bit. An eight bit parallel bus has eight data lines and transmits eight bits at the same time. It is fast, but needs many wires. Parallel buses are used inside computers, over short distances.
+A serial bus sends the bits one after another over a single line or a single pair of wires. It needs fewer wires but takes longer for each word. Practically all aircraft data buses between units are serial.
+
+Address and data
+In a computer, there is an address bus that says where the data goes, and a data bus that carries the data itself. On aircraft serial buses, both are combined in one data word. Part of the word identifies what the data is, and the rest is the value. On A R I N C four two nine this identifier is called the label.
+
+Bus classifications
+The book classifies buses by the number of transmitters and receivers.
+Single source, single sink: one transmitter, one receiver.
+Single source, multiple sink: one transmitter, several receivers. This is A R I N C four two nine.
+Multiple source, multiple sink: several transmitters and several receivers on the same bus. This is A R I N C six two nine and the military standard one five five three B.
+And by direction.
+Simplex: data flows in one direction only. A R I N C four two nine is simplex.
+Half duplex: data can flow in both directions, but not at the same time. A R I N C six two nine and one five five three are half duplex. Only one terminal transmits at a time.
+Full duplex, or simply duplex: data flows in both directions at the same time. Switched ethernet, and therefore A F D X, is full duplex.
+
+Parity
+A simple method of error detection is the parity bit. The transmitter adds one extra bit so that the total number of ones in the word is either odd or even. With odd parity, the total number of ones is always odd. With even parity, always even.
+The receiver counts the ones. If the result does not match the agreed parity, a bit has been corrupted, and the word is rejected.
+Parity has a weakness that the book correctly mentions: if two bits are corrupted at the same time, the count is right again, and the error is not detected. So parity detects any odd number of bit errors, but no even number.
+A R I N C four two nine uses odd parity in bit thirty two.
+
+About A R I N C
+A R I N C stands for Aeronautical Radio Incorporated. It was founded in nineteen twenty nine by the airlines to coordinate aeronautical radio communication. Its standards for avionics are written by industry committees, mainly the Airlines Electronic Engineering Committee, A E E C, in which airlines, manufacturers and authorities work together. A R I N C characteristics define the form, fit and function of avionics units, so that units from different manufacturers are interchangeable. A R I N C specifications define the interfaces, such as the data buses.
+
+Part two, A R I N C four two nine
+A R I N C four two nine, the Mark thirty three Digital Information Transfer System, is the most widely used data bus in civil transport aircraft. It was introduced around nineteen seventy eight and is found on the Airbus A three ten, A three twenty, A three thirty and A three forty, on the Boeing seven three seven, seven four seven, seven five seven and seven six seven, the M D eleven, and many others. Even on the newest aircraft, with network based avionics, many units still communicate by A R I N C four two nine.
+
+Architecture
+A R I N C four two nine is a simplex, single source, multiple sink bus. One transmitter sends to up to twenty receivers on one pair of wires. If a unit has to send data to another unit and also receive data back, two separate buses are needed, one in each direction. That is why A R I N C four two nine installations need a lot of wires.
+The physical medium is one twisted and shielded pair of wires. The two wires are called A and B. The shield is grounded at both ends and at every break in the cable.
+Now the first book error. The book says in one place that A R I N C four two nine transmits over two twisted pairs of wires. That is wrong. One bus uses one twisted shielded pair, two wires. The book itself says elsewhere that the bus uses two signal wires, which is correct.
+
+Electrical signal
+A R I N C four two nine uses bipolar return to zero modulation. The voltage is measured between wire A and wire B. There are three levels.
+High: about plus ten volts.
+Null: zero volts.
+Low: about minus ten volts.
+A logic one is sent as a pulse to high, which then returns to null in the middle of the bit time. A logic zero is a pulse to low, which then returns to null. Because every bit returns to null, the receiver can recognise each bit by itself. The signal is self clocking. No separate clock wire is needed.
+Between two words, the transmitter keeps the line at null for at least four bit times. This gap marks the end of one word and the start of the next. It is the word synchronisation.
+The book says that the four bit gap eliminates the need for a separate clock wire, and that is why the signal is self clocking. That is not quite right. The bit clock is contained in the return to zero coding of every single bit. The gap is used to find the beginning of each word.
+
+Transmission rates
+A R I N C four two nine has two speeds.
+High speed: one hundred kilobits per second.
+Low speed: twelve to fourteen and a half kilobits per second, often quoted as twelve and a half.
+A single bus always runs at one speed. High speed is used for fast changing data such as attitude and air data. Low speed is used for general data that changes slowly. High and low speed must never be mixed on one bus.
+
+The thirty two bit word
+Every A R I N C four two nine word has thirty two bits, divided into five fields. This is the most important thing to learn in this sub-module.
+Bits one to eight are the label. The label identifies the parameter, for example computed airspeed or true heading. It is written as a three digit octal number. For example, label two zero six is computed airspeed, label two one zero is true airspeed, label three one four is true heading. The label is transmitted first, and its bits are in reverse order, with the most significant bit of the label going first.
+Bits nine and ten are the source destination identifier, S D I. They tell which source sent the data or for which receiver it is intended, for example left, centre or right system on a multi system installation. In some words these bits are used for data instead.
+Bits eleven to twenty eight or twenty nine are the data field. This is the actual value.
+Bits thirty and thirty one are the sign status matrix, S S M. They tell the receiver whether the data is valid, and for some formats they give the sign or direction.
+Bit thirty two is the parity bit, odd parity.
+So you can remember: label, S D I, data, S S M, parity.
+
+Data formats
+The data field can be coded in different formats. The book names the main ones.
+B N R, binary, the data is a two's complement binary number. Bit twenty nine is the sign bit. Most engineering data, such as altitude, speed and angles, is in B N R.
+B C D, binary coded decimal, each decimal digit is coded in four bits. Used for data that is displayed as digits, such as frequencies, distances and some navigation data.
+Discrete words, where individual bits represent on or off states, for example switch positions or status flags.
+In addition there are maintenance and acknowledgement words, and alphanumeric words for text.
+
+The sign status matrix
+For B N R data, the S S M has four states.
+One one: normal operation. The data is valid.
+Zero one: no computed data. The source cannot compute a valid value, for example because an input is missing.
+One zero: functional test. The data is test data, generated during a self test.
+Zero zero: failure warning. The source has detected a failure, and the data must not be used.
+When a display shows a red or amber flag instead of a value, very often the reason is that the source has set the S S M to failure warning or no computed data. That is useful in troubleshooting. A bus analyser shows you the S S M of every word.
+
+Practical points
+A R I N C four two nine transmits words periodically. Each label has a defined update rate, for example fifty times per second for attitude.
+A receiver monitors the bus. If no word with a particular label arrives within a set time, the receiver declares the data stale and flags it.
+Typical faults are open or shorted wires, a broken shield, a corroded connector pin, a wrong speed setting, or a failed transmitter. With a bus analyser connected in parallel, you can see the labels, the data and the S S M.
+
+Part three, A R I N C six two nine
+A R I N C six two nine was developed for the Boeing seven seven seven, which entered service in nineteen ninety five. The goal was to reduce wiring and increase the data rate.
+It is a multiple source, multiple sink bus. All terminals are connected to the same bus, and any terminal can transmit and receive. The data rate is two megabits per second, twenty times faster than high speed A R I N C four two nine.
+Up to one hundred and twenty terminals can be connected to one bus. The bus cable can be up to one hundred metres long.
+The book gives two different numbers, one hundred and thirty one terminals and one hundred and twenty terminals. The usual figure is one hundred and twenty.
+
+The bus cable and couplers
+The bus cable is an unshielded twisted pair of wires, size twenty, bonded continuously along its length. At each end there is a terminating resistor of about one hundred and thirty ohms, matched to the cable impedance.
+The book says that the bus cable is unshielded, and in the next sentence that the bus itself is shielded and grounded. That is a contradiction. The A R I N C six two nine bus cable itself is unshielded. The stub cables from the couplers to the units are shielded.
+Each terminal connects to the bus by a current mode coupler. The coupler clamps around the bus cable without cutting it. It works by inductive coupling, like a transformer, where the bus wire forms one winding. The book compares it to the inductive pick up clamp of a timing light on a car's spark plug lead. This is a major advantage: no splices, no breaks in the bus, and a coupler can be added or removed without disturbing the others.
+The coupler has two halves. The upper half contains the transmit and receive electronics. A stub cable, containing two shielded twisted pairs, one for transmit and one for receive, connects the coupler to the unit, the line replaceable unit or line replaceable module.
+
+The protocol
+Since all terminals share one bus, there must be rules about who may transmit. A R I N C six two nine has no central bus controller. Instead, each terminal follows a time based collision avoidance protocol. There are three timers.
+The transmit interval, T I, is the same for all terminals. It starts when a terminal begins to transmit. That terminal may not transmit again until its transmit interval has expired. This makes sure that no terminal can hog the bus.
+The synchronisation gap, S G, is the same for all terminals. It is a period of silence on the bus. It must be longer than any terminal gap. When the bus has been silent for the synchronisation gap, all terminals know that everyone has had a chance to transmit, and a new cycle begins.
+The terminal gap, T G, is different for every terminal. No two terminals have the same terminal gap. After the bus becomes quiet, each terminal waits for its own terminal gap. The terminal with the shortest gap transmits first. Since all gaps are different, two terminals can never start at the same moment. A short terminal gap means high priority.
+So the order is: the synchronisation gap starts a new cycle, the terminal gaps set the order within the cycle, and the transmit interval prevents a terminal from transmitting twice in one cycle.
+The book adds that terminal gap priorities can be changed by software. That is correct, they are set in the terminal configuration.
+
+Part four, other A R I N C specifications
+The syllabus asks for knowledge of A R I N C and other specifications. You do not need details of each, but you should know what they are for.
+A R I N C five six one and five six eight are older specifications for navigation and communication data, using a six wire system with three pairs. They were the forerunners of four two nine.
+A R I N C five seven five was used for the digital air data system and was similar to four two nine, using a single twisted pair.
+A R I N C five eight two is an older specification with many variants.
+A R I N C five seven three and its successor seven one seven define the data format for flight data recorders and flight data acquisition units.
+A R I N C six one five defines the airborne data loader, used to load software into avionics units. The original version used A R I N C four two nine as the physical layer. The newer six one five A uses ethernet.
+A R I N C six three six is a fibre optic data bus.
+A R I N C seven zero eight defines the data from the weather radar to the displays. It is a simplex bus at one megabit per second with Manchester coding. One radar line is sent as a word of one thousand six hundred bits: a sixty four bit status word and five hundred and twelve range bins of three bits each. A R I N C four five three is the physical layer behind it and was never released as a separate specification.
+A R I N C eight two five is a C A N bus standard for aircraft. This is a supplement to the book. C A N, controller area network, comes from the automotive industry. It is a multi master bus with message priorities and is used increasingly for cabin systems, actuators and sensors.
+
+Part five, M I L standard one five five three B
+M I L standard one five five three is the American military data bus. It was published in nineteen seventy three, revised to one five five three A in nineteen seventy five and to one five five three B in nineteen seventy eight. It is used in the F sixteen, F eighteen, the B one, the Harrier and countless other military platforms, and has been adopted in Britain and many other countries.
+Its main features: one megabit per second, Manchester two bi phase coding, half duplex, and normally a dual redundant bus, so two independent buses A and B.
+The bus is controlled by one bus controller. Up to thirty one remote terminals are connected. A bus monitor can listen to the traffic and record it. A remote terminal transmits only when the bus controller commands it. So it is a command and response protocol. This is a key difference to A R I N C six two nine, which has no bus controller.
+There are three types of word: command words, status words and data words. Each is twenty bits long: three bits of synchronisation, sixteen bits of information and one parity bit.
+Terminals connect to the bus by transformer coupled stubs.
+
+Part six, aircraft networks and ethernet
+Ethernet
+Ethernet is the commercial networking technology used in offices and homes. It was introduced around nineteen eighty and standardised as I triple E eight zero two point three in nineteen eighty three. The first standard ran at ten megabits per second over coaxial cable. Later came one hundred megabits per second and one gigabit per second over twisted pair cables, and higher speeds over fibre.
+Every ethernet frame contains the destination address, the source address, the data and a frame check sequence, which is a cyclic redundancy check. The receiver detects damaged frames and discards them, and higher protocols can request a retransmission.
+Classic ethernet with hubs had a problem for aircraft. All stations shared the medium, and if two transmitted at once, there was a collision, and both had to try again after a random time. That makes the timing non deterministic. You cannot guarantee when a message arrives. For flight critical systems, that is not acceptable.
+The book says that ethernet speeds have increased from two megabits per second to one hundred megabits per second. That is outdated and a little wrong. The first standard was ten megabits per second. Today's ethernet reaches one, ten and even four hundred gigabits per second. In aircraft avionics, one hundred megabits per second is typical, and one gigabit per second is used in cabin and entertainment systems.
+
+A F D X, A R I N C six six four part seven
+The solution for avionics is A F D X, avionics full duplex switched ethernet, standardised as A R I N C six six four part seven. It was developed by Airbus for the A three eighty and is also used on the A four hundred M, the A three fifty and, in a similar form, on the Boeing seven eight seven.
+A F D X takes standard ethernet hardware and adds what avionics need.
+Switched: each end system is connected by its own cable to a switch. There is no shared medium, so there are no collisions. The book compares it to a telephone exchange, and that is a good picture.
+Full duplex: each cable has separate pairs for transmit and receive, so data flows in both directions at the same time.
+Deterministic: each data flow is defined as a virtual link. A virtual link has one source and one or more destinations, and it has a guaranteed bandwidth. The bandwidth allocation gap, B A G, is the minimum time between two frames on a virtual link. The switch checks that every source keeps to its allocation and discards frames that break the rules. So the maximum delay of every message can be calculated in advance.
+Redundant: there are two independent networks, A and B. Each end system sends every frame on both networks. The receiver takes the first valid copy and discards the second.
+The speed is one hundred megabits per second. A F D X replaces many A R I N C four two nine buses and saves a lot of wire weight. On the A three eighty it is the backbone of the avionics data communication network, which we will meet again in sub-module five point fifteen.
+
+Other networks
+The book also mentions I triple E thirteen ninety four, known as Firewire, a serial bus up to eight hundred megabits per second, used in entertainment systems and in the vehicle management system of the F thirty five.
+And of course, aircraft today have wireless networks for passengers and crew. The book correctly notes that these must be kept strictly separate from the avionics networks for security. We will see the separation between avionics world and open world in sub-module five point fifteen.
+
+Errors and weak points in the source book
+One. The book says that A R I N C four two nine uses two twisted pairs. One bus uses one twisted shielded pair.
+Two. The book says the null gap of four bit times makes the signal self clocking. The self clocking comes from the return to zero coding of each bit. The gap marks the word boundaries.
+Three. The book gives one hundred and thirty one terminals and one hundred and twenty terminals for A R I N C six two nine. The usual figure is one hundred and twenty.
+Four. The book writes multiple source multiple sync. It should be sink, meaning receiver.
+Five. The book says the A R I N C six two nine bus cable is unshielded and also that the bus is shielded. The bus cable is unshielded, the stub cables are shielded.
+Six. The book says ethernet went from two to one hundred megabits per second. The first standard was ten megabits per second, and today speeds are far higher.
+
+Exam traps
+Trap one: A R I N C four two nine is simplex, one transmitter, up to twenty receivers, one twisted shielded pair.
+Trap two: speeds are one hundred kilobits per second and twelve to fourteen and a half kilobits per second.
+Trap three: thirty two bit word: label bits one to eight in octal, S D I nine and ten, data, S S M thirty and thirty one, parity thirty two, odd parity.
+Trap four: the S S M tells whether data is valid. Normal operation is one one for B N R.
+Trap five: A R I N C six two nine runs at two megabits per second with current mode couplers that clamp onto the cable without cutting it.
+Trap six: the terminal gap is unique for each terminal, the synchronisation gap and the transmit interval are common to all.
+Trap seven: M I L standard one five five three B has a bus controller, A R I N C six two nine does not.
+Trap eight: A F D X is switched, full duplex, deterministic and redundant, at one hundred megabits per second.
+
+Summary
+Let us sum up sub-module five point four.
+One. Data buses carry many parameters on few wires and save weight.
+Two. A R I N C four two nine is a simplex bipolar return to zero bus with thirty two bit words at one hundred or about twelve point five kilobits per second.
+Three. The four two nine word contains label, S D I, data, S S M and parity, and the label is an octal number.
+Four. A R I N C six two nine is a two megabit per second multi transmitter bus with inductive current mode couplers and a timer based protocol.
+Five. M I L standard one five five three B runs at one megabit per second with a bus controller and remote terminals.
+Six. Other A R I N C specifications cover data loading, flight data recording, weather radar and fibre optics.
+Seven. Classic ethernet is not deterministic. A F D X makes it deterministic with switches, virtual links and two redundant networks.
+Eight. In troubleshooting, the S S M, the label and the bus wiring are the first things to check.
+Now test yourself. Name the five fields of an A R I N C four two nine word with their bit numbers. Explain the three timers of A R I N C six two nine. And name four properties of A F D X. If you can do that, you have mastered this sub-module.
