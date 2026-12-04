@@ -3,7 +3,7 @@
 Dieses Repo enthält Lernmaterial zu EASA Part-66 Modulen. Modul 17 (Propeller) ist das Referenzbeispiel. **Jedes weitere Modul wird nach genau diesem Muster gebaut.**
 
 ## Nutzerwünsche (verbindlich)
-- Die Gliederung folgt immer dem **EASA Part-66 Appendix I Syllabus** des Moduls: Submodule (z. B. 17.1 … 17.7), deren Syllabus-Inhalte und Levels (A/B1/B2/B3). Das Ziel ist die B1-Prüfung. Ausnahme: **M5 ist nach dem B2-Syllabus gebaut** (Nutzerwunsch, Levels B2, inkl. 5.7–5.9).
+- Die Gliederung folgt immer dem **EASA Part-66 Appendix I Syllabus** des Moduls: Submodule (z. B. 17.1 … 17.7), deren Syllabus-Inhalte und Levels (A/B1/B2/B3). Das Ziel ist die B1-Prüfung. Ausnahmen: **M5 und M14 sind nach dem B2-Syllabus gebaut** (Nutzerwunsch, Levels B2; M5 inkl. 5.7–5.9; M14 gibt es nur für B2).
 - Das Quellskript des Nutzers ist die Hauptquelle. Lücken gegenüber dem Syllabus werden ergänzt und als Ergänzung markiert.
 - **Fehler im Quellskript** werden klar benannt und richtiggestellt. Beispiel aus M17: fine/coarse beim Start vertauscht, Eddy Current „nur ferrous“.
 - Vorlesungen **ausführlich**: pro Submodul ca. 1.700–4.000 Wörter, das ergibt etwa 12–25 Minuten Audio. Bei Level-3-Submodulen eher mehr. Referenz sind die Skripte in `vorlesung/en` und `vorlesung/de`. Mit Erklärungen des Warum, Beispielen aus der Praxis, Merksätzen, Prüfungsfallen und einer kurzen Wiederholung am Ende. Zu kurz ist schlecht.
