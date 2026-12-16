@@ -31,6 +31,8 @@ for c in re.split(r"^### ", txt, flags=re.M)[1:]:
     num = title.split()[0]
     out = [sil(0.5)]
     for para in [p for p in body.split("\n") if p.strip()]:
+        m = re.fullmatch(r"\s*\[pause (\d+(?:\.\d+)?)\]\s*", para)
+        if m: out.append(sil(float(m.group(1)))); continue
         if lang == "en":
             out.append(en(para.replace("{", "").replace("}", "")))
         else:

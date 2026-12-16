@@ -1,0 +1,572 @@
+### 16.0 Summary Exam Traps and Self Test
+Module sixteen. Summary, exam traps and self test.
+This is the revision recording for the whole of module sixteen. For each sub-module you will hear the key points, then the exam traps, and then the self test questions. After each question there is a short pause to think. Then you hear the answer, a short explanation, and where it matters, the trap to watch out for.
+Let us begin.
+[pause 2]
+Sub-module sixteen point one. Fundamentals.
+Key points.
+Let us sum up sub-module sixteen point one in eight sentences.
+One. A piston engine converts the heat energy of the fuel into mechanical energy, and the four stroke cycle needs two revolutions, seven hundred and twenty degrees.
+Two. Valve lead, valve lag and valve overlap use the inertia of the gases to improve filling, scavenging and internal cooling.
+Three. The two stroke engine fires every revolution, uses ports instead of valves and the crankcase as a pump, burns its lubricating oil, and has pinned rings.
+Four. The diesel ignites by compression heat and needs no spark, the Wankel uses a three sided rotor with apex seals in an epitrochoid housing.
+Five. Mechanical efficiency is brake over indicated horsepower, near ninety percent. Thermal efficiency is only about twenty five to thirty percent, and the biggest loss is the exhaust.
+Six. Volumetric efficiency compares the actual charge with the displacement at standard conditions and exceeds one hundred percent only when supercharged.
+Seven. Displacement is piston area times stroke times number of cylinders, compression ratio is total volume over clearance volume, and a higher compression ratio improves efficiency until detonation sets the limit.
+Eight. Firing orders balance the engine. Single row radials fire odd then even, fourteen cylinder double rows use plus nine minus five, eighteen cylinders plus eleven minus seven.
+[pause 1]
+Exam traps.
+Trap one: seven hundred and twenty degrees. One four stroke cycle takes two crankshaft revolutions. The camshaft turns at half crankshaft speed. Each cylinder fires once every two revolutions.
+Trap two: valve overlap is at the end of exhaust and beginning of intake, around top dead centre. Not around bottom dead centre.
+Trap three: mechanical efficiency is brake divided by indicated horsepower, not the other way round. And friction horsepower is the difference.
+Trap four: volumetric efficiency can only exceed one hundred percent with supercharging.
+Trap five: compression ratio is a volume ratio, total volume divided by clearance volume, not displacement divided by clearance volume.
+Trap six: in a two stroke engine the rings are pinned, and there are no oil control rings.
+Trap seven: right and left, and the cylinder numbering, are always viewed from the rear. Lycoming number one is right front, Continental number one is right rear.
+Trap eight: detonation starts with a normal spark and then explodes. Pre-ignition starts before the spark, from a hot spot.
+[pause 1]
+Self test.
+Question one. What are the three valve timing terms, and why do we use them?
+[pause 4]
+Answer. Valve lead, valve lag and valve overlap.
+Explanation. Valve lead means the intake valve opens before top dead centre. Valve lag means the exhaust valve closes after top dead centre. Valve overlap is the period around top dead centre when both are open. They use the inertia of the gases to improve filling, scavenging and internal cooling.
+Watch out for this trap. Valve overlap is around top dead centre, between exhaust and intake, not around bottom dead centre.
+[pause 1]
+Question two. What is the displacement of a four cylinder engine with a five inch bore and a four inch stroke?
+[pause 4]
+Answer. About three hundred and fourteen cubic inches.
+Explanation. Piston area is pi times radius squared: pi times two point five squared is about nineteen point six square inches. Times the four inch stroke gives about seventy eight point five cubic inches per cylinder. Times four cylinders gives about three hundred and fourteen.
+Watch out for this trap. Use the radius, not the diameter, when you square.
+[pause 1]
+Question three. What is the firing order of a nine cylinder radial?
+[pause 4]
+Answer. One, three, five, seven, nine, two, four, six, eight.
+Explanation. A single row radial always has an odd number of cylinders, so that every other cylinder can fire in turn over two revolutions. All odd cylinders fire first, then all even ones.
+[pause 1]
+[pause 2]
+Sub-module sixteen point two. Engine Performance.
+Key points.
+Let us sum up sub-module sixteen point two.
+One. Work is force times distance, power is work per time, and one horsepower is thirty three thousand foot pounds per minute.
+Two. Brake horsepower is measured as torque times speed, on a dynamometer or with a torquemeter.
+Three. Power depends on the mass of air: altitude, heat and humidity reduce density and therefore power.
+Four. Ignition faults, fuel metering faults, induction and exhaust leaks, low compression and poor rigging all cost power.
+Five. The stoichiometric mixture is about fifteen to one, best power is around twelve to thirteen to one, best economy around fifteen and a half to sixteen and a half to one.
+Six. Climbing enriches a carburettor, so the mixture must be leaned, preferably with the exhaust gas temperature gauge.
+Seven. Detonation is the explosive self ignition of the end gas after the spark, caused by low octane fuel, high temperatures, high manifold pressure and lean mixtures.
+Eight. Pre-ignition is ignition by a hot spot before the spark, and both phenomena can destroy pistons within minutes.
+[pause 1]
+Exam traps.
+Trap one: one horsepower is thirty three thousand foot pounds per minute, or five hundred and fifty foot pounds per second, about seven hundred and forty six watts.
+Trap two: brake horsepower equals torque times r p m divided by five thousand two hundred and fifty two, with torque in pound feet.
+Trap three: higher altitude, higher temperature and higher humidity all reduce power, and all make a carburettor mixture richer.
+Trap four: retarded timing raises exhaust gas temperature. Advanced timing lowers exhaust gas temperature and raises cylinder head temperature.
+Trap five: best power mixture is richer than stoichiometric, best economy mixture is leaner. The stoichiometric mixture gives the highest temperature, not the highest power.
+Trap six: mixture is rich at idle, lean in cruise, rich at take off.
+Trap seven: detonation starts with the normal spark. Pre-ignition starts before the spark from a hot spot.
+Trap eight: the instrument that gives the truest indication of power is the torquemeter.
+[pause 1]
+Self test.
+Question one. Calculate the brake horsepower for three hundred pound feet at two thousand six hundred r p m.
+[pause 4]
+Answer. About one hundred and forty eight horsepower.
+Explanation. Horsepower equals torque times r p m divided by five thousand two hundred and fifty two. Three hundred times two thousand six hundred is seven hundred and eighty thousand. Divided by five thousand two hundred and fifty two gives about one hundred and forty eight.
+[pause 1]
+Question two. Why does a carburettor run richer at altitude?
+[pause 4]
+Answer. Because the air becomes less dense, but the carburettor delivers about the same fuel for the same volume of air.
+Explanation. The carburettor meters fuel by the pressure drop in the venturi, which depends on the air volume flowing through it. At altitude, the same volume contains less mass of air. Less air with the same fuel means a richer mixture, so the pilot must lean.
+[pause 1]
+Question three. Name four causes of detonation.
+[pause 4]
+Answer. Low octane fuel, too lean a mixture, too high cylinder or intake temperature, and too high manifold pressure.
+Explanation. Also too advanced ignition timing and carbon deposits that raise the compression ratio. Detonation is the explosive burning of the end gas after normal ignition. It causes high temperatures and pressure peaks and can destroy pistons quickly.
+Watch out for this trap. Pre ignition is something else: ignition before the spark, by a hot spot.
+[pause 1]
+[pause 2]
+Sub-module sixteen point three. Engine Construction.
+Key points.
+Let us sum up sub-module sixteen point three in eight sentences.
+One. The aluminium crankcase resists inertia and centrifugal forces, cylinder tension, and gyroscopic propeller forces, and holds plain, roller and ball bearings.
+Two. The steel crankshaft has journals, crankpins and cheeks, with counterweights for static balance and pendulum dampers against torsional vibration.
+Three. The camshaft turns at half speed and is driven by a gear twice the size, radial engines use a cam ring with several lobes.
+Four. Cylinders have a nitrided or chrome plated steel barrel and an aluminium head shrunk onto it, with the most fins around the exhaust valve.
+Five. Exhaust valves are often sodium filled and stellited, two counter wound springs close them, and hydraulic lifters keep the clearance at zero.
+Six. Aluminium pistons carry compression rings at the top and oil control rings below, and a full floating hollow pin with soft end plugs.
+Seven. Connecting rods are plain, fork and blade, master and articulated, or split type.
+Eight. Spur and pinion reduction gears reverse the propeller direction and offset the shaft, planetary gears keep direction and axis.
+[pause 1]
+Exam traps.
+Trap one: the camshaft turns at half crankshaft speed, so its gear is twice the size.
+Trap two: cam ring speed is one divided by twice the number of lobes. Plus one lobes, same direction. Minus one, opposite direction.
+Trap three: the three crankshaft parts are journal, crankpin and cheek.
+Trap four: the area around the exhaust valve has the most cooling fins.
+Trap five: chrome plated bores must not be used with chrome plated rings.
+Trap six: compression rings are at the top, oil control rings below.
+Trap seven: master and articulated rods are for radials, fork and blade for V engines.
+Trap eight: spur and pinion reverses the direction, planetary with stationary ring gear does not.
+Trap nine: two valve springs are wound in opposite directions to prevent surge, to prevent coils interlocking, and as a safety backup.
+[pause 1]
+Self test.
+Question one. Name the five parts of the valve train in order.
+[pause 4]
+Answer. Cam lobe, lifter or tappet, push rod, rocker arm, valve.
+Explanation. The cam lobe lifts the lifter, the lifter pushes the push rod, the push rod pivots the rocker arm, and the rocker arm opens the valve against its springs. Hydraulic lifters keep the clearance at zero.
+[pause 1]
+Question two. How many lobes, and what speed, has the cam ring of a nine cylinder radial?
+[pause 4]
+Answer. Four or five lobes. With four lobes one eighth crankshaft speed in the opposite direction, with five lobes one tenth in the same direction.
+Explanation. The number of lobes is the number of cylinders plus or minus one, divided by two. With plus one, the cam ring turns in the same direction as the crankshaft. The speed is one divided by twice the number of lobes.
+[pause 1]
+Question three. Why are exhaust valves filled with sodium?
+[pause 4]
+Answer. To carry heat away from the valve head.
+Explanation. The sodium melts at operating temperature and sloshes up and down in the hollow stem. It carries heat from the head into the stem, and from there through the valve guide into the cylinder head and the cooling fins.
+[pause 1]
+[pause 2]
+Sub-module sixteen point four. Engine Fuel Systems.
+Key points.
+Let us sum up sub-module sixteen point four.
+One. The venturi creates a pressure drop proportional to airflow, which draws fuel through calibrated jets.
+Two. The float carburettor has a float system, a main metering system with air bleed, an idling system, a mixture control with idle cut off, an accelerating pump and power enrichment.
+Three. Carburettor ice forms as fuel evaporation ice, throttle ice and impact ice, and is cured with full carburettor heat from an exhaust heat shroud.
+Four. The pressure carburettor and the R S A injection balance an air metering force against a fuel metering force on diaphragms.
+Five. Continuous flow injection sprays fuel into the intake ports, direct injection sprays into the cylinder.
+Six. The R S A system meters by airflow and uses a flow divider, the Continental system meters by r p m with an engine driven pump and a manifold valve.
+Seven. FADEC uses sensors, dual channel E C U s, solenoid injectors and electronic ignition to control fuel and spark for every cylinder.
+Eight. Dual sensors and dual channels give redundancy, and ignition timing is variable and not adjustable by hand.
+[pause 1]
+Exam traps.
+Trap one: a fuel metering system must meter and atomise.
+Trap two: flow through a jet depends on orifice size, pressure difference and viscosity.
+Trap three: fuel level too low gives a lean mixture, a leaking float gives a rich mixture.
+Trap four: the accelerating pump works when the throttle is opened, the power enrichment adds fuel at high power, and the idle cut off stops the engine.
+Trap five: fuel evaporation ice can form well above zero degrees Celsius outside air temperature, and is most likely at low power.
+Trap six: carburettor heat reduces power and enriches the mixture, an excessive drop during the check can mean an exhaust leak.
+Trap seven: the pressure carburettor works in any attitude and is less prone to icing.
+Trap eight: R S A measures air, Continental measures r p m.
+Trap nine: nozzle lines must be of the correct type and length, and nozzles must not be cleaned with wire.
+Trap ten: FADEC timing is variable and cannot be adjusted manually.
+[pause 1]
+Self test.
+Question one. Why does a carburettor need an accelerating pump?
+[pause 4]
+Answer. To prevent a lean mixture when the throttle is opened quickly.
+Explanation. The light air accelerates immediately, but the heavier fuel lags behind. Without extra fuel the engine hesitates or backfires. The accelerating pump, linked to the throttle, squirts an extra shot of fuel into the airflow.
+[pause 1]
+Question two. What is the difference between the R S A and the Continental injection systems?
+[pause 4]
+Answer. R S A meters fuel by airflow, Continental by engine r p m.
+Explanation. The R S A system works like a pressure carburettor: air forces from the venturi and impact tubes act on diaphragms, and a flow divider distributes the fuel. The Continental system has an engine driven pump whose output is proportional to speed, a fuel air control unit and a fuel manifold valve.
+Watch out for this trap. Clean injector nozzles in solvent, never with a wire, because a wire damages the calibrated orifice.
+[pause 1]
+Question three. What does a FADEC computer need to know to calculate the fuel for one cylinder?
+[pause 4]
+Answer. Engine speed, crankshaft position, manifold pressure and manifold air temperature.
+Explanation. From pressure and temperature it calculates the air density and the air mass entering the cylinder. From r p m and manifold pressure it works out the percentage of power. Then it calculates the fuel for best power or best economy, and corrects it using cylinder head and exhaust temperatures.
+[pause 1]
+[pause 2]
+Sub-module sixteen point five. Starting and Ignition Systems.
+Key points.
+Let us sum up sub-module sixteen point five.
+One. Modern engines use series wound direct cranking starters with limited cranking time and a jaw, Bendix drive or clutch for engagement.
+Two. Cold weather starting needs pre-heating because of thick oil, poor vaporisation, sticking impulse couplings and weak batteries.
+Three. Each cylinder has two plugs fed by two independent magnetos, for safety and for faster burning.
+Four. The magneto has a magnetic, a primary and a secondary circuit, and the points open at the E gap position, with a capacitor across them.
+Five. The ignition switch grounds the primary circuit through the P lead, so a broken P lead means a live magneto.
+Six. Low tension systems put a transformer coil at each plug to avoid flashover at altitude.
+Seven. Impulse couplings, booster coils and shower of sparks systems give a strong, retarded spark for starting.
+Eight. Shielded harnesses prevent radio noise, and spark plugs are chosen by reach and heat range, inspected, gapped and rotated.
+[pause 1]
+Exam traps.
+Trap one: the starter motor is series wound, speed varies directly with voltage and inversely with load.
+Trap two: never clean a commutator with emery cloth.
+Trap three: the ignition switch is closed in the off position, and a broken P lead gives a hot magneto.
+Trap four: the three circuits are magnetic, primary and secondary.
+Trap five: the points open at the E gap, a few degrees past neutral.
+Trap six: the capacitor prevents arcing and speeds up the field collapse.
+Trap seven: a four pole magnet gives four flux maxima and four sparks per revolution.
+Trap eight: magneto speed equals cylinders divided by twice the poles, distributor speed is half crankshaft speed.
+Trap nine: hot plugs for cool engines, cold plugs for hot engines.
+Trap ten: the impulse coupling gives a strong and retarded spark at cranking speed.
+[pause 1]
+Self test.
+Question one. Why is the capacitor needed in a magneto?
+[pause 4]
+Answer. It prevents arcing at the points and makes the field collapse faster, which raises the secondary voltage.
+Explanation. Without the capacitor, an arc would form across the opening points, burn them, and slow down the interruption of the current. A slower flux change gives a lower voltage. A failed capacitor shows as burnt, pitted points and a weak spark.
+[pause 1]
+Question two. What happens in an impulse coupling during start?
+[pause 4]
+Answer. It holds the magnet, winds a spring, and releases it near top dead centre for a strong, retarded spark.
+Explanation. At cranking speed, flyweights catch on a stop pin and hold the magnet while the engine turns on. Near top dead centre the flyweights are released and the spring flicks the magnet round fast. Once the engine runs, centrifugal force keeps the flyweights clear.
+Watch out for this trap. During start, the magneto without the starting aid is grounded, to prevent a kickback.
+[pause 1]
+Question three. What is dangerous about a broken P lead?
+[pause 4]
+Answer. The magneto stays live even with the switch off.
+Explanation. The switch grounds the primary circuit through the P lead. If the lead is broken, the magneto produces sparks whenever the propeller is turned, and the engine can start.
+Watch out for this trap. Treat every propeller as live.
+[pause 1]
+[pause 2]
+Sub-module sixteen point six. Induction, Exhaust and Cooling Systems.
+Key points.
+Let us sum up sub-module sixteen point six.
+One. The induction system brings filtered air from the scoop through the filter, the air box and the carburettor or throttle body to the cylinders, with a drain at the lowest point.
+Two. Alternate air is provided by carburettor heat on carbureted engines and by an automatic or manual alternate air door on injected engines.
+Three. Exhaust systems of stainless steel or Inconel use slip joints for expansion and must be inspected for cracks, leaks and corroded hardware.
+Four. Heater shrouds around the muffler supply cabin and carburettor heat, and a muffler crack can cause carbon monoxide poisoning.
+Five. Excess heat disturbs combustion, weakens parts and impairs lubrication.
+Six. Air cooled engines use fins, baffles and baffle seals with pressure cooling from a high pressure area above to a low pressure area below.
+Seven. Cowl flaps regulate the cooling airflow: open for ground and take off, closed for cruise.
+Eight. Liquid cooling gives even temperatures but adds weight, drag and leak risk.
+[pause 1]
+Exam traps.
+Trap one: the small drain hole in the induction system drains overflowed fuel and oil.
+Trap two: on injected engines the alternate air door opens automatically when the filter is blocked, with a slight loss of manifold pressure.
+Trap three: carburettor heat air is unfiltered, so its use on the ground is limited.
+Trap four: never mark exhaust parts with a lead pencil.
+Trap five: a cracked muffler inside the heater shroud can bring carbon monoxide into the cabin.
+Trap six: worn baffle seals cause gradual overheating.
+Trap seven: cowl flaps are open on the ground and for take off, closed in cruise.
+Trap eight: liquid cooling means weight, drag and the risk of a catastrophic leak.
+[pause 1]
+Self test.
+Question one. Why is a lead pencil forbidden on exhaust parts?
+[pause 4]
+Answer. Because the carbon diffuses into the hot metal and causes brittleness and cracks.
+Explanation. When the exhaust heats up, carbon from the graphite enters the metal surface. The metal becomes brittle, and cracks start at the mark. Use chalk or an approved marker.
+[pause 1]
+Question two. How does pressure cooling work, and what role do the baffle seals play?
+[pause 4]
+Answer. Air builds up pressure above the engine and is forced down through the fins to a low pressure area below. The seals stop the air from bypassing the fins.
+Explanation. The baffles guide the air through the cylinder fins. The baffle seals close the gaps between baffles and cowling. Damaged or misplaced seals let air bypass the fins and the cylinders run hot.
+[pause 1]
+Question three. When are the cowl flaps open?
+[pause 4]
+Answer. On the ground, for take off and climb. Closed in cruise.
+Explanation. At low airspeed and high power the engine needs maximum cooling air. Opening the cowl flaps enlarges the outlet, lowers the pressure below the engine and increases the airflow, at the cost of drag.
+[pause 1]
+[pause 2]
+Sub-module sixteen point seven. Supercharging and Turbocharging.
+Key points.
+Let us sum up sub-module sixteen point seven.
+One. Supercharging compresses the intake air to maintain or increase power at altitude, and volumetric efficiency can then exceed one hundred percent.
+Two. It increases manifold pressure, charge temperature and detonation risk, so compression ratios are lower and fuel quality and mixture are critical.
+Three. Gear driven superchargers use crankshaft power, turbochargers use exhaust energy through a turbine and compressor on one shaft.
+Four. A wastegate bypasses exhaust around the turbine, oil pressure closes it, a spring opens it.
+Five. Controllers sense deck pressure, manifold pressure, temperature and rate of change, and bleed oil from the actuator to set the boost.
+Six. Relief valves in the upper deck protect against overboost.
+Seven. Critical altitude, deck pressure, overboost, overshoot and bootstrapping are the key terms.
+Eight. Cool down periods, perfect lubrication and leak free exhaust and induction systems protect the turbocharger and the engine.
+[pause 1]
+Exam traps.
+Trap one: a supercharger is driven by the crankshaft, a turbocharger by the exhaust gas.
+Trap two: the diffuser decreases velocity and increases pressure.
+Trap three: exhaust gas is accelerated through a convergent nozzle before the turbine.
+Trap four: wastegate closed means more boost. Wastegate stuck closed can cause overboost.
+Trap five: oil pressure closes the wastegate, the spring opens it.
+Trap six: the Lycoming density controller senses pressure and temperature, the differential pressure controller compares deck pressure and manifold pressure.
+Trap seven: the manifold pressure relief valve is installed in the upper deck, not in the manifold.
+Trap eight: critical altitude is the highest altitude at which the specified power can still be maintained.
+Trap nine: bootstrapping is an unstable drift of manifold pressure.
+[pause 1]
+Self test.
+Question one. Why is a wastegate stuck closed dangerous?
+[pause 4]
+Answer. Because all exhaust goes through the turbine, which can overspeed and overboost the engine.
+Explanation. The wastegate controls how much exhaust bypasses the turbine. If it is stuck closed, boost rises without control, and overboost leads to detonation and engine damage. Loss of oil pressure, on the other hand, opens the wastegate by spring force, which only loses boost.
+[pause 1]
+Question two. Define critical altitude and bootstrapping.
+[pause 4]
+Answer. Critical altitude is the highest altitude at which rated power or manifold pressure can still be held. Bootstrapping is a self feeding drift of manifold pressure.
+Explanation. Above critical altitude the wastegate is fully closed and power falls like in a normal engine. In bootstrapping, a small power change changes the exhaust flow, which changes turbine speed and boost, which changes power again. The manifold pressure wanders without the pilot moving the throttle.
+[pause 1]
+Question three. Why does the manifold pressure relief valve sit in the upper deck?
+[pause 4]
+Answer. Because in the manifold, every opening would disturb the fuel air mixture.
+Explanation. Despite its name, the valve sits upstream of the throttle in the upper deck. There it dumps only compressed air and still protects the engine against overboost.
+[pause 1]
+[pause 2]
+Sub-module sixteen point eight. Lubricants and Fuels.
+Key points.
+Let us sum up sub-module sixteen point eight.
+One. Engine oil lubricates, cools, seals, cleans, protects against corrosion, cushions shock and can act as a hydraulic fluid.
+Two. Viscosity falls with temperature, and a high viscosity index is desirable.
+Three. Aviation grades are about twice the S A E number, and multigrade oils improve cold starts.
+Four. Mineral oil is for break in, ashless dispersant oil for normal operation, and automotive detergent oil must never be used.
+Five. Avgas grades are identified by colour, and one hundred L L is blue.
+Six. Octane and performance numbers describe the resistance to detonation, and lower grades than specified must not be used.
+Seven. Vapour pressure describes volatility, too high gives vapour lock, too low gives poor starting.
+Eight. Bonding, fire precautions, fuel sampling and health protection are essential when handling fuels and oils.
+[pause 1]
+Exam traps.
+Trap one: aviation grade one hundred is approximately S A E fifty. Divide by two.
+Trap two: one hundred L L is blue, one hundred is green, eighty is red, jet fuel is clear or straw.
+Trap three: ashless dispersant oil holds contaminants in suspension. Mineral oil is for break in.
+Trap four: a high viscosity index means little change of viscosity with temperature.
+Trap five: high vapour pressure means high volatility and more risk of vapour lock.
+Trap six: tetraethyl lead increases anti knock quality, ethylene dibromide removes the lead deposits.
+Trap seven: jet fuel in a spark ignition engine causes severe detonation.
+Trap eight: bond aircraft to ground first, then the vehicle, then the nozzle, then open the cap.
+[pause 1]
+Self test.
+Question one. Name the seven functions of oil.
+[pause 4]
+Answer. Lubrication, cooling, sealing, cleaning, corrosion protection, cushioning, and hydraulic fluid.
+Explanation. Oil separates moving parts, carries heat away, helps seal the piston rings, carries dirt to the filter, protects steel against moisture and acids, absorbs shock loads in the bearings, and operates the propeller governor, wastegate actuator and hydraulic lifters.
+[pause 1]
+Question two. What is the colour of one hundred L L?
+[pause 4]
+Answer. Blue.
+Explanation. The colour is a dye for identification. Old grade one hundred is green, eighty is red. Jet fuel is clear or straw coloured. If grades are mixed, the colour can change or disappear.
+[pause 1]
+Question three. Why is jet fuel so dangerous in a spark ignition engine?
+[pause 4]
+Answer. Because it causes severe detonation and engine failure.
+Explanation. Jet fuel has a very low anti knock quality. In a spark ignition engine it detonates almost immediately at power. That is why fuel is identified by colour and nozzle size, and why fuel samples are checked.
+[pause 1]
+[pause 2]
+Sub-module sixteen point nine. Lubrication Systems.
+Key points.
+Let us sum up sub-module sixteen point nine.
+One. Piston aircraft engines use pressure lubrication, supported by splash.
+Two. Wet sump engines store oil in the crankcase, dry sump engines in a separate tank with scavenge pumps of greater capacity.
+Three. Gear and gerotor pumps are positive displacement pumps, so a pressure relief valve limits the pressure.
+Four. Full flow filters sit between pump and bearings and have a bypass valve for a clogged filter or cold oil.
+Five. The thermostatic valve sends cold oil around the cooler and hot oil through it, the surge valve protects the cooler from pressure surges.
+Six. The breather vents the crankcase and must be protected against freezing.
+Seven. Hydraulic lock is a danger on radial and inverted engines and is prevented by turning the propeller through by hand before start.
+Eight. Oil changes, filter inspection, oil analysis trends and chip detectors give early warning of internal damage.
+[pause 1]
+Exam traps.
+Trap one: reciprocating aircraft engines use pressure lubrication.
+Trap two: the dry sump is most common on larger engines, and the scavenge pump capacity is greater than the pressure pump capacity.
+Trap three: a full flow filter sits between the pump and the bearings, and it has a bypass valve.
+Trap four: canister filters have replaceable elements.
+Trap five: hydraulic lock is caused by oil seeping past the rings into the lower cylinders. Never turn the engine backwards to clear it.
+Trap six: the surge protection valve sends excess pressure oil to the tank, bypassing the cooler.
+Trap seven: change oil and filter every fifty hours or four months, whichever comes first.
+Trap eight: in oil analysis, a steady value means normal wear, the trend matters.
+[pause 1]
+Self test.
+Question one. Trace the oil path through an opposed engine.
+[pause 4]
+Answer. Sump, suction screen, pump, relief valve, filter and cooler, main gallery, bearings and valve train, and back to the sump.
+Explanation. From the main gallery the oil goes to the crankshaft main bearings, through drillings to the connecting rod bearings, to the camshaft bearings, and through the hydraulic lifters and hollow push rods to the rockers. Cylinder walls and pistons are lubricated by splash and spray.
+[pause 1]
+Question two. Why is the scavenge pump larger than the pressure pump?
+[pause 4]
+Answer. Because the returning oil is foamy and hot, so its volume is larger, and the sump must be kept empty.
+Explanation. If the scavenge pump were too small, oil would collect in the crankcase, which causes churning, overheating and leaks.
+[pause 1]
+Question three. What do you do if the propeller of a radial engine locks during the pre start turn through?
+[pause 4]
+Answer. Do not force it. Remove a spark plug of the affected lower cylinder and drain the oil.
+Explanation. This is hydraulic lock. Oil has seeped past the rings into a lower cylinder. Liquid cannot be compressed, and forcing the engine bends a connecting rod.
+Watch out for this trap. Never turn the engine backwards to clear the lock, because that pushes the oil into the intake pipe.
+[pause 1]
+[pause 2]
+Sub-module sixteen point ten. Engine Indication Systems.
+Key points.
+Let us sum up sub-module sixteen point ten.
+One. Green is normal, yellow caution, red line is a limit, red arc is a range to avoid, and the white slippage mark shows if the glass has turned.
+Two. Tachometers can be mechanical drag cup, electrical with a tacho generator, or electronic pulse counters.
+Three. The manifold pressure gauge is an aneroid instrument showing absolute pressure, and shows ambient pressure with the engine stopped.
+Four. The torquemeter gives the truest indication of power.
+Five. E G T is measured with chromel alumel thermocouples and is used for leaning, C H T shows cooling and is measured on the hottest cylinder.
+Six. Oil temperature is measured at the engine inlet, oil pressure in the main gallery after the pump.
+Seven. A fuel flow gauge based on pressure reads high with clogged nozzles.
+Eight. Engine monitors record all parameters and are valuable tools for maintenance.
+[pause 1]
+Exam traps.
+Trap one: a yellow arc means caution, above normal but not urgent.
+Trap two: the torquemeter gives the truest indication of power.
+Trap three: manifold pressure depends on ambient pressure, r p m and throttle position.
+Trap four: carburettor ice reduces manifold pressure, with a constant speed propeller the r p m stays constant.
+Trap five: the E G T gauge is mainly used to adjust the mixture.
+Trap six: without an E G T gauge, use the tachometer or the airspeed indicator to find peak.
+Trap seven: fuel pressure is measured at the carburettor inlet.
+Trap eight: dirty injector nozzles give an increased fuel flow reading, because the gauge measures pressure.
+Trap nine: high carburettor air temperature means conditions leading to detonation.
+[pause 1]
+Self test.
+Question one. How does a magnetic drag cup tachometer work?
+[pause 4]
+Answer. A spinning magnet creates eddy currents in a drag cup, and the drag torque balances against a hairspring.
+Explanation. The magnet is driven by a flexible shaft or by a synchronous motor fed from a tacho generator. The eddy currents produce a drag torque proportional to speed. Where it balances the hairspring, the pointer shows the speed.
+[pause 1]
+Question two. What does the manifold pressure gauge show with the engine stopped?
+[pause 4]
+Answer. Ambient pressure, about thirty inches of mercury at sea level.
+Explanation. The gauge measures absolute pressure against an evacuated capsule. With the engine stopped, the manifold is at ambient pressure.
+Watch out for this trap. It never shows zero with the engine stopped.
+[pause 1]
+Question three. Why do clogged injectors show a higher fuel flow?
+[pause 4]
+Answer. Because the fuel flow gauge is really a pressure gauge at the flow divider.
+Explanation. Clogged nozzles restrict the flow, so the pressure at the flow divider rises. The gauge converts pressure into flow and reads too high, although the engine actually gets less fuel.
+[pause 1]
+[pause 2]
+Sub-module sixteen point eleven. Powerplant Installation.
+Key points.
+Let us sum up sub-module sixteen point eleven.
+One. The firewall is fireproof, typically stainless steel or titanium, and all openings must be sealed.
+Two. The cowling provides low drag, guides the cooling air and creates the pressure difference, and must be checked for secure fasteners.
+Three. The engine mount carries all engine loads to the airframe and must be inspected for cracks at welds and attachment points.
+Four. Anti vibration mounts isolate vibration but age, and bonding straps must bridge them electrically.
+Five. Flexible hoses with slack bridge the gap between the moving engine and the airframe, and fire sleeves protect hoses in the fire zone.
+Six. Wiring looms must be clamped, protected against heat and fluids, and routed above fluid lines.
+Seven. Engine controls must reach full travel with cushion at both stops, and rods can push and pull, cables only pull.
+Eight. Engines are lifted only by the approved points after everything is disconnected, and drains must never be blocked.
+[pause 1]
+Exam traps.
+Trap one: openings in the firewall must be sealed to prevent the flow of smoke or fumes in a fire.
+Trap two: the three cowling functions are aerodynamic, cooling, and establishing correct pneumatic pressures.
+Trap three: rigid tubing is not used between firewall and engine because the engine moves on its mounts.
+Trap four: before lifting an engine, everything must be disconnected and out of the way.
+Trap five: push pull rods can push and pull, braided cables can only pull.
+Trap six: rubber cushions on clamps degrade over time.
+Trap seven: the dynafocal mount points the rubber mounts at the centre of gravity of the engine.
+Trap eight: bonding straps are needed because the rubber mounts isolate the engine electrically.
+[pause 1]
+Self test.
+Question one. Why are there no rigid pipes between the firewall and the engine?
+[pause 4]
+Answer. Because the engine moves on its mounts, and rigid pipes would crack.
+Explanation. The rubber anti vibration mounts allow the engine to move relative to the firewall. Flexible hoses take up this movement. Rigid pipes are used only on the engine itself and in the airframe.
+[pause 1]
+Question two. Name the three cowling functions from the book.
+[pause 4]
+Answer. Aerodynamic function, engine cooling, and correct pneumatic pressures around the engine.
+Explanation. The cowling gives a low drag shape, guides the cooling air into the baffles, and creates the pressure difference that drives the airflow. Always check that all fasteners are closed before flight.
+Watch out for this trap. Cooling and pressures actually overlap. Know the book answer for the exam.
+[pause 1]
+Question three. Why are bonding straps needed between the engine and the mount?
+[pause 4]
+Answer. Because the rubber mounts isolate the engine electrically.
+Explanation. Bonding straps carry the starter return current and prevent static charges and radio interference. A broken strap can cause starting problems or radio noise, and the starter current can try to return through control cables or hoses.
+[pause 1]
+[pause 2]
+Sub-module sixteen point twelve. Engine Monitoring and Ground Operation.
+Key points.
+Let us sum up sub-module sixteen point twelve.
+One. Before any engine run, the area, the aircraft and the propeller are checked, and the aircraft is pointed into the wind.
+Two. Starting procedures differ for carburettor and fuel injected engines, and the oil pressure must show within thirty seconds.
+Three. Flooded, hot and cold starts need special procedures, and an induction fire is fought first by continuing to crank.
+Four. The magneto check shows a small drop with rising E G T and manifold pressure, and a rough drop points to a fouled plug.
+Five. The idle mixture check should give a small rise of about twenty five to fifty r p m, and a large rise means too rich.
+Six. Shut down with the mixture, never with the magnetos, and check that the magnetos ground properly.
+Seven. The differential compression test is done warm, at top dead centre compression, with the master orifice, and the sound of escaping air locates the leak.
+Eight. Borescope, filter, spark plug and timing inspections against the manufacturer's data complete the picture.
+[pause 1]
+Exam traps.
+Trap one: the aircraft is pointed into the wind for ground runs.
+Trap two: carburettor engines need master, magneto and fuel valve on, fuel injected engines need the boost pump as well.
+Trap three: during a successful magneto check, E G T increases and manifold pressure increases.
+Trap four: the book's maximum magneto drop is one hundred and fifty r p m, rough running points to a fouled plug.
+Trap five: high pitch to low pitch, r p m increases, manifold pressure decreases.
+Trap six: a fifty r p m rise at idle cutoff is normal, a large rise means too rich.
+Trap seven: shut down with electrical off, mixture to cutoff, then magnetos and master off.
+Trap eight: differential compression test at top dead centre compression, at operating temperature.
+Trap nine: hissing from the exhaust means a leaking exhaust valve, carbon flakes in the filter mean low compression.
+Trap ten: water evaporates from the oil at about one hundred and eighty degrees Fahrenheit.
+[pause 1]
+Self test.
+Question one. Describe a complete run up with magneto, propeller and idle mixture checks, and what each result means.
+[pause 4]
+Answer. Magneto drop within limits, propeller cycles normally, and idle mixture rise of about twenty five to fifty r p m.
+Explanation. Magneto check: switch to each magneto and note the drop, typically up to about one hundred and seventy five r p m and no more than fifty r p m difference. A rough engine means plug or lead faults. Propeller check: r p m and oil pressure drop and recover. Idle mixture check: pull the mixture slowly to idle cut off. A small rise is correct, a large rise means too rich, no rise means too lean.
+Watch out for this trap. No drop at all on a magneto is a fault. It means the other magneto is not being switched off, so it is live.
+[pause 1]
+Question two. How do you find the source of a leak in a differential compression test?
+[pause 4]
+Answer. By listening where the air escapes.
+Explanation. Hissing at the exhaust means a leaking exhaust valve. At the intake or air filter, a leaking intake valve. At the oil filler or breather, air past the piston rings. The test is done warm, at top dead centre on the compression stroke, using the master orifice to set the limit.
+[pause 1]
+Question three. Why do we shut down with the mixture?
+[pause 4]
+Answer. So the cylinders are left without combustible mixture.
+Explanation. Idle cut off stops the fuel. The engine cannot run on by dieseling, and if a magneto is live, there is no fuel in the cylinders that could fire when someone moves the propeller.
+[pause 1]
+[pause 2]
+Sub-module sixteen point thirteen. Engine Storage and Preservation.
+Key points.
+Let us sum up sub-module sixteen point thirteen.
+One. Engines that stand still corrode, because the oil film runs off and moisture condenses on the steel parts.
+Two. The two goals of storage are to maintain lubrication and to eliminate condensation.
+Three. Short ground runs make things worse, a flight of at least thirty minutes with hot oil is good.
+Four. Flyable storage is for up to thirty days, temporary storage for up to about ninety days, and indefinite storage beyond.
+Five. Preservation uses preservative oil, sprayed cylinders, dehydrator plugs, sealed openings, and tags.
+Six. Desiccant plugs change colour from blue to pink when saturated.
+Seven. Depreservation removes all seals, inspects for corrosion, drains the preservative oil, and pre oils the engine before start.
+Eight. Rubber parts, fuel systems, batteries and propellers also need attention during storage, and calendar limits exist because of corrosion.
+[pause 1]
+Exam traps.
+Trap one: short ground runs are harmful, because they create condensation without enough heat to remove it.
+Trap two: after thirty days, change from flyable to temporary storage.
+Trap three: the two goals of storage are to maintain lubrication and eliminate condensation.
+Trap four: blue desiccant means dry, pink means saturated, with cobalt chloride.
+Trap five: carburettors are drained and flushed with corrosion protection oil.
+Trap six: pre oil at the first start of a new engine, after overhaul and after extended storage.
+Trap seven: no oil pressure when pre oiling means the pump needs priming.
+[pause 1]
+Self test.
+Question one. Why does a short ground run harm an inactive engine?
+[pause 4]
+Answer. Because it creates condensation water without enough heat to boil it out.
+Explanation. Combustion produces water vapour. The oil must reach about eighty degrees Celsius to drive the water and acids out. A short ground run never gets there, so the water stays and promotes corrosion. A flight of at least thirty minutes with hot oil is good.
+[pause 1]
+Question two. List the steps to preserve an engine for temporary storage.
+[pause 4]
+Answer. Preservative oil in the engine and cylinders, desiccant plugs, seal all openings, tag the engine.
+Explanation. Drain the oil and fill with preservative oil, run briefly to circulate it, spray preservative into each cylinder through the spark plug holes while turning the crankshaft, fit desiccant plugs, seal intake, exhaust and breather, and tag the engine and propeller. Check the desiccant colour regularly.
+Watch out for this trap. Blue desiccant means dry, pink means saturated, with cobalt chloride indicators.
+[pause 1]
+Question three. What do you do if you get no oil pressure when pre oiling?
+[pause 4]
+Answer. Prime the oil pump.
+Explanation. The pump has drawn air and cannot lift oil. Fill its inlet with oil according to the manual, then pre oil again until oil pressure appears.
+Watch out for this trap. Pre oil at the first start of a new engine, after overhaul and after extended storage.
+[pause 1]
+[pause 2]
+Sub-module sixteen point fourteen. Alternate Piston Engine Constructions.
+Key points.
+Let us sum up sub-module sixteen point fourteen.
+One. Electric propulsion can be all electric with batteries or hybrid electric with a combustion engine.
+Two. Electric motors are efficient, light, quiet and emission free at the aircraft, but batteries store far less energy per kilogram than fuel.
+Three. Propulsion motors are brushless permanent magnet motors, built as inrunners or outrunners.
+Four. Outrunners give high torque at low speed for direct propeller drive, axial flux motors give the best torque to weight ratio.
+Five. Lithium ion batteries need a battery management system and careful thermal management because of thermal runaway.
+Six. The motor control unit is the brain of the system, controlling torque, speed, loads and protection.
+Seven. Series hybrids use the engine as a generator, parallel hybrids couple engine and motor to the propeller shaft.
+Eight. Electric power augmentation boosts a smaller piston engine in high demand phases and improves efficiency.
+[pause 1]
+Exam traps.
+Trap one: all electric uses batteries only, hybrid electric combines an electric motor and a combustion engine.
+Trap two: electric motors are more efficient and have a better power to weight ratio, but batteries have a much lower energy density than fuel.
+Trap three: in an outrunner, the outer case rotates and carries the magnets, the windings are stationary in the middle.
+Trap four: axial flux motors have the flux parallel to the axis and a higher torque to weight ratio.
+Trap five: lithium ion batteries consist of anode, cathode, separator, electrolyte and two current collectors, and the separator blocks the electrons.
+Trap six: thermal management uses air cooling, liquid cooling or phase change materials, and thermal runaway is the main hazard.
+Trap seven: the motor control unit controls torque and speed, manages loads and protects the system.
+Trap eight: electric power augmentation boosts the piston engine during take off, climb and go around.
+[pause 1]
+Self test.
+Question one. Explain the difference between an inrunner and an outrunner.
+[pause 4]
+Answer. In an inrunner the rotor turns inside, in an outrunner the outer case turns.
+Explanation. An inrunner has the magnets on an inner rotor. It runs fast with low torque and often needs a gearbox. An outrunner carries the magnets on the rotating outer case at a larger radius, so it gives more torque at lower speed and can drive a propeller directly.
+[pause 1]
+Question two. Describe a series hybrid and a parallel hybrid.
+[pause 4]
+Answer. Series: the engine only drives a generator. Parallel: engine and electric motor drive the same shaft.
+Explanation. In a series hybrid all propulsion comes from electric motors, fed by the generator and a battery. In a parallel hybrid the electric motor can boost the combustion engine for take off and climb, so the engine can be smaller.
+[pause 1]
+Question three. Why is thermal management of lithium ion batteries so important?
+[pause 4]
+Answer. Because of thermal runaway.
+Explanation. If one cell overheats, it releases heat and flammable gases that heat the neighbouring cells, and the fire spreads from cell to cell. Such fires are very hard to extinguish. The battery management system monitors every cell, and air or liquid cooling keeps the temperature in range.
+[pause 1]
+[pause 2]
+That is the end of the revision for module sixteen. Repeat the questions you could not answer, and listen to the full lecture of that sub-module again. Good luck in your exam.

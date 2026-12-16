@@ -1,0 +1,131 @@
+### 14.0 Summary Exam Traps and Self Test
+Module fourteen. Summary, exam traps and self test.
+This is the revision recording for the whole of module fourteen. For each sub-module you will hear the key points, then the exam traps, and then the self test questions. After each question there is a short pause to think. Then you hear the answer, a short explanation, and where it matters, the trap to watch out for.
+Let us begin.
+[pause 2]
+Sub-module fourteen point one. Engines.
+Key points.
+One. All engines produce thrust by reaction, by accelerating a mass of air.
+Two. The gas turbine has a continuous cycle in separate components: intake, compressor, combustion chamber, turbine, exhaust.
+Three. Axial compressors are used in large engines, centrifugal compressors in small engines and A P Us. Multiple spools and variable vanes prevent surge.
+Four. Turbofans with high bypass ratios dominate air transport. Turboprops are best below about seven hundred kilometres per hour. Turboshafts power helicopters.
+Five. The A P U provides air and electrical power, runs at constant speed, and shuts down automatically when a limit is exceeded.
+Six. Piston engines work on the four stroke cycle with dual magneto ignition. Manifold pressure and speed indicate their power.
+Seven. Electric and hybrid propulsion use batteries, fuel cells, inverters and permanent magnet motors. The battery is the limiting factor.
+Eight. F A D E C controls the engine with two redundant channels and its own alternator, and stores faults for maintenance.
+[pause 1]
+Exam traps.
+Trap one. Thrust equals mass flow times change in velocity. A large mass accelerated a little is more efficient than a small mass accelerated a lot.
+Trap two. The gas turbine burns at constant pressure, the petrol piston engine at constant volume.
+Trap three. The highest pressure in a gas turbine is at the compressor outlet, station three. The highest temperature is at the combustion outlet and turbine inlet, station four.
+Trap four. A divergent duct raises the pressure of subsonic flow. A convergent duct raises the velocity. At supersonic speed this reverses.
+Trap five. Bypass ratio is bypass mass flow divided by core mass flow, not the other way round.
+Trap six. In a free turbine engine, the propeller is not mechanically connected to the gas generator. Two speeds are indicated.
+Trap seven. F A D E C has full authority and no mechanical backup. That is why it has two channels and its own alternator.
+Trap eight. An A P U automatic protective shutdown happens immediately, without cooling run.
+[pause 1]
+Self test.
+Question one. Why does a high bypass turbofan use less fuel than a turbojet?
+[pause 4]
+Answer. Because it accelerates a large mass of air a little, instead of a small mass of air a lot.
+Explanation. Thrust is mass flow times change in velocity. The energy left in the exhaust jet is wasted, and that waste grows with the square of the jet velocity. A large, slow jet wastes far less energy, so the propulsive efficiency is much higher. In a high bypass engine the fan produces around eighty percent of the thrust.
+Watch out for this trap. Bypass ratio is bypass mass flow divided by core mass flow, not the other way round.
+[pause 1]
+Question two. Name three reasons for an automatic A P U shutdown.
+[pause 4]
+Answer. For example overspeed, overtemperature and low oil pressure.
+Explanation. Other reasons are underspeed, high oil temperature, loss of the speed or temperature signal, a fire warning on the ground, an inlet door that is not open, and a failed start. The A P U control unit shuts the unit down and stores the cause for maintenance.
+Watch out for this trap. A protective shutdown happens immediately, without a cooling run. Only a normal shutdown has a cooling period.
+[pause 1]
+Question three. How does a F A D E C remain powered after a total aircraft electrical failure?
+[pause 4]
+Answer. Through its own permanent magnet alternator on the engine accessory gearbox.
+Explanation. During start the F A D E C is powered from the aircraft twenty eight volt D C bus. As soon as the engine turns fast enough, typically around ten to fifteen percent N two, the dedicated alternator takes over. From then on the F A D E C is independent of the aircraft electrical system, and the engines keep running under control.
+Watch out for this trap. F A D E C has full authority and no mechanical backup. That is exactly why it needs two channels and its own power source.
+[pause 1]
+[pause 2]
+Sub-module fourteen point two. Engine Indicating Systems.
+Key points.
+One. E G T, I T T and T G T are measured with chromel alumel thermocouples connected in parallel, with cold junction compensation.
+Two. Engine speed is measured with tacho generators or variable reluctance sensors. The frequency is proportional to speed.
+Three. Thrust is indicated by N one or by E P R. Older engines use jet pipe pressure.
+Four. Oil and fuel pressure are measured with inductive, bourdon tube or strain gauge transmitters. Independent low pressure switches give warnings.
+Five. Temperatures of oil and fuel are measured with resistance bulbs and ratiometers.
+Six. Fuel flow is measured as a mass flow, with impeller and turbine or with motorless rotor and drum flowmeters.
+Seven. Manifold pressure is the absolute pressure in the intake of a piston engine.
+Eight. Torque is measured hydromechanically by oil pressure on the ring gear, or electronically by the phase shift of a twisted shaft. Propeller speed is measured like engine speed, and is used by the synchrophaser.
+[pause 1]
+Exam traps.
+Trap one. Thermocouples produce their own voltage and measure a temperature difference. They need cold junction compensation.
+Trap two. Chromel is positive, alumel is negative. Chromel alumel is used for E G T, iron constantan for lower temperatures such as cylinder head temperature.
+Trap three. The leads from the probe to the cold junction must be thermocouple material. Never splice with copper.
+Trap four. E G T probes are connected in parallel to give an average and to tolerate the failure of a single probe.
+Trap five. The tacho generator transmits speed by frequency, not by voltage.
+Trap six. A variable reluctance sensor needs no power, its pulse frequency gives the speed, and its amplitude grows with speed.
+Trap seven. E P R is P T seven over P T two. A leak in the P T two line gives too high an E P R. A leak in the P T seven line gives too low an E P R, and the crew could overboost the engine.
+Trap eight. A ratiometer is independent of supply voltage. An open circuit resistance bulb sends the pointer to full scale.
+Trap nine. Manifold pressure is absolute. With the engine off it shows ambient pressure, not zero.
+Trap ten. On a turboprop, torque times speed is power. With constant propeller speed, torque shows power directly.
+[pause 1]
+Self test.
+Question one. What happens to the E G T reading if a chromel lead is replaced by copper?
+[pause 4]
+Answer. The reading becomes wrong, because a new uncontrolled thermocouple junction is created.
+Explanation. A thermocouple measures the temperature difference between the hot junction and the cold junction. The cold junction must be where the compensation is, in the indicator, the signal conditioner or the F A D E C. Copper in the middle of the lead creates new junctions at an unknown temperature. The leads must be chromel and alumel all the way.
+Watch out for this trap. Never splice a thermocouple lead with copper, and never shorten it, because the circuit resistance is part of the calibration.
+[pause 1]
+Question two. How does a phase shift torquemeter work?
+[pause 4]
+Answer. It measures the twist of the power shaft as a time difference between pulses from two toothed wheels.
+Explanation. One wheel sits on the loaded shaft, the other on an unloaded reference tube that does not twist. Under torque the shaft twists slightly, the teeth shift against each other, and a variable reluctance sensor sees the shift as a time difference. That time difference is proportional to the torque. A temperature sensor compensates for the change in shaft stiffness.
+Watch out for this trap. On a turboprop, power equals torque times speed. With constant propeller speed, torque shows the power directly.
+[pause 1]
+Question three. Why does the manifold pressure gauge show about thirty inches with the engine stopped at sea level?
+[pause 4]
+Answer. Because it measures absolute pressure, and with the engine stopped the manifold is at ambient pressure.
+Explanation. The gauge compares the manifold pressure with an evacuated aneroid capsule, so it shows absolute pressure. Standard sea level pressure is about twenty nine point nine two inches of mercury. If the gauge shows something else with the engine off, the gauge is faulty.
+Watch out for this trap. Manifold pressure never reads zero with the engine stopped.
+[pause 1]
+[pause 2]
+Sub-module fourteen point three. Starting and Ignition Systems.
+Key points.
+One. Piston engines are started by series wound D C starters through a starter relay. Gas turbines use electric starters, starter generators or air turbine starters.
+Two. A magneto produces its own energy. The primary current is interrupted at the E gap, and the secondary coil produces up to about twenty thousand volts.
+Three. The P lead grounds the magneto. A broken P lead means a live propeller.
+Four. Impulse couplings and induction vibrators provide a strong, retarded spark for starting.
+Five. A gas turbine start needs rotation, fuel and ignition. Hot start, hung start and wet start are the typical malfunctions.
+Six. High energy ignition units store energy in a capacitor and discharge it through a surface discharge igniter. Two independent systems are installed.
+Seven. F A D E C controls the auto start, the ignition and the automatic relight.
+Eight. Ignition units are lethal. Engine ground runs require trained personnel, clear danger zones and fire cover.
+[pause 1]
+Exam traps.
+Trap one. A magneto is switched off by grounding the primary through the P lead. A broken P lead makes the magneto live.
+Trap two. The capacitor in parallel with the points prevents arcing and makes the flux collapse faster, which raises the secondary voltage.
+Trap three. The points open at the E gap, a few degrees past the neutral position.
+Trap four. The impulse coupling gives a strong, retarded spark at cranking speed. It is usually on the left magneto.
+Trap five. A hot start exceeds the temperature limit. A hung start lights up but does not accelerate. A wet start does not light up.
+Trap six. The starter assists the engine beyond self sustaining speed, up to the cut out speed, around fifty percent N two.
+Trap seven. Gas turbine igniters are surface discharge plugs. The energy is measured in joules.
+Trap eight. Before working on an ignition unit, switch off, disconnect the input, wait the specified time, and ground the output lead.
+[pause 1]
+Self test.
+Question one. Why is a broken P lead dangerous?
+[pause 4]
+Answer. Because the magneto can no longer be switched off. It is live, even with the switch at off.
+Explanation. A magneto is switched off by grounding its primary circuit through the P lead. If the P lead is broken, the primary is never grounded, and the magneto produces sparks whenever the engine is turned. Someone moving the propeller by hand can start the engine.
+Watch out for this trap. The magneto switch works the opposite way to a normal switch: off means connected to ground. Treat every propeller as live.
+[pause 1]
+Question two. What is the difference between a hot start and a hung start?
+[pause 4]
+Answer. In a hot start the temperature limit is exceeded. In a hung start the engine lights up but does not accelerate to idle.
+Explanation. A hot start is caused by too much fuel or too little air, for example a weak starter or a tailwind. A hung start is usually caused by too little starter torque, for example low air pressure from the A P U, or a starter that cuts out too early. In both cases the start is aborted. A wet start means fuel but no ignition, and the fuel must be blown out before the next attempt.
+Watch out for this trap. A closed high pressure fuel valve does not cause a hung start. Without fuel there is no light up at all. The book gets this wrong.
+[pause 1]
+Question three. List the steps before disconnecting an igniter lead.
+[pause 4]
+Answer. Ignition off, disconnect the input lead, wait the specified time, then disconnect the high tension lead and ground its centre conductor.
+Explanation. The high energy ignition unit stores about twelve joules at around two thousand volts in a capacitor, enough to kill. Pull and tag the circuit breakers first. After disconnecting the low voltage input, wait at least the time in the manual, usually one minute or more, so the discharge resistor can drain the capacitor. Grounding the output removes any remaining charge.
+Watch out for this trap. Never fire an igniter held in the open air, and never near fuel vapour.
+[pause 1]
+[pause 2]
+That is the end of the revision for module fourteen. Repeat the questions you could not answer, and listen to the full lecture of that sub-module again. Good luck in your exam.

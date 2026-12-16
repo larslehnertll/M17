@@ -1,0 +1,618 @@
+### 5.0 Summary Exam Traps and Self Test
+Module five. Summary, exam traps and self test.
+This is the revision recording for the whole of module five. For each sub-module you will hear the key points, then the exam traps, and then the self test questions. After each question there is a short pause to think. Then you hear the answer, a short explanation, and where it matters, the trap to watch out for.
+Let us begin.
+[pause 2]
+Sub-module five point one. Electronic Instrument Systems.
+Key points.
+Let us sum up sub-module five point one.
+One. The basic T of the classic panel survives on the modern primary flight display: attitude in the centre, speed left, altitude right, heading below.
+Two. The first glass cockpits were the Boeing seven six seven and seven five seven and the Airbus A three ten, at the beginning of the nineteen eighties.
+Three. A full E F I S has a P F D and an N D for each pilot plus two central displays for engine and system data.
+Four. Boeing uses E I C A S with warning, caution and advisory levels and operational, status and maintenance modes.
+Five. Airbus uses E C A M with flight warning computers, data concentrators and display management computers, and with flight phase, advisory, failure related and manual modes.
+Six. Colours have fixed meanings: red warning, amber caution, green normal, cyan selected values and actions, magenta flight management data.
+Seven. Reversion logic and source switching make sure no single failure removes essential information, and an independent standby instrument remains.
+Eight. For maintenance: swap tests, built in test, cooling, electrostatic protection and software configuration control.
+[pause 1]
+Exam traps.
+Trap one: the P F D grew out of the E A D I, the N D grew out of the E H S I. Do not swap them.
+Trap two: on E I C A S the upper display shows the primary engine parameters and the alerts, the lower display shows secondary engine parameters and synoptics.
+Trap three: Boeing level A is the most urgent, Airbus level three is the most urgent.
+Trap four: an E I C A S advisory is amber like a caution, but indented and without master caution light and without sound.
+Trap five: warnings cannot be cancelled with the cancel switch. Cautions and advisories can.
+Trap six: E C A M failure related mode overrides manual selection.
+Trap seven: E I C A S maintenance pages are not available in flight.
+Trap eight: in PLAN mode the map is oriented to true north and does not move with the aircraft.
+Trap nine: the remote light sensor is a photodiode that adjusts brightness automatically.
+Trap ten: a missing indication is not automatically a display fault. Follow the data chain.
+[pause 1]
+Self test.
+Question one. Describe the layout of a primary flight display.
+[pause 4]
+Answer. Attitude in the centre, speed tape on the left, altitude tape and vertical speed on the right, heading at the bottom, and the flight mode annunciator at the top.
+Explanation. The primary flight display keeps the classic basic T arrangement of the old electromechanical instruments. The attitude sphere carries the flight director bars. The speed tape shows the speed trend and the speed limits. Instrument landing system deviations, radio altitude and minimums are also shown.
+[pause 1]
+Question two. Explain the three E I C A S alert levels, and how the crew can tell a caution from an advisory.
+[pause 4]
+Answer. Level A warning is red, level B caution is amber, level C advisory is amber but indented.
+Explanation. A warning needs immediate action and comes with the red master warning light and an aural warning. A caution needs immediate awareness and comes with the amber master caution light and a beeper. An advisory needs awareness only. It has no master light and no sound, and the message is indented one space to the right.
+Watch out for this trap. Caution and advisory have the same colour. The difference is the indentation and the missing light and tone.
+[pause 1]
+Question three. What happens on an A three twenty when the upper E C A M display fails?
+[pause 4]
+Answer. The engine and warning page automatically moves to the lower display.
+Explanation. The upper display is the engine and warning display, the lower one the system display. If the upper one fails, the more important engine and warning page takes over the lower screen. If both fail, the crew can move the engine and warning page to a navigation display with the E C A M N D transfer selector.
+[pause 1]
+[pause 2]
+Sub-module five point two. Numbering Systems.
+Key points.
+Let us sum up sub-module five point two.
+One. Computers work in binary because their circuits have two states.
+Two. Octal and hexadecimal are shorthand for binary: three bits per octal digit, four bits per hex digit.
+Three. Decimal to another base: divide repeatedly by the base and read the remainders from bottom to top.
+Four. Any base to decimal: multiply each digit by its positional value and add.
+Five. Binary to octal or hex: group in threes or fours from the right. The reverse: expand each digit into three or four bits.
+Six. Octal to hex and back goes through binary.
+Seven. B C D codes each decimal digit in four bits and is used in A R I N C four two nine words and displays.
+Eight. Two's complement represents negative numbers: invert and add one.
+[pause 1]
+Exam traps.
+Trap one: one octal digit equals three bits, one hex digit equals four bits. Never mix them.
+Trap two: group bits from the right, from the binary point.
+Trap three: octal has no digits eight and nine. A number like one eight nine cannot be octal.
+Trap four: in hex the remainders ten to fifteen are single letters A to F.
+Trap five: B C D is a code, not a base. Each decimal digit gets four bits. Patterns above nine are invalid.
+Trap six: with n bits you have two to the power n values, but the highest value is two to the power n minus one. Eight bits: two hundred and fifty six values, highest value two hundred and fifty five.
+Trap seven: in decimal to binary by division, the first remainder is the least significant bit.
+[pause 1]
+Self test.
+Question one. Convert decimal forty two to binary, octal and hex.
+[pause 4]
+Answer. Binary one zero one zero one zero, octal five two, hex two A.
+Explanation. Divide repeatedly by the base and read the remainders from bottom to top. For binary, forty two is thirty two plus eight plus two. For octal, group the binary digits in threes from the right: one zero one and zero one zero, that is five and two. For hex, group in fours: zero zero one zero and one zero one zero, that is two and A.
+Watch out for this trap. Always write the base. Five two octal is not fifty two decimal.
+[pause 1]
+Question two. Convert hex F F to decimal.
+[pause 4]
+Answer. Two hundred and fifty five.
+Explanation. F is fifteen. The left digit has the weight sixteen. Fifteen times sixteen is two hundred and forty, plus fifteen gives two hundred and fifty five. That is also the largest number in eight bits.
+[pause 1]
+Question three. Write decimal ninety seven in B C D.
+[pause 4]
+Answer. One zero zero one, zero one one one.
+Explanation. In binary coded decimal each decimal digit gets its own group of four bits. Nine is one zero zero one, and seven is zero one one one. This is not the same as pure binary, where ninety seven would be one one zero zero zero zero one.
+Watch out for this trap. In B C D, the codes for ten to fifteen are not allowed.
+[pause 1]
+[pause 2]
+Sub-module five point three. Data Conversion.
+Key points.
+Let us sum up sub-module five point three.
+One. The real world is analogue, computers are digital, so A D Cs and D A Cs are needed at the interfaces.
+Two. A digital computer receives analogue, digital and discrete inputs and produces the same three types of output.
+Three. Resolution depends on the number of bits: full scale divided by two to the power n.
+Four. Accuracy includes quantisation error of half an L S B plus circuit errors.
+Five. The sampling rate must be at least twice the highest signal frequency, otherwise aliasing occurs.
+Six. D A Cs are usually built as R two R ladders and need a reconstruction filter.
+Seven. A D C types: counter ramp simple and slow, successive approximation common and fixed time, flash fastest, dual slope most accurate.
+Eight. Synchro to digital converters link classic angular transmitters to digital computers.
+[pause 1]
+Exam traps.
+Trap one: number of steps equals two to the power n. Resolution equals full scale divided by two to the power n.
+Trap two: quantisation error is plus or minus half an L S B.
+Trap three: more bits mean better resolution, but not automatically better accuracy.
+Trap four: successive approximation needs n steps for n bits, independent of the input value.
+Trap five: the flash converter is the fastest and needs two to the power n minus one comparators.
+Trap six: the dual slope integrating converter is slow but very accurate and suppresses noise.
+Trap seven: a discrete input is a single on or off signal, a digital input is a data word on a bus.
+Trap eight: the reconstruction filter smooths the staircase output of a D A C.
+[pause 1]
+Self test.
+Question one. Calculate the resolution of an eight bit converter on a zero to five volt range.
+[pause 4]
+Answer. About nineteen point five millivolts.
+Explanation. Eight bits give two to the power of eight, that is two hundred and fifty six steps. Five volts divided by two hundred and fifty six is about nineteen point five millivolts per step. Every extra bit halves the step size.
+Watch out for this trap. Resolution is not accuracy. A converter can have a fine resolution and still be inaccurate because of offset or gain errors.
+[pause 1]
+Question two. How does a successive approximation converter work?
+[pause 4]
+Answer. It tests one bit at a time, from the most significant bit down, with a D A C and a comparator.
+Explanation. It sets the most significant bit, converts this trial value back to a voltage with a digital to analogue converter, and compares it with the input. If the trial is too high, the bit is cleared again. Then the next bit is tested. After exactly n steps for n bits the result is complete.
+Watch out for this trap. The conversion time is always n steps, independent of the input voltage. The counting converter is the one whose time depends on the input.
+[pause 1]
+Question three. Name three limitations of converters.
+[pause 4]
+Answer. Limited resolution, limited conversion speed, and the sampling limit.
+Explanation. The number of bits sets the step size and gives a quantisation error of up to half a step. Every conversion takes time. The sample rate must be more than twice the highest signal frequency, otherwise aliasing produces false signals. Offset, gain, linearity and temperature errors limit the accuracy.
+Watch out for this trap. The flash converter is the fastest, but needs two to the power of n minus one comparators.
+[pause 1]
+[pause 2]
+Sub-module five point four. Data Buses.
+Key points.
+Let us sum up sub-module five point four.
+One. Data buses carry many parameters on few wires and save weight.
+Two. A R I N C four two nine is a simplex bipolar return to zero bus with thirty two bit words at one hundred or about twelve point five kilobits per second.
+Three. The four two nine word contains label, S D I, data, S S M and parity, and the label is an octal number.
+Four. A R I N C six two nine is a two megabit per second multi transmitter bus with inductive current mode couplers and a timer based protocol.
+Five. M I L standard one five five three B runs at one megabit per second with a bus controller and remote terminals.
+Six. Other A R I N C specifications cover data loading, flight data recording, weather radar and fibre optics.
+Seven. Classic ethernet is not deterministic. A F D X makes it deterministic with switches, virtual links and two redundant networks.
+Eight. In troubleshooting, the S S M, the label and the bus wiring are the first things to check.
+[pause 1]
+Exam traps.
+Trap one: A R I N C four two nine is simplex, one transmitter, up to twenty receivers, one twisted shielded pair.
+Trap two: speeds are one hundred kilobits per second and twelve to fourteen and a half kilobits per second.
+Trap three: thirty two bit word: label bits one to eight in octal, S D I nine and ten, data, S S M thirty and thirty one, parity thirty two, odd parity.
+Trap four: the S S M tells whether data is valid. Normal operation is one one for B N R.
+Trap five: A R I N C six two nine runs at two megabits per second with current mode couplers that clamp onto the cable without cutting it.
+Trap six: the terminal gap is unique for each terminal, the synchronisation gap and the transmit interval are common to all.
+Trap seven: M I L standard one five five three B has a bus controller, A R I N C six two nine does not.
+Trap eight: A F D X is switched, full duplex, deterministic and redundant, at one hundred megabits per second.
+[pause 1]
+Self test.
+Question one. Name the five fields of an A R I N C four two nine word with their bit numbers.
+[pause 4]
+Answer. Label bits one to eight, S D I bits nine and ten, data bits eleven to twenty nine, S S M bits thirty and thirty one, parity bit thirty two.
+Explanation. The label, written in octal, says what the parameter is. The source destination identifier says which system sent it or for whom it is. The sign status matrix says whether the data is valid. Bit thirty two makes the parity odd. Remember: label, S D I, data, S S M, parity.
+Watch out for this trap. A R I N C four two nine uses one twisted shielded pair and is self clocking through its return to zero code, not through the gap between words.
+[pause 1]
+Question two. Explain the three timers of A R I N C six two nine.
+[pause 4]
+Answer. Transmit interval, synchronisation gap and terminal gap.
+Explanation. The transmit interval is the same for all terminals and stops a terminal from transmitting again too soon. The synchronisation gap is the same for all terminals and is longer than any terminal gap. It starts a new cycle. The terminal gap is different for every terminal. After the bus goes quiet, the terminal with the shortest gap transmits first, so there are no collisions.
+Watch out for this trap. Only the terminal gap is unique to each terminal.
+[pause 1]
+Question three. Name four properties of A F D X.
+[pause 4]
+Answer. Full duplex switched ethernet, one hundred megabits per second, deterministic virtual links, and two redundant networks.
+Explanation. A F D X is standardised as A R I N C six six four part seven and was developed by Airbus for the A three eighty. Each virtual link has a guaranteed bandwidth allocation gap, which makes the timing predictable. Networks A and B carry every message twice. It replaces many A R I N C four two nine buses and saves wire weight.
+[pause 1]
+[pause 2]
+Sub-module five point five. Logic Circuits.
+Key points.
+Let us sum up sub-module five point five.
+One. Logic circuits work with two states, one and zero, defined by positive or negative logic.
+Two. The seven common gates are AND, OR, NOT, NAND, NOR, X O R and X N O R, each with a symbol, a truth table, a Boolean expression and a switch equivalent.
+Three. NAND and NOR are universal gates.
+Four. De Morgan: break the bar and change the sign. AND with inverted inputs equals NOR, OR with inverted inputs equals NAND.
+Five. Fan out limits how many inputs one gate can drive. Tri state devices allow several outputs to share a bus.
+Six. Aircraft sensors often give an active zero, which brings inverters into the logic.
+Seven. To interpret a logic diagram, work gate by gate from the inputs and write down each output expression.
+Eight. For troubleshooting, trace backwards from the wrong output to the input in the wrong state.
+[pause 1]
+Exam traps.
+Trap one: AND, all inputs one. OR, at least one input one. NAND, zero only when all inputs one. NOR, one only when all inputs zero.
+Trap two: X O R gives one when the inputs differ, X N O R when they are equal.
+Trap three: an AND with both inputs inverted is a NOR. An OR with both inputs inverted is a NAND. NAND is not the same as AND with inverted inputs.
+Trap four: a bubble means inversion, at the input or at the output.
+Trap five: a tri state output can be one, zero or disconnected. It is used for shared buses.
+Trap six: in an expression, AND is evaluated before OR, so brackets matter.
+Trap seven: with n inputs, a truth table has two to the power n rows.
+Trap eight: series switches are AND, parallel switches are OR.
+[pause 1]
+Self test.
+Question one. Which gate lights a lamp only when all three gear legs are locked?
+[pause 4]
+Answer. An AND gate.
+Explanation. The output of an AND gate is one only when all inputs are one. So the green lamp comes on only when every leg signals locked.
+[pause 1]
+Question two. Which gate lights a lamp when any leg is not locked?
+[pause 4]
+Answer. A NAND gate.
+Explanation. A NAND gate gives a one at its output unless all inputs are one. So as soon as one leg is not locked, the red lamp comes on.
+Watch out for this trap. The book calls this a NOR gate. That is wrong. A NOR would light only when no leg at all is locked.
+[pause 1]
+Question three. What is the expression for two OR gates feeding an AND gate?
+[pause 4]
+Answer. R plus S in brackets, times T plus V in brackets.
+Explanation. Each OR gate gives a sum, R plus S and T plus V. The AND gate multiplies the two sums. The brackets are needed, because without them the expression would mean something different.
+[pause 1]
+[pause 2]
+Sub-module five point six. Basic Computer Structure.
+Key points.
+Let us sum up sub-module five point six.
+One. Hardware is the physical equipment, software the programs, firmware the software stored permanently in the device.
+Two. A microcomputer consists of C P U, memory, and input and output, connected by address, data and control buses.
+Three. The C P U contains control unit, A L U and registers, and works in the fetch, decode, execute cycle.
+Four. Instruction words contain an op code and zero, one, two or three addresses.
+Five. RAM is volatile working memory. ROM types and flash are non volatile.
+Six. Storage systems range from tape and disc with moving parts to solid state flash without moving parts. Modern aircraft use flash.
+Seven. Aircraft computers are built for harsh environments, use aircraft buses and are fail safe through redundancy and monitoring.
+Eight. Fault data is kept in non volatile memory for maintenance.
+[pause 1]
+Exam traps.
+Trap one: the address bus is unidirectional, the data bus is bidirectional.
+Trap two: n address lines address two to the power n locations. Sixteen lines, sixty four K.
+Trap three: RAM is volatile. ROM, P ROM, E P ROM, E E P ROM and flash are non volatile.
+Trap four: E P ROM is erased with ultraviolet light, E E P ROM electrically.
+Trap five: P ROM can be programmed only once.
+Trap six: dynamic RAM needs refresh, static RAM does not.
+Trap seven: a single address instruction contains the op code and one address, the other operand is usually in the accumulator.
+Trap eight: the program counter holds the address of the next instruction.
+[pause 1]
+Self test.
+Question one. Explain the difference between the address bus and the data bus.
+[pause 4]
+Answer. The address bus says where, the data bus carries what.
+Explanation. The address bus runs one way, from the processor to memory and input output, and selects the location. Its width sets how many locations can be addressed. The data bus carries the data in both directions between processor, memory and devices. The control bus adds signals such as read and write.
+Watch out for this trap. The main memory is not part of the C P U.
+[pause 1]
+Question two. Name the memory types from ROM to flash, and how each is programmed and erased.
+[pause 4]
+Answer. ROM by mask, P ROM once by fuses, E P ROM erased by ultraviolet light, E E P ROM and flash erased electrically.
+Explanation. Mask ROM is fixed by the manufacturer. P ROM is programmed once by the user by blowing fuses. E P ROM is programmed electrically and erased with ultraviolet light through a quartz window. E E P ROM is programmed and erased electrically, byte by byte. Flash is erased electrically in blocks, which makes it fast and dense.
+[pause 1]
+Question three. What is a single address instruction?
+[pause 4]
+Answer. An instruction that names only one memory address, the other operand is in the accumulator.
+Explanation. For example: add the contents of address one hundred to the accumulator. The result stays in the accumulator. A two address or three address instruction would name the second operand or the result location explicitly.
+[pause 1]
+[pause 2]
+Sub-module five point seven. Microprocessors.
+Key points.
+Let us sum up sub-module five point seven.
+One. A microprocessor is a complete C P U on one chip and is programmable.
+Two. It performs transfer, arithmetic, logic and control instructions.
+Three. It works in the fetch, decode, execute cycle, and interrupts let it react to external events.
+Four. The control unit manages the sequence of operations and generates all control signals.
+Five. The clock, usually a quartz oscillator, synchronises every step. More speed means more power and heat.
+Six. Registers are fast flip flop stores. The most important are the accumulator, program counter, instruction register and status register.
+Seven. The A L U performs arithmetic with a binary adder and two's complement, and logic operations bit by bit, and sets the flags.
+Eight. In aircraft, watchdogs, command and monitor channels and built in tests protect against processor and software failures.
+[pause 1]
+Exam traps.
+Trap one: the control unit fetches, decodes and controls. The A L U calculates. The registers store temporarily.
+Trap two: the program counter points to the next instruction, not the current one.
+Trap three: the accumulator receives the result of the A L U operation.
+Trap four: subtraction in the A L U is done by adding the two's complement.
+Trap five: the clock is usually a quartz crystal oscillator. Higher clock rate means more heat.
+Trap six: the status register holds flags such as zero, carry, sign and overflow, used for conditional jumps.
+Trap seven: the watchdog timer resets or disables the processor if the software stops resetting it.
+Trap eight: a microcontroller has processor, memory and input and output on one chip.
+[pause 1]
+Self test.
+Question one. Describe what happens in the fetch, decode and execute steps.
+[pause 4]
+Answer. Fetch reads the instruction, decode interprets it, execute carries it out.
+Explanation. In the fetch step the program counter puts its address on the address bus, the instruction is read into the instruction register, and the program counter is incremented. In the decode step the control unit interprets the operation code. In the execute step the control unit sends control signals, the A L U performs the operation, and the result is stored.
+[pause 1]
+Question two. How does the A L U subtract?
+[pause 4]
+Answer. By adding the two's complement.
+Explanation. To subtract B from A, the A L U inverts all bits of B, adds one, and adds the result to A. Any final carry is ignored. So the same adder is used for addition and subtraction.
+[pause 1]
+Question three. What does a watchdog timer do?
+[pause 4]
+Answer. It restarts or disconnects the processor if the software stops working.
+Explanation. The software must reset the watchdog regularly. If the program hangs in a loop or crashes, the reset does not come, the timer runs out, and the watchdog acts and flags a fault. It is a typical cyclic built in test.
+[pause 1]
+[pause 2]
+Sub-module five point eight. Integrated Circuits.
+Key points.
+Let us sum up sub-module five point eight.
+One. An integrated circuit is a complete circuit on one silicon chip, made by photolithography.
+Two. Levels of integration: S S I, M S I, L S I and V L S I, with typical examples from simple gates to complete processors.
+Three. T T L and C M O S are the main logic families. C M O S dominates today and is very sensitive to static.
+Four. Adders, flip flops, counters and registers are the building blocks inside processors.
+Five. A decoder recognises a code and activates one output. Examples are address decoders, B C D to decimal and B C D to seven segment decoders.
+Six. An encoder converts one active input into a code. The priority encoder handles several active inputs.
+Seven. Position encoders convert angles into codes, often in Gray code, such as the altitude encoder for the transponder.
+Eight. The digit one uses segments b and c, not b and e as in the book.
+[pause 1]
+Exam traps.
+Trap one: a decoder has n inputs and up to two to the power n outputs. An encoder does the opposite.
+Trap two: B C D to decimal is a four line to ten line decoder.
+Trap three: digit one on a seven segment display uses segments b and c.
+Trap four: a priority encoder encodes the highest priority active input.
+Trap five: half adder, X O R for sum and AND for carry. Full adder, two half adders and an OR gate.
+Trap six: the R S flip flop must not have set and reset active at the same time.
+Trap seven: S S I is gates, M S I is functional blocks such as decoders and counters, L S I is early processors and memories, V L S I is modern processors.
+Trap eight: in the Gray code only one bit changes between neighbouring values.
+[pause 1]
+Self test.
+Question one. How many outputs can a decoder with four inputs have?
+[pause 4]
+Answer. Sixteen.
+Explanation. Each combination of the inputs selects exactly one output. Four inputs give two to the power of four, that is sixteen combinations.
+[pause 1]
+Question two. Which segments show the digit seven on a seven segment display?
+[pause 4]
+Answer. Segments a, b and c.
+Explanation. Segment a is the top bar, b the upper right and c the lower right. The digit one uses only b and c.
+Watch out for this trap. Some books show the seven with an extra segment f. The standard answer is a, b and c.
+[pause 1]
+Question three. What is the difference between an encoder and a priority encoder?
+[pause 4]
+Answer. The priority encoder handles several active inputs at once and outputs the code of the highest priority one.
+Explanation. A simple encoder converts one active input into a binary code. If two inputs are active at the same time, it gives a wrong code. A priority encoder ignores the lower inputs and codes only the highest active one.
+[pause 1]
+[pause 2]
+Sub-module five point nine. Multiplexing.
+Key points.
+Let us sum up sub-module five point nine.
+One. Multiplexing lets many signals share one channel and saves wiring.
+Two. Frequency division multiplexing gives each signal its own frequency band. Time division multiplexing gives each signal its own time slot.
+Three. A multiplexer is a data selector: the select code connects one of two to the power n inputs to the output.
+Four. Inside, it is a set of AND gates enabled by decoded select lines, followed by an OR gate.
+Five. A demultiplexer routes one input to one of several outputs and is closely related to the decoder.
+Six. In diagrams, look for the trapezoid symbol or the AND OR pattern with common select lines.
+Seven. Aircraft uses include flight data acquisition, entertainment systems, cabin systems and every computer.
+Eight. A R I N C four two nine is a labelled form of time division multiplexing on a simplex bus.
+[pause 1]
+Exam traps.
+Trap one: multiplexer, many inputs, one output. Demultiplexer, one input, many outputs.
+Trap two: with n select lines, two to the power n channels. Eight inputs need three select lines.
+Trap three: F D M, different frequencies at the same time. T D M, the same frequency at different times.
+Trap four: a demultiplexer with its data input held at one works as a decoder.
+Trap five: a multiplexer can convert parallel data into serial data.
+Trap six: in logic diagrams the multiplexer is a trapezoid with the inputs on the long side.
+Trap seven: the enable or strobe input must be active for the multiplexer to work.
+Trap eight: simplex is one way, half duplex both ways in turn, full duplex both ways at the same time.
+[pause 1]
+Self test.
+Question one. How many select lines does a sixteen to one multiplexer need?
+[pause 4]
+Answer. Four.
+Explanation. The select lines form a binary number that chooses the input. Two to the power of four is sixteen, so four lines can select one of sixteen inputs.
+[pause 1]
+Question two. Describe the gate structure of a four to one multiplexer.
+[pause 4]
+Answer. Four AND gates feeding one OR gate, with the two select lines decoded at the AND gates.
+Explanation. Each AND gate gets one data input and a combination of the two select lines, true or inverted. Only one AND gate is enabled at a time. The OR gate passes the output of the enabled gate.
+[pause 1]
+Question three. Explain the difference between F D M and T D M.
+[pause 4]
+Answer. F D M gives each signal its own frequency band, T D M its own time slot.
+Explanation. In frequency division multiplexing all signals are transmitted at the same time on different carrier frequencies. In time division multiplexing the signals take turns on the same channel, each in its own time slot.
+[pause 1]
+[pause 2]
+Sub-module five point ten. Fibre Optics.
+Key points.
+Let us sum up sub-module five point ten.
+One. Fibre optics transmits data as light: transmitter, fibre, receiver.
+Two. Advantages are bandwidth, low loss, immunity to interference, no emissions, isolation, low weight. Disadvantages are fragility, difficult termination, cleanliness, conversion electronics and eye hazard.
+Three. Light is guided by total internal reflection at the boundary between the higher index core and the lower index cladding.
+Four. Fibre types are multimode step index, multimode graded index and single mode.
+Five. Attenuation comes from absorption, scattering and bending. Dispersion spreads the pulses and limits bandwidth.
+Six. Joints are made by fusion splices, mechanical splices and connectors, and their losses come from misalignment and poor end preparation.
+Seven. Couplers split and combine light. A star coupler forms the centre of a passive fibre bus with control and remote terminals.
+Eight. In aircraft, fibre is used in cabin networks, avionics networks and sensors, and handling requires care for the eyes, the bend radius and cleanliness.
+[pause 1]
+Exam traps.
+Trap one: the core has a higher refractive index than the cladding. Otherwise there is no total internal reflection.
+Trap two: total internal reflection occurs above the critical angle, measured from the normal.
+Trap three: numerical aperture is the sine of the acceptance angle.
+Trap four: graded index reduces modal dispersion. Single mode eliminates it.
+Trap five: single mode core about eight to ten micrometres, multimode fifty to one hundred micrometres.
+Trap six: L E D, incoherent, cheap, multimode. Laser, coherent, fast, single mode.
+Trap seven: fusion splice has the lowest loss. Connectors are removable.
+Trap eight: a passive coupler does not convert light to electricity, an active coupler does.
+Trap nine: the O T D R locates breaks and losses along the fibre.
+[pause 1]
+Self test.
+Question one. Name five advantages and three disadvantages of fibre optics.
+[pause 4]
+Answer. Advantages: no electromagnetic interference, no emission, high bandwidth, low weight, electrical isolation. Disadvantages: special repair skills, fragile fibres, dirty connectors.
+Explanation. Because light carries the signal, fibres are immune to interference and lightning and cannot spark. They have low attenuation and very high bandwidth. But they need special tools and training, have a minimum bend radius, and need converters at each end.
+Watch out for this trap. Fibre optic links can have intermittent faults, for example from dirty connectors.
+[pause 1]
+Question two. Why does a graded index fibre have less dispersion than a step index fibre?
+[pause 4]
+Answer. Because light on the longer paths travels faster in the outer zones, so all modes arrive at nearly the same time.
+Explanation. In a graded index fibre the refractive index falls from the centre outwards. A lower refractive index means a higher speed of light. The longer zig zag paths run through these faster outer zones and catch up with the direct path. The pulse spreads less.
+[pause 1]
+Question three. What does an O T D R show?
+[pause 4]
+Answer. Length, attenuation, and the position and loss of connectors, splices and breaks.
+Explanation. An optical time domain reflectometer sends light pulses into the fibre and measures the backscatter and reflections over time. Like a radar, the time gives the distance, and the strength of the reflections gives the losses.
+[pause 1]
+[pause 2]
+Sub-module five point eleven. Electronic Displays.
+Key points.
+Let us sum up sub-module five point eleven.
+One. Displays are either emissive, producing their own light, or non emissive, modulating light.
+Two. The C R T uses an electron beam from a heated cathode, focused, accelerated and deflected onto a phosphor screen in a vacuum.
+Three. The colour C R T uses three guns, phosphor triads and a shadow mask, and was the cockpit standard for about twenty years.
+Four. The L E D emits light by recombination at a forward biased junction. Seven segment, starburst and dot matrix displays are built from L E Ds.
+Five. The L C D rotates polarised light with twisted liquid crystal molecules and blocks it when a voltage is applied. It needs A C drive and a backlight.
+Six. Active matrix L C Ds have a thin film transistor at every pixel and are the standard in modern cockpits.
+Seven. L C Ds are flat, light and economical, but have limited viewing angles and are slow when cold.
+Eight. C R T units are dangerous because of high voltage and implosion risk. Never open them on the aircraft.
+[pause 1]
+Exam traps.
+Trap one: the C R T electron gun has heater, cathode, control grid and anodes. The grid controls brightness.
+Trap two: electrostatic deflection uses plates, electromagnetic deflection uses coils.
+Trap three: the shadow mask makes each colour beam hit only its own phosphor dots.
+Trap four: an L E D emits light when forward biased, by recombination of electrons and holes.
+Trap five: an L E D needs a series resistor to limit current.
+Trap six: L C Ds must be driven by A C, never D C.
+Trap seven: in a twisted nematic cell with crossed polarisers, no voltage means light passes, voltage means dark.
+Trap eight: active matrix means a thin film transistor at every pixel.
+Trap nine: L C Ds become slow at low temperature, so display units have heaters.
+[pause 1]
+Self test.
+Question one. How does a twisted nematic cell switch between light and dark?
+[pause 4]
+Answer. Without voltage the twisted crystals rotate the light and it passes. With voltage the twist disappears and the light is blocked.
+Explanation. The liquid crystal molecules form a ninety degree twist between two alignment layers. They rotate polarised light by ninety degrees, so it passes the crossed second polariser. When a voltage is applied, the molecules align with the field, the light is not rotated, and the second polariser blocks it.
+[pause 1]
+Question two. Name the parts of a C R T electron gun.
+[pause 4]
+Answer. Heater, cathode, control grid, and accelerating and focusing anodes.
+Explanation. The heater makes the cathode emit electrons. The control grid sets the beam intensity, that is the brightness. The anodes accelerate and focus the beam. Deflection coils or plates then steer it across the phosphor screen.
+Watch out for this trap. The C R T contains a vacuum, not mercury gas.
+[pause 1]
+Question three. Give three advantages and three disadvantages of L C Ds compared with C R Ts.
+[pause 4]
+Answer. Advantages: flat and light, low power, no high voltage. Disadvantages: limited viewing angle, slow when cold, need a backlight.
+Explanation. L C Ds produce little heat and have no implosion risk and a sharp picture. But the picture depends on the viewing angle, the crystals react slowly at low temperature, and single pixels can fail.
+[pause 1]
+[pause 2]
+Sub-module five point twelve. Electrostatic Sensitive Devices.
+Key points.
+Let us sum up sub-module five point twelve.
+One. Static charge is created by contact and separation of materials, and builds up most in dry air.
+Two. People can carry tens of thousands of volts without noticing, while devices can be damaged by a few tens of volts.
+Three. Damage is catastrophic, immediately detected, or latent, hidden and causing later failures.
+Four. Sensitivity is classified by damage voltage. Lower class numbers mean more sensitive devices.
+Five. E S D sensitive items are identified by yellow labels with the crossed hand symbol.
+Six. Packaging uses antistatic, dissipative and conductive shielding materials, conductive foam and conductive caps.
+Seven. A protected work station has a grounded dissipative surface, wrist straps with a one megohm resistor, floor mats, ionizers and controlled humidity.
+Eight. On the aircraft: power off, wrist strap to ground, no touching of pins, caps on, straight into the shielding bag.
+[pause 1]
+Exam traps.
+Trap one: you feel a discharge only above about three thousand volts, but components can be damaged by less than one hundred volts.
+Trap two: latent damage is more dangerous than catastrophic damage, because it passes the test and fails later.
+Trap three: the wrist strap contains a resistor of about one megohm for personal safety.
+Trap four: wrist straps are tested daily or before each use.
+Trap five: antistatic means low charging. Shielding means a conductive Faraday cage. Only shielding protects against external fields and discharges.
+Trap six: ordinary plastic bags and polystyrene must never be used for E S D sensitive items.
+Trap seven: low humidity increases static charging.
+Trap eight: E S D procedures are found in A T A chapter twenty, standard practices.
+Trap nine: C M O S and M O S devices are among the most sensitive.
+[pause 1]
+Self test.
+Question one. Explain the difference between catastrophic and latent damage.
+[pause 4]
+Answer. Catastrophic damage destroys the device at once. Latent damage weakens it, and it fails later.
+Explanation. A device with catastrophic damage fails the test immediately. A device with latent damage still works and passes the test, but fails later in service, often intermittently. That makes latent damage the more dangerous kind.
+Watch out for this trap. C M O S devices are very sensitive to E S D. Damage can occur at voltages far below what a person can feel.
+[pause 1]
+Question two. Name five elements of an E S D protected work station.
+[pause 4]
+Answer. Dissipative work surface, wrist strap, floor mat or heel straps, common ground point, conductive containers.
+Explanation. All elements are connected to a common ground. The wrist strap has a series resistor of about one megohm for personal safety. An ionizer can neutralise charges on insulating materials. The area is marked with E S D warning signs.
+[pause 1]
+Question three. Describe step by step how you remove an E S D sensitive unit from the aircraft.
+[pause 4]
+Answer. Power off, wrist strap on and grounded, remove the unit without touching the pins, cap the connectors, pack it in a conductive bag.
+Explanation. Pull and tag the circuit breakers first. Connect the wrist strap to aircraft structure before touching the unit. Fit conductive caps on the connectors immediately after removal. Put the unit in a conductive bag or container, label it, and never put it on an unprotected surface.
+Watch out for this trap. Static wicks are neither E S D protection nor lightning protection.
+[pause 1]
+[pause 2]
+Sub-module five point thirteen. Software Management Control.
+Key points.
+Let us sum up sub-module five point thirteen.
+One. Software errors are systematic design errors, they do not come from wear, and they cannot be excluded by testing alone.
+Two. Airborne software is certified to D O one seven eight C, E D twelve C, recognised by E A S A.
+Three. The safety assessment assigns software levels from A, catastrophic, to E, no effect. Higher levels require more objectives and more independence.
+Four. Configuration management makes every software version identifiable and traceable by part number.
+Five. Changes after certification are design changes and need the design organisation and approval.
+Six. Technicians load only approved software by approved procedures, verify part number and integrity, check compatibility and record everything.
+Seven. Unapproved changes can have catastrophic effects, as the A four hundred M accident caused by erased engine parameters shows.
+Eight. Software anomalies must be reported, and aircraft networks must be protected against unauthorised access.
+[pause 1]
+Exam traps.
+Trap one: software does not wear out. Software failures are design errors present in every copy.
+Trap two: Level A is catastrophic, Level E no effect. Five levels, A to E.
+Trap three: D O one seven eight and E D twelve are the same document from R T C A and EUROCAE.
+Trap four: after loading, always verify the part number and the integrity check.
+Trap five: software is part of the type design, so changes need approval like a modification.
+Trap six: field loadable software can be loaded on the aircraft without removing the unit.
+Trap seven: the navigation database is updated every twenty eight days.
+Trap eight: identical redundant software does not protect against a software error.
+[pause 1]
+Self test.
+Question one. Name the five software levels and their failure conditions.
+[pause 4]
+Answer. Level A catastrophic, B hazardous, C major, D minor, E no safety effect.
+Explanation. The level comes from the safety assessment of the function. The higher the level, the more strict the development and verification required by D O one seventy eight C, in Europe E D twelve C. A F A D E C or a fly by wire computer is level A.
+Watch out for this trap. The responsible authority in Europe is E A S A.
+[pause 1]
+Question two. Describe the steps of a correct software loading.
+[pause 4]
+Answer. Check the approved configuration, load with approved equipment and media, verify part number and checksum, test, and record.
+Explanation. Before loading, confirm the correct software part number for this aircraft and this unit from the approved documents. After loading, check the part number and the checksum or cyclic redundancy check. Run the required tests, then record the new configuration in the aircraft records and sign off.
+[pause 1]
+Question three. Why does redundancy with identical software not protect against software errors?
+[pause 4]
+Answer. Because the same error is in every copy, and all channels fail together.
+Explanation. A software error is a design error, not a random failure. Identical software in two or three channels fails in all channels at the same time under the same conditions. Protection needs dissimilar software, developed independently, or dissimilar hardware.
+[pause 1]
+[pause 2]
+Sub-module five point fourteen. Electromagnetic Environment.
+Key points.
+Let us sum up sub-module five point fourteen.
+One. The aircraft is exposed to internal and external electromagnetic energy, and modern digital and composite aircraft are especially sensitive.
+Two. E M C means the equipment neither emits too much interference nor is too susceptible to it.
+Three. Interference is conducted or radiated, and couples by capacitive, inductive and common impedance paths.
+Four. Precipitation static causes radio noise and is controlled by static dischargers.
+Five. Bonding, shielding with correct terminations, gaskets, filters and wire separation are the protection measures, and maintenance must restore them exactly.
+Six. H I R F from powerful transmitters is covered from ten kilohertz to forty gigahertz, and critical systems must be protected.
+Seven. Lightning has direct physical effects and indirect induced effects. Protection includes bonding, metal mesh in composites, diverter strips and transient protection.
+Eight. A lightning strike requires an unscheduled inspection of the current path, the surfaces and the systems.
+[pause 1]
+Exam traps.
+Trap one: E M C means both low emission and sufficient immunity.
+Trap two: interference is conducted along wires or radiated through space.
+Trap three: static wicks reduce radio noise from precipitation static. They are not lightning protection.
+Trap four: the general bonding value in the book is zero point zero five ohms, but the manual's specific value applies.
+Trap five: a three hundred and sixty degree shield termination works at high frequencies, a pigtail does not.
+Trap six: H I R F covers ten kilohertz to forty gigahertz in current certification.
+Trap seven: direct lightning effects are physical damage, indirect effects are induced transients.
+Trap eight: composite structures need metal mesh or foil for lightning protection.
+Trap nine: after a lightning strike, an unscheduled inspection according to chapter five is required.
+[pause 1]
+Self test.
+Question one. Explain the difference between E M I and E M C.
+[pause 4]
+Answer. E M I is the disturbance itself, E M C is the ability to work properly in that environment.
+Explanation. Electromagnetic interference is an unwanted signal that affects equipment. Electromagnetic compatibility means the equipment works correctly in its electromagnetic environment, without being disturbed and without disturbing others.
+Watch out for this trap. High intensity radiated fields are tested up to forty gigahertz.
+[pause 1]
+Question two. Name five maintenance actions that protect the E M C of an installation.
+[pause 4]
+Answer. Good bonding, correct shield termination, correct wire routing and separation, correct connector backshells and gaskets, and bonding checks after repair.
+Explanation. Bonding straps must be clean and tight. Shields must be terminated as designed. Wires must keep their separation. Conductive gaskets on access panels must be replaced correctly. Do not add unapproved equipment or wiring.
+[pause 1]
+Question three. Why are static dischargers not lightning protection?
+[pause 4]
+Answer. They only bleed off precipitation static. Lightning currents are far too large for them.
+Explanation. Static dischargers slowly discharge the charge that builds up from friction with air, rain and snow, to reduce radio noise. A lightning strike carries tens of thousands of amperes. That is handled by the bonded metal structure, diverter strips and protection of the systems.
+[pause 1]
+[pause 2]
+Sub-module five point fifteen. Typical Electronic and Digital Aircraft Systems.
+Key points.
+Let us sum up sub-module five point fifteen.
+One. B I T E monitors, detects, isolates and stores faults, and the central maintenance system collects them into the post flight report.
+Two. A C A R S is the digital data link between aircraft and airline, used for operational and maintenance messages.
+Three. E F I S, E I C A S and E C A M present flight, engine and system information on electronic displays.
+Four. Fly by wire uses computers with control laws and protections. The A three twenty has seven dissimilar flight control computers.
+Five. The F M S combines navigation, flight planning, performance and guidance, using a database updated every twenty eight days.
+Six. The I R S uses ring laser gyros and accelerometers in strapdown form and aligns by gyrocompassing on the ground.
+Seven. G N S S needs four satellites, R A I M checks integrity, and S B A S and G B A S improve accuracy. T A W S and T C A S protect against terrain and traffic.
+Eight. Integrated modular avionics, cabin systems and information systems are networked, software based and separated into protected domains.
+[pause 1]
+Exam traps.
+Trap one: B I T E tests are power up, cyclic, system and specific tests. Specific tests can move surfaces.
+Trap two: the post flight report is the main troubleshooting document.
+Trap three: A C A R S uses V H F, satellite and H F data link, and Gatelink on the ground.
+Trap four: the A three twenty has two E L A C, three S E C and two F A C.
+Trap five: normal, alternate and direct law, with mechanical backup through the trim wheel and pedals.
+Trap six: the F M S navigation database is updated every twenty eight days.
+Trap seven: the aircraft must not move during I R S alignment.
+Trap eight: four satellites for a three dimensional G N S S fix.
+Trap nine: T C A S interrogates on ten thirty and receives on ten ninety megahertz.
+Trap ten: I M A hosts several applications on one module, separated by partitioning, connected by A F D X.
+[pause 1]
+Self test.
+Question one. Describe the four types of B I T E test.
+[pause 4]
+Answer. Power up test, cyclic test, system test and specific test.
+Explanation. The power up test runs after the unit is switched on after a power interruption. The cyclic test runs continuously in the background, for example the watchdog. The system test is started by the technician, for example after replacing a unit. The specific test checks one function in detail.
+Watch out for this trap. A specific test can move control surfaces. Clear the area first.
+[pause 1]
+Question two. How does an I R S find true north?
+[pause 4]
+Answer. During alignment, the laser gyros sense the rotation of the earth.
+Explanation. The direction of the earth's rotation shows where true north is, and the vertical component of the rotation gives the latitude. The accelerometers find the local vertical. A ring laser gyro works on the Sagnac effect.
+Watch out for this trap. The I R S alignment does not need a magnetic heading.
+[pause 1]
+Question three. Why does a G N S S receiver need four satellites?
+[pause 4]
+Answer. Because there are four unknowns: three position coordinates and the receiver clock error.
+Explanation. Each satellite gives one range equation. The receiver clock is not accurate enough, so its error is solved as a fourth unknown. With four equations, all four unknowns can be found.
+Watch out for this trap. R A I M, receiver autonomous integrity monitoring, is done in the receiver.
+[pause 1]
+[pause 2]
+That is the end of the revision for module five. Repeat the questions you could not answer, and listen to the full lecture of that sub-module again. Good luck in your exam.
