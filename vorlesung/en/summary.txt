@@ -1,0 +1,268 @@
+### 17.0 Summary Exam Traps and Self Test
+Module seventeen. Summary, exam traps and self test.
+This is the revision recording for the whole of module seventeen. For each sub-module you will hear the key points, then the exam traps, and then the self test questions. After each question there is a short pause to think. Then you hear the answer, a short explanation, and where it matters, the trap to watch out for.
+Let us begin.
+[pause 2]
+Sub-module seventeen point one. Fundamentals.
+Key points.
+Let's recap. A propeller is a rotating aerofoil that produces thrust by accelerating air rearwards. The relative airflow is the combination of rotational speed and forward speed, and the angle of attack is measured between chord line and relative airflow. Because the tips move faster than the root, the blade is twisted and tapered, and blade element theory explains this. Geometric pitch minus effective pitch gives slip. Five forces act on the blade: centrifugal, thrust bending, torque bending, and the two twisting moments, C T M towards fine and A T M towards coarse. Torque reaction, P factor, slipstream and gyroscopic precession all cause yaw or roll, and on a twin with clockwise propellers the left engine is critical. Finally, resonance and tip speed set limits on r p m, shown by a red arc on the tachometer.
+[pause 1]
+Exam traps.
+One. Blade angle is measured to the plane of rotation, angle of attack is measured to the relative airflow.
+Two. With the aircraft stationary, angle of attack equals blade angle.
+Three. More forward speed means less angle of attack. More r p m means more angle of attack.
+Four. The blade back is the cambered forward surface. The blade face is the flat rear surface.
+Five. C T M turns towards fine, A T M turns towards coarse.
+Six. Centrifugal force is the largest force on the blade.
+Seven. Slip equals geometric pitch minus effective pitch, divided by geometric pitch.
+[pause 1]
+Self test.
+Question one. Explain the difference between blade angle and angle of attack.
+[pause 4]
+Answer. Blade angle is measured between the chord line and the plane of rotation. Angle of attack is measured between the chord line and the relative airflow.
+Explanation. The blade angle is a fixed geometric setting unless the pitch is changed. The angle of attack depends on the relative airflow, which combines rotational speed and forward speed. With the aircraft stationary, the angle of attack equals the blade angle. As forward speed increases, the angle of attack decreases. As r p m increases, the angle of attack increases.
+Watch out for this trap. Do not mix up the two references. Plane of rotation for blade angle, relative airflow for angle of attack.
+[pause 1]
+Question two. Which way do the centrifugal twisting moment and the aerodynamic twisting moment turn the blade?
+[pause 4]
+Answer. C T M turns the blade towards fine pitch, A T M turns it towards coarse pitch.
+Explanation. The centrifugal twisting moment tries to bring the mass of the blade into the plane of rotation, which means towards fine. The aerodynamic twisting moment comes from the centre of pressure lying ahead of the pitch change axis, and turns the blade towards coarse. C T M is the stronger of the two, and counterweights are used to oppose it.
+Watch out for this trap. Centrifugal force itself is the largest force on the blade. That is not the same as the centrifugal twisting moment.
+[pause 1]
+Question three. How is slip calculated?
+[pause 4]
+Answer. Slip is geometric pitch minus effective pitch, divided by geometric pitch.
+Explanation. Geometric pitch is the distance the propeller would move forward in one revolution in a solid medium, like a screw in wood. Effective pitch is the distance it actually moves in air. The difference is slip, usually given as a percentage.
+[pause 1]
+Question four. Why is the blade twisted along its length?
+[pause 4]
+Answer. Because the tip moves much faster than the root, so a twist keeps the angle of attack nearly constant along the blade.
+Explanation. The rotational speed of each blade section grows with its distance from the hub. The forward speed is the same for all sections. So the relative airflow is steeper at the root and flatter at the tip. The blade angle must therefore be large at the root and small at the tip. Blade element theory explains this.
+Watch out for this trap. The blade back is the cambered forward surface. The blade face is the flat rear surface.
+[pause 1]
+[pause 2]
+Sub-module seventeen point two. Propeller Construction.
+Key points.
+Propellers are designed around power absorption, limited by tip speed, ground clearance, drag and hub size. Wood is laminated and needs careful bolt torque. Metal is forged aluminium, anodized and stamped. Composite uses fibres in a resin matrix, with a metal root, erosion protection and lightning conductors. The types are fixed pitch, ground adjustable, two position or controllable pitch, and constant speed. Installation always follows the manual, with correct torque, locking, spinner fitting and post-installation checks.
+[pause 1]
+Exam traps.
+One. The four ways to absorb more power: r p m, length, chord, number of blades. Each has a limit.
+Two. Solidity is blade area divided by disc area.
+Three. Wooden propellers are laminated, and bolts are rechecked after climate changes.
+Four. Composite blades need a metal root fitting, erosion protection and lightning protection.
+Five. Fixed pitch: at low speed the angle of attack is too large and r p m too low. At high speed the angle of attack is too small and the engine over-speeds.
+Six. Controllable pitch means the pilot sets the angle. Constant speed means the governor sets the angle to hold r p m.
+[pause 1]
+Self test.
+Question one. Name the four ways to make a propeller absorb more power.
+[pause 4]
+Answer. Higher r p m, greater length, wider chord, and more blades.
+Explanation. Each method has a limit. Higher r p m and greater length raise the tip speed towards the speed of sound. Greater length is also limited by ground clearance. Wider chord and more blades raise the solidity and the drag and need a bigger hub.
+Watch out for this trap. Solidity is total blade area divided by disc area.
+[pause 1]
+Question two. What is the difference between a controllable pitch propeller and a constant speed propeller?
+[pause 4]
+Answer. With controllable pitch, the pilot sets the blade angle. With constant speed, a governor sets the blade angle to hold the selected r p m.
+Explanation. On a controllable pitch propeller, r p m changes with airspeed and power, and the pilot must reset the angle. On a constant speed propeller, the pilot selects r p m with the propeller lever, and the governor changes the blade angle automatically.
+[pause 1]
+Question three. What goes wrong with a fixed pitch propeller at low and at high airspeed?
+[pause 4]
+Answer. At low speed the angle of attack is too large and the r p m too low. At high speed the angle of attack is too small and the engine over speeds.
+Explanation. A fixed pitch propeller is only efficient at one combination of airspeed and r p m. A climb propeller has a small blade angle and is good for take off, a cruise propeller has a large blade angle and is good for cruise.
+[pause 1]
+Question four. Name three features a composite blade needs that a metal blade does not.
+[pause 4]
+Answer. A metal root fitting, erosion protection on the leading edge, and lightning protection.
+Explanation. The fibre and resin blade cannot be clamped directly in the hub, so it is bonded to a metal root. The leading edge gets a metal or polyurethane erosion strip. Because composite does not conduct well, a lightning conductor leads strike currents to the hub.
+Watch out for this trap. Wooden propellers are laminated, and their bolts must be rechecked after changes in climate.
+[pause 1]
+[pause 2]
+Sub-module seventeen point three. Propeller Pitch Control.
+Key points.
+Pitch control keeps the angle of attack near its best value and lets the engine run at the selected r p m. The governor uses flyweights against a speeder spring to move a pilot valve, sending oil to or from the pitch change mechanism. Under-speed means finer, over-speed means coarser, on-speed means hydraulic lock. Single acting systems use oil against springs and counterweights, double acting systems use oil on both sides. Feathering reduces drag after engine failure and is protected by a coarse pitch stop. Turboprops use a condition lever and a power lever with alpha and beta ranges. Reverse is protected by the fine pitch stop and weight on wheels. And overspeed protection has several layers.
+[pause 1]
+Exam traps.
+One. Order of blade angles: feather, coarse, flight fine, ground fine, zero, reverse.
+Two. Take-off in fine pitch and high r p m.
+Three. Under-speed: flyweights in, pilot valve down, blades finer. Over-speed: flyweights out, pilot valve up, blades coarser.
+Four. The propeller lever changes speeder spring compression.
+Five. Alpha range is governor controlled. Beta range is pilot controlled blade angle on the ground.
+Six. Reverse needs weight on wheels.
+Seven. Overspeed protection: governor, overspeed governor, fuel topping, pitch lock, flight fine stop.
+Eight. Contra-rotating is one engine. Counter-rotating is two engines.
+[pause 1]
+Self test.
+Question one. Name the order of blade angles from largest to smallest.
+[pause 4]
+Answer. Feather, coarse, flight fine, ground fine, zero, reverse.
+Explanation. Feather is about ninety degrees, edge on to the airflow, for minimum drag after engine failure. Coarse is for cruise. Flight fine is the smallest angle allowed in flight. Ground fine, zero and reverse are only for the ground.
+[pause 1]
+Question two. What does the governor do when the engine under speeds?
+[pause 4]
+Answer. The flyweights move in, the pilot valve moves down, and the blades go finer until the r p m is restored.
+Explanation. The flyweights act against the speeder spring. When the speed drops, the spring wins, pushes the pilot valve down and sends oil so that the blade angle decreases. The load on the engine falls and the r p m rises again. In over speed the opposite happens: flyweights out, pilot valve up, blades coarser. On speed, the pilot valve closes the ports and the oil is locked.
+Watch out for this trap. The propeller lever does not move the blades directly. It changes the compression of the speeder spring.
+[pause 1]
+Question three. Is take off done in fine or coarse pitch?
+[pause 4]
+Answer. Fine pitch, with high r p m.
+Explanation. At low airspeed a small blade angle gives a good angle of attack and lets the engine reach full r p m and full power. In cruise, with high airspeed, coarse pitch is used.
+Watch out for this trap. The source script had fine and coarse at take off swapped. Fine pitch and high r p m for take off is correct.
+[pause 1]
+Question four. What is the difference between alpha range and beta range?
+[pause 4]
+Answer. In the alpha range the governor controls the blade angle. In the beta range the pilot controls the blade angle directly, on the ground.
+Explanation. Alpha range is the flight range, from flight fine to feather, with constant speed operation. Beta range is used for taxi and reverse, with the power lever setting the blade angle. Reverse is protected by the flight fine stop and needs weight on wheels.
+Watch out for this trap. Contra rotating means two propellers on one engine. Counter rotating means two engines turning in opposite directions.
+[pause 1]
+[pause 2]
+Sub-module seventeen point four. Propeller Synchronising.
+Key points.
+Slight differences in propeller r p m produce beat frequencies, which cause noise and vibration. Synchronisers make all engines run at the same r p m, either with a fixed master, type one, or with the fastest engine as master, type two. They have limited authority and are off for take-off and landing. Synchrophasers also control the phase angle between the blades, using magnetic pulse generators and speed bias servos. On FADEC aircraft, the E C Us do the job. Active noise and vibration suppression adds cabin microphones and cancelling signals.
+[pause 1]
+Exam traps.
+One. Beat frequency comes from slightly different r p m.
+Two. Synchronising means equal r p m. Synchrophasing means equal r p m plus a set phase angle.
+Three. Type one: fixed master. Type two: the fastest engine is master, slaves only speed up.
+Four. Limited authority, about one hundred r p m, and off for take-off and landing.
+Five. Blade position comes from a magnetic pulse generator.
+Six. The synchrophaser is not a governor.
+[pause 1]
+Self test.
+Question one. What causes the slow wow wow sound in the cabin of a twin?
+[pause 4]
+Answer. A beat frequency, because the propellers run at slightly different r p m.
+Explanation. Two sounds with slightly different frequencies add up and cancel in turn. The result is a slow pulsing noise and vibration. A synchroniser removes it by bringing the engines to the same r p m.
+[pause 1]
+Question two. What is the difference between synchronising and synchrophasing?
+[pause 4]
+Answer. Synchronising means equal r p m. Synchrophasing means equal r p m plus a set phase angle between the blades.
+Explanation. The synchrophaser also controls where each blade is in its rotation relative to the blades of the other propeller. The blade position comes from a magnetic pulse generator. The right phase angle reduces noise and vibration further.
+Watch out for this trap. The synchrophaser is not a governor. It only trims the governors.
+[pause 1]
+Question three. Explain the difference between a type one and a type two synchroniser.
+[pause 4]
+Answer. Type one has a fixed master engine. Type two uses the fastest engine as master, and the slaves can only speed up.
+Explanation. In type one the slave engines follow the master, up or down. In type two the system compares all engines and only increases the slower ones, so it can never drag an engine down.
+[pause 1]
+Question four. Why does the synchroniser have limited authority and why is it off for take off and landing?
+[pause 4]
+Answer. So that a fault can change the r p m only by a small amount, about one hundred r p m.
+Explanation. If the master engine fails, a synchroniser with full authority could drag the slave down with it. The limited range stops that. For take off and landing every engine must run at its own governed r p m without interference.
+[pause 1]
+[pause 2]
+Sub-module seventeen point five. Propeller Ice Protection.
+Key points.
+Ice on propellers reduces thrust and causes imbalance and vibration. Fluid anti-icing uses alcohol pumped through a slinger ring to the blade leading edges, controlled by a rheostat, and is checked by a flow test and a whitewash test. Electrical de-icing uses heated boots powered through brushes and slip rings, cycled by a timer so that only one propeller is heated at a time, with a null period shown on the loadmeter. Inspection covers boots, cables, brushes and slip rings, and testing covers resistance, insulation resistance, voltage proof and function.
+[pause 1]
+Exam traps.
+One. Anti-icing is continuous and prevents ice. De-icing is cyclic and removes ice.
+Two. Fluid path: tank, filter, pump, check valve, slinger ring, feed tubes, feed shoes.
+Three. Flow test: low flow and high current mean a blockage.
+Four. Whitewash and dye test checks distribution.
+Five. Electrical power reaches the propeller through brush block and slip rings.
+Six. Only one propeller is heated at a time, with a null period in between, visible on the loadmeter.
+Seven. Never switch on electrical power with de-icing switches on.
+[pause 1]
+Self test.
+Question one. What is the difference between anti icing and de icing?
+[pause 4]
+Answer. Anti icing is continuous and prevents ice from forming. De icing is cyclic and removes ice that has formed.
+Explanation. Fluid systems are usually anti icing: alcohol flows continuously to the blades. Electrical systems are usually de icing: the heaters are switched on and off in cycles, and the ice breaks off.
+[pause 1]
+Question two. Name the fluid path of a fluid anti icing system.
+[pause 4]
+Answer. Tank, filter, pump, check valve, slinger ring, feed tubes, and the feed shoes on the blades.
+Explanation. The pump delivery is set with a rheostat. The slinger ring on the hub uses centrifugal force to throw the fluid into the feed tubes, which carry it to the grooved feed shoes on the leading edges.
+Watch out for this trap. In a flow test, low flow with high pump current means a blockage.
+[pause 1]
+Question three. How does the electrical power reach the rotating propeller?
+[pause 4]
+Answer. Through a brush block and slip rings.
+Explanation. The brushes are fixed to the engine, the slip rings turn with the propeller. Inspection covers brush wear, slip ring condition and arcing.
+[pause 1]
+Question four. What does the loadmeter show during a de icing cycle?
+[pause 4]
+Answer. A rise when a propeller is heated, and a drop during the null period between the propellers.
+Explanation. Only one propeller is heated at a time, so the load stays small. Between the steps there is a null period, when no heater is on and the needle drops. That flick confirms the timer is cycling.
+Watch out for this trap. Never switch on electrical power with the de icing switches already on.
+[pause 1]
+[pause 2]
+Sub-module seventeen point six. Propeller Maintenance.
+Key points.
+Propeller maintenance always follows the manuals. Visual inspection covers spinner, blade security, impact damage, erosion, oil and grease leaks, corrosion, burnt boots, delamination and lightning damage. Damage is located by blade stations and assessed with repair tables. Minor repairs are done by blending within strict limits, never at the root, followed by N D T. Composite blades are mainly inspected, with the coin tap test, and repaired by specialists. Balancing covers static, dynamic and aerodynamic imbalance, with tracking first, static balancing on the bench and dynamic balancing on the aircraft. And ground runs need careful preparation, safe distances and constant monitoring.
+[pause 1]
+Exam traps.
+One. No material removal at the blade root.
+Two. Leading and trailing edges: blend at least ten times the depth, maximum seven inches total.
+Three. Face and camber: maximum zero point zero four zero inches deep, blend at least thirty times the depth, maximum twenty-five percent of chord or four inches, whichever is less.
+Four. Extra removal: zero point zero zero two for gouges, zero point zero two zero for burns.
+Five. Always N D T after blending.
+Six. Eddy current works on all conductive metals, including aluminium.
+Seven. Tracking: metal one sixteenth, wood one eighth of an inch.
+Eight. Dynamic balancing is more accurate than static balancing.
+Nine. Ground run distances: fifty feet in front, one hundred and fifty feet behind.
+[pause 1]
+Self test.
+Question one. What are the blending limits for a nick on the leading edge?
+[pause 4]
+Answer. The blend must be at least ten times as long as the damage is deep, and no more than seven inches in total.
+Explanation. The damage is removed with a smooth, gradual profile to avoid a stress concentration. The extra removal after the damage is about zero point zero zero two inches for gouges and zero point zero two zero inches for burns. After blending, the area is checked by N D T and protected again.
+Watch out for this trap. No material may be removed at the blade root.
+[pause 1]
+Question two. What are the limits on the face and camber side?
+[pause 4]
+Answer. A maximum depth of zero point zero four zero inches, a blend at least thirty times the depth, and no more than twenty five percent of the chord or four inches, whichever is less.
+Explanation. On the face and back the blend must be much flatter than on the edges, because these surfaces carry high bending stress. Damage deeper than the limit means the blade goes to a repair station.
+[pause 1]
+Question three. Does eddy current testing work on aluminium blades?
+[pause 4]
+Answer. Yes. Eddy current works on all electrically conductive metals.
+Explanation. The test coil induces eddy currents in the metal, and a crack disturbs them. It works on aluminium, steel and other conductive materials. Magnetic particle testing is the method that only works on ferromagnetic materials.
+Watch out for this trap. The source script says eddy current is only for ferrous metals. That is wrong.
+[pause 1]
+Question four. What are the tracking limits for metal and wooden propellers?
+[pause 4]
+Answer. One sixteenth of an inch for metal, one eighth of an inch for wood.
+Explanation. Tracking checks that each blade tip follows the same path. A reference point is fixed close to the tip, and each blade is turned past it. Tracking is done before balancing. Dynamic balancing on the aircraft is more accurate than static balancing on the bench.
+Watch out for this trap. For ground runs, keep fifty feet clear in front and one hundred and fifty feet behind.
+[pause 1]
+[pause 2]
+Sub-module seventeen point seven. Propeller Storage and Preservation.
+Key points.
+In operation, circulating oil protects the propeller. In storage it must be preserved. Calendar periods start at manufacture or overhaul, and flying hours take precedence. Short term storage off wing means inspection, cleaning, corrosion protection, oiling, wrapping and packing. Long term storage adds exercising and re-inhibiting every six months. On wing, exercising every one to three months keeps the oil film alive. Depreservation means inspection, replacing rubber parts after long storage, draining preservative and correct installation. Composite blades get no oil, wooden propellers are stored flat, and everything is recorded in the log book.
+[pause 1]
+Exam traps.
+One. Flying hours take precedence over calendar time.
+Two. Typical overhaul every five years, spinners on condition.
+Three. No inhibiting needed if manufacture, overhaul or last operation was within three months.
+Four. Long term off wing: exercise and re-inhibit every six months.
+Five. On wing: exercise every three months under cover, monthly outside, three times through the full range.
+Six. Six to twelve months out of service: functional checks. More than twelve months: strip, inspect, re-grease.
+Seven. No oil or grease on composite blades. Wooden propellers stored horizontally.
+Eight. Record everything in the propeller log book.
+[pause 1]
+Self test.
+Question one. If both a flying hour limit and a calendar limit apply, which takes precedence?
+[pause 4]
+Answer. The flying hours.
+Explanation. The propeller manual gives an overhaul limit in flying hours and a calendar limit. For the exam, remember that flying hours take precedence over calendar time. Calendar periods start at manufacture or at the last overhaul. A typical overhaul interval is five years, spinners are on condition.
+[pause 1]
+Question two. When is no inhibiting needed before storage?
+[pause 4]
+Answer. When manufacture, overhaul or the last operation was within the last three months.
+Explanation. Within three months the oil film from operation still protects the parts. After that, the propeller must be preserved before storage.
+[pause 1]
+Question three. How often is an installed propeller exercised when the aircraft is not flown?
+[pause 4]
+Answer. Every three months under cover, monthly outside, three times through the full pitch range.
+Explanation. Exercising moves the oil and grease and renews the film on the seals and the pitch change mechanism. In long term storage off wing, the propeller is exercised and re inhibited every six months.
+Watch out for this trap. Six to twelve months out of service means functional checks. More than twelve months means strip, inspect and re grease.
+[pause 1]
+Question four. Name two storage rules for composite and wooden propellers.
+[pause 4]
+Answer. No oil or grease on composite blades, and wooden propellers are stored horizontally.
+Explanation. Oil and grease can attack the resin and the surface finish of composite blades. Wooden propellers are stored flat so that moisture spreads evenly and the blades do not warp. Everything is recorded in the propeller log book.
+[pause 1]
+[pause 2]
+That is the end of the revision for module seventeen. Repeat the questions you could not answer, and listen to the full lecture of that sub-module again. Good luck in your exam.
